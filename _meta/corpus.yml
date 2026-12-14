@@ -1,0 +1,73 @@
+# Corpus configuration: the single source of truth the toolkit reads.
+corpus:
+  id: "states-adult-education"
+  name: "State Adult Education Policy"
+  jurisdiction: "united-states"       # the corpus spans states; each document carries its own (oregon, washington, ...)
+  archetype: "document"
+  # No single official site: the seed lists name every official source, one file per state.
+  authoritative_source: "https://github.com/OregonAI/states-adult-education/tree/main/_meta/sources"
+  schema_version: 1
+  contract_version: 1
+
+# Instrument types the toolkit's bundled schema does not know. title_ii_plan and grant_competition are declared here and
+# nowhere else (docs/spec.md, Document types): no toolkit change. `verbatim: true` puts each in the provenance gate's
+# full-text set. `procedure` is the toolkit's own type and is not declared. No executive_order type: none was found.
+schema:
+  doc_types:
+    - name: title_ii_plan
+      verbatim: true
+    - name: grant_competition
+      verbatim: true
+
+content_roots:                       # one doc_type per root; each root holds one folder per state:
+                                     # statutes/oregon/, statutes/washington/, ...
+  - path: "statutes"
+    doc_type: "statute"
+  - path: "rules"
+    doc_type: "rule"
+  - path: "policies"
+    doc_type: "policy"
+  - path: "procedures"
+    doc_type: "procedure"
+  - path: "title-ii-plans"
+    doc_type: "title_ii_plan"
+  - path: "grant-competitions"
+    doc_type: "grant_competition"
+
+plugins:
+  # Vector search over the embeddings index (corpus_toolkit.semantic.search). The index is built in
+  # the image build (Dockerfile, stage `embeddings`) with the model named below, from the pinned
+  # commit and the checksums in _meta/semantic-model.manifest.json, and is served from /embeddings.
+  # Queries are encoded by the shared encoder (CORPUS_SEMANTIC_ENCODER_URL). These three keys sit
+  # under plugins: because that is where the toolkit reads them; they are not document fields.
+  # The model and revision are corpus 1's, the owner's pin (spec, Serving).
+  semantic_search_module: "corpus_toolkit.semantic.search"
+  semantic_backend: "model2vec"
+  semantic_model: "minishlab/potion-retrieval-32M"
+  semantic_model_revision: "6fc8051fab2a1e0ee76689cf08c853792ac285e7"
+  extra_schema_checks: []
+
+disclaimer_marker: "NON-AUTHORITATIVE"
+graph_path: "_meta/graph.json"
+# The directory of per-state seed files (_meta/sources/<state>.yml), set by the first state's PR (Oregon). It is null
+# while the directory holds no state file: the toolkit refuses an empty manifest directory, which stops
+# corpus-generate-status. Written `null`, not left out: an absent key defaults to _meta/source-manifest.yml and fails the same way.
+source_manifest_path: null
+snapshot_dir: "_meta/snapshots"
+
+provenance:
+  coverage_fail_threshold: 0.70
+  coverage_warn_threshold: 0.90
+
+mcp:
+  server_name: "states-adult-education"
+  transports: [stdio, http]
+  # Fields to serve beyond the toolkit's own go HERE, not under plugins: (states-government-it#68; Hard rule 12).
+  # Every attribute that is filtered or counted is a tag, doc_type, jurisdiction or issuing_body (docs/spec.md,
+  # Architecture); erf_id is none of them: it is the id of the matching record in executive-regulatory-frameworks
+  # (spec, Corpus rules 3), one id or a list.
+  extra_document_fields:
+    - erf_id
+
+status:
+  reverify_days: 90                  # quarterly re-verification SLA
