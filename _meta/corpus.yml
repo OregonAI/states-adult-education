@@ -52,7 +52,7 @@ graph_path: "_meta/graph.json"
 # The directory of per-state seed files (_meta/sources/<state>.yml), set by the first state's PR (Oregon). It is null
 # while the directory holds no state file: the toolkit refuses an empty manifest directory, which stops
 # corpus-generate-status. Written `null`, not left out: an absent key defaults to _meta/source-manifest.yml and fails the same way.
-source_manifest_path: null
+source_manifest_path: "_meta/sources"
 snapshot_dir: "_meta/snapshots"
 
 provenance:
