@@ -318,7 +318,8 @@ def title_ii_to_text(raw: bytes) -> str:
 def _check_title_ii(src, text, what_is):
     """A node is the cited item when its first line opens with the plan name the seed entry gives (`identity_text`, as
     the portal prints it: `Oregon PYs 2026-2027 (Mod)`), and a line of its own is the item's heading as the seed title
-    gives it. A merged document must print one such first line for each of its nodes and each node's heading."""
+    gives it. A merged document (one with `bundle_urls`) must print one such first line for each of its nodes; the heading line is
+    checked only for a single-node document."""
     plan = src.get("identity_text") or ""
     lines = text.splitlines()
     firsts = [l for l in lines if l.startswith(f"{plan} - ")] if plan else []
@@ -357,8 +358,7 @@ def extra_notes(src, fmt, text, eff, version):
     if held := src.get("held_whole_in"):
         # docs/spec.md, Corpus rules 4: the relationship to the other corpus's whole-chapter document, said in words because
         # the shared ingester writes `relationships` empty (docs/research/oregon-title-ii-and-sources.md, owner decision 1).
-        return (f" This slice of the chapter is also held whole in corpus {held['corpus']} as {held['id']}; the two are the "
-                f"same text of the same edition, fetched separately.")
+        return (f" This slice of the chapter is also held whole in corpus {held['corpus']} as {held['id']}.")
     if src["doc_type"] == "title_ii_plan" and src.get("bundle_urls"):
         nodes = [src["url"], *src["bundle_urls"]]
         return (f" This document merges {len(nodes)} nodes of the plan that the portal prints as separate items of the "

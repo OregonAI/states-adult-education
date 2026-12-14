@@ -80,10 +80,10 @@ five real-byte fixtures. No node prints `Narrative not saved yet.`; the refusal 
 `ABS State Director`).
 
 **G6, the pasted-prompt scan.** For each of the 15 nodes the answer was compared with its federal prompt (the node's
-`plan-description` block plus its heading) by eight-word sequences. No Oregon answer pastes its prompt. The overlaps found: item (d)
+`plan-description` block plus its heading) by eight-word sequences. No Oregon answer pastes its prompt as a block; every overlap is a run of statutory wording, so the answers are mirrored whole and the runs recorded here. The overlaps found: item (d)
 quotes the 25 words of the IELCE purpose, which the answer cites from the statute (`to prepare adults who are English language
 learners for, and place such adults in, unsubsidized employment ...`); item (c) shares two statutory phrases (8 and 10 words);
-item (b) shares one 9-word phrase and item (f) one 8-word phrase. Those are quotations of law inside the state's own text and are mirrored whole.
+item (b) shares five runs with its prompt (re-measured after review: 24 or 25 shared eight-word sequences depending on how punctuation is tokenised; the runs are 8, 8, 9, 10 and 25 to 27 words, the longest being the section 203 list of activities, `adult education, literacy, workplace adult education and literacy activities, family literacy activities, English language acquisition activities, integrated English literacy and civics education, workforce preparation activities`, the others being the integrated education and training wording, `the considerations specified in section 231(e) of WIOA`, and a purpose clause) and item (f) one 8-word phrase. Those are quotations of law inside the state's own text and are mirrored whole.
 The forms (616721, 617006) print the federal wording `The State Plan must include` with the state's `Yes` answers; the representative
 node's long prompt (3,437 characters of instructions) is not in the answer. Washington (corpus 1) had pasted prompts; Oregon has none.
 The mirror holds the answers whole, and the reader's notes say the federal prompt is not read.

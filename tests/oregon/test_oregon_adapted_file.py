@@ -23,6 +23,22 @@ UNCHANGED = {
     "_check_statute_chapter": "8860af3c940f88fd03e3f072f0ff33eb669a8559cf6c2c329fefe03b3beb545e",
 }
 
+# Corpus 1's module-level assignments, hashed the same way: a constant such as an edition date is as much corpus 1's text
+# as a function is.
+UNCHANGED_CONSTANTS = {
+    "_HEADING": "d533c0dc22636fb4db438a406b9c20ca0dcecd55754987cce7de91878e437b3e",
+    "_BOOKMARK": "f5405bd1791b241e2ec341ef9a7012e9795928286fc2b5ede501d6cfceb481cc",
+    "_RULE_NUMBER": "34c8fd2525f5858ddda8c2c849abca2d5ce25f87ad2d3fa83891a2e568432d2e",
+    "_DIVISION": "986f1252b023746718a62bda04e33e9d29114219beb9384442b64219253f19e4",
+    "_ENTRY_DATE": "18b510918eea2677b483282bab8238eb22acedd5bcc030688d29f075c535abfe",
+    "_ENTRY_DATE_LONG": "32f07a8e507154d22f499d7b428799a4826db26bd69547604be78505a3ccd543",
+    "_EDITION": "93d1c1428aca0716621852fb825f20f6f9cb0664b69271e80de273ca14e1c48d",
+    "_MONTHS": "5b763e1dc203dbafb1ffa840e64655dc9ed8bedda05383175dde42f3ca76ce76",
+    "_OPERATIVE": "f68a9c4a464c7e291338024e0a9d71aedcba021d6bd739a7e29fc60592f26e1f",
+    "_ORS_CITATION": "81718718e3aa175bf52f96558025448d961c11eeefb122d3237be2a615731d10",
+    "_ORS_CHAPTER": "b67ce4c288fdb394cd68cae1a107cd4c79057ba60d2b3ba964616e93334ef17e",
+}
+
 
 def _functions():
     text = (ROOT / "src" / "states" / "oregon.py").read_text()
@@ -32,6 +48,17 @@ def _functions():
 @pytest.mark.parametrize("name", sorted(UNCHANGED))
 def test_a_function_taken_from_corpus_1_is_still_corpus_1s_text(name):
     assert hashlib.sha256(_functions()[name].encode()).hexdigest() == UNCHANGED[name], (
+        f"{name} differs from corpus 1 at {CORPUS_1_COMMIT}: fix it there first")
+
+
+def _assignments():
+    text = (ROOT / "src" / "states" / "oregon.py").read_text()
+    return {ast.unparse(n.targets[0]): ast.get_source_segment(text, n) for n in ast.parse(text).body if isinstance(n, ast.Assign)}
+
+
+@pytest.mark.parametrize("name", sorted(UNCHANGED_CONSTANTS))
+def test_a_constant_taken_from_corpus_1_is_still_corpus_1s_text(name):
+    assert hashlib.sha256(_assignments()[name].encode()).hexdigest() == UNCHANGED_CONSTANTS[name], (
         f"{name} differs from corpus 1 at {CORPUS_1_COMMIT}: fix it there first")
 
 

@@ -82,5 +82,12 @@ def test_a_slice_of_a_chapter_that_corpus_1_holds_whole_says_so_in_its_notes_wit
     assert "or-ors-344" in ingest.conversion_notes(src, "html", statute(src["slice"]))
 
 
+def test_the_note_about_the_other_corpus_claims_nothing_about_the_two_texts_being_equal():
+    # Nothing in the ingest compares the two corpora's text or edition, and a re-fetch of either can change one.
+    src = {**LITERACY_ACT, "format": "html", "held_whole_in": {"corpus": "states-career-technical-education", "id": "or-ors-344"}}
+    extra = states.hook("oregon", "extra_notes")(src, "html", statute(src["slice"]), None, "")
+    assert "same text" not in extra and "same edition" not in extra
+
+
 def test_a_statute_with_no_such_key_gets_no_such_sentence():
     assert states.hook("oregon", "extra_notes")({**LITERACY_ACT, "format": "html"}, "html", "x", None, "") == ""

@@ -77,8 +77,8 @@ CorpusFramework(config_mod.load('_meta/corpus.yml')).ensure_index()" \
  && python3 -c "import corpus_toolkit.mcp.server" \
  && corpus-mcp-serve --help >/dev/null
 # Document floor for `GET <path>/healthz` (corpus-toolkit#228): below it the server reports
-# unhealthy and a new image is not rolled out. Oregon, the first state, holds 42 documents; the floor is
-# set below that count so a state's removal does not trip it. When a change adds or removes documents
+# unhealthy and a new image is not rolled out. The floor is set below the held count so a
+# state's removal does not trip it. When a change adds or removes documents
 # on purpose, move the floor in the same PR.
 ENV MIN_DOCS=40
 
