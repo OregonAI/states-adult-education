@@ -21,6 +21,14 @@ The tests and fixtures these files need were copied with them (`tests/test_html_
 | `ingest_common.py` | a4bc969 | 7e4cdc5fb71f5c7016f1dcd46ff571ffc66bce5c196354e75139d14fcf7781bc |
 | `states/__init__.py` | a4bc969 | 8280ee0aceaf08059c4d06219d519e4582daa5e1845d3a28226e8d29a5759f12 |
 
+## Adapted, not copied: `states/oregon.py`
+
+`src/states/oregon.py` began as a copy of corpus 1's file at `a4bc969` and is this corpus's own file: it gains the Title II
+plan reader, the agency-page reader and the merged-forms snapshot hook. It is therefore not a row of the table above (that table
+is the files that stay byte for byte corpus 1's). Its first line names the commit it came from and the note that lists every
+change and why (`docs/research/oregon-title-ii-and-sources.md`); the nine functions it keeps from corpus 1 are
+hashed, as source text, by `tests/oregon/test_oregon_adapted_file.py`, so an edit to one of them fails the gate.
+
 ## Tests and fixtures
 
 Corpus 1's bytes at `a4bc969`, with no header line (a test file or a fixture is not edited here; `tests/test_not_carried.py`
