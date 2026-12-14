@@ -149,5 +149,10 @@ The copied test files are corpus 1's bytes. 43 of their tests read a document, a
    If the owner wants the files byte for byte with no header, delete line 1 of each, and the test's `HEADER` check, and keep the
    recorded sha256 (they then compare to the whole file).
 2. **`MIN_DOCS=1`** in the Dockerfile (section 2). The first state's PR raises it.
+   **The image cannot be built with no document.** Built 2026-12-14 from a clean clone of this branch: the model fetch (stage 1) passes,
+   then `corpus-build-semantic-index` stops with `no embeddable text found in 0 document(s)`. The same Dockerfile built to the end, and
+   its image was removed, in a clean clone with one synthetic document added (uncommitted). So `image.yml` (it builds after `ci` passes on a push
+   to `main`) would fail on the merge of this PR and stay red until the first state's PR merges; no image is built or promoted meanwhile. The
+   toolkit's refusal is the right behaviour for a server; whether to leave the workflow red, or to disable it until the first state, is the owner's.
 3. **`src/states/oregon.py`** is not copied by this PR; the spec's "State modules" paragraph carries it in with step 2.
 4. **The skipped tests** (section 4) are a standing list; the alternative is to bring the corpus 1 snapshots they read into the repo as fixtures, which means editing the copied tests' paths.
