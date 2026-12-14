@@ -10,12 +10,11 @@ paths:
 
 # Documents
 
-**These six folders are the spec's set** (`docs/spec.md`, "Document types and content folders"). The spec found no
-reason to change the six the scaffold started with, so the folders and the `paths:` list above stand as they were.
-The spec proposes the name `grant_competition` for the grant type and so the folder `grant-competitions`; that name
-rests on a point the owner has not ruled (spec "Open", G8), and the folder is renamed in the same PR if the owner
-rules otherwise. There is no `executive-orders` folder: none was found (spec "Open", question 8). No document is
-written before the owner approves the spec.
+**These six folders are the spec's set** (`docs/spec.md`, "Document types and content folders", approved by the owner 2026-12-14). The spec found no
+reason to change the six the scaffold started with, so the folders and the `paths:` list above stand as they were, and `_meta/corpus.yml` routes each
+type to its folder. The grant type is `grant_competition` and its folder `grant-competitions` (spec "Open", G8, accepted). There is no
+`executive-orders` folder: none was found (spec "Open", question 8). No document exists until a state's seed list is proposed and the
+owner merges it with its documents (`CLAUDE.md`, Workflow).
 
 One instrument per file at `<type>/<state>/<id>.md`, written by the ingester from an approved seed entry
 (`_meta/sources/<state>.yml`).
