@@ -8,6 +8,8 @@ were four of its own documents), and no requirement that any file exists, becaus
 import re
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
 FOLDERS = ("statutes", "rules", "policies", "procedures", "title-ii-plans", "grant-competitions")
 INDENTED = re.compile(r"^ +\|", re.M)
@@ -20,12 +22,38 @@ def stale(paths, kept=frozenset(KEPT)):
     return sorted(p.stem for p in paths if INDENTED.search(p.read_text(encoding="utf-8")) and p.stem not in kept)
 
 
+def snapshots(root: Path) -> list[Path]:
+    return _nonempty_once_a_state_exists(root, list((root / "_meta" / "snapshots").glob("*.txt")), "snapshot text")
+
+
+def documents(root: Path) -> list[Path]:
+    return _nonempty_once_a_state_exists(root, [p for f in FOLDERS for p in (root / f).rglob("*.md")], "document")
+
+
+def _nonempty_once_a_state_exists(root: Path, files: list[Path], what: str) -> list[Path]:
+    """Corpus 1 asserted the scan found files. Here the scaffold holds none, so the assertion starts when the first state file does:
+    after that an empty scan means a folder name is wrong and the check reads nothing."""
+    if list((root / "_meta" / "sources").glob("*.yml")):
+        assert files, f"a state file exists but the scan found no {what}: a folder name is wrong"
+    return files
+
+
 def test_no_snapshot_text_has_a_row_that_starts_with_spaces_before_its_pipe():
-    assert stale((ROOT / "_meta" / "snapshots").glob("*.txt")) == []
+    assert stale(snapshots(ROOT)) == []
 
 
 def test_no_document_has_a_row_that_starts_with_spaces_before_its_pipe():
-    assert stale([p for f in FOLDERS for p in (ROOT / f).rglob("*.md")]) == []
+    assert stale(documents(ROOT)) == []
+
+
+def test_a_state_with_no_file_found_is_an_error_not_a_pass(tmp_path):
+    (tmp_path / "_meta" / "sources").mkdir(parents=True)
+    (tmp_path / "_meta" / "sources" / "oregon.yml").write_text("sources: []\n", encoding="utf-8")
+    with pytest.raises(AssertionError):
+        snapshots(tmp_path)
+    with pytest.raises(AssertionError):
+        documents(tmp_path)
+    assert snapshots(tmp_path / "nowhere") == [] and documents(tmp_path / "nowhere") == []
 
 
 def test_the_check_finds_an_indented_row_and_lets_a_named_exception_through(tmp_path):

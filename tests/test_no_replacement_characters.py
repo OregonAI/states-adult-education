@@ -8,13 +8,24 @@ Adapted from corpus 1 (docs/research/12-framework-adaptations.md): the six folde
 exists, because the scaffold holds none; `holding` is what a test of the check itself calls with a temporary tree."""
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
 FOLDERS = ("statutes", "rules", "policies", "procedures", "title-ii-plans", "grant-competitions")
 
 
+def scanned(root: Path) -> list[Path]:
+    """The documents and snapshot texts the check reads. Once a state file exists under `_meta/sources`, an empty scan means a
+    folder is misnamed and the check reads nothing, so it is an error; corpus 1 asserted this always."""
+    files = [p for f in FOLDERS for p in (root / f).rglob("*.md")] + list((root / "_meta" / "snapshots").glob("*.txt"))
+    if list((root / "_meta" / "sources").glob("*.yml")):
+        assert files, "a state file exists but the scan found no document and no snapshot text: a folder name is wrong"
+    return files
+
+
 def holding(root: Path) -> list[str]:
     """The documents and snapshot texts under `root` that hold a replacement character."""
-    files = [p for f in FOLDERS for p in (root / f).rglob("*.md")] + list((root / "_meta" / "snapshots").glob("*.txt"))
+    files = scanned(root)
     return [str(p.relative_to(root)) for p in files if "�" in p.read_text(encoding="utf-8")]
 
 
@@ -36,3 +47,13 @@ def test_it_looks_in_all_six_folders_of_this_corpus(tmp_path):
         (tmp_path / f / "oregon").mkdir(parents=True)
         (tmp_path / f / "oregon" / "or-x.md").write_text("bad �\n", encoding="utf-8")
     assert len(holding(tmp_path)) == 6
+
+
+def test_a_state_with_no_file_found_is_an_error_not_a_pass(tmp_path):
+    (tmp_path / "_meta" / "sources").mkdir(parents=True)
+    (tmp_path / "_meta" / "sources" / "oregon.yml").write_text("sources: []\n", encoding="utf-8")
+    (tmp_path / "policy" / "oregon").mkdir(parents=True)          # a wrong folder name
+    (tmp_path / "policy" / "oregon" / "or-a.md").write_text("bad \ufffd\n", encoding="utf-8")
+    with pytest.raises(AssertionError):
+        holding(tmp_path)
+    assert holding(tmp_path / "nowhere") == []                      # no state, nothing held: the scaffold's case
