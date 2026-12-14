@@ -1,0 +1,53 @@
+# What the MCP image does NOT need. Copied from OregonAI/states-career-technical-education .dockerignore at a4bc969
+# (modelled on states-government-it/.dockerignore), with the snapshot sizes dropped: this corpus holds none yet.
+#
+# `.git` IS NOT HERE AND MUST NOT BE. It is a RUNTIME dependency: the toolkit's FTS cache key
+# is `git rev-parse HEAD` plus a hash of `git status --porcelain`, and corpus_overview()
+# shells out to `git log -1`. Exclude it and repo_state() collapses to a constant, so content
+# changes stop invalidating the index -- silently, with everything still reporting healthy.
+
+# THE SNAPSHOTS ARE A CI ARTIFACT, NOT A RUNTIME ONE. The server never opens them. Verified by
+# reading the code, not assumed (corpus 1 did this at corpus-toolkit 1.40.1; this corpus pins 1.41.0):
+#
+#   * corpus_toolkit/mcp/ and corpus_toolkit/semantic/ contain no reference to snapshots at all.
+#     The modules the server imports besides those -- config, plugins, remote, repo's content_files /
+#     extract_fulltext / parse_frontmatter / repo_state -- only resolve the `snapshot_dir` PATH
+#     (config.py) or define readers the server does not call (repo.hash_snapshot, grounding, verify,
+#     validate/*, sources/*: ingest and CI only).
+#   * _meta/corpus.yml declares no plugins.citation_module, snapshot_slice_module,
+#     extraction_module, retrieval_module or tools_module and an empty extra_schema_checks, so
+#     no src/ file is imported by the server (src/ is the ingester, which reads snapshots
+#     offline; it stays in the image because it is small, not because the server needs it).
+#     The one plugin, semantic_search_module, is the toolkit's own corpus_toolkit.semantic.search,
+#     which reads only _meta/embeddings. mcp.extra_document_fields (erf_id) is a frontmatter
+#     key read from the documents themselves.
+#   * tests/test_image.py rebuilds the image's context from this file, with no snapshots, and
+#     runs the framework over it; it also fails if corpus.yml gains any of the plugin lines
+#     above. Re-answer this question then.
+#
+# Consequence: `corpus-verify-provenance` cannot run INSIDE the container. It is a CI gate;
+# run it against a checkout.
+#
+# NOT free: `.git` must stay (above), and it holds every snapshot blob ever committed. This line removes
+# only the working-tree copy of the snapshots from the image.
+_meta/snapshots/
+
+# Rebuilt on demand inside the image by the Dockerfile's ensure_index step. Copying a
+# host-built index in would ship one keyed to the host's repo state.
+_meta/.cache/
+
+# A local, hand-built index (gitignored). The image builds its own, from the documents it holds,
+# into /embeddings (Dockerfile, stage `embeddings`); copying a host-built one in would ship an
+# index that is not keyed to this image's content.
+_meta/embeddings/
+
+# Generated at deploy time by the pages workflow; never needed at runtime.
+site/
+
+# Never inputs to the server.
+.github/
+.obsidian/
+# Docker matches a bare `__pycache__/` or `*.pyc` only at the context root; `**/` reaches nested ones.
+**/__pycache__/
+**/*.pyc
+.venv/

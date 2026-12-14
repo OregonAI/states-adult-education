@@ -1,0 +1,80 @@
+# The domain pack: what this corpus is about. A new policy domain is a new repo with a
+# different copy of this file, a different seed list, and no new shared code.
+# Decisions behind every line are in docs/spec.md (Scope; "_meta/domain.yml"), approved by the owner 2026-12-14.
+
+scope: >
+  Instruments that govern how a state organizes, funds, staffs and holds accountable adult education and literacy,
+  English language instruction for adults, and high school equivalency (HSE) and adult high school diploma programs,
+  including the Title II (AEFLA) sections of the state's WIOA plan.
+
+# An instrument is in when BOTH hold.
+inclusion_test:
+  - >
+    Obligated party: a state-level body acting for adult education or HSE, or a provider bound by a state instrument.
+  - >
+    Subject: adult education and literacy, English language instruction for adults, integrated education and
+    training, HSE, or adult high school diplomas; or a Title II item of the state's WIOA plan. A provision that
+    applies to all programs goes to the corpus that owns its subject. A provision counts for the subject when it uses
+    one of the terms in adult_education_terms below.
+
+# The maintained list of terms that make a provision adult education. A term is added in the PR whose seed entry
+# needs it, and the owner approves it (spec, Open table; requirements R31).
+adult_education_terms:
+  - adult education
+  - adult basic education
+  - adult basic skills
+  - adult literacy
+  - adult high school diploma
+  - high school equivalency
+  - GED
+  - HiSET
+  - English as a second language
+  - English language acquisition
+  - integrated English literacy and civics
+  - integrated education and training
+  - Adult Education and Family Literacy Act
+  - Title II
+
+# `states` is not listed here. A state is a file in _meta/sources/ (<state>.yml): its name is the
+# value of `jurisdiction` in every document and seed entry of that state, and the folder name
+# under each content root. Adding a state adds a file; this file does not change.
+
+# doc_type values this corpus holds. Each has one content root in corpus.yml.
+# title_ii_plan and grant_competition are declared in corpus.yml (schema: doc_types); procedure is the toolkit's own type.
+# No executive_order type is declared: none in force was found (spec, Open, question 8).
+instrument_types:
+  statute: Enacted state law
+  rule: Administrative rule
+  policy: Numbered board or agency policy with binding effect
+  procedure: Manuals, assessment policies, data manuals, standards handbooks, and IET toolkits where a state requires their use
+  title_ii_plan: One Title II item of a state's WIOA plan, forms merged
+  grant_competition: A Title II competition document (NOFO or RFA, rubric, continuation notice)
+
+# The only values allowed in `tags`. One or more per document, set in the seed list.
+tags:
+  governance: Eligible agency, advisory bodies, coordination
+  funding: The section 222 split, the section 231 competition, formulas, match, maintenance of effort
+  providers: Eligible provider rules, staff qualifications, local administrative costs
+  accountability: Performance indicators, NRS, assessment, data quality, monitoring
+  standards-instruction: Content standards, state leadership, professional development
+  english-language: English language acquisition and IELCE (section 243)
+  iet-career-pathways: Integrated education and training and career pathways under Title II
+  corrections: Section 225 and state law on the education of adults in custody
+  hse: HSE tests, credentials, fees, testing centres
+  adult-diploma: Adult high school diploma programs
+  youth-16-17: Under-age testing and enrolment rules
+  learner-eligibility: Age, residency, citizenship for enrolment
+  combined-plan: The document is part of a WIOA combined state plan
+  repost: A state's repost of a federal file
+
+# Not ingested.
+out_of_scope:
+  - "owned by federal-reference: WIOA Title II, 34 CFR parts 463 and 462"
+  - "in no corpus: WIOA Title I, eligible training provider lists, one-stop operation, shared plan sections that only mention Title II"
+  - "calendars and provider lists"
+  - "the National Career Readiness Certificate"
+  - "instruments of individual colleges and school districts"
+  - "bills not yet enacted"
+  - "kept as stubs, not documents: blank forms and templates, a legacy .doc, a scanned PDF, interagency agreements and memoranda"
+  - "HSE and assessment test content and the vendors' state policy pages"
+  - "grant applications, provider files and monitoring records"

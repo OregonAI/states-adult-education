@@ -8,7 +8,7 @@ Non-authoritative: every document cites its official source. Corpus 2 of the pos
 
 ## Where this repo is (update this section as each step lands)
 
-**Phase: build, step 1 of the spec's build order (the scaffold PR, no documents). There is no code, no seed list and no document yet.** The order is fixed:
+**Phase: build. Step 1 of the spec's build order (the scaffold PR, no documents) is written and in review: the domain pack, the copied readers, the adapted framework files and the gates. There is no state module, no seed list and no document yet.** The order is fixed:
 
 1. Research: done, `docs/research/00-summary.md` to `09-toolkit-fit.md`; the first fetch of 2026-12-14 (the
    portal's home page and the four pilot plan pages) is `11-portal-plan-pages.md`.
@@ -16,12 +16,14 @@ Non-authoritative: every document cites its official source. Corpus 2 of the pos
 3. Requirements: `docs/requirements.md`, approved by the owner 2026-12-14. Updated 2026-12-14 for the rulings.
 4. Spec: `docs/spec.md`, approved by the owner 2026-12-14 (every proposal in its Open table accepted). It fixes the document types, the content folders and
    `_meta/domain.yml`. Its "Open" table records each point and the ruling.
-5. Build, in the spec's order: the scaffold PR, Oregon end to end, the other three pilot states, deploy.
+5. Build, in the spec's order: the scaffold PR (what it carries, and every change from corpus 1's files:
+   `docs/research/12-framework-adaptations.md`; the copied files: `src/COPIED.md`), Oregon end to end, the other three pilot
+   states, deploy.
 
 Do not start a step before the owner has approved the one before it. The content folders are the ones the spec names (see `.claude/rules/documents.md`).
 
-Rules below that name a file which does not exist yet (`scripts/gates.sh`, `src/ingest.py`) bind from the
-moment that file exists; they are written now so the first code is written to them.
+Every file the rules below name now exists, except the per-state files (`_meta/sources/<state>.yml`, `src/states/<state>.py`),
+which arrive with the first state.
 
 - **What and why:** `docs/requirements.md`, then `docs/spec.md` once written. Until then the record is
   `docs/research/` and `docs/research/10-owner-decisions.md`.
@@ -108,11 +110,15 @@ already tracked. If you cannot file, hand the owner the issue text in your final
 
 ## Commands
 
-None yet. When the scaffold gains code they will be, as in corpus 1:
-
 ```
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
-env -u PYTHONPATH scripts/gates.sh                                     # before every commit
+ln -s <a venv with requirements.txt installed> .venv      # or: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+env -u PYTHONPATH scripts/gates.sh                        # before every commit; prints ALL GATES PASSED on a clean tree
+scripts/regen.sh                                          # rebuilds graph.json, STATUS.md, llms.txt, CHANGELOG.md (the last commit of a PR)
+python3 src/check_seed_list.py --check                    # the seed list against _meta/domain.yml
+python3 src/ingest.py --state <state>                     # fetch and write what the seed list names, through the fetcher
+python3 src/ingest.py --check                             # offline: committed texts and documents are current
+python3 -m pytest tests/ -q                               # the unit tests (a test of corpus 1's that needs what this corpus lacks is skipped by name: tests/not_carried.py)
 ```
 
+The gate runs `pdftotext` (poppler) and `pandoc` 3.11 for the Word tests; CI pins both (`.github/workflows/ci.yml`).
 Commit identity is repo-local (`git config user.email`); keep it.

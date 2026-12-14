@@ -1,0 +1,28 @@
+# State Adult Education Policy
+
+> Non-authoritative, AI-friendly reference for how state governments govern adult education and high school equivalency (HSE), including the Title II (AEFLA) sections of their WIOA state plans (states: none yet).
+> Full verbatim text of each instrument is included in-repo. An instrument that is
+> not public, or whose official source refuses a fetch, is a stub with its citation and link.
+> Always verify against the authoritative source linked in each document.
+
+## Start here
+
+- [CLAUDE.md](CLAUDE.md): rules for AI agents working in this corpus
+- [_meta/domain.yml](_meta/domain.yml): scope, inclusion test, adult education term list and the tag vocabulary; [_meta/sources/](_meta/sources): one seed file per state
+- [STATUS.md](STATUS.md): freshness, coverage, and drift at a glance
+
+## Contents
+
+Documents live at `<type>/<state>/<id>.md` under these folders (a stub carries its citation and link only):
+
+- `statutes/`: state adult education and HSE statutes
+- `rules/`: administrative rules on adult education and HSE
+- `policies/`: numbered board or agency policies with binding effect
+- `procedures/`: manuals, assessment policies, data manuals and standards handbooks
+- `title-ii-plans/`: each state's WIOA Title II plan, one document per plan item, forms merged
+- `grant-competitions/`: Title II grant competition documents
+
+## Background
+
+- [docs/spec.md](docs/spec.md): what is being built and what is out of scope
+- [_meta/sources/](_meta/sources): one seed file per state, listing every instrument held or known, with its official source
