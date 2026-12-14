@@ -1,8 +1,261 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 0,
+ "n_nodes": 42,
  "n_edges": 0,
  "n_edges_external": 0,
- "nodes": [],
+ "nodes": [
+  {
+   "id": "or-ors-336-145",
+   "title": "ORS 336.145: Adult education classes; fees",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-336-145.md"
+  },
+  {
+   "id": "or-ors-341-317",
+   "title": "ORS 341.317: Educational services to adults in custody at correctional institutions; reimbursement",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-341-317.md"
+  },
+  {
+   "id": "or-ors-341-441",
+   "title": "ORS 341.441: Academic programs for adults in custody; limitations on programs",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-341-441.md"
+  },
+  {
+   "id": "or-ors-344-760-770",
+   "title": "ORS 344.760 to 344.770: Adult Literacy Act",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-344-760-770.md"
+  },
+  {
+   "id": "or-ors-350-175",
+   "title": "ORS 350.175: Certificates for passing approved high school equivalency tests; rules; fees",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-350-175.md"
+  },
+  {
+   "id": "or-ors-350-176",
+   "title": "ORS 350.176: Unemancipated students may take high school equivalency test",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-350-176.md"
+  },
+  {
+   "id": "or-ors-421-074",
+   "title": "ORS 421.074: Online access to educational and development programs; rules",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-421-074.md"
+  },
+  {
+   "id": "or-ors-421-081",
+   "title": "ORS 421.081: Correctional education system",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-421-081.md"
+  },
+  {
+   "id": "or-ors-421-084",
+   "title": "ORS 421.084: Adult basic skills development program; contents",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-421-084.md"
+  },
+  {
+   "id": "or-oar-291-113-0005",
+   "title": "OAR 291-113-0005: Authority, Purpose and Policy",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-291-113-0005.md"
+  },
+  {
+   "id": "or-oar-291-113-0010",
+   "title": "OAR 291-113-0010: Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-291-113-0010.md"
+  },
+  {
+   "id": "or-oar-291-113-0035",
+   "title": "OAR 291-113-0035: Adult Basic Education (ABE) Programs",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-291-113-0035.md"
+  },
+  {
+   "id": "or-oar-589-002-0700",
+   "title": "OAR 589-002-0700: Community College Services for Adults in Custody of State Penitentiary and Correctional Institutions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-002-0700.md"
+  },
+  {
+   "id": "or-oar-589-006-0400",
+   "title": "OAR 589-006-0400: Approval of Other Education Courses",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-006-0400.md"
+  },
+  {
+   "id": "or-oar-589-007-0400",
+   "title": "OAR 589-007-0400: Oregon GED® Program and Certificates of High School Equivalency",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0400.md"
+  },
+  {
+   "id": "or-oar-589-007-0500",
+   "title": "OAR 589-007-0500: State GED Fees",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0500.md"
+  },
+  {
+   "id": "or-oar-589-007-0600",
+   "title": "OAR 589-007-0600: Adult High School Diploma Program",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0600.md"
+  },
+  {
+   "id": "or-abs-pd-plan-2022-2027",
+   "title": "Oregon Adult Basic Skills Professional Development Plan and Framework 2022-2027",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-abs-pd-plan-2022-2027.md"
+  },
+  {
+   "id": "or-abs-policy-manual-2026-27",
+   "title": "2026-27 Policy Manual, Oregon Adult Basic Skills, Title II Adult Education and Family Literacy Grant",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-abs-policy-manual-2026-27.md"
+  },
+  {
+   "id": "or-ahsd-program-manual-2026-27",
+   "title": "Oregon Adult High School Diploma 2026-27 Program Manual",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-ahsd-program-manual-2026-27.md"
+  },
+  {
+   "id": "or-data-manual-2025-26",
+   "title": "2025-26 Data Manual for WIOA Title II Providers in Oregon",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-data-manual-2025-26.md"
+  },
+  {
+   "id": "or-oaccrs-language-arts-handbook",
+   "title": "Oregon Adult College and Career Readiness Standards (OACCRS): Language Arts Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-oaccrs-language-arts-handbook.md"
+  },
+  {
+   "id": "or-oaccrs-mathematics-handbook",
+   "title": "Oregon Adult College and Career Readiness Standards (OACCRS): Mathematics Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-oaccrs-mathematics-handbook.md"
+  },
+  {
+   "id": "or-oaelps-handbook",
+   "title": "Oregon Adult English Language Proficiency Standards (OAELPS) Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-oaelps-handbook.md"
+  },
+  {
+   "id": "or-ode-ged-option-faq",
+   "title": "Oregon GED Option Program Questions and Answers",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-ode-ged-option-faq.md"
+  },
+  {
+   "id": "or-ode-ged-resources-for-districts",
+   "title": "Resources for Districts and Education Service Districts, Oregon GED Option Program",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-ode-ged-resources-for-districts.md"
+  },
+  {
+   "id": "or-ode-ged-resources-for-testers",
+   "title": "Resources for Testers (age 16-18), Oregon GED Option Program",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-ode-ged-resources-for-testers.md"
+  },
+  {
+   "id": "or-oregon-assessment-policy-2026-27",
+   "title": "WIOA Title II Assessment Policy PY 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-oregon-assessment-policy-2026-27.md"
+  },
+  {
+   "id": "or-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-a.md"
+  },
+  {
+   "id": "or-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-b.md"
+  },
+  {
+   "id": "or-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "or-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "or-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-c.md"
+  },
+  {
+   "id": "or-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-d.md"
+  },
+  {
+   "id": "or-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-e1.md"
+  },
+  {
+   "id": "or-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-e2.md"
+  },
+  {
+   "id": "or-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-f.md"
+  },
+  {
+   "id": "or-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-forms.md"
+  },
+  {
+   "id": "or-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oregon/or-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "or-rfa-26-011-title-ii-comprehensive",
+   "title": "Request for Applications #26-011: WIOA Title II ABS Grants, Comprehensive",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oregon/or-rfa-26-011-title-ii-comprehensive.md"
+  },
+  {
+   "id": "or-rfa-26-094-title-ii-corrections",
+   "title": "Request for Applications 26-094: WIOA Title II ABS Grants, Corrections",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oregon/or-rfa-26-094-title-ii-corrections.md"
+  },
+  {
+   "id": "or-rfa-26-095-title-ii-ielce",
+   "title": "Request for Applications #26-095: WIOA Title II ABS Grants, Integrated English Literacy and Civics Education (IELCE)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oregon/or-rfa-26-095-title-ii-ielce.md"
+  }
+ ],
  "edges": []
 }
