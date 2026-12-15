@@ -10,18 +10,18 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | title_ii_plan | 99 |
 | statute | 65 |
 | policy | 32 |
+| rule | 21 |
 | grant_competition | 20 |
-| rule | 15 |
 
-**Total: 367**
+**Total: 373**
 
 ## Source manifest
 
-487 declared source(s) across 9 group(s) in `sources`.
+494 declared source(s) across 9 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-367 of 367 document(s) overdue for re-verification.
+373 of 373 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | va-code-22-1-223 | statute | never |
 | va-code-22-1-224 | statute | never |
 | va-code-22-1-225-1 | statute | never |
-| … | *317 more* | |
+| … | *323 more* | |
 

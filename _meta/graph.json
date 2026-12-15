@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 367,
+ "n_nodes": 373,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -393,6 +393,42 @@
    "title": "RCW 72.09.460 to 72.09.465: Incarcerated individual participation in education and work programs—Postsecondary degree education opportunities—Legislative intent—Priorities—Rules—Payment of costs. (72.09.465: Postsecondary degree education programs.)",
    "doc_type": "statute",
    "path": "statutes/washington/wa-rcw-72-09-460.md"
+  },
+  {
+   "id": "ky-kar-13-3-010",
+   "title": "13 KAR 3:010 GED® Testing Program.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-010.md"
+  },
+  {
+   "id": "ky-kar-13-3-020",
+   "title": "13 KAR 3:020 Provision of instruction for individuals sentenced by a court to participate in educational programs.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-020.md"
+  },
+  {
+   "id": "ky-kar-13-3-030",
+   "title": "13 KAR 3:030 Qualifications for progressing satisfactorily through a GED® preparation program.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-030.md"
+  },
+  {
+   "id": "ky-kar-13-3-040",
+   "title": "13 KAR 3:040 GED® Incentives Program.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-040.md"
+  },
+  {
+   "id": "ky-kar-13-3-050",
+   "title": "13 KAR 3:050 GED® eligibility requirements.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-050.md"
+  },
+  {
+   "id": "ky-kar-13-3-060",
+   "title": "13 KAR 3:060 High school equivalency diploma awarded for credit hour completion at Kentucky Community and Technical College System institutions.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-060.md"
   },
   {
    "id": "ma-603-cmr-47",
