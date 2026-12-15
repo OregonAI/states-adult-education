@@ -62,3 +62,8 @@ def test_text_around_the_malformed_closing_tag_reads_as_the_page_does():
     text = " ".join(full_text().split())
     assert "Note: What HAS NOT changed: Students enrolled in STAR classes must be pre- and post-tested in reading." in text
     assert "</b>" not in text and "<b>" not in text
+
+
+def test_the_two_notes_around_the_malformed_closing_tag_stay_joined_on_one_line():
+    lines = [" ".join(l.split()) for l in full_text().splitlines()]
+    assert any("increase the likelihood of measurable skill gains (MSG) outcomes. Note: What HAS NOT changed: Students" in l for l in lines)

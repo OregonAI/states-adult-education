@@ -2,7 +2,7 @@
 
 Copied from `OregonAI/states-career-technical-education` (corpus 1) at commit `a4bc969` (the commit current on the day of the
 copy, as `docs/spec.md` "Shared code" names it), except `html_reader.py`, refreshed at `e860b22` (corpus 1 PR #146, issue #145:
-text set directly inside a list is kept; its test and fixture came with it), **unchanged** (owner decision D1; ruling G11). Each file's first line is a
+text set directly inside a list is kept; its test and fixture came with it). Each copied file is **unchanged** from corpus 1's (owner decision D1; ruling G11). Each file's first line is a
 header naming its corpus 1 file and commit; every byte after that line is corpus 1's. The sha256 below is the hash of corpus 1's
 whole file, which is what the bytes after the header must hash to. `tests/test_copied_readers.py` checks all of them, so a
 local edit fails the gate. A defect found in one of these files is an issue on corpus 1 (and on the ticketed move into the
@@ -31,7 +31,7 @@ hashed, as source text, by `tests/oregon/test_oregon_adapted_file.py`, so an edi
 
 ## Tests and fixtures
 
-Corpus 1's bytes at `a4bc969`, with no header line (a test file or a fixture is not edited here; `tests/test_not_carried.py`
+Corpus 1's bytes at `a4bc969` (except `tests/test_html_reader.py`, `tests/fixtures/shared/README.md` and the fixture `tests/fixtures/shared/ma-acls-policy-memo-01-2020-loose-list-text.html`, which are corpus 1's at `e860b22`), with no header line (a test file or a fixture is not edited here; `tests/test_not_carried.py`
 skips by name, with a reason, the tests that need a document or state module this corpus does not hold).
 
 | File | sha256 of corpus 1's file |
