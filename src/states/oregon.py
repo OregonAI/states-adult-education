@@ -148,7 +148,7 @@ def _rule_effective_date(text):
 
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type == "title_ii_plan" and host == dol_portal.PORTAL_HOST:
-        return t2.title_ii_to_text(raw, MARKER)                  # new in this corpus: the plan portal's Title II nodes
+        return t2.title_ii_to_text(raw, MARKER)  # new in this corpus: the plan portal's Title II nodes
     if fmt == "html" and doc_type == "procedure" and host == "www.oregon.gov":
         return oregon_gov_page_to_text(raw)           # new in this corpus: an agency page on oregon.gov (ODE's GED Option page)
     if fmt == "html" and doc_type == "statute":
