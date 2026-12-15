@@ -275,5 +275,5 @@ left_out:
     www.collectedny.org, adult-education-accountability.org and www.nrsweb.org (programme and vendor sites printed in items b, e and f), the U.S. Department of Education and Labor addresses the portal prints, and the
     federal GEPA 427 form addresses printed in the Section 427 node (federal law and forms: federal-reference or out by type).
 - text: |-
-    G6, prompt text pasted into the state's answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it, as the pilot did): item d (node 615551) shares five runs of 16, 8, 14, 27 and 18
-    words with its prompt; the Section 427 node 617546 shares one run of 8 words (the form's own assurance sentence). No other New York node shares a run of 8 words. Every answer is mirrored whole; no removal rule was written.
+    G6, prompt text pasted into the state's answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it, as the pilot did): item c (node 615266) shares one run of 23
+    words with its prompt; item d (node 615551) shares six runs of 8, 16, 8, 14, 27 and 18 words; node 617546 shares one run of 8 words and node 617831 (the Section 427 pointer) one of 9 words. No other New York node shares a run of 8 words. (An earlier version of this statement, in the first New York commit, came from a measuring script that skipped the first line of each answer; it is corrected here.) Every answer is mirrored whole; no removal rule was written.

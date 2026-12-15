@@ -43,9 +43,10 @@ page's own links; the other 14 were copied from the plan page, not computed.
 
 ## 5. G6, the pasted-prompt scan
 
-For each of the 15 nodes the answer was compared with the node's federal prompt (`plan-description`, `plan-section-description`) by eight-word runs. **Item d** (IELCE,
-node 615551) shares five runs with its prompt, of 16, 8, 14, 27 and 18 words; the Section 427 node 617546 shares one run of 8 words (the form's own assurance sentence).
-No other New York node shares an eight-word run. Every answer is mirrored whole.
+For each of the 15 nodes the answer was compared with the node's federal prompt (`plan-description`, `plan-section-description`) by eight-word runs. **Item c** (corrections,
+node 615266) shares one run of 23 words with its prompt. **Item d** (IELCE, node 615551) shares six runs, of 8, 16, 8, 14, 27 and 18 words. Node 617546 shares one run of 8 words
+and node 617831 (the Section 427 pointer) one of 9. No other New York node shares an eight-word run. Every answer is mirrored whole. (The first version of this section was measured
+with a script that skipped each answer's first line and was wrong; this is the corrected measurement.)
 
 ## 6. Found beyond the research notes
 
