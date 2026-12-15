@@ -18,12 +18,12 @@ What changed, and why:
 | Line 1: header naming corpus 1 file, commit and this note | `src/COPIED.md` rule for a derived file |
 | `import dol_portal` | the Title II nodes are read by the copied `portal_blocks_to_text`; no reader code is new |
 | `to_text`: a branch for `title_ii_plan` on the portal host, a branch for `procedure` on `www.oregon.gov` | corpus 1's module reads only ORS and OAR pages (html); this corpus's HTML sources also include plan nodes and an agency page |
-| new `title_ii_to_text`, `_node_to_text` | one portal node: the shared reader's text, refused when the node has no answer or prints the portal's placeholder `Narrative not saved yet.` (corpus 1's Washington module does the same). A merged document is split at its `<!-- or-node: ... -->` marker lines |
+| (moved) `title_ii_to_text`, `_node_to_text` | one portal node: the shared reader's text, refused when the node has no answer or prints the portal's placeholder `Narrative not saved yet.` (corpus 1's Washington module does the same). A merged document is split at its `<!-- or-node: ... -->` marker lines. These, `_check_title_ii`, the plan-cycle pattern, the notes and the snapshot body now live in `src/title_ii_plan.py`, shared with Washington, Massachusetts and Indiana; `src/states/oregon.py` keeps the marker `MARKER = "or-node"` and thin hooks that call it |
 | new `oregon_gov_page_to_text` | the Department of Education's pages (SharePoint): the `h1.or-page-title`, then the content between the site's placeholder comment and the closing poll block, read by the shared tree reader. Refused when either marker is missing |
 | `effective_date`: `None` for `title_ii_plan` | a plan node prints no effective date; nothing is invented |
 | `source_version`: the plan cycle (`PYs 2026-2027 (Mod)`) for `title_ii_plan` | the portal prints it in each node's first line; spec "Ids and frontmatter" |
-| `check_identity`: new `_check_title_ii` for `title_ii_plan` | the node's first line must open with the seed's `identity_text` (the plan name); a single-node entry's heading must be one of its lines; a merged entry must print one title line for each node it names |
-| `notes`: `_TITLE_II_NOTES`, `_AGENCY_PAGE_NOTES` | what each reader read and left out |
+| `check_identity`: `t2.check_title_ii` for `title_ii_plan` | the node's first line must open with the seed's `identity_text` (the plan name); a single-node entry's heading must be one of its lines; a merged entry must print one title line for each node it names |
+| `notes`: `t2.NOTES`, `_AGENCY_PAGE_NOTES` | what each reader read and left out |
 | new `snapshot` hook | the merged forms document: five portal nodes fetched in order, each behind a marker line, cached with the other snapshots (the pattern is Arkansas's in corpus 1) |
 | new `extra_notes` hook | the merged-forms sentence (the node addresses), and the `held_whole_in` sentence below |
 

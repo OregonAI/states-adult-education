@@ -10,6 +10,7 @@ import re
 
 from src import dol_portal
 from src import html_reader as hr
+from src import title_ii_plan as t2
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 
@@ -147,7 +148,7 @@ def _rule_effective_date(text):
 
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type == "title_ii_plan" and host == dol_portal.PORTAL_HOST:
-        return title_ii_to_text(raw)                  # new in this corpus: the plan portal's Title II nodes
+        return t2.title_ii_to_text(raw, MARKER)  # new in this corpus: the plan portal's Title II nodes
     if fmt == "html" and doc_type == "procedure" and host == "www.oregon.gov":
         return oregon_gov_page_to_text(raw)           # new in this corpus: an agency page on oregon.gov (ODE's GED Option page)
     if fmt == "html" and doc_type == "statute":
@@ -175,8 +176,8 @@ def source_version(text, doc_type, fmt):
     ..."), which is the document's version as the portal prints it (docs/spec.md, Ids and frontmatter)."""
     if doc_type == "statute" and (m := _EDITION.search(text)):
         return m.group(1)
-    if doc_type == "title_ii_plan" and (m := _PLAN_CYCLE.match(text.split("\n", 1)[0])):
-        return m.group(1)
+    if doc_type == "title_ii_plan":
+        return t2.source_version(text)
     return None
 
 
@@ -245,7 +246,7 @@ def _check_statute_chapter(src, text, what_is):
 
 def check_identity(src, text, what_is):
     if src["doc_type"] == "title_ii_plan" and (src.get("format") or "html") == "html":
-        return _check_title_ii(src, text, what_is)
+        return t2.check_title_ii(src, text, what_is)
     cite = src["citation"]
     if src["doc_type"] == "statute" and (_ORS_CITATION.fullmatch(cite) or _ORS_CHAPTER.fullmatch(cite)):
         return _check_statute_slice(src, text, what_is) if src.get("slice") else _check_statute_chapter(src, text, what_is)
@@ -256,7 +257,7 @@ def check_identity(src, text, what_is):
 
 def notes(src, fmt, text):
     if fmt == "html" and src["doc_type"] == "title_ii_plan":
-        return _TITLE_II_NOTES
+        return t2.NOTES
     if fmt == "html" and src["doc_type"] == "procedure":
         return _AGENCY_PAGE_NOTES
     if src["doc_type"] == "statute" and src.get("slice"):
@@ -277,81 +278,13 @@ def notes(src, fmt, text):
     return None
 
 
-# ---- Title II items of Oregon's WIOA combined state plan (new in this corpus, docs/spec.md "State modules") ----------
+# ---- Title II items of Oregon's WIOA combined state plan: the reader is src/title_ii_plan.py, shared with the other pilot states ----
 
-_PLAN_CYCLE = re.compile(r"Oregon (PYs \d{4}-\d{4}(?: \(Mod\))?) - ")
-_NOT_SAVED = "Narrative not saved yet."
-_NODE = re.compile(rb"(?m)^<!-- or-node: (\S+) -->\n")          # one record of a merged document's snapshot
-_TITLE_II_NOTES = (
-    "Text taken from the plan-portal node for the item: the plan, section and item names the page title prints, the "
-    "plan-modification label the node prints, the node's heading, then the state's answer (the node's current answer), one "
-    "line per paragraph, list item and table row (a table row's cells are joined by ' | '; a bullet is written with a dot). "
-    "The federal Plan Guide prompt that the portal prints above the answer in its own element, the link to the earlier "
-    "cycle's narrative, the plan navigation and the footer are not read. Nothing the state typed is taken out: wording the "
-    "state pasted from the prompt stays as it published it (docs/spec.md, Open table, G6).")
-
-
-def _node_to_text(raw: bytes) -> str:
-    """One Title II node: `dol_portal.portal_blocks_to_text` (the shared reader, unchanged), refused when the node has no
-    answer or the portal's placeholder for one."""
-    text = dol_portal.portal_blocks_to_text(raw)
-    lines = text.splitlines()
-    head = 3 if b'class="plan-mod-year"' in raw else 2                 # page title, the modification label, then the heading
-    answer = lines[head:]
-    if not answer or answer == [_NOT_SAVED]:
-        raise ValueError("portal node has no answer: it prints nothing, or says the narrative is not saved")
-    return text
-
-
-def title_ii_to_text(raw: bytes) -> str:
-    """A Title II item is one portal node. A document merged from several nodes (the forms group, docs/spec.md Open table,
-    G4) is a snapshot of records, each behind a line `<!-- or-node: <address> -->`; its text is each node's text in that
-    order, one blank line between them."""
-    if not _NODE.match(raw):
-        return _node_to_text(raw)
-    marks = list(_NODE.finditer(raw))
-    parts = [_node_to_text(raw[m.end():(marks[i + 1].start() if i + 1 < len(marks) else len(raw))])
-             for i, m in enumerate(marks)]
-    return "\n".join(parts)
-
-
-def _check_title_ii(src, text, what_is):
-    """A node is the cited item when its first line opens with the plan name the seed entry gives (`identity_text`, as
-    the portal prints it: `Oregon PYs 2026-2027 (Mod)`), and a line of its own is the item's heading as the seed title
-    gives it. A merged document (one with `bundle_urls`) must print one such first line for each of its nodes; the heading line is
-    checked only for a single-node document."""
-    plan = src.get("identity_text") or ""
-    lines = text.splitlines()
-    firsts = [l for l in lines if l.startswith(f"{plan} - ")] if plan else []
-    want = 1 + len(src.get("bundle_urls") or [])
-    if len(firsts) != want:
-        raise ValueError(f"{src['id']}: {what_is} is not the cited block: it prints {len(firsts)} node title line(s) "
-                         f"opening with {plan!r}, the entry names {want}")
-    if not src.get("bundle_urls") and _squash(src["title"]) not in {_squash(l) for l in lines}:
-        raise ValueError(f"{src['id']}: {what_is} is not the cited block: no line is its heading {src['title']!r}")
-    return True
-
+MARKER = "or-node"                                  # the line before each node's bytes in a merged document's snapshot
 
 
 def snapshot(src, fetcher, dest, refetch):
-    """A document merged from several portal nodes (the forms group): the snapshot is every node's own bytes in the order
-    the entry names them (`url`, then `bundle_urls`), each behind a line `<!-- or-node: <address> -->`, so the document is
-    derived from bytes the Fetcher returned and `--check` can re-derive it offline. A node that is not served is an
-    error and nothing is kept: a shorter group would pass for the whole one. An entry with no `bundle_urls` is the
-    shared one-GET fetch (None)."""
-    urls = src.get("bundle_urls")
-    if not urls:
-        return None
-    if dest.is_file() and not refetch:
-        return dest.read_bytes(), False
-    records = []
-    for address in [src["url"], *urls]:
-        body = fetcher.get(address).body
-        records.append(f"<!-- or-node: {address} -->\n".encode() + body + (b"" if body.endswith(b"\n") else b"\n"))
-    raw = b"".join(records)
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_bytes(raw)
-    return raw, True
+    return t2.snapshot(src, fetcher, dest, refetch, MARKER)
 
 
 def extra_notes(src, fmt, text, eff, version):
@@ -359,12 +292,7 @@ def extra_notes(src, fmt, text, eff, version):
         # docs/spec.md, Corpus rules 4: the relationship to the other corpus's whole-chapter document, said in words because
         # the shared ingester writes `relationships` empty (docs/research/oregon-title-ii-and-sources.md, owner decision 1).
         return (f" This slice of the chapter is also held whole in corpus {held['corpus']} as {held['id']}.")
-    if src["doc_type"] == "title_ii_plan" and src.get("bundle_urls"):
-        nodes = [src["url"], *src["bundle_urls"]]
-        return (f" This document merges {len(nodes)} nodes of the plan that the portal prints as separate items of the "
-                f"group, each read as above and set one after the other, a blank line between them, in the order the plan "
-                f"page lists them. source_url is the first node's address, {nodes[0]}; the others are " + ", ".join(nodes[1:]) + ".")
-    return ""
+    return t2.bundle_note(src)
 
 
 # ---- an agency page on oregon.gov (new in this corpus): the Department of Education's GED Option program page --------
