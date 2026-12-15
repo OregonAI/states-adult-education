@@ -1,0 +1,454 @@
+# Arizona seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page (its settings JSON maps each state's plans to nodes) and Arizona's plan page were fetched through the Fetcher (src/ingest.py make_fetcher)
+# on 2026-12-15, then the plan page's Title II nodes. The Legislature's Title 15 index (https://www.azleg.gov/arsDetail/?title=15) is the address corpus 1's Arizona seed list names;
+# every section address below is the address that index prints for the section (its viewdocument link's docName). Arizona's newest plan in the portal is PYs 2026-2027 (Mod), a Unified plan.
+# The Department of Education's host (www.azed.gov) refused the Fetcher: see the two stubs. No drift run was made.
+sources:
+- id: az-title-ii-plan-b5b-i
+  sha256: "35ee400c960c468ef0b55b9f34b0d252e36261864dfa6684c06155f7a1154c1e"
+  url: https://wioaplans.dol.gov/node/600006
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-b5b-ii
+  sha256: "175ac4d8d1005b8217ac21e24db06d43c998bb91b6d46c57153fc7d002b4e126"
+  url: https://wioaplans.dol.gov/node/600291
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Arizona's is a Unified
+    State Plan.
+- id: az-title-ii-plan-a
+  sha256: "b4a9125ecac532a3bd3278a524cb9051dc6f4f5721a1ff4b93fcdcda986d82f2"
+  url: https://wioaplans.dol.gov/node/614541
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). The plan is the 2026-2027 modification, the newest the
+    portal shows for the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-b
+  sha256: "aa53c6894dc5410cb35ce4891cd676b5ca60015ebd70c0697d7a21a5f98c0e59"
+  url: https://wioaplans.dol.gov/node/614826
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is
+    the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-c
+  sha256: "06e00e9dcc356940ec2832005b9dc625a16d2599b5f26f4d3ad6ce58597c30e1"
+  url: https://wioaplans.dol.gov/node/615111
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Arizona's is a Unified
+    State Plan.
+- id: az-title-ii-plan-d
+  sha256: "713c40634a961a60a52bba17e1aa87d1e8246966fc452700f07d9336a42465b3"
+  url: https://wioaplans.dol.gov/node/615396
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). The plan is the 2026-2027 modification, the newest the portal shows for
+    the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-e1
+  sha256: "369fee28edc1c51ebe6b377e35bdc32bd5d9ca2d54694809aefd988d8473fd1c"
+  url: https://wioaplans.dol.gov/node/615681
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is the 2026-2027 modification, the
+    newest the portal shows for the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-e2
+  sha256: "dcf845858f89f8a79d55de9cd6e8c07eb8e684477d4020ee770a1411119e5536"
+  url: https://wioaplans.dol.gov/node/615966
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-f
+  sha256: "f09c1ae285becbf784dc7df6ae872bbde886e28572720726f7d8e702263301d8"
+  url: https://wioaplans.dol.gov/node/616251
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is the 2026-2027 modification, the newest
+    the portal shows for the state (owner ruling G9). Arizona's is a Unified State Plan.
+- id: az-title-ii-plan-indicators
+  sha256: "4786cc69d6cd1afbd70b1ecc216a5a2ce9ac54640e6440e86a7e2b47a8a668bc"
+  url: https://wioaplans.dol.gov/node/617961
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: az-title-ii-plan-forms
+  sha256: "652b71e1841d6463afc1a6fcbad93a639fe46ccf1664f520b5734456ae48c7ff"
+  url: https://wioaplans.dol.gov/node/616536
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616821
+  - https://wioaplans.dol.gov/node/617106
+  - https://wioaplans.dol.gov/node/617391
+  - https://wioaplans.dol.gov/node/617676
+  format: html
+  citation: Arizona WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Arizona PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616536, 616821, 617106, 617391 and 617676.'
+- id: az-ars-15-191
+  sha256: "37142027c32c893cf0e424e0423afc5b4060dfe7aa2ddf2983a7eb03ef998f91"
+  url: https://www.azleg.gov/ars/15/00191.htm
+  format: html
+  citation: A.R.S. 15-191
+  title: 15-191. Definitions
+  identity_text: Definitions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - english-language
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The definitions of the Family Literacy Program article (eligible parent: a parent of a three or four year old
+    who lacks basic skills or a high school diploma or its equivalent).'
+- id: az-ars-15-217
+  sha256: "7273c3def395b30f7098967b70dbae60385d4ba2e888ccdecc56d9297c273f72"
+  url: https://www.azleg.gov/ars/15/00217.htm
+  format: html
+  citation: A.R.S. 15-217
+  title: 15-217. Performance measures; adult education and workforce development programs
+  identity_text: Performance measures; adult education and workforce development programs
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - accountability
+  - governance
+  recheck: monthly
+  why_relevant: The State Board of Education's performance measures for adult education and workforce development programs.
+- id: az-ars-15-217-01
+  sha256: "3cfce9797d7109cb5601acb6873e97027505612eeb863f4594eb80d83fe9d350"
+  url: https://www.azleg.gov/ars/15/00217-01.htm
+  format: html
+  citation: A.R.S. 15-217.01
+  title: 15-217.01. Community college adult education workforce development program; fund; program schools; annual reports
+  identity_text: Community college adult education workforce development program; fund; program schools; annual reports
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - funding
+  - providers
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: Establishes the community college adult education workforce development program, its fund and program schools.
+- id: az-ars-15-217-02
+  sha256: "a8c22556bb8eb3315990dad794f726f090cacc142406e1b91111de17137db0c8"
+  url: https://www.azleg.gov/ars/15/00217-02.htm
+  format: html
+  citation: A.R.S. 15-217.02
+  title: 15-217.02. Continuing high school and workforce training program; service providers; program schools; requirements; exemptions
+  identity_text: Continuing high school and workforce training program; service providers; program schools; requirements; exemptions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - adult-diploma
+  - providers
+  - funding
+  - youth-16-17
+  recheck: monthly
+  why_relevant: Establishes the continuing high school and workforce training program for persons who left school without a diploma,
+    with its providers and program schools.
+- id: az-ars-15-232
+  sha256: "d9ff59fcbca92e7d85b01397cef1c44594b42214f39ef9960f858c77dc7c4cb1"
+  url: https://www.azleg.gov/ars/15/00232.htm
+  format: html
+  citation: A.R.S. 15-232
+  title: 15-232. Division of adult education; duties
+  identity_text: Division of adult education; duties
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: Establishes the Department of Education's division of adult education and its duties, the central statute for
+    the state's adult education program.
+- id: az-ars-15-233
+  sha256: "7e0896bea7bbc112ed27e6d5a7cce0b1c0cd0f5da1bbfc92239f80857d849548"
+  url: https://www.azleg.gov/ars/15/00233.htm
+  format: html
+  citation: A.R.S. 15-233
+  title: 15-233. Night schools for teaching English
+  identity_text: Night schools for teaching English
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - english-language
+  - providers
+  recheck: monthly
+  why_relevant: Lets a school district governing board establish night schools for teaching English.
+- id: az-ars-15-234
+  sha256: "edbd850aada16f0ac5127018c35d233f766c45e8f23da3f099a8b90fd0358686"
+  url: https://www.azleg.gov/ars/15/00234.htm
+  format: html
+  citation: A.R.S. 15-234
+  title: 15-234. Appropriations for adult education; eligibility; supplemental fees; definition
+  identity_text: Appropriations for adult education; eligibility; supplemental fees; definition
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The distribution of appropriations for adult education, who is eligible and the supplemental fees.
+- id: az-ars-15-305
+  sha256: "a1bfcfb364701e5fcdc5d3092cb54db011aca3d9878ed455d9ff5e42bc0e5d00"
+  url: https://www.azleg.gov/ars/15/00305.htm
+  format: html
+  citation: A.R.S. 15-305
+  title: 15-305. Accommodation schools; optional high school equivalency preparation instruction; requirements; definition
+  identity_text: Accommodation schools; optional high school equivalency preparation instruction; requirements; definition
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - hse
+  - providers
+  recheck: monthly
+  why_relevant: Lets a county school superintendent offer high school equivalency preparation instruction at accommodation schools.
+- id: az-ars-15-702
+  sha256: "a414d8248decf46720aff96c075de99b8026008b245c939f3a597e93cc0f0619"
+  url: https://www.azleg.gov/ars/15/00702.htm
+  format: html
+  citation: A.R.S. 15-702
+  title: 15-702. High school equivalency diploma; fees; rules
+  identity_text: High school equivalency diploma; fees; rules
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: Who may take the high school equivalency test (age 16 and older) and the diploma, fees and the State Board's rules.
+- id: az-ars-15-1372
+  sha256: "bb4e28ef588cb197ad061fb0926a9e06e4b889c71458eb7fbfe89f222beb65cc"
+  url: https://www.azleg.gov/ars/15/01372.htm
+  format: html
+  citation: A.R.S. 15-1372
+  title: 15-1372. Equalization assistance for state educational system for persons in the state department of corrections; fund
+  identity_text: Equalization assistance for state educational system for persons in the state department of corrections; fund
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - corrections
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Department of Corrections' education system for the persons in its custody and how it is funded.
+- id: az-ade-teaching-and-learning
+  url: https://www.azed.gov/adultedservices/teaching-and-learning
+  format: html
+  citation: 'Arizona Department of Education, Adult Education Services: Teaching and Learning'
+  title: 'Arizona Department of Education, Adult Education Services: Teaching and Learning'
+  identity_text: Teaching and Learning
+  doc_type: procedure
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's Teaching and Learning page for adult education (the plan node 615966 points to it); its text
+    was not read.
+  stub: true
+  stub_reason: 'The Arizona Department of Education''s host (www.azed.gov) refuses the Fetcher: this address answered HTTP 403
+    on 2026-12-15 (a Cloudflare managed challenge). The Fetcher fell back to its curl transport (ADR-0018) and was refused again
+    (HTTP 403, Cloudflare managed challenge). Nothing else was done to get past the refusal (no retry, other client, other User-Agent,
+    proxy or cache). The address is the one the plan''s own node prints (portal node 615966). Lift: a fetch the host answers (the
+    owner removes the challenge for this client or supplies the page''s file), or the page''s text from the owner.'
+- id: az-ade-adult-education-standards
+  url: https://www.azed.gov/adultedservices/arizona-adult-education-standards
+  format: html
+  citation: 'Arizona Department of Education, Adult Education Services: Arizona Adult Education Standards'
+  title: 'Arizona Department of Education, Adult Education Services: Arizona Adult Education Standards'
+  identity_text: Arizona Adult Education Standards
+  doc_type: procedure
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The Arizona Adult Education Standards page the plan names (node 614541 prints its address); not requested after
+    the host's refusal.
+  stub: true
+  stub_reason: 'The Arizona Department of Education''s host (www.azed.gov) refuses the Fetcher: the first request to this host
+    (the Teaching and Learning page) was refused, so this address was not requested. The Fetcher fell back to its curl transport
+    (ADR-0018) and was refused again (HTTP 403, Cloudflare managed challenge). Nothing else was done to get past the refusal (no
+    retry, other client, other User-Agent, proxy or cache). The address is the one the plan''s own node prints (portal node 614541).
+    Lift: a fetch the host answers (the owner removes the challenge for this client or supplies the page''s file), or the page''s
+    text from the owner.'
+- id: watch-az-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585186
+  format: html
+  citation: Arizona PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  title: Arizona PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: arizona
+  issuing_body: Arizona Department of Education, Adult Education Services
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
+  watch_only: true
+- id: watch-az-ars-title-15
+  url: https://www.azleg.gov/arsDetail/?title=15
+  format: html
+  citation: Arizona Revised Statutes, Title 15 (Education), section index
+  title: Arizona Revised Statutes, Title 15 (Education), section index
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The title''s section list: ten sections on adult education, equivalency and education in custody are held.'
+  watch_only: true
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above: https://wioaplans.dol.gov/ (200; the
+    portal home page, fetched once for the five states of this wave; Arizona''s plan is node 585186, watched above).'
+- text: 'Arizona Revised Statutes, Title 15: held are 15-191 (family literacy program definitions), 15-217, 15-217.01 and 15-217.02
+    (adult education performance measures, the community college adult education workforce development program, the continuing
+    high school and workforce training program), 15-232 (division of adult education), 15-233 (night schools for teaching English),
+    15-234 (appropriations for adult education), 15-305 (accommodation schools: high school equivalency preparation), 15-702 (the
+    high school equivalency diploma) and 15-1372 (education of persons in the Department of Corrections). The Title 15 index (200)
+    was read for every caption that names adult education, equivalency, literacy, English, correction or dropout; left out, each
+    by reason, and not fetched: 15-901.06 (dropout recovery programs, a school finance program for students of school age), 15-1371
+    (education of committed youth: juveniles), 15-1282 and 15-1283 (career training and workforce fund and grants, career and
+    technical education that corpus 1 holds), the English language learner sections of article 3.1 (K-12 children). The other
+    titles of the Arizona Revised Statutes were not scanned. Lift: the owner names a section.'
+- text: 'Arizona Administrative Code (State Board of Education rules, Title 7) and the Department of Corrections'' orders: no
+    page fetched prints an address for them, and an address that is composed or guessed is not fetched (corpus 1''s Arizona seed
+    list records that the Secretary of State''s hosts, azsos.gov and apps.azsos.gov, and the State Board''s host, azsbe.az.gov,
+    refused the Fetcher on 2026-12-03; none was requested here). Lift: the owner supplies an address, or a fetch those hosts answer.'
+- text: 'The Department of Education''s own documents (Adult Education Services'' policies, assessment guidance, the program manual,
+    the request-for-proposal and award documents, the GED and HiSET pages) are not held: the host (www.azed.gov) answered the
+    one request made to it with HTTP 403 (Cloudflare managed challenge, curl fallback refused), so the first printed address is
+    a stub, the second printed address is a stub that was not requested, and no other azed.gov address was looked for. Lift: see
+    the stubs.'
+- text: 'Done-check classes for Arizona: (a) Title II plan items: held, 11 documents (PYs 2026-2027 (Mod), Unified; the forms
+    merged from 5 nodes, with the two Section 427 nodes). (b) Statutes: 10 held, listed above. (c) Rules: none held (see above).
+    (d) Agency policy, manuals and other sub-statutory documents: none held, two stubs (the Department''s host refused). (e) Title
+    II grant competition: none held; the host that would print it refused. Executive orders: none looked for.'

@@ -1,0 +1,679 @@
+# Kentucky seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page (its settings JSON maps each state's plans to nodes) and Kentucky's plan page were fetched through the Fetcher (src/ingest.py make_fetcher)
+# on 2026-12-15, then the plan page's Title II nodes. The Legislative Research Commission's pages were reached from the chapter index of KRS chapter 151B (an address corpus 1's
+# Kentucky seed list holds): every other address is printed on a page fetched (a relative link resolved against its page).
+# Kentucky's newest plan in the portal is PYs 2026-2027 (Mod), a Combined plan. The Office of Adult Education's own web site is printed on no page fetched (the plan nodes print no
+# web address, and neither do the six regulation pages), so no policy, manual or grant document of the Office is held: see left_out. No drift run was made.
+# Fill pass, 2026-12-15: the regulations of Title 013 Chapter 003 (adult education and literacy), reached from two addresses given as leads (13 KAR 3:050 and 13 KAR 3:010) and the
+# chapter's own list, which prints the other four; all six are held. No drift run was made.
+sources:
+- id: ky-title-ii-plan-b5b-i
+  sha256: "e6e4a2cfdfd294c61b4f24fef11956fb2cc84a0ee4e65ca63121647f336407cc"
+  url: https://wioaplans.dol.gov/node/600086
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-b5b-ii
+  sha256: "65820f6c428359c3db11234ed3387d6d4f0f1794f08c70add85698cf20b1a94c"
+  url: https://wioaplans.dol.gov/node/600371
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Kentucky's is a Combined
+    State Plan.
+- id: ky-title-ii-plan-a
+  sha256: "b941e9e0597dfcc6401f5a79db717cc54f53c9ab0f658a2999871a153ce5aa50"
+  url: https://wioaplans.dol.gov/node/614621
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). The plan is the 2026-2027 modification, the newest the
+    portal shows for the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-b
+  sha256: "4869805835aebabf5e377a8865b5820e2205fd5622619d04f18284067a48eb0f"
+  url: https://wioaplans.dol.gov/node/614906
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is
+    the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-c
+  sha256: "0625213224aaf4462cef7c9266c0bfe7feaa65d7a44df64ae295887415eff159"
+  url: https://wioaplans.dol.gov/node/615191
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Kentucky's is a Combined
+    State Plan.
+- id: ky-title-ii-plan-d
+  sha256: "28bc403548cff7cbf8001be88f995b20a51137661e35d1f2557d030308aa13cb"
+  url: https://wioaplans.dol.gov/node/615476
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). The plan is the 2026-2027 modification, the newest the portal shows for
+    the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-e1
+  sha256: "43af12e750ca58da92e578ccea909b819f475bc191aebc4c8a5d66dc8a615ed4"
+  url: https://wioaplans.dol.gov/node/615761
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is the 2026-2027 modification, the
+    newest the portal shows for the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-e2
+  sha256: "b7d34e1fe728e59aa7c9e3dbe223cd4f319b49b32e377eb6b1fcd4c6b8ebaa6e"
+  url: https://wioaplans.dol.gov/node/616046
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-f
+  sha256: "4824240f4dde9a97917112545d5bd2ac7bd54e20b2937d272f9f16e33a42a84a"
+  url: https://wioaplans.dol.gov/node/616331
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is the 2026-2027 modification, the newest
+    the portal shows for the state (owner ruling G9). Kentucky's is a Combined State Plan.
+- id: ky-title-ii-plan-indicators
+  sha256: "b4670bae84f1671c0b6d695ff2802490ad9269c1cf8901199fceee34e275975f"
+  url: https://wioaplans.dol.gov/node/618041
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: ky-title-ii-plan-forms
+  sha256: "994145e75f5beae140f0646c016bbc3fb5b4c13c3578dfda4879c00288e956c3"
+  url: https://wioaplans.dol.gov/node/616616
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616901
+  - https://wioaplans.dol.gov/node/617186
+  - https://wioaplans.dol.gov/node/617471
+  - https://wioaplans.dol.gov/node/617756
+  format: html
+  citation: Kentucky WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Kentucky PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet (the eligible agency);
+    published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616616, 616901, 617186, 617471 and 617756.'
+- id: ky-krs-151b-005
+  sha256: "78483161e550a8bf1259aa22429c113b3d05d3d16f1893347841f5756a8945f0"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=2172
+  format: pdf
+  citation: KRS 151B.005
+  title: KRS 151B.005 Legislative recognition of need to improve adults' knowledge, skills, and literacy.
+  identity_text: Legislative recognition of need to improve adults' knowledge, skills, and literacy.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The General Assembly's recognition of the need to improve adults' knowledge, skills and literacy, and the policy
+    that follows from it.
+- id: ky-krs-151b-401
+  sha256: "c8a349a09b04d5a4c2a1e29e6b24fc5d8fbb31d3c7a2a58c6ca65bf00b14e1e8"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49108
+  format: pdf
+  citation: KRS 151B.401
+  title: KRS 151B.401 Legislative findings.
+  identity_text: Legislative findings.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The General Assembly's findings that open the Adult Education Learning System of KRS chapter 151B.
+- id: ky-krs-151b-402
+  sha256: "5888a4e2c08987457588e107f58b9d9a1ebbe870efb233892ff31f9e00616401"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57946
+  format: pdf
+  citation: KRS 151B.402
+  title: KRS 151B.402 Legislative findings relating to need for High School Equivalency Diplomas -- Incentives -- Administrative
+    regulations -- Learning contracts -- Tuition discounts -- Tax credit for employers -- Annual report.
+  identity_text: Legislative findings relating to need for High School Equivalency Diplomas -- Incentives -- Administrative regulations
+    -- Learning contracts -- Tuition discounts -- Tax credit for employers -- Annual report.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - hse
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The findings on the need for High School Equivalency Diplomas and the incentives: learning contracts, tuition
+    discounts, the employer tax credit and the annual report.'
+- id: ky-krs-151b-403
+  sha256: "f6fb4472190803ab297e3d57f743c814212f8b466605f07fcef5bdf3ffda7cd9"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58175
+  format: pdf
+  citation: KRS 151B.403
+  title: KRS 151B.403 Adult education programs aligned with federal college and career readiness standards -- High School Equivalency
+    Diploma -- Programs and examinations -- Previously issued equivalency or external diploma to be considered High School Equivalency
+    Diploma -- Validity of diplomas after changes in test selection.
+  identity_text: Adult education programs aligned with federal college and career readiness standards -- High School Equivalency
+    Diploma -- Programs and examinations -- Previously issued equivalency or external diploma to be considered High School Equivalency
+    Diploma -- Validity of diplomas after changes in test selection.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - hse
+  - standards-instruction
+  - adult-diploma
+  recheck: monthly
+  why_relevant: Requires adult education programs aligned with federal college and career readiness standards and sets the High
+    School Equivalency Diploma, its programs and examinations, and the validity of earlier diplomas.
+- id: ky-krs-151b-404
+  sha256: "38afd0219c44e8ac47e1f419177503ace4528f525f73a7aa4079b97a82700fa7"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49111
+  format: pdf
+  citation: KRS 151B.404
+  title: KRS 151B.404 Definitions.
+  identity_text: Definitions.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The definitions used by KRS 151B.402, 151B.403, 151B.407 and 151B.408.
+- id: ky-krs-151b-406
+  sha256: "a2e6785e61dc3f000a6fbc3a8cc1e6b1580ca4bd3d9417490fe702f0c6f220a2"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54241
+  format: pdf
+  citation: KRS 151B.406
+  title: KRS 151B.406 Office of Adult Education -- Educational strategy and responsibilities -- Organization -- Sole agency for
+    developing and approving state plans.
+  identity_text: Office of Adult Education -- Educational strategy and responsibilities -- Organization -- Sole agency for developing
+    and approving state plans.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: Establishes the Office of Adult Education, its strategy and responsibilities, and makes it the sole agency for
+    developing and approving the state plans.
+- id: ky-krs-151b-407
+  sha256: "4efe50484f6f22dc26454d755fd1fbd5a2db2c8312245be61bb43c4eb9d3e1c0"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52348
+  format: pdf
+  citation: KRS 151B.407
+  title: KRS 151B.407 Foundation for Adult Education.
+  identity_text: Foundation for Adult Education.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  why_relevant: Establishes the nonprofit Foundation for Adult Education.
+- id: ky-krs-151b-408
+  sha256: "9a2c19aa1bdea7377fe37398c64a5b0833e1b2800d24306d7fdc70cb31fa1912"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49117
+  format: pdf
+  citation: KRS 151B.408
+  title: KRS 151B.408 Adult education and literacy system -- Services -- Duties and responsibilities of the Office of Adult Education.
+  identity_text: Adult education and literacy system -- Services -- Duties and responsibilities of the Office of Adult Education.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - providers
+  - governance
+  recheck: monthly
+  why_relevant: Sets the services of the adult education and literacy system and the duties of the Office of Adult Education.
+- id: ky-krs-151b-409
+  sha256: "c5da0beae4b7cab16a1bc59ca43a303f1d739aabee6a72f314053a77bdfb12df"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54242
+  format: pdf
+  citation: KRS 151B.409
+  title: KRS 151B.409 Adult education and literacy initiative fund.
+  identity_text: Adult education and literacy initiative fund.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: Creates the adult education and literacy initiative fund.
+- id: ky-krs-151b-412
+  sha256: "720afdcbc8a72c57808127bbdf5d971b01ea0ce95d07d50655c90e6ab7b28756"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58174
+  format: pdf
+  citation: KRS 151B.412
+  title: KRS 151B.412 Use of appropriations by Office of Adult Education.
+  identity_text: Use of appropriations by Office of Adult Education.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: Requires that at least 85 percent of general fund appropriations to the Office of Adult Education be used as the
+    section states.
+- id: ky-krs-151b-420
+  sha256: "137c3e8b7f6f76a79a9a6de3412b12b9af94f4fdd29d79933fc4e81be43506ca"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53089
+  format: pdf
+  citation: KRS 151B.420
+  title: KRS 151B.420 Job placement assistance program.
+  identity_text: Job placement assistance program.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: Directs the Cabinet to establish a job placement assistance program for adult education graduates.
+- id: ky-krs-158-143
+  sha256: "f3a05ee716c9f4e5d8dda0a547c5f73e2ff17f26767928dfd0ebef97938956ef"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52707
+  format: pdf
+  citation: KRS 158.143
+  title: KRS 158.143 High school equivalency diploma -- Eligibility -- State agency child -- Student enrolled in district-operated
+    alternative education program.
+  identity_text: High school equivalency diploma -- Eligibility -- State agency child -- Student enrolled in district-operated
+    alternative education program.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'Who may take the high school equivalency diploma: eligibility by age, a state agency child, and a student enrolled
+    in a district-operated alternative education program (the 16 and 17 year old provisions).'
+- id: ky-krs-158-360
+  sha256: "c6c8ec49df3ebb5e587307d0e99d9ae1d9892cf9a46c00d4f0c72c614112488c"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49098
+  format: pdf
+  citation: KRS 158.360
+  title: KRS 158.360 Family literacy services.
+  identity_text: Family literacy services.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - providers
+  - english-language
+  recheck: monthly
+  why_relevant: 'Family literacy services: the Office of Adult Education''s technical assistance to providers.'
+- id: ky-krs-164-035
+  sha256: "c34e9b3125bb78782473cc57c53da9cd40ca4f91fdafbbb463d08b40e4176844"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54248
+  format: pdf
+  citation: KRS 164.035
+  title: KRS 164.035 Needs assessment for adult education and workforce development.
+  identity_text: Needs assessment for adult education and workforce development.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - accountability
+  recheck: monthly
+  why_relevant: The Council on Postsecondary Education's needs assessment for adult education and workforce development.
+- id: ky-krs-197-290
+  sha256: "ad3d32816222f2a35044185201ef0eb5acf47d3fd9eb0eff5f1db21c5ff06545"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57418
+  format: pdf
+  citation: KRS 197.290
+  title: KRS 197.290 Kentucky Community and Technical College System Prison Education Program -- Location -- Program availability
+    to inmates -- Responsibilities of department and KCTCS -- Administrative regulations -- Program requirements.
+  identity_text: Kentucky Community and Technical College System Prison Education Program -- Location -- Program availability
+    to inmates -- Responsibilities of department and KCTCS -- Administrative regulations -- Program requirements.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: 'The Kentucky Community and Technical College System Prison Education Program: location, availability to inmates
+    and responsibilities.'
+- id: ky-krs-196-167
+  sha256: "55eabca5a6c8e455092c861ae7c3afdfc4fe0d6d3648d194e1149e55aa5ec363"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=6807
+  format: pdf
+  citation: KRS 196.167
+  title: KRS 196.167 Transfer of employees, property, and records associated with inmate education from the Kentucky Community
+    and Technical College System to the department -- Employee benefits.
+  identity_text: Transfer of employees, property, and records associated with inmate education from the Kentucky Community and
+    Technical College System to the department -- Employee benefits.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  why_relevant: Transfers the employees, property and records of inmate education from the Kentucky Community and Technical College
+    System to the Department of Corrections.
+- id: ky-kar-13-3-010
+  sha256: "6294e706d6d6865c58d16babde9c4f575854af5b75babf67e3fba5d3a2191a2f"
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003/010/
+  format: html
+  citation: 13 KAR 3:010
+  title: 13 KAR 3:010 GED® Testing Program.
+  identity_text: GED® Testing Program.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - hse
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The testing procedure for the GED® high school equivalency diploma: test purpose, test centers, scoring, fees and duplicates.'
+- id: ky-kar-13-3-020
+  sha256: "49358187f1070af7db92412b81662fc961d51e8541a53305e42e5e2438496e5d"
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003/020/
+  format: html
+  citation: 13 KAR 3:020
+  title: 13 KAR 3:020 Provision of instruction for individuals sentenced by a court to participate in educational programs.
+  identity_text: Provision of instruction for individuals sentenced by a court to participate in educational programs.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: 'Instruction for individuals a court sentences to an adult education program (KRS 533.200): no cost to the student, and the instructors'' minimum qualifications.'
+- id: ky-kar-13-3-030
+  sha256: "62dba26402f0d5eda898f032fa82197e078687e391c713a61b15f86dc5e8591b"
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003/030/
+  format: html
+  citation: 13 KAR 3:030
+  title: 13 KAR 3:030 Qualifications for progressing satisfactorily through a GED® preparation program.
+  identity_text: Qualifications for progressing satisfactorily through a GED® preparation program.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'What counts as progressing satisfactorily through a high school equivalency program for the purposes of school district classified employment (KRS 161.011).'
+- id: ky-kar-13-3-040
+  sha256: "e89265bfc346477e0110a36a70f655a82ada7b6065fac874957875d457c9b3c8"
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003/040/
+  format: html
+  citation: 13 KAR 3:040
+  title: 13 KAR 3:040 GED® Incentives Program.
+  identity_text: GED® Incentives Program.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  why_relevant: 'The incentive program for full-time employees who complete the equivalency diploma within one year, and their employers: learning contract, attendance and final reports.'
+- id: ky-kar-13-3-050
+  sha256: "acc124c60bf1df65f9bb20424c9a2dee91d55377e4a451d4cc537e4711a055a6"
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003/050/
+  format: html
+  citation: 13 KAR 3:050
+  title: 13 KAR 3:050 GED® eligibility requirements.
+  identity_text: GED® eligibility requirements.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'Who may take the GED® test: age, withdrawal from school, the 17 year old state agency child and alternative program provisions, the superintendent waiver and test readiness.'
+- id: ky-kar-13-3-060
+  sha256: "688035df6559f9e938323c71f178f06395f2b06a66287992e5fb2d3a759ce384"
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003/060/
+  format: html
+  citation: 13 KAR 3:060
+  title: 13 KAR 3:060 High school equivalency diploma awarded for credit hour completion at Kentucky Community and Technical College System institutions.
+  identity_text: High school equivalency diploma awarded for credit hour completion at Kentucky Community and Technical College System institutions.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - hse
+  - adult-diploma
+  - providers
+  recheck: monthly
+  why_relevant: 'The Commonwealth of Kentucky High School Equivalency Diploma awarded on completion of credit hours at the Kentucky Community and Technical College System.'
+- id: watch-ky-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585266
+  format: html
+  citation: Kentucky PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  title: Kentucky PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Office of Adult Education (Kentucky Adult Education), Education and Labor Cabinet
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
+  watch_only: true
+- id: watch-ky-krs-151b
+  url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37740
+  format: html
+  citation: Legislative Research Commission, KRS Chapter 151B Workforce Education (index)
+  title: Legislative Research Commission, KRS Chapter 151B Workforce Education (index)
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The chapter''s section list: the Adult Education Learning System (151B.400 to 151B.420) is held section by section;
+    151B.010 to 151B.097 are renumbered to chapter 156 (career and technical education, corpus 1).'
+  watch_only: true
+- id: watch-ky-kar-13-3
+  url: https://apps.legislature.ky.gov/law/kar/titles/013/003
+  format: html
+  citation: Legislative Research Commission, Title 013 Chapter 003 Adult Education and Literacy (index)
+  title: Legislative Research Commission, Title 013 Chapter 003 Adult Education and Literacy (index)
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The chapter''s list of regulations (13 KAR 3:010 to 3:060, six, all marked Current): all six are held; a new regulation would appear here.'
+  watch_only: true
+- id: watch-ky-kar-785
+  url: https://apps.legislature.ky.gov/law/kar/titles/785
+  format: html
+  citation: Legislative Research Commission, Title 785 Department for Adult Education and Literacy (index)
+  title: Legislative Research Commission, Title 785 Department for Adult Education and Literacy (index)
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The title of the adult education regulations: the page marks the title repealed and lists no regulation; a new
+    regulation would appear here.'
+  watch_only: true
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above: https://wioaplans.dol.gov/ (200; the
+    portal home page, fetched once for the five states of this wave: its settings JSON maps each of 57 jurisdictions and each
+    plan year to a plan node; Kentucky''s newest is 2026, node 585266, watched above); https://education.ky.gov/CTE/Pages/default.aspx
+    (200, redirected to https://www.education.ky.gov/CTE/Pages/default.aspx; an address from corpus 1''s Kentucky seed list, fetched
+    only to read its links for an adult education page of the Department of Education; none is printed; not held, CTE); https://apps.legislature.ky.gov/law/kar/titles.htm
+    (200, redirected to https://apps.legislature.ky.gov/law/kar/titles/; the list of KAR titles, printed on every Commission page
+    as ''KAR List by Title''; not held, an index); https://apps.legislature.ky.gov/law/statutes/ (200; the list of KRS chapters,
+    printed as ''KRS Title Page''; not held, an index); https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37825 (200;
+    KRS chapter 156 Department of Education), https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37853 (200; chapter 158 Conduct of schools), https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37866 (200; chapter 159 Compulsory
+    attendance), https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37900 (200; chapter 164 State universities and colleges), https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38074 (200; chapter 196 Corrections), https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38079 (200; chapter 197 Penitentiaries): chapter indexes read for sections on adult education, equivalency, literacy and education
+    of persons in custody, not held; https://apps.legislature.ky.gov/law/kar/titles/784 (200; Title 784 Governor''s Commission
+    on Literacy: marked expired, no regulation listed) not held; the held titles of chapter 151B are on the chapter index watched
+    as watch-ky-krs-151b.'
+- text: 'Kentucky Administrative Regulations: the Commission''s title list marks Title 785 (Department for Adult Education and Literacy) repealed and Title 784 (Governor''s Commission on Literacy) expired, and each of those title pages lists no regulation. The adult education regulations are in Title 013 Chapter 003 (Adult Education and Literacy), watched as watch-ky-kar-13-3: its list prints six regulations, 13 KAR 3:010, 3:020, 3:030, 3:040, 3:050 and 3:060, each marked Current, and all six are held (five of the six, 13 KAR 3:010 to 3:050, are recodified from 785 KAR 1:010, 1:100, 1:110, 1:120 and 1:130). Each page holds the current text and, hidden, the text as it appeared before it was engrossed with the changes marked; only the current text is held. The pages'' downloadable PDF and Word versions (under /law/kar/downloads/docs/) are linked on each page as the engrossed text and the marked text (document.engrossed, document.markup) and are not held. The other chapters of Title 013 (the title page /law/kar/titles/013 is printed on the chapter page and was not fetched) were not read, out by subject unless a regulation is named. Regulations of the Department of Education that touch high school diplomas for school-age students (Title 704) and the career and technical education titles (705, 780: corpus 1) were not read. Lift: the owner or a reviewer names a regulation.'
+- text: 'Fill pass, requests made for the regulations, each 200, each recorded as an entry above: 13 KAR 3:050 (ky-kar-13-3-050, an address given as a lead for this pass); 13 KAR 3:010 (ky-kar-13-3-010: the lead given for this pass, https://apps.legislature.ky.gov/law/kar/013/003/010.pdf, redirected to the HTML regulation page that the chapter list prints, which is the entry''s address and which the ingester fetched a second time); the chapter list (watch-ky-kar-13-3, a link printed on the 13 KAR 3:050 page as Chapter 003, which redirected to the same address with a trailing slash); and the four regulations that list prints (ky-kar-13-3-020, 030, 040 and 060). The Office of Adult Education''s own site: no fetched page prints its web address (the regulation pages print a street address, a telephone number and a ky.gov e-mail address of a contact person, no web address), so none was fetched.'
+- text: 'Kentucky Revised Statutes: held are KRS 151B.005, 151B.401 to 151B.404, 151B.406 to 151B.409, 151B.412 and 151B.420 (the Adult Education Learning System: findings,
+    the HSE diploma, the Office of Adult Education, its foundation and funds), 158.143 (the high school equivalency diploma, with
+    the 16 and 17 year old provisions), 158.360 (family literacy), 164.035 (the needs assessment for adult education and workforce
+    development), 197.290 (the prison education program) and 196.167 (inmate education moved to the Department of Corrections).
+    Left out, each by reason: KRS 151B.010 to 151B.097 (renumbered to KRS 156.800 to 156.860, the career and technical education
+    sections corpus 1 holds; the plan''s reference to 151B.055 is one of them, which the chapter index shows renumbered as KRS
+    156.820); 151B.400 and 151B.405 (repealed 2006); 151B.410 (renumbered as KRS 164.0234, not fetched: its address is not printed
+    as a section of this chapter); KRS 197.045 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50894: credit on
+    a sentence for educational accomplishment and other conduct, not fetched, a sentencing provision, out by subject unless the
+    owner counts it as education of adults in custody); KRS 158.140 (admission to high school and the high school diploma, K-12,
+    not fetched); KRS 159.010 and 159.030 (compulsory attendance by age and its exemptions, K-12, not fetched; KRS 158.143 is
+    the section that sets equivalency eligibility); the other sections of chapters 156, 157, 158, 164, 196 and 197 (none names
+    adult education, equivalency or literacy in its caption). The Revised Statutes were not scanned beyond the six chapters named.
+    Lift: the owner names a section.'
+- text: 'The Office of Adult Education''s own documents (policies, the assessment and testing guidance, the funding and grant
+    documents, the 2025 request for proposal that the plan''s Section 427 node cites, the performance measures, the HSE testing
+    pages) are not held: the web address of Kentucky Adult Education is printed on no page fetched (the plan''s nodes print no
+    address, the plan page prints none, and the Commission''s and the Department of Education''s pages fetched print none), and
+    an address that is composed or guessed is not fetched. Every plan item is held, so the plan''s own account of the program
+    is. Lift: the owner supplies the Office''s web address (a page of it that prints the links of its policies), then a new pass.'
+- text: 'Done-check classes for Kentucky: (a) Title II plan items: held, 11 documents (PYs 2026-2027 (Mod), Combined). (b) Statutes:
+    16 held, listed above. (c) Rules: 6 held, 13 KAR 3:010 to 3:060 (Title 013 Chapter 003, the chapter''s whole list); Title 785 is repealed and Title 784 expired. (d) Agency policy, manuals and other
+    sub-statutory documents: none held (the Office''s site address is printed nowhere fetched; see above). (e) Title II grant
+    competition: none held; the plan''s node 617756 says every applicant in the 2025 RFP process attested to the Section 427 requirements,
+    so a 2025 request for proposal exists; its address is not printed. Executive orders: none looked for.'

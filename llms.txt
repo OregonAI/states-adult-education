@@ -1,6 +1,6 @@
 # State Adult Education Policy
 
-> Non-authoritative, AI-friendly reference for how state governments govern adult education and high school equivalency (HSE), including the Title II (AEFLA) sections of their WIOA state plans (states: Florida, Indiana, Massachusetts, Michigan, Missouri, New York, Oregon, Washington).
+> Non-authoritative, AI-friendly reference for how state governments govern adult education and high school equivalency (HSE), including the Title II (AEFLA) sections of their WIOA state plans (states: Arizona, Connecticut, Florida, Idaho, Illinois, Indiana, Kansas, Kentucky, Massachusetts, Michigan, Minnesota, Missouri, New Mexico, New York, Ohio, Oregon, Virginia, Washington).
 > Full verbatim text of each instrument is included in-repo. An instrument that is
 > not public, or whose official source refuses a fetch, is a stub with its citation and link.
 > Always verify against the authoritative source linked in each document.

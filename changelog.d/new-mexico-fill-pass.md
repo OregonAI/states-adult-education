@@ -1,0 +1,3 @@
+type: Added
+
+New Mexico, fill pass: the seed list now reaches the Higher Education Department's Adult Education Division. Seven documents are added (the High School Equivalency page, the Workforce Preparation & Career Pathways page, the IET Policy, the 2025-2029 AEFLA Request for Application, two adult literacy Requests for Applications and the adult education professional development RFP), with five blank forms and the 6.30.3 NMAC rule (the State Records Center answered HTTP 403) recorded as stubs, two watched index pages, and a `left_out` list of every address fetched. `src/states/new-mexico.py` reads the Department's pages with the shared HTML reader.

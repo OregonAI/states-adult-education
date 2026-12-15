@@ -1,7 +1,8 @@
 # Files copied from corpus 1
 
 Copied from `OregonAI/states-career-technical-education` (corpus 1) at commit `a4bc969` (the commit current on the day of the
-copy, as `docs/spec.md` "Shared code" names it), **unchanged** (owner decision D1; ruling G11). Each file's first line is a
+copy, as `docs/spec.md` "Shared code" names it), except `html_reader.py`, refreshed at `e860b22` (corpus 1 PR #146, issue #145:
+text set directly inside a list is kept; its test and fixture came with it). Each copied file is **unchanged** from corpus 1's (owner decision D1; ruling G11). Each file's first line is a
 header naming its corpus 1 file and commit; every byte after that line is corpus 1's. The sha256 below is the hash of corpus 1's
 whole file, which is what the bytes after the header must hash to. `tests/test_copied_readers.py` checks all of them, so a
 local edit fails the gate. A defect found in one of these files is an issue on corpus 1 (and on the ticketed move into the
@@ -13,7 +14,7 @@ The tests and fixtures these files need were copied with them (`tests/test_html_
 
 | File | Corpus 1 commit | sha256 of corpus 1's file |
 |---|---|---|
-| `html_reader.py` | a4bc969 | 9b9fe6b328fe8bfbea039b08c8e3796682b13c4c164e443c7c51af8a78c53481 |
+| `html_reader.py` | e860b22 | 11ad944667a79f7c85fa96f14deafaddd00c97690d55920d6c44f4c145caf508 |
 | `dol_portal.py` | a4bc969 | bba910b9e3baf014c8a8a53c936b10a3ae288933f5e62e9da596e44cb742ea50 |
 | `pdf_pages.py` | a4bc969 | 852f3abdeec7006ddeaec1f8dcdf95955077d629c0b22979123be6aac717c39d |
 | `pdf_ligatures.py` | a4bc969 | 3b8392304f317898f8a6ee12bcdc03f2141f551ac2acb9e6f32273435984f503 |
@@ -30,14 +31,14 @@ hashed, as source text, by `tests/oregon/test_oregon_adapted_file.py`, so an edi
 
 ## Tests and fixtures
 
-Corpus 1's bytes at `a4bc969`, with no header line (a test file or a fixture is not edited here; `tests/test_not_carried.py`
+Corpus 1's bytes at `a4bc969` (except `tests/test_html_reader.py`, `tests/fixtures/shared/README.md` and the fixture `tests/fixtures/shared/ma-acls-policy-memo-01-2020-loose-list-text.html`, which are corpus 1's at `e860b22`), with no header line (a test file or a fixture is not edited here; `tests/test_not_carried.py`
 skips by name, with a reason, the tests that need a document or state module this corpus does not hold).
 
 | File | sha256 of corpus 1's file |
 |---|---|
 | `tests/conftest.py` | d4a81b39ddbbeee0b8f492e38328e1be422501669929ffd8ed94432f265e5baf |
 | `tests/pdfsynth.py` | a74928540924b926150183d40bf5968dec34931a60b7e41e19f5e9e06aa1c715 |
-| `tests/test_html_reader.py` | b20d49aadaacc5cca5e2da76940452d3120675999540cdf987f8eb6ea702b2ce |
+| `tests/test_html_reader.py` | bc476c601b5f4c81527b592f75209a46bc798fc6867666d614bf157b39f003f5 |
 | `tests/test_dol_portal.py` | 66f58c6751fecc673272bef9a8193b8c8453d7eddc8fd67d9a9aa5222bd42b24 |
 | `tests/test_perkins_pdf.py` | b957479e06e5b8130b10cb5b70679050f434393eedfcc6d8a3a3e9b429e18f71 |
 | `tests/test_pdf_columns.py` | 2cadd29260df46f42b2467372db048cbb8ef19b4d351611591a54da2fc61bd70 |
@@ -67,7 +68,7 @@ skips by name, with a reason, the tests that need a document or state module thi
 | `tests/fixtures/pdf-pages/mo-sdpl-fy21-fy24-page-1.pdf` | b1ac6a24f0f00cf2e8efd8c7b59c3ece43b37d4d1ae0dff5143662ee7f5c549e |
 | `tests/fixtures/pdf-pages/mo-state-plan-page-80.pdf` | 3ceb963bb08124c2f7cf774825acb8084587453d2a0a8899a7f3949b310e851e |
 | `tests/fixtures/pdf-pages/ny-allocations-page-1.pdf` | 74c7cf55feec5f3156f358d2f7222527a94a584faf9a7265a3c9fc3b0485e2d6 |
-| `tests/fixtures/shared/README.md` | 4f88d86e717801ca383c94a1109b714bcf2fa312189b76dcc84bab896a07372a |
+| `tests/fixtures/shared/README.md` | 1d512cbc3d11e7fa1a989dd68a30273e330b8b5d554e07f23d872e4b7c6a9e4f |
 | `tests/fixtures/shared/al-perkins-plan-c-corner-cell-table.html` | 73a753bb869561d1bf40943ff65d80a7155cb1261e225c03cc90a93716a8c1a5 |
 | `tests/fixtures/shared/ar-car-6-pt-300-licence-table.html` | 88633558b61fac730881f2ecb10dd08e50e4c163ff9563ccb995b089b6e6c647 |
 | `tests/fixtures/shared/ar-car-6-pt-300-table.html` | b7c250ae96c9f9f53bb808e3f627db4ecb759415217edcc2310976c3cefdda0e |
@@ -77,6 +78,7 @@ skips by name, with a reason, the tests that need a document or state module thi
 | `tests/fixtures/shared/fl-perkins-plan-b-nested-list-cell-row.html` | 7e828197ac4ec810d77b66dd14ef3e4c037aec8489ba9f68c872cfe9b56eea4f |
 | `tests/fixtures/shared/ma-603-cmr-4-letters.html` | 10047a539d33f5532685210e2ae1c95628657f00a0e06aa14f7ddc7ef068f172 |
 | `tests/fixtures/shared/ma-603-cmr-4-lists.html` | 889d393f58f03f12c681e3e6a8ac64381434007f02f4831c36a829d5033237f7 |
+| `tests/fixtures/shared/ma-acls-policy-memo-01-2020-loose-list-text.html` | 0f035bd66aaa0ccc54b2a057d923935311a5119b276a0670e5e14042510b263b |
 | `tests/fixtures/shared/mi-eo-2000-07-no-charset.html` | 76fa3ea1a112dc49a808e39a36181771757e20719284a36d9bec5890a7fb7e47 |
 | `tests/fixtures/shared/mi-eo-2007-04-layout.html` | 71a5dfc9f484a4798e8222148ea98a2b1c92d14c9dc2e45c6b375f364216d11f |
 | `tests/fixtures/shared/mn-procedure-3-36-1-nested-none.html` | 12d33e12a190c77e4553cda2086b0d0790811c59e2cffb7619ac7018e4593552 |

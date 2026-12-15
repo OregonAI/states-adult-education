@@ -1,0 +1,426 @@
+# Idaho seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page and Idaho's plan page, then the Division of Career Technical Education's programs and adult education pages (an address corpus 1's
+# seed list holds, a4bc969, and the page the plan page's agency runs), the Legislature's Title 33 and chapter 22 indexes, and every page and file those pages link for adult education,
+# were fetched through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below).
+# The fill pass of 2026-12-15 added the GED starting address and the Rules Division's current-rules and cumulative-index pages (left_out).
+# Every url, title and citation was copied from bytes the Fetcher returned. Idaho's newest plan in the portal is PYs 2026-2027 (Mod); it is a Combined plan. No drift run was made.
+sources:
+- id: id-title-ii-plan-b5b-i
+  sha256: "2d3f58b3dc48cba828ec1b41e6d156eb10d665fc91c8f7f75cedc91ff40469dc"
+  url: https://wioaplans.dol.gov/node/600061
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-b5b-ii
+  sha256: "b9342057d03194a18817235fe1b0f5ae97c868e3df508665bb4b6e86de365d84"
+  url: https://wioaplans.dol.gov/node/600346
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-a
+  sha256: "10f74e90a3eef3f7537987944ab31ea0bbc55a69b11b77ff82bde8baf507de86"
+  url: https://wioaplans.dol.gov/node/614596
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-b
+  sha256: "89c774974db6095d1b82b4a15f7078680897dd4b537f6d586d86d31e0f8fb6ab"
+  url: https://wioaplans.dol.gov/node/614881
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Idaho's is
+    a Combined State Plan.
+- id: id-title-ii-plan-c
+  sha256: "962f29db9e9a0780eae58c50e77b9a5e924fd1a586b1c1ecf86d69e620490039"
+  url: https://wioaplans.dol.gov/node/615166
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-d
+  sha256: "28dfb79704cea82c5e602b093c28a408558074059873b98a315d49383c5ba469"
+  url: https://wioaplans.dol.gov/node/615451
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-e1
+  sha256: "a0a4362a837ebc005a1a93b61dc5fc6f04fd8c0dea80b9970d169c5ffc0976d2"
+  url: https://wioaplans.dol.gov/node/615736
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-e2
+  sha256: "91377b151e07fa5e8993fc86aee02417ed7b3cfb3fb9c275c96a8924224fcd30"
+  url: https://wioaplans.dol.gov/node/616021
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-f
+  sha256: "d08ee0d8fd42e5dc7a9c9a4cf80fb16a13fd44fcac528f1d86e920c2028fba04"
+  url: https://wioaplans.dol.gov/node/616306
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Idaho's is a Combined State Plan.
+- id: id-title-ii-plan-indicators
+  sha256: "3456f115cc0fea64b36319f968c3b8b40e96f6c0eba24c2b350660a355c6e109"
+  url: https://wioaplans.dol.gov/node/618016
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: id-title-ii-plan-forms
+  sha256: "58da3a32332dfded7b39bf9ea31f59b31b3b05e3547391d9eef3efd991cfe891"
+  url: https://wioaplans.dol.gov/node/616591
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616876
+  - https://wioaplans.dol.gov/node/617161
+  - https://wioaplans.dol.gov/node/617446
+  - https://wioaplans.dol.gov/node/617731
+  format: html
+  citation: Idaho WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Idaho PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616591, 616876, 617161, 617446 and 617731.'
+- id: id-idc-33-123
+  sha256: "18a3c859351712f8b2b5a8e60b4071d4848541835dbf5fc01847435051b921c3"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH1/SECT33-123/
+  format: html
+  citation: Idaho Code section 33-123
+  title: '33-123: Education for inmates under jurisdiction of department of correction'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature (Idaho Code, as published at legislature.idaho.gov)
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  why_relevant: 'The state''s statute on the education of prisoners held by the Department of Correction: the Board for Career
+    Technical Education, with the Board of Correction, prepares the courses of study, including career technical training, for
+    those who need and can benefit from them.'
+- id: id-idc-33-2202
+  sha256: "f54ba8028fc9628d279246a39673b79e7cdafc4c4b1db0af3cbc4a4d76c79145"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/SECT33-2202/
+  format: html
+  citation: Idaho Code section 33-2202
+  title: '33-2202: State board for career technical education — powers and duties'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature (Idaho Code, as published at legislature.idaho.gov)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  why_relevant: The Board for Career Technical Education's powers and duties; it defines career technical education to include
+    the adult courses, programs, training and services the Division administers, and the Division is the state's Title II agency.
+- id: id-cte-ged
+  sha256: "726ed49f399bcffebcb3e21e34c2d080263793d7dd37413da554f7916f65259d"
+  url: https://cte.idaho.gov/programs/adult-education/ged/
+  format: html
+  citation: Idaho Division of Career Technical Education, Earn Your High School Equivalency/GED
+  title: Earn Your High School Equivalency/GED
+  identity_text: Earn Your High School Equivalency/GED
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'How a person earns an Idaho high school equivalency by the GED test: eligibility (18 and over, not enrolled;
+    a youth waiver for 16 and 17 year olds), fees, testing, records and verification.'
+- id: id-ae-barriers-guidance
+  sha256: "1b2b4a09bc805c2c1e3b745abee3154773cc515bbcdf4a89f80cc448526c318f"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/10/ae-barriers-to-employment-data.pdf
+  format: pdf
+  citation: 'Idaho Division of Career Technical Education, Idaho Adult Education: Updated Guidance on Barriers to Employment Data
+    Collection and Reporting'
+  title: Updated Guidance on Barriers to Employment Data Collection and Reporting
+  identity_text: Updated Guidance on Barriers to Employment Data
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - accountability
+  - corrections
+  recheck: quarterly
+  why_relevant: The Division's requirement that local programs record every known barrier to employment of each participant in
+    LACES, with a section on correctional education participants.
+- id: id-ae-supplemental-data-policy
+  sha256: "8b256fc5f799c5c98902596be46bd5c8ef1a2323bd437b5c0627788aa7d0841d"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/10/ae-supplemental-data-policy.pdf
+  format: pdf
+  citation: 'Idaho Division of Career Technical Education, Idaho Adult Education Policy and Guidance: Collection of Supplemental
+    Employment and Earnings Data'
+  title: Collection of Supplemental Employment and Earnings Data
+  identity_text: Collection of Supplemental Employment and Earnings Data
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The Division's policy on follow-up surveys of participants for employment and earnings outcomes the Department
+    of Labor data match cannot supply, for FY 2026-2027.
+- id: id-iet-planning-and-registration-tool
+  url: https://cte.idaho.gov/wp-content/uploads/2026/07/IET-Planning-and-Registration-Tool.docx
+  format: docx
+  citation: Idaho Division of Career Technical Education, Idaho Integrated Education and Training (IET) Planning Tool and Registration
+  title: Idaho IET Planning Tool and Registration (form)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - iet-career-pathways
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Blank form (a submission form with empty tables for the program, its team, goals and supports): out by type (docs/spec.md,
+    document types; ruling G3, the IET toolkit only where required). Lift: the owner rules that blank forms are held.'
+  why_relevant: The form each provider submits for each integrated education and training program; its sections marked required
+    state the minimum federal and state IET elements.
+- id: watch-id-plan-page
+  url: https://wioaplans.dol.gov/node/585241
+  format: html
+  citation: Idaho PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  title: Idaho PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
+    plan''s Title II nodes (15) held as 11 documents.'
+- id: watch-id-cte-adult-education
+  url: https://cte.idaho.gov/programs/adult-education/
+  format: html
+  citation: Adult Education (Idaho Division of Career Technical Education)
+  title: Adult Education (Idaho Division of Career Technical Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-id-cte-adult-education-manage
+  url: https://cte.idaho.gov/programs/adult-education/manage/
+  format: html
+  citation: Manage an Adult Education Program (Idaho Division of Career Technical Education)
+  title: Manage an Adult Education Program (Idaho Division of Career Technical Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
+    Division''s policy and guidance, the IET planning tool and the grant application.'
+- id: watch-id-code-title-33
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/
+  format: html
+  citation: Idaho Code Title 33 (Education)
+  title: Idaho Code Title 33 (Education)
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature (Idaho Code, as published at legislature.idaho.gov)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-id-code-title-33-chapter-22
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/
+  format: html
+  citation: 'Idaho Code Title 33, Chapter 22 (Vocational Education: Federal Aid), section list'
+  title: 'Idaho Code Title 33, Chapter 22 (Vocational Education: Federal Aid), section list'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature (Idaho Code, as published at legislature.idaho.gov)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-id-adminrules-current
+  url: https://adminrules.idaho.gov/current-rules/
+  format: html
+  citation: Current Idaho Administrative Rules (Idaho Division of Financial Management)
+  title: Current Idaho Administrative Rules (Idaho Division of Financial Management)
+  doc_type: rule
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. The page lists
+    no rule by name in its HTML (the rules list is drawn by script).'
+left_out:
+- text: |-
+    FILL PASS 2026-12-15 (starting addresses given to this pass, each fetched once through the Fetcher; then only links printed on fetched official pages). Requests: cte.idaho.gov 1, adminrules.idaho.gov 2, all HTTP 200.
+    https://cte.idaho.gov/students/ged/ (200): the GED page's starting address. It redirected to the Division's page already held as id-cte-ged, and the bytes returned are identical to that snapshot, so nothing is added.
+    https://adminrules.idaho.gov/cumulative-index/ (200): printed by the watched current-rules page (fetched again in this pass, 200). Both pages draw their rule lists by script from a service behind the page; neither prints the address of any IDAPA chapter. Their printed standalone PDFs (the index of active rulemaking, the 8-year review schedule, the bulletin publication schedule) list rulemaking, not rule text, and were not fetched. The service behind the page was not called (no API behind the page).
+    IDAPA 08.02.01 (State Board of Education, subsection 650 high school equivalency): not held, and no stub, because no fetched page prints the address of its text and an address built from the chapter number would be a guess. Class (c), rules, stays empty. Lift: the Rules Division prints chapter addresses in plain HTML or an owner supplies the official address of IDAPA 08.02.01; the section in scope is then subsection 650 only (spec, large rule chapters).
+- text: 'The WIOA State Plan Portal home page, https://wioaplans.dol.gov/ (200), was fetched once for the five states of this
+    wave; Idaho''s plan is node 585241 (watched). The plan page lists 15 Title II nodes, all seeded: 11 documents, the forms merged
+    from 5 nodes.'
+- text: |-
+    Addresses printed by the Division's site, fetched on 2026-12-15 and not held (page, status, reason):
+    https://cte.idaho.gov/programs/ (200): the Division's program index (a list of programs and menus; its Adult Education entry leads to the page below).
+    https://cte.idaho.gov/find-funding/ (200): the Division's funding index (Perkins V and the secondary program funds: corpus 1's subject; it names no Title II item).
+    https://cte.idaho.gov/programs/adult-education/ (200): the Adult Education landing page (watched): a menu of six topics that links the held and left-out pages and the contacts; it holds no rule of its own.
+    https://cte.idaho.gov/programs/adult-education/manage/ (200, watched): the page that links the guidance documents held, the LACES and NRS vendor and federal pages, the IET planning tool (stub) and the grant package (left_out).
+    https://cte.idaho.gov/programs/adult-education/adult-education-locations/ (200): the list of adult education providers by region (a provider list, out by scope).
+- text: 'The Division''s pages print these addresses, which were not fetched, judged by their link text and host: the Assignment
+    Manual (https://cte.idaho.gov/wp-content/uploads/2026/08/20262027-Assignment-Manual.html, the educator assignment credentials
+    of the secondary and postsecondary teachers: corpus 1''s subject), the College and Career Readiness Standards for Adults (a
+    federal PDF on lincs.ed.gov''s storage), the English Language Proficiency Standards (a PDF of another state''s site), the
+    Employability Skills Framework (a federal page), the eCFR page of 34 CFR part 463, the Department of Labor''s WIOA page, the
+    National Reporting System site (nrs.ed.gov), the LACES vendor''s tutorials, FAQs and user guide (pages and videos of a vendor),
+    ged.com, its account and scheduling pages, Parchment (vendor pages: out by R17) and the College of Southern Idaho''s adult
+    education page (a provider''s page).'
+- text: |-
+    Addresses printed by the Legislature's site, fetched and not held:
+    https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/SECT33-2203/ (200): Idaho Code 33-2203, further powers of the board: no mention of adult education or equivalency, so not held.
+    https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/SECT33-2205/ (200): 33-2205, the Board's administrator and the Division's duties: no mention of adult education, so not held.
+    https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/SECT33-2211/ (200): 33-2211, powers of the Board: no mention of adult education, so not held.
+    The other sections of chapter 22 (33-2201, 2204, 2206, 2207, 2214 and 2215: the federal act, meetings, reports, funds, the career ready students program, added cost funding) were read by caption on the chapter page and not fetched: they are about secondary and postsecondary career technical education. Title 33's index (watched) lists no chapter on adult education, GED or high school equivalency; chapter 2 (attendance at schools) and chapter 18 (the literacy act of the K-12 grades) are K-12 law, outside the seven approved boundary rows.
+- text: |-
+    Addresses printed by the State Board of Education's and the Rules Division's sites, fetched and not held:
+    https://boardofed.idaho.gov/board-of-education/policies-rules/idaho-education-rules-idapa/ (200): the Board's index of IDAPA 08 rules (administration, uniformity, thoroughness: K-12 rules) and a public hearing notice; no rule of adult education or equivalency is named.
+    https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-vii-division-of-career-technical-education/ (200): the Board's Section VII (Division of Career Technical Education); it prints no adult education policy link.
+    The IDAPA rules of the Division (55.01) and the Board (08.02) that corpus 1's seed list holds were not fetched: their titles are secondary and postsecondary career technical education (career technical centers, quality program standards incentive grants, career technical certification), not adult education, and the rules index page (watched) draws its list by script and names none. Lift: the owner or the Division names the IDAPA chapter that holds adult education or GED rules, if one exists.
+- text: 'No Board policy on adult education or the GED was found: Section VII (above) names none, and no other Board page was
+    fetched.'
+- text: 'Class (e), the Title II grant competition: the Division''s ''Apply for grants'' section links https://cte.idaho.gov/wp-content/uploads/2026/07/continuing-grant-application.zip,
+    the continuing grant application as a .zip archive. It was not fetched and is not a stub entry: the seed list''s formats (doc,
+    docx, html, json, pdf, txt, xlsx, xml) include no archive, and the files inside were never seen, so whether it holds a competition
+    cannot be said. Lift: the Division posts the files singly, or the owner rules that archives are opened and each file read.
+    No request for applications for a new competition was printed on the pages read.'
+- text: 'Executive orders: none about adult education was found on the pages read; the Governor''s executive orders page (corpus
+    1''s seed list holds it) was not fetched.'
