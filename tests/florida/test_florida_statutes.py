@@ -75,3 +75,13 @@ def test_no_statute_gets_an_effective_date_and_the_notes_name_the_site_and_the_e
     assert "Online Sunshine" in states.hook("florida", "notes")(SRC, "html", "")
     sliced = {**SRC, "slice": {"section_start": "(1) As used", "section_end_before": "(2) Any workforce"}}
     assert "part of the section" in states.hook("florida", "extra_notes")(sliced, "html", "", None, "")
+
+
+def test_a_part_of_a_section_does_not_claim_the_heading_or_the_history_note_it_does_not_hold():
+    sliced = {**SRC, "slice": {"section_start": "(1) As used", "section_end_before": "(2) Any workforce"}}
+    held = text(SEC_1011_80, sliced["slice"])
+    assert not held.startswith("1011.80") and "History.—" not in held
+    note = states.hook("florida", "notes")(sliced, "html", "")
+    assert "the heading" not in note and "history note" not in note
+    whole = states.hook("florida", "notes")(SRC, "html", "")
+    assert "the heading" in whole and "history note" in whole

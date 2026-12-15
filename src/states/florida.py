@@ -120,10 +120,13 @@ def notes(src, fmt, text):
         return t2.NOTES
     if src["doc_type"] == "statute":
         page = "" if _is_whole_cut(src) else "the section's page on "      # a whole-section cut says which page in its own sentence
-        return (f"Text taken from {page}the Legislature's Online Sunshine site (the 'The 2026 Florida Statutes' "
-                "edition the page names above the text): the heading (number and catchline, with the dash the page prints), "
+        held = ("the heading (number and catchline, with the dash the page prints), one line per numbered or lettered "
+                "paragraph or unnumbered continuation paragraph, each nested level on its own line, and the history note."
+                if (not src.get("slice") or _is_whole_cut(src)) else
                 "one line per numbered or lettered paragraph or unnumbered continuation paragraph, each nested level on "
-                "its own line, and the history note. Links are read as their text. The site's menus, year selector, "
+                "its own line (this cut starts and ends inside the section's body).")
+        return (f"Text taken from {page}the Legislature's Online Sunshine site (the 'The 2026 Florida Statutes' "
+                f"edition the page names above the text): {held} Links are read as their text. The site's menus, year selector, "
                 "footer and navigation are not read.")
     return None
 
