@@ -240,8 +240,8 @@ sources:
     section_start: PART 1506 HIGH SCHOOL DIPLOMA FOR ADULT LEARNERS
     section_end_before: 'TITLE 23: EDUCATION AND CULTURAL RESOURCES'
   why_relevant: 'The rules for applying to the Board for approval to award a high school diploma to adult learners (the alternative
-    route of 105 ILCS 5/3-15.12a): purpose, definitions, applicants, application and program requirements. Cut from the Board''s
-    compilation of December 2026.'
+    route of 105 ILCS 5/3-15.12a): its purpose, definitions, eligible applicants, the application and approval processes, reporting,
+    revocation of approval and appeal. Cut from the Board''s compilation of December 2026.'
 - id: il-rule-23-1507
   sha256: "2c601bcca26d577a8c8900c4525ea647989ebde887e0dec6ee7ad5c32668541b"
   url: https://www.iccb.org/wp-content/pdfs/manuals/Community_College_Administrative_Rules_12.26.pdf
@@ -260,9 +260,10 @@ sources:
   slice:
     section_start: PART 1507 HIGH SCHOOL EQUIVALENCY TESTING PROGRAM
     section_end_before: 'TITLE 2: GOVERNMENTAL ORGANIZATION'
-  why_relevant: 'The Board''s rules for the high school equivalency testing program: who may take the tests (residents, ages),
-    the approved tests and vendors, testing centers, fees, records and the State of Illinois High School Diploma. Cut from the
-    Board''s compilation of December 2026.'
+  why_relevant: 'The Board''s rules for the high school equivalency testing program: eligibility for testing (including the age
+    exceptions for 16 and 17 year olds), the State of Illinois High School Diploma and transcripts, fee waivers, records (including
+    those of the Department of Corrections'' facilities), the approval of vendors, fees and testing centers, and the transcript-based
+    alternative methods of credentialing. Cut from the Board''s compilation of December 2026.'
 - id: il-iccb-state-high-school-diploma
   sha256: "585c47f9ba57cb228daf2c82a35bd9393f93dd0b2a738ee35dd85e6d6793062e"
   url: https://www.iccb.org/illinois-hse/
