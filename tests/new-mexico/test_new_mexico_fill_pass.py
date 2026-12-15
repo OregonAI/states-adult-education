@@ -41,3 +41,21 @@ def test_the_competition_documents_carry_the_text_of_their_files():
     assert "Santa Fe County, New Mexico" in sf and "February 1, 2027 – June 30, 2028" in sf
     assert "RFP# 26-950-6819-00035" in doc("grant-competitions", "nm-hed-ae-professional-development-rfp-fy27-30")
 
+
+
+def test_the_6_30_3_stub_does_not_assert_an_issuer_no_fetched_page_shows():
+    stub = BY_ID["nm-nmac-6-30-3"]
+    assert "Higher Education Department" not in stub["issuing_body"]
+    assert stub["issuing_body"].strip() and "not shown" in stub["issuing_body"].lower()
+
+
+def test_the_departments_rulemaking_page_printed_on_every_fetched_page_is_named_as_a_lead_not_called_absent():
+    # /data-reports/rulemaking is printed in the navigation of the fetched HSE page snapshot
+    assert 'href="/data-reports/rulemaking"' in (ROOT / "_meta" / "snapshots" / "nm-hed-high-school-equivalency.html").read_text()
+    text = " ".join(item["text"] for item in SEED["left_out"])
+    assert "https://hed.nm.gov/data-reports/rulemaking" in text and "not fetched" in text
+
+
+def test_the_divisions_esl_and_family_literacy_pages_are_left_out_with_a_reason():
+    item = next(i["text"] for i in SEED["left_out"] if "English as a Second Language" in i["text"])
+    assert "sibling" in item and "owner" in item

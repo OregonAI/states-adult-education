@@ -87,3 +87,10 @@ rule pages are to be read.
 **Done-check after the pass.** (a) 11 documents. (b) none: no printed address; the plan names "the Inmate Literacy Act" without a number.
 (c) a stub for 6.30.3 and 5.9.2 unread, both HTTP 403. (d) three procedures; the other Division policies are not linked from any page
 fetched. (e) four documents and two budget form stubs.
+
+**Fill pass review follow-up.** The 6.30.3 NMAC stub no longer names an issuer: no fetched page shows whether the rule is the Public Education
+Department's or the Higher Education Department's. The Department's own rulemaking page (https://hed.nm.gov/data-reports/rulemaking) is
+printed in the navigation of every hed.nm.gov page fetched; it was not fetched and is a lead for the owner, so "no route to the rules" holds
+only for the State Records Center (HTTP 403). The Division's English as a Second Language and Adult and Family Literacy pages are siblings
+of the held pages, not fetched, and are a lead for the owner. The five blank-form stubs take their titles from file names; the FY26 IET
+application link on the held page is an image link with no text, and the link text of the budget forms is on pages whose bytes are not kept.
