@@ -1,6 +1,6 @@
 # STATUS — State Adult Education Policy
 
-Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
