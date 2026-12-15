@@ -13,3 +13,8 @@ def test_the_portal_fixtures_are_the_committed_snapshots_or_nodes_inside_the_for
     forms = (SNAP / "ky-title-ii-plan-forms.html").read_bytes()
     for name in ("certifications", "representative", "section-427-answer"):
         assert (FIX / f"portal-title-ii-{name}.html").read_bytes() in forms
+
+
+def test_the_regulation_fixtures_are_the_committed_snapshots():
+    for number in ("020", "050"):
+        assert (FIX / f"kar-13-3-{number}.html").read_bytes() == (SNAP / f"ky-kar-13-3-{number}.html").read_bytes()
