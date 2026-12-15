@@ -1,0 +1,1384 @@
+# Ohio seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page (its settings JSON maps each state's plans to nodes) and Ohio's plan page were fetched through the Fetcher (src/ingest.py make_fetcher)
+# on 2026-12-15, then the plan page's Title II nodes. The Department of Education and Workforce's pages were reached from its Career Tech page (an address corpus 1's
+# Ohio seed list holds), which prints the link to its Adult Diploma page; every other address is printed on a page fetched (a relative link resolved against its page).
+# Ohio's newest plan in the portal is PYs 2026-2027 (Mod), a Combined plan. The Aspire program moved from the Department of Higher Education to the Department of
+# Education and Workforce on 1 July 2026; documents still on the earlier department's host (highered.ohio.gov, dam.assets.ohio.gov) are held under that issuer. No drift run was made.
+sources:
+- id: oh-title-ii-plan-b5b-i
+  sha256: "0ffcec763e79aaab9fb3114df04ff7f2dfba25a189126d7a483fa561b9b815a3"
+  url: https://wioaplans.dol.gov/node/600181
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-b5b-ii
+  sha256: "c4873c723c030ad50f9d961d43753367a54ae9864589d8cb831c5ddbdee61c21"
+  url: https://wioaplans.dol.gov/node/600466
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Ohio's is a Combined
+    State Plan.
+- id: oh-title-ii-plan-a
+  sha256: "25edd4552c8a698b2b5c3b326edd3abb51a488a44dd0e85e283edb885e34707f"
+  url: https://wioaplans.dol.gov/node/614716
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). The plan is the 2026-2027 modification, the newest the
+    portal shows for the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-b
+  sha256: "aed6e7ee1dae69efa5afb3f4636462112afc8e65d652ef06f6695317715a2f3f"
+  url: https://wioaplans.dol.gov/node/615001
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is
+    the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-c
+  sha256: "202d6d2f157e35bbf2775c73871e178b51b8a38745b2224b5c78e5e70f2df25b"
+  url: https://wioaplans.dol.gov/node/615286
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Ohio's is a Combined
+    State Plan.
+- id: oh-title-ii-plan-d
+  sha256: "9d6455ab9847e5a6fb8ee0baf76c2262e2763e48c42e9585b46aa179ee396fd7"
+  url: https://wioaplans.dol.gov/node/615571
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). The plan is the 2026-2027 modification, the newest the portal shows for
+    the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-e1
+  sha256: "9a6756d7a0bb8ff761c4763d2691f0374c49cbb233547ff1c6352185e4636c51"
+  url: https://wioaplans.dol.gov/node/615856
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is the 2026-2027 modification, the
+    newest the portal shows for the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-e2
+  sha256: "8ab0126c7b4e04a47e60614975d264f5df45a8f8b87fe33c281d26d6137a7caa"
+  url: https://wioaplans.dol.gov/node/616141
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-f
+  sha256: "cd2956dfd83db3574e8bb7ac91f51da0286ab56c9cd9a28e5e176717e735950b"
+  url: https://wioaplans.dol.gov/node/616426
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is the 2026-2027 modification, the newest
+    the portal shows for the state (owner ruling G9). Ohio's is a Combined State Plan.
+- id: oh-title-ii-plan-indicators
+  sha256: "f15869ec5ed653137ba1af4c00e38e82128af5712e675775bc05528fe74622be"
+  url: https://wioaplans.dol.gov/node/618136
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: oh-title-ii-plan-forms
+  sha256: "283dff0b6672e47bc0de5468f941059b7ad9c70edf32f27c5ad04ed2725c9176"
+  url: https://wioaplans.dol.gov/node/616711
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616996
+  - https://wioaplans.dol.gov/node/617281
+  - https://wioaplans.dol.gov/node/617566
+  - https://wioaplans.dol.gov/node/617851
+  format: html
+  citation: Ohio WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Ohio PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616711, 616996, 617281, 617566 and 617851.'
+- id: oh-orc-3301-80
+  sha256: "b9c58246c61264d4068c37724a230b051efb73fe85ce5d5978232dd13a9dfed4"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3301.80
+  format: html
+  citation: Ohio Revised Code section 3301.80
+  title: Certificate of high school equivalence.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Legislative Service Commission (codes.ohio.gov), publishing the laws of Ohio
+  tags:
+  - hse
+  - youth-16-17
+  recheck: annually
+  why_relevant: The Department's duty to award the certificate of high school equivalence, to approve at least two nationally
+    recognized tests and to adopt rules.
+- id: oh-orc-3301-81
+  sha256: "625bc8058974c5b7a8ed8d6f1dd698151044bf9634b22ff4aaa9e8c2a736415f"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3301.81
+  format: html
+  citation: Ohio Revised Code section 3301.81
+  title: Criteria to take high school equivalency test.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Legislative Service Commission (codes.ohio.gov), publishing the laws of Ohio
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: annually
+  why_relevant: 'Who may take a high school equivalency test and receive the certificate: age and withdrawal rules.'
+- id: oh-orc-3313-902
+  sha256: "b7658ee16b77a99aef8d040253a922e1bdc9ddcdfbe45919473064a18b69f5ef"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.902
+  format: html
+  citation: Ohio Revised Code section 3313.902
+  title: Competency-based educational program.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Legislative Service Commission (codes.ohio.gov), publishing the laws of Ohio
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: annually
+  why_relevant: The competency-based program through which an eligible adult, 18 or older and withdrawn from school, earns a high
+    school diploma (the Adult Workforce Diploma Program, from 1 July 2026). The current version is held.
+- id: oh-orc-5145-06
+  sha256: "6cf6e7b71f19a71640593fca11805649e4b8daf82da50e169fe47d90dbaa57d1"
+  url: https://codes.ohio.gov/ohio-revised-code/section-5145.06
+  format: html
+  citation: Ohio Revised Code section 5145.06
+  title: Ohio central school system.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Legislative Service Commission (codes.ohio.gov), publishing the laws of Ohio
+  tags:
+  - corrections
+  - hse
+  - adult-diploma
+  recheck: annually
+  why_relevant: The Department of Rehabilitation and Correction's chartered school system, which requires each prisoner without
+    a diploma to take courses toward the certificate of high school equivalence or a diploma (education of adults in custody,
+    ruling G2).
+- id: oh-oac-3301-41-01
+  sha256: "e7a4cad6ce6f0e5cb3d61e77d3086c301f10930fe413e47753085d0b8d655432"
+  url: https://codes.ohio.gov/ohio-administrative-code/rule-3301-41-01
+  format: html
+  citation: Ohio Administrative Code rule 3301-41-01
+  title: Ohio certificate of high school equivalence.
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Legislative Service Commission (codes.ohio.gov), publishing the laws of Ohio
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: The rule defining the Ohio certificate of high school equivalence, the minimum standard score and the approved
+    tests (the only rule of chapter 3301-41).
+- id: oh-ode-adult-options-page
+  sha256: "817e1fbe760fe94454d550a2a3ca840238b4b5c846da82014aa0dbe7b04d5016"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma
+  format: html
+  citation: Ohio Department of Education and Workforce, Ohio Options for Adult Diploma and Ohio High School Equivalence
+  title: Ohio Options for Adult Diploma and Ohio High School Equivalence
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  - hse
+  - adult-diploma
+  recheck: quarterly
+  why_relevant: 'The Department''s page for the adult diploma and high school equivalence programs: the Adult Workforce Diploma
+    Program, the 22+ program, the HSE, the High School Continuation Program, and the transfer of Aspire to the Department on 1
+    July 2026.'
+- id: oh-ode-hse-page
+  sha256: "f56aba135ecd9753dd23d82f7c6b3bad025c90d51bceee47fd256d34a63ac826"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/GED
+  format: html
+  citation: Ohio Department of Education and Workforce, Ohio High School Equivalence
+  title: Ohio High School Equivalence
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Who may take a high school equivalency test in Ohio (18 and older; 16 and 17 with consent and a withdrawal form),
+    the approved tests, and the statute and rule that set them.
+- id: oh-ode-hse-applying-ged
+  sha256: "f1424b4216245d526ce939aaa28a6e3bb184207869ea39915134b6659cdd890a"
+  url: https://education.ohio.gov/Topics/Other-Resources/Ohio-Options-for-Adult-Diploma/GED/Applying-for-the-GED
+  format: html
+  citation: Ohio Department of Education and Workforce, Applying for the GED® Test
+  title: Applying for the GED® Test
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: 'How an Ohio resident applies for the GED test: the withdrawal and consent forms, online proctoring, fees, vouchers
+    and passing scores.'
+- id: oh-ode-hse-applying-hiset
+  sha256: "10e2e8a3a19405d395a6f215416eed4b40281b77b2b07efaf30ce805e9fdab2d"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/HSE/Applying-for-the-HiSET-Test-1
+  format: html
+  citation: Ohio Department of Education and Workforce, Applying for the HiSET Test
+  title: Applying for the HiSET Test
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: 'How an Ohio resident applies for the HiSET: forms, fees, vouchers and passing scores.'
+- id: oh-ode-hse-faqs
+  sha256: "421ade286c1cc8841aa8203bebae1243eabd5b7cf04d5bcc2cbfce0a4e2297c8"
+  url: https://education.ohio.gov/Topics/Other-Resources/Ohio-Options-for-Adult-Diploma/GED/GED-FAQs
+  format: html
+  citation: Ohio Department of Education and Workforce, FAQs
+  title: FAQs
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The Department's answers on credentials, age requirements, online testing and out-of-state test takers for the
+    Ohio HSE.
+- id: oh-ode-hse-transcripts
+  sha256: "852c9a5664d4f574c0db4a0d8995243592e26372ea37d65ed5692f23179b3680"
+  url: https://education.ohio.gov/Topics/Other-Resources/Ohio-Options-for-Adult-Diploma/GED/Order-Official-GED-Transcripts-and-Duplicate-Diplo
+  format: html
+  citation: Ohio Department of Education and Workforce, Order Official HSE (High School Equivalence) Transcripts and Duplicate
+    Diplomas
+  title: Order Official HSE (High School Equivalence) Transcripts and Duplicate Diplomas
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: How HSE transcripts and duplicate diplomas are issued and what they cost.
+- id: oh-ode-22-program-page
+  sha256: "e980fc6c7f0eb340f0acc88a0ee7a8e6238ab218a3a420ff69e3ac73115729e2"
+  url: https://education.ohio.gov/Topics/Other-Resources/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program
+  format: html
+  citation: Ohio Department of Education and Workforce, 22+ Adult High School Diploma Program
+  title: 22+ Adult High School Diploma Program
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The 22+ Adult High School Diploma Program: eligibility, how to enroll, and that it is closed to new students
+    from 1 July 2026.'
+- id: oh-ode-22-district-responsibilities
+  sha256: "c50d467114e062a5ef0ece143a33b0dbd95c08d1b106cba3c5493ec21f84ba68"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/School-District-Responsibilities
+  format: html
+  citation: 'Ohio Department of Education and Workforce, Ohio 22+ Adult High School Diploma Program: School District Responsibilities'
+  title: 'Ohio 22+ Adult High School Diploma Program: School District Responsibilities'
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: What the student's school district must do when a 22+ student completes the program.
+- id: oh-ode-22-resources-page
+  sha256: "b04fe5b33c91134a9b431507eaeff402ad0a12a1127ec065a278e5259fb2a16f"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/22-Adult-High-School-Diploma-Program-Resources
+  format: html
+  citation: Ohio Department of Education and Workforce, 22+ Adult High School Diploma Program Resources
+  title: 22+ Adult High School Diploma Program Resources
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - accountability
+  recheck: quarterly
+  why_relevant: The program's resources page, with the WorkKeys score requirement for adult diplomas (Silver level of the National
+    Career Readiness Certificate).
+- id: oh-ode-awdp-page
+  sha256: "98854996d736b15e869d77d9590a9ab3af3bed3f99f201da74c3d7c2d2320d3b"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Diploma-Competency-Based-Educational-Program
+  format: html
+  citation: Ohio Department of Education and Workforce, Adult Workforce Diploma Program
+  title: Adult Workforce Diploma Program
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The Adult Workforce Diploma Program, open from 1 July 2026: eligibility, provider applications and the payment
+    and pricing model.'
+- id: oh-ode-hs-continuation-page
+  sha256: "273d1b68afbde68136a30fbe4fe8792c068b66432e7a671e5da998dc3e7ca0f2"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/High-School-Continuation-Program
+  format: html
+  citation: Ohio Department of Education and Workforce, High School Continuation Program
+  title: High School Continuation Program
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The program that lets participating districts issue diplomas to people 16 or older who meet the requirements.
+- id: oh-aspire-grants-page
+  sha256: "72173143805dd502594ecc724a90d51e25abfefaee364171ca203e5c15961085"
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Funding
+  format: html
+  citation: Ohio Department of Education and Workforce, Aspire Grants and Financial Management
+  title: Grants and Financial Management
+  doc_type: grant_competition
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The FY2025 competitive grants for Aspire instructional, corrections (section 225) and IELCE (section 243) funds:
+    timeline, award sources and the list of grant documents and fiscal guidance. The competition was held in 2024 for a three-year
+    grant period.'
+- id: oh-aspire-accessibility-policy-fy27
+  sha256: "3ce3d0029b065dfd565ca5a2ccc88c26417e865b43614aac565577decf5326f5"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY27-Accessibility-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire SFY2027 Accessibility Policy
+  title: Ohio Aspire SFY2027 Accessibility Policy
+  identity_text: Ohio Aspire SFY2027 Accessibility Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Aspire's requirements for serving students with disabilities, for state fiscal year 2027.
+- id: oh-aspire-student-eligibility-policy-fy27
+  sha256: "695ac69213ba792ad3d380eca03f242b66ce0722c3ef1c4530be920277139eaf"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY-27-Student-Eligibility-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire SFY2027 Student Eligibility Policy
+  title: Ohio Aspire SFY2027 Student Eligibility Policy
+  identity_text: Ohio Aspire SFY2027 Student Eligibility Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'Who may enroll in Aspire: age, withdrawal from school, residency and citizenship, state fiscal year 2027.'
+- id: oh-aspire-transportation-childcare-memo
+  sha256: "76eebfe7d6680b784f96ba45f036aa634782799ee17ae48f2c9aabddf4c7e771"
+  url: https://dam.assets.ohio.gov/image/upload/highered.ohio.gov/aspire/Policies/Transportation_and_Childcare_Policy.pdf
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Use of Adult Education and Family Literacy Act Funds for Participants
+    Child and Dependent Care
+  title: Use of Adult Education and Family Literacy Act Funds for Participants Child and Dependent Care
+  identity_text: Program Memorandum OCTAE 24-3
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: Aspire's memorandum of 1 July 2024 on using AEFLA funds for participants' transportation and child care.
+- id: oh-aspire-assessment-policy-fy27
+  sha256: "3719da97f5cf4319ef43b850e94dce2f62d86a908690620225ec205362d61d02"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY27-Assessment-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire SFY2027 Assessment Policy
+  title: Ohio Aspire SFY2027 Assessment Policy
+  identity_text: Ohio Aspire SFY2027 Assessment Policy
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'The assessment requirements for Aspire programs, state fiscal year 2027: approved tests, testing schedules and
+    training.'
+- id: oh-aspire-confidentiality-policy
+  sha256: "dd27ab2a2054501e45986e215539a6089be48c3ada770e7eaf4d62f18d545426"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Confidentiality-of-Student-Records-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Confidentiality of Student Records Policy
+  title: Confidentiality of Student Records Policy
+  identity_text: Confidentiality of Student Records Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: Aspire's rules on the confidentiality of student records under FERPA.
+- id: oh-aspire-data-policy-fy27
+  sha256: "a110caed542033e970cc3aeef7f5787ffa5b571c1d848fc151c7dde05722dce8"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Data-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire SFY26 Data Policy
+  title: Ohio Aspire SFY26 Data Policy
+  identity_text: Ohio Aspire SFY26 Data Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: Title II data reporting requirements for Aspire programs (the file is headed SFY26 and dated July 1, 2026 to June
+    30, 2027).
+- id: oh-aspire-distance-education-policy-fy27
+  sha256: "51ae715b789581e1c2d9751eac4672d7651f0493f9e8d45d82194be83de1bfd8"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY27-Distance-Education-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire SFY 2027 Distance Education Policy
+  title: Ohio Aspire SFY 2027 Distance Education Policy
+  identity_text: Ohio Aspire SFY 2027 Distance Education Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: How Aspire programs may provide and count distance education, state fiscal year 2027.
+- id: oh-aspire-ielce-policy-fy27
+  sha256: "23dd918e50b37a69018788aa1a4bcb147816e0e2b3ca4c5c007780b9e9ae8037"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY27-Integrated-English-Literacy-and-Civics-Education-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Aspire SFY27 Integrated English Literacy and Civics Education Policy
+  title: Aspire SFY27 Integrated English Literacy and Civics Education Policy
+  identity_text: Civics Education Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - english-language
+  - providers
+  recheck: quarterly
+  why_relevant: Requirements for IELCE programs under section 243, state fiscal year 2027.
+- id: oh-aspire-iet-policy-fy27
+  sha256: "67c4d91c3acb9d379b12086300218c445d4f40d050c599aaa59d3d9b14e8200e"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY27-Integrated-Education-and-Training-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire SFY27 Integrated Education and Training Policy
+  title: Ohio Aspire SFY27 Integrated Education and Training Policy
+  identity_text: Training Policy
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: Requirements for integrated education and training in Aspire programs, state fiscal year 2027.
+- id: oh-aspire-pd-policy-fy27
+  sha256: "ae075f6549fc02fb1381ad80eb2de6a75dc6dfe1c290c1348650c4e1735471ba"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY27-PD-Policy.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Aspire Professional Development Policy and Guidelines
+  title: Aspire Professional Development Policy and Guidelines
+  identity_text: Aspire Professional Development Policy and Guidelines
+  doc_type: policy
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: Professional development requirements for Aspire staff.
+- id: oh-aspire-risk-management
+  sha256: "73f1640b1f80970a7a08c55bf68878cc7d0bab3f47e1db9e186c763207b66f0b"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Risk_Management.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Risk Management
+  title: Risk Management
+  identity_text: Risk Management is an audit requirement
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: Aspire's pre-award, monitoring and post-award risk management for grant recipients.
+- id: oh-aspire-career-training-services-reporting
+  sha256: "521e6b7c0bfeb462c76b4b343a76ac97bbdeda9c0bcb4853aff2e0789cead3e7"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Career-and-Training-Services-Reporting.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Career and Training Services Reporting
+  title: Career and Training Services Reporting
+  identity_text: Career and Training Services Reporting
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: Which career and training services title II grantees may provide and how to report them.
+- id: oh-aspire-picp-process
+  sha256: "c3ec86b0bea04384474bb42659533dd00b393dbc6bbcf02cd8c33c7d5514eac8"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/PICP-Process.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Program Improvement Consultation Plan (PICP) Process
+  title: Program Improvement Consultation Plan (PICP) Process
+  identity_text: Program Improvement Consultation Plan (PICP) Process
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The continuous-improvement process the state uses with local programs that miss performance targets.
+- id: oh-aspire-eoy-financial-reports-memo
+  sha256: "5389a33e4e595880dcb0ab68221feac002f516fce7c98de7ba3f19e178502e17"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/EOY-Financial-Reports-Memo.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, End-of-Year Financial Reports
+  title: End-of-Year Financial Reports
+  identity_text: End-of-Year Financial Reports
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's memorandum of 6 July 2026 on the end-of-year financial reports Aspire programs owe.
+- id: oh-aspire-performance-targets-py26-py27
+  sha256: "4c71b75bfb991ecdfb7ff8739680bbca3e3b6a91d2d15dd0dff77cad2d4e7706"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Accountability/Ohio-Aspire-Performance-Targets-PY26-PY27.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, PY2026 (SFY27) and PY2027 (SFY28) Approved WIOA Measures
+  title: PY2026 (SFY27) and PY2027 (SFY28) Approved WIOA Measures
+  identity_text: Approved WIOA Measures
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The minimum performance levels Aspire programs must meet for measurable skill gains in PY2026 and PY2027.
+- id: oh-aspire-nrs-performance-targets-fy27
+  sha256: "cdfc9cb35917a5e509f1a15aec1e8881f48ae7856cd8a45b7423d6fa073786a1"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Accountability/Aspire-FY27-Performance-Targets.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Performance Targets
+  title: Performance Targets
+  identity_text: MSG Type
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state fiscal year 2027 performance targets by measurable skill gain type.
+- id: oh-aspire-eguide
+  sha256: "00e65d437ec2e45477fb866aab133615b03c178308bf4c5fa75ba5f0d00189fc"
+  url: https://dam.assets.ohio.gov/image/upload/highered.ohio.gov/aspire/accountability/eguide.pdf
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio Aspire eGuide
+  title: Ohio Aspire eGuide
+  identity_text: eGuide
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  - providers
+  - funding
+  recheck: quarterly
+  why_relevant: 'The Aspire program''s guide for administrators: application and funding, standards, assessment and reporting.'
+- id: oh-aspire-practitioner-standards
+  sha256: "6634881a3a9f3ccd88d824b4fcc985eb3fc64223e4d9d9a46fec76a077e57e3f"
+  url: https://dam.assets.ohio.gov/image/upload/highered.ohio.gov/aspire/Practitioner_Standards.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Ohio Aspire Practitioner Standards
+  title: Ohio Aspire Practitioner Standards
+  identity_text: Ohio Aspire Practitioner Standards
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The standards for Aspire teachers and staff, prepared by the Professional Development Network (2015, edited April
+    2022).
+- id: oh-aspire-program-review-instrument
+  sha256: "4a1370975aba4f6896cecb86999b7c6b2208a3b398040e8fe98de350322dfe2e"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Accountability/Program-Review-Instrument.docx.aspx?lang=en-US
+  format: docx
+  citation: Ohio Department of Education and Workforce, Local Program Review Instrument
+  title: Local Program Review Instrument
+  identity_text: Local Program Review Instrument
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The instrument the state uses to review a local Aspire program.
+- id: oh-aspire-grant-overview
+  sha256: "642f5964a9fe352e0c95c1beb82afe750b67476173e18b5a92a3a15bcd6575f3"
+  url: https://highered.ohio.gov/static/aspire/Competitive+Grant/Aspire+Overview.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Aspire Overview (FY2025 competitive grant)
+  title: Aspire Overview (FY2025 competitive grant)
+  identity_text: Governance
+  doc_type: grant_competition
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: 'The overview that accompanied the FY2025 Aspire competitive grant: governance, funding and what the program does.'
+- id: oh-aspire-grant-guidance
+  sha256: "b4712a9f71dc280bf5d09f71c832191b975d3c3c701ffb6cc6d0b2358eb3bed0"
+  url: https://highered.ohio.gov/static/aspire/Competitive+Grant/Aspire+RFP+Grant+Guidance.pdf
+  format: pdf
+  citation: 'Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of
+    Education and Workforce), Aspire Adult Workforce Readiness Education Request for Proposal: Grant Guidance'
+  title: 'Aspire Adult Workforce Readiness Education Request for Proposal: Grant Guidance'
+  identity_text: Request for Proposal
+  doc_type: grant_competition
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The request for proposal for the 3-year Aspire grants (sections 231, 225 and 243): eligibility, scoring and requirements.'
+- id: oh-aspire-grant-announcement
+  sha256: "0011b818df11e97fd03b145722a76296b5fe7de657ea90944f6b7655c2488c9f"
+  url: https://highered.ohio.gov/static/aspire/Competitive+Grant/Agency+Wide+Grant+Announcement.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Agency Wide Grant Announcement
+  title: Agency Wide Grant Announcement
+  identity_text: accepting applications from eligible providers
+  doc_type: grant_competition
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The announcement of the FY2025 Aspire competitive grant.
+- id: oh-aspire-grant-bidders-conference
+  sha256: "25e54126d3f8a631b46225dea9176b8c94659f6e12466993c95914c28ce2a0e0"
+  url: https://highered.ohio.gov/static/aspire/Competitive+Grant/Bidders'+Conference.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Slide Deck from Bidders' Conference
+  title: Slide Deck from Bidders' Conference
+  identity_text: Housekeeping
+  doc_type: grant_competition
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The slides of the 2024 bidders' conference for the Aspire competitive grant.
+- id: oh-aspire-allowable-cost
+  sha256: "54c49ed697a7e1bd95e2bba37c3f44fec0e6d2d4f4ebcec276d2557fea09aae4"
+  url: https://dam.assets.ohio.gov/image/upload/highered.ohio.gov/aspire/financial-management/Allowable_cost.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Allowable Cost
+  title: Allowable Cost
+  identity_text: Allowable Expenses
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: What Aspire grant funds may pay for.
+- id: oh-aspire-fiscal-memo-2019
+  sha256: "eff9bd8c1d1174fd475525a5ec51071c28d5b71eda834debe1182b5f50f3b4d3"
+  url: https://highered.ohio.gov/static/files/uploads/able/reference/Fiscal%20Memo.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Aspire Grants Fiscal Guidelines
+  title: Aspire Grants Fiscal Guidelines
+  identity_text: Aspire Grants Fiscal Guidelines
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The Aspire director's fiscal guidelines for grantees (memorandum of 10 April 2019).
+- id: oh-aspire-prior-approval-memo-2018
+  sha256: "787089fd42410c02610e7dd8ace686e891638c92c7ac344e917b46c1f926f51b"
+  url: https://highered.ohio.gov/static/files/uploads/able/reference/Prior%20Approval.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), FY 2019 Budget Change - Prior Approval
+  title: FY 2019 Budget Change - Prior Approval
+  identity_text: Prior Approval
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: When an Aspire program needs prior approval to change its budget (memorandum of 28 August 2018).
+- id: oh-aspire-object-purpose-codes
+  sha256: "43be8199fb7c4cab9618b2b3d5cee6112510b97a24200fa830c43c841832a6af"
+  url: https://highered.ohio.gov/static/files/uploads/able/reference/Object%20and%20Purpose%20and%20Budget%20Guidelines.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Object and Purpose Codes
+  title: Object and Purpose Codes
+  identity_text: Object and Purpose Codes
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The object and purpose codes of the Aspire budget grid.
+- id: oh-aspire-budgeting-expenses
+  sha256: "4bba439045980a42895dd92baa8667cc078771fcfe362fc471d7a6a09eb6d980"
+  url: https://highered.ohio.gov/static/files/uploads/able/reference/Budgeting-Expenses-and-Required-Support-Documentation.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Budgeting Expenses and Required Support Documentation
+  title: Budgeting Expenses and Required Support Documentation
+  identity_text: REQUIRED SUPPORT
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: What documentation Aspire requires for each budgeted expense (April 2021).
+- id: oh-aspire-budget-faq
+  sha256: "031932a658dc8d3f49a09715f49fbc50c11127765fa5b6bb008af587deed772f"
+  url: https://highered.ohio.gov/static/files/uploads/able/reference/Budget%20FAQ.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Aspire Budget FAQs
+  title: Aspire Budget FAQs
+  identity_text: Aspire Budget FAQs
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The state's answers to questions on allowable and unallowable Aspire expenses (August 2021).
+- id: oh-22-program-manual
+  sha256: "eb19344ee73ca0dc5ea143c06d5ff61b409344a047fb462ad84f206eca9fc145"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/22-Adult-High-School-Diploma-Program-Resources/22-Only-Editable-Program-Manual-12-3-2025.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, 22+ Adult High School Diploma Program Manual
+  title: 22+ Adult High School Diploma Program Manual
+  identity_text: 22+ Adult High School Diploma
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The manual of the 22+ Adult High School Diploma Program (December 2025).
+- id: oh-22-student-manual
+  sha256: "112b1f005b901a87b1fd6c20a0734858ae537a47122d9e5b71be492f215d9b21"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/22-Adult-High-School-Diploma-Program-Resources/FY26-22-Student-Manual-7-25-2025.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, 22+ Adult High School Diploma Program Student Manual
+  title: 22+ Adult High School Diploma Program Student Manual
+  identity_text: Student Manual
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The 22+ program's student manual (June 2025).
+- id: oh-22-provider-application-manual
+  sha256: "17d946d3057aff7bd08970f31163639f6e3996cb1eaa3850f6bbf65084552805"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/22-Adult-High-School-Diploma-Program-Resources/FY26-22-Provider-Application-Manual-7-25-2025.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, 22+ Provider Application Manual
+  title: 22+ Provider Application Manual
+  identity_text: 22+ Provider Application Manual
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: How a provider applies to the 22+ program (June 2025).
+- id: oh-22-application-review-process
+  sha256: "b6006b238d7a8a4ecac2c0fdd3f7682a3d2f5a7a4abf1ba45256a8773d8e59e9"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/22-Adult-High-School-Diploma-Program-Resources/22-Submitted-Application-Review-Process-7-31-2024.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, How to Submit the 22+ High School Program and Competency-Based Program
+    Student Application
+  title: How to Submit the 22+ High School Program and Competency-Based Program Student Application
+  identity_text: Purpose
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: How a provider submits a student application to the state and how it is reviewed.
+- id: oh-adult-workforce-options
+  sha256: "aa668fb6714dd42787b493873b7282b39f030d3fb57c7e30a82fbe939c062f18"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/22-Adult-High-School-Diploma-Program/22-Adult-High-School-Diploma-Program-Resources/Ohio-s-Adult-Workforce-Options-Banner-4-24-26-FINAL.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Ohio’s Adult Workforce Options
+  title: Ohio’s Adult Workforce Options
+  identity_text: Ohio’s Adult Workforce Options
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Department's comparison of the adult diploma and equivalency options and the statutes that set them (4-24-26).
+- id: oh-awdp-payment-menu
+  sha256: "e34de845a475464cffc28afade6e80efc26f508c231b2bd1760233225f053227"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Workforce-Diploma-Program/Payment-Menu-Adult-Workforce-Diploma-Program-4-24-2026-3.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Payment Menu Adult Workforce Diploma Program
+  title: Payment Menu Adult Workforce Diploma Program
+  identity_text: Payment Menu Adult Workforce Diploma
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - funding
+  - adult-diploma
+  recheck: quarterly
+  why_relevant: The payment each completed assessment or credential earns a provider of the Adult Workforce Diploma Program.
+- id: oh-awdp-options-1-and-2
+  sha256: "bd91c654ed0681f4be677cc3a51dd942786774d6eab939e952d520c2cd73666d"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Workforce-Diploma-Program/Options-1-and-2-4-24-2026-1.pdf.aspx?lang=en-US
+  format: pdf
+  citation: 'Ohio Department of Education and Workforce, Demonstration of Competency: Options 1 and 2'
+  title: 'Demonstration of Competency: Options 1 and 2'
+  identity_text: DEMONSTRATION OF COMPETENCY
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - accountability
+  recheck: quarterly
+  why_relevant: The two ways an adult demonstrates competency to earn the Adult Workforce Diploma.
+- id: oh-awdp-student-handbook
+  sha256: "f548d13a83f6c2a742d4b1bfd2a294cbb05096e644445b74a676d5260b0627b9"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Workforce-Diploma-Program/Adult-Workforce-Diploma-Student-Handbook-Aug-2026.docx.aspx?lang=en-US
+  format: docx
+  citation: Ohio Department of Education and Workforce, The Adult Workforce Diploma Program Student Handbook
+  title: The Adult Workforce Diploma Program Student Handbook
+  identity_text: The Adult Workforce Diploma Program Student Handbook
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The student handbook of the Adult Workforce Diploma Program (August 2026).
+- id: oh-awdp-diploma-pathway-user-guide
+  sha256: "e60788e6fb9a2bc34e5b02f6e9a6bb29d4cd2eb77945ac82213407c6951f3790"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Workforce-Diploma-Program/OH-DEW-Diploma-Pathway-User-Guide-v1-1-Updated_-9-15-2026.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Diploma Pathway User Guide
+  title: Diploma Pathway User Guide
+  identity_text: Diploma Pathway User Guide
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - accountability
+  recheck: quarterly
+  why_relevant: How local providers and state reviewers record the Adult Workforce Diploma Program in LACES.
+- id: oh-awdp-application-webinar-recap
+  sha256: "6063c7758433d6ae410f1cd4a8cd75aa9e9aa1fe1d807ebafd1f1fc8d8d9290f"
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Workforce-Diploma-Program/Adult-Diploma-Program-Application-Meeting-Recap-5-12-2026.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Adult Workforce Diploma Program Provider Application Webinar Recap
+  title: Adult Workforce Diploma Program Provider Application Webinar Recap
+  identity_text: Provider Application
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: The state's recap of the webinar on applying to provide the Adult Workforce Diploma Program.
+- id: oh-aspire-grant-qa
+  url: https://highered.ohio.gov/static/aspire/Competitive+Grant/Final+Aspire+Competitve+Grant+QA+3-5-24.pdf
+  format: pdf
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Question and Answer Release (Final Update 3/6/2024)
+  title: Question and Answer Release (Final Update 3/6/2024)
+  doc_type: grant_competition
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The state's answers to bidders' questions in the FY2025 Aspire competitive grant.
+  stub: true
+  stub_reason: The PDF's text layer holds a lost ligature (U+FFFD where a ligature glyph stands, for example in 'Compe?ve') and
+    the reader refuses it rather than guess the letters; lifted by a PDF whose text layer maps the ligatures, or a reader that
+    restores them with proof.
+- id: oh-aspire-student-registration-form
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Student_Registration_Form-1.docx.aspx?lang=en-US
+  format: docx
+  citation: Ohio Department of Education and Workforce, Student Registration Form
+  title: Student Registration Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags: &id001
+  - providers
+  recheck: quarterly
+  why_relevant: A blank form.
+  stub: true
+  stub_reason: 'Blank form: out by type (docs/spec.md, Scope); lifted only if the owner decides to hold blank forms.'
+- id: oh-aspire-student-progress-form
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Student_Progress_Form.docx.aspx?lang=en-US
+  format: docx
+  citation: Ohio Department of Education and Workforce, Student Progress Form
+  title: Student Progress Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags: *id001
+  recheck: quarterly
+  why_relevant: A blank form.
+  stub: true
+  stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
+- id: oh-aspire-student-exit-form
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Student_Exit_Form.docx.aspx?lang=en-US
+  format: docx
+  citation: Ohio Department of Education and Workforce, Student Exit Form
+  title: Student Exit Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags: *id001
+  recheck: quarterly
+  why_relevant: A blank form.
+  stub: true
+  stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
+- id: oh-aspire-early-progress-test-form
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Early-Progress-Test-Exception-Form.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Early Progress Test Form
+  title: Early Progress Test Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags: *id001
+  recheck: quarterly
+  why_relevant: A blank form.
+  stub: true
+  stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
+- id: oh-aspire-personal-confidentiality-statement-form
+  url: https://dam.assets.ohio.gov/raw/upload/v1710854237/highered.ohio.gov/aspire/required-documents/PCS_form.docx
+  format: docx
+  citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
+    and Workforce), Personal Confidentiality Statement Form
+  title: Personal Confidentiality Statement Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department
+    of Education and Workforce)
+  tags: *id001
+  recheck: quarterly
+  why_relevant: A blank form.
+  stub: true
+  stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
+- id: oh-aspire-picp-template
+  url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Program-Improvement-Consultation-Plan.docx.aspx?lang=en-US
+  format: docx
+  citation: Ohio Department of Education and Workforce, Program Improvement Consultation Plan Template
+  title: Program Improvement Consultation Plan Template
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags: *id001
+  recheck: quarterly
+  why_relevant: A blank template.
+  stub: true
+  stub_reason: 'Blank template: out by type; lifted only if the owner decides to hold blank forms.'
+- id: oh-hse-consent-forms-page
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/HSE/GED-Consent-Form
+  format: html
+  citation: Ohio Department of Education and Workforce, Forms (HSE consent and withdrawal forms)
+  title: Forms (HSE consent and withdrawal forms)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The Department's page of blank consent and withdrawal forms for test takers aged 16 to 18.
+  stub: true
+  stub_reason: 'Blank forms: out by type; the page was not fetched; lifted only if the owner decides to hold blank forms.'
+- id: watch-oh-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585361
+  format: html
+  citation: Ohio PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  title: Ohio PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
+  watch_only: true
+- id: watch-oh-ode-aspire
+  url: https://education.ohio.gov/getdoc/b171d0e4-5094-46e6-924e-d2e89df5279e/Aspire.aspx
+  format: html
+  citation: Ohio's Aspire Program (index)
+  title: Ohio's Aspire Program (index)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Aspire's home page on the Department's site, linking its student, administrator, funding and accountability pages.
+  watch_only: true
+- id: watch-oh-ode-aspire-administrators
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information
+  format: html
+  citation: Aspire Administrator Information (index)
+  title: Aspire Administrator Information (index)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The index of administrator pages: accountability, branding, grants and financial management, guidance, the PD
+    network, WIOA resources.'
+  watch_only: true
+- id: watch-oh-ode-aspire-guidance
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources
+  format: html
+  citation: Aspire Forms and References (index)
+  title: Aspire Forms and References (index)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The index of Aspire policies, guidance, forms and tools; each row is reconciled in left_out.
+  watch_only: true
+- id: watch-oh-ode-aspire-accountability
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Accountability
+  format: html
+  citation: Accountability, Advocacy, and Best Practices (index)
+  title: Accountability, Advocacy, and Best Practices (index)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The index of Aspire accountability documents.
+  watch_only: true
+- id: watch-oh-ode-aspire-wioa-resources
+  url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/WIOA-Resources
+  format: html
+  citation: WIOA Resources (index)
+  title: WIOA Resources (index)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The index of WIOA and federal resources the Aspire program points to.
+  watch_only: true
+- id: watch-oh-oac-3301-41
+  url: https://codes.ohio.gov/ohio-administrative-code/chapter-3301-41
+  format: html
+  citation: Chapter 3301-41 Certificate of High School Equivalence (index)
+  title: Chapter 3301-41 Certificate of High School Equivalence (index)
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Legislative Service Commission (codes.ohio.gov), publishing the laws of Ohio
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The chapter''s rule list: one rule (3301-41-01).'
+  watch_only: true
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above: https://wioaplans.dol.gov/ (200; the
+    portal home page, fetched once for the five states of this wave: its settings JSON maps each of 57 jurisdictions and each
+    plan year to a plan node; Ohio''s newest is 2026, node 585361, watched above); https://education.ohio.gov/Topics/Career-Tech
+    (200; an address from corpus 1''s Ohio seed list, fetched only to read its menu, which prints the link ''Get my Adult Diploma?'';
+    not held, Perkins and CTE); https://highered.ohio.gov/educators/workforce-adult-ed/aspire (200; the Department of Higher Education''s
+    Aspire page, which says administration moved to the Department of Education and Workforce on 1 July 2026 and points to education.ohio.gov/aspire;
+    a notice, not held); https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Student-Information
+    (200; a public services page with a link to a student portal and a locator, no obligation; not held); https://codes.ohio.gov/ohio-revised-code/section-3313.902/7-1-2026
+    (200; the address the Department''s Adult Workforce Diploma page prints, inside a mail-security wrapper link whose target
+    parameter is this address; it is the July 1, 2026 version, which the page itself marks ''no longer in effect'', so the current
+    version, whose address that page prints as ''View Current Version'', is held instead as oh-orc-3313-902); https://codes.ohio.gov/ohio-revised-code/section-3313.901
+    (200; printed in section 3313.902; ''Courses at Ohio technical centers'', a general K-12 and CTE dual-enrolment rule, out
+    of scope); https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Competency-Based-Diploma-Pilot-Program/Competency-Based-Diploma-Pilot-Program-Resources/22-Workaround-Copy.pdf.aspx?lang=en-US
+    (404; a dead link printed on the 22+ resources page, ''22+ Adult High School Diploma Program and Competency-Based Pilot Program
+    Alternate Graduation Pathways''; not retried; lift: the Department repairs the link).'
+- text: 'The plan page lists 15 Title II nodes (the two funding items, the seven narrative items, the three AEFLA form nodes,
+    the two Section 427 nodes and the performance indicators); all 15 are seeded: 11 documents, the forms merged from 5 nodes
+    (616711, 616996, 617281, 617566, 617851). The plan page''s other nodes (Title I, Wagner-Peyser, vocational rehabilitation,
+    Perkins, shared strategy) were not fetched: out by the spec (docs/spec.md, Scope). Ohio''s plan Perkins blocks are corpus
+    1''s.'
+- text: 'Ohio Revised Code and Administrative Code: held are ORC 3301.80 and 3301.81 (the HSE certificate and who may test), 3313.902
+    (the competency-based adult diploma program), 5145.06 (the Ohio central school system, education of adults in custody, ruling
+    G2) and OAC 3301-41-01 (the only rule of chapter 3301-41, whose chapter page is watched). Sections printed as links in section
+    3313.902 and not read: 3313.61, 3313.611, 3313.613, 3313.614, 3313.618, 3313.619 and 3313.6113 (high school graduation requirements
+    for all students, out: they govern K-12 and apply to all programs), 3313.903 (state technical assessments), 3301.0712 (state
+    assessments), 3333.94 (Ohio technical centers), 4109.06 (a definition used by 3313.902). The title and chapter lists of the
+    Revised Code were not scanned for adult education terms, and the 22+ program''s own statute and rules, and the Department
+    of Rehabilitation and Correction''s rules on education, are named by no page fetched, so none was looked for. Lift: the owner
+    names a section or rule.'
+- text: 'The Department''s adult diploma hub (held as oh-ode-adult-options-page) reconciled row by row: ''Ohio High School Equivalence''
+    pages held (HSE, applying for the GED, applying for the HiSET, FAQs, transcripts and duplicate diplomas); ''HSE Updates''
+    (/Topics/Other-Resources/Ohio-Options-for-Adult-Diploma/GED/GED-Updates), ''Testing Centers'' and ''Preparation Centers''
+    (/Topics/Other-Resources/Ohio-Options-for-Adult-Diploma/GED/GED-Testing-Centers and GED-Practice-Centers) and ''Locations
+    by County'' (/getdoc/4ecfd52b-6771-4f3e-9516-2417d443df18/Aspire-Student-Information.aspx), ''Find a diploma program near
+    me'' (/Topics/Testing/Ohio-Options-for-Adult-Diploma/Ohios-Diploma-Options-for-Adults-Locations) and the ''Adult Workforce
+    Diploma Program Providers'' list (/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Workforce-Diploma-Program/Adult-Workforce-Diploma-Program-Providers):
+    provider, testing-centre and location lists, out by scope (calendars and provider lists), not fetched; ''Adult Education Week''
+    (/Topics/Testing/Ohio-Options-for-Adult-Diploma/Adult-Education-Week): an awareness event, out, not fetched; ''Administrator
+    Information'' (/Topics/Testing/Ohio-Options-for-Adult-Diploma/Administrator-Professional-Development): upcoming events and
+    past webinars, calendar-like, not fetched; ''22+ Adult High School Diploma Program Provider Performance Report - Fiscal Year
+    2024'' (/getattachment/About/Annual-Reports/2024-22-Annual-Report.pdf.aspx?lang=en-US): a provider performance report, data
+    not a governing instrument, not fetched; ''Ohio''s Adult Diploma Program Options'' of 8-4-2023 on the High School Continuation
+    page (/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/High-School-Continuation-Program/Ohio-s-Adult-Diploma-Program-Options-8-4-2023.pdf.aspx?lang=en-US):
+    replaced by the 4-24-26 comparison sheet that is held (oh-adult-workforce-options), not fetched; ''22+ Adult High School Diploma
+    Program Transcript Matrix'' (.xlsx on the resources page): a worksheet, not fetched; the GED and HiSET comparison sheet, the
+    voucher codes list and the online proctoring pages, linked from the HSE pages: not fetched; ''Credit Transfer and Credit for
+    Prior Learning'', ''Technical Center Workforce Programs'' and ''College and University Workforce Certificate Programs'' (Department
+    of Higher Education pages): higher education and CTE, other corpora, not fetched; videos and webinars (YouTube, Vimeo): out.'
+- text: 'Aspire ''Forms and References'' (watch-oh-ode-aspire-guidance) reconciled row by row. Held: Accessibility Policy, Student
+    Eligibility Policy, Transportation and Childcare Policy (the memorandum), Assessment Policy, Confidentiality of Student Records
+    Policy, Data Policy, Distance Education Policy, Integrated English Language and Civics Education Policy, Integrated Education
+    and Training Policy, Professional Development Policy, Risk Management, Career and Training Services Guidelines, Program Improvement
+    Consultation Plan instructions, End of Year Financial Reports Memo. Stubs (blank forms and templates): Early Progress Test
+    Form, Personal Confidentiality Statement Form (also printed twice), End of Year Financial Reports Template (docx, not fetched),
+    Program Improvement Consultation Plan Template, Student Registration Form, Student Progress Form, Student Exit Form, Request
+    Form for Reasonable Accommodations, Consent Waiver for Special Needs Screening, Release of Information for Special Needs Services,
+    Distance Education Curriculum Approval Form (a Microsoft Forms address, not a document), and the Corrections Education Final
+    Expenditure Report (xlsx): the first seven are stub entries, the other five are named here and were not fetched (same reason:
+    blank forms, out by type; lift: the owner decides to hold blank forms). Not held, not fetched, each with its printed address:
+    ''Common Questions about Concurrent Enrollment'' (https://dam.assets.ohio.gov/image/upload/highered.ohio.gov/aspire/Policies/Concurrent_Enrollment_FAQ.pdf),
+    ''Common Questions About LACES'' (.../aspire/accountability/LACES_FAQ.pdf), ''LACES Guide for Integrated Education and Training''
+    (.../aspire/accountability/IET_Work_Aid.pdf), ''How to find GED Subtest Results in LACES'' (.../aspire/accountability/Search_Instructions_for_GED_Subtest.pdf),
+    ''Instructions for the Corrections Education Final Expenditure Report'' (.../aspire/required-documents/Corrections_Education_FER_Instructions.pdf),
+    ''Data Certification Checklist'' (/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/FY26-Data-Certification-Checklist-3.pdf.aspx?lang=en-US):
+    FAQs, work aids and checklists, default left out under G3 unless they pass R10; ''Approved Distance Education Directory'',
+    ''2025 Integrated Education and Training Directory'' (.../aspire/Policies/FY25_IET_Directory.pdf), ''Required Trainings Timeline''
+    (two charts) and ''Aspire Abbreviations and Acronyms'': lists, calendars and a glossary, out; ''Memo on Reasonable Accommodations
+    for Students With Disabilities'' (docx) and ''Ohio Workplace Education Resource Guide'', ''Adult Reading and Math Skills by
+    Ohio County'', ''Technology Initiative'', ''Technology Integration Self Assessment'': resources, not instruments, not fetched;
+    OCTAE memos 25-3, 19-1, 17-6 and 20-2 (ed.gov): federal, owned by federal-reference.'
+- text: 'Aspire ''Accountability, Advocacy, and Best Practices'' (watch-oh-ode-aspire-accountability) reconciled: held are the
+    Performance Targets for PY26-PY27, the National Reporting System Performance Targets (FY27), the eGuide, the Local Program
+    Review Instrument and the Practitioner Standards. Not held, not fetched: ''Aspire 2025, 2024 and 2023 Fast Facts'' and ''FY
+    2024 Statewide Performance Chart'' (outcome reports, data), ''Desk Review Memo'' (FY23, https://highered.ohio.gov/static/aspire/accountability/Desk%20Review%20Memo%20FY23.pdf:
+    a past year''s memo), ''Workforce Innovation and Opportunity Act Guide to Partner Agreements'' (a Department of Job and Family
+    Services page, another agency), ''Progress Towards Milestones Report Template'' (a form), ''Measurable Skills Gain and Indicator
+    Updates'' (a chart), ''NRS Technical Assistance Guide'' (nrsweb.org, federal), ''Educate and Elevate Adult Education'' (a
+    campaign site), ''Aspire Program Fact Sheet'' (PY 2024-25, a promotional sheet), ''Framework for Program Improvements'' (https://highered.ohio.gov/static/files/uploads/able/reference/Framework-for-Program-Improvements.pdf:
+    a self-assessment guide, not fetched, lift: the owner or a reviewer judges it a manual).'
+- text: 'Aspire ''Grants and Financial Management'' (the page is held as oh-aspire-grants-page) reconciled: held are the Overview,
+    Grant Guidance (the request for proposal), Agency Wide Grant Announcement and the bidders'' conference slides; the Question
+    and Answer Release is a stub; ''Click here to view FY2025 Competitive Grant'' (http://mercury.educ.kent.edu/aspire/grant/login.cfm:
+    an application login, closed) and ''Informational Webinar'' (a Webex recording) not fetched; the fiscal guidance held is Allowable
+    Cost, Fiscal Guidelines (2019), Prior Approval (2018), Object and Purpose Codes, Budgeting Expenses (2021) and Budget FAQs
+    (2021); the four Federal and State Disbursement Reports (FY 2021 to 2024) are expenditure data, not fetched; ''Federal Uniform
+    Guidance (2 CFR 200)'' is federal. The program''s ''aspire-grants'' page on the Department of Higher Education''s site (https://highered.ohio.gov/educators/workforce-adult-ed/aspire/aspire-grants)
+    is printed there and was not fetched: it is the earlier department''s copy of the page that is held. Grant period: the three-year
+    grants awarded in June 2024 are in force (docs/spec.md G8).'
+- text: 'Aspire ''WIOA Resources'' (watch-oh-ode-aspire-wioa-resources) reconciled: it is an index of federal law and tools (the
+    WIOA text, 34 CFR parts 462 and 463 at gov.ecfr.io, the OCTAE and aefla.ed.gov pages, the NRS tables, the PIRL layout and
+    the like: federal, owned by federal-reference, out) and of Department fact sheets ''Corrections Reporting'' (https://highered.ohio.gov/static/files/uploads/able/reference/Corrections%20Reporting.pdf)
+    and ''Periods of Participation'' (https://highered.ohio.gov/static/files/WIOA%20POPs%20Explained.pdf) and ''Allowable Use
+    of Funds for IET'', ''Considerations'' (a grants note) and ''Ohio''s Workforce Regions Map'', ''OMJ Job Search Workbook'':
+    fact sheets and aids, not fetched. It prints the address of the 2024-2027 combined plan PDF (https://dam.assets.ohio.gov/image/upload/highered.ohio.gov/aspire/required-documents/WIOA__Ohio_PYs_2024-2027_Published-2024-05-31.pdf):
+    not held, the portal''s PYs 2026-2027 (Mod) nodes are the newest plan (G9). The Student Information page and the Aspire home
+    page are not held (the home page is an index; it is watched).'
+- text: 'Done-check classes for Ohio: (a) Title II plan items: held, 11 documents (PYs 2026-2027 (Mod), Combined). (b) Statutes:
+    ORC 3301.80, 3301.81, 3313.902 and 5145.06 held; no other adult education section was found on a page fetched (see the statutes
+    item). (c) Rules: OAC 3301-41-01 held; the 22+ and Aspire programs cite no rule on a page fetched. (d) Agency policy, manuals
+    and other sub-statutory documents: 9 Aspire policies and 37 procedures (11 Department pages, assessment, reporting and fiscal guidance, manuals and
+    guides) held, with the stubs and left-out rows above. (e) Title II grant competition: the FY2025 Aspire competitive grant (page, overview,
+    guidance, announcement, slides) held; the Q and A is a stub. Executive orders: none looked for.'
