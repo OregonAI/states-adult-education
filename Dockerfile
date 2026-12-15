@@ -80,7 +80,7 @@ CorpusFramework(config_mod.load('_meta/corpus.yml')).ensure_index()" \
 # unhealthy and a new image is not rolled out. The floor is set below the held count so a
 # state's removal does not trip it. When a change adds or removes documents
 # on purpose, move the floor in the same PR.
-ENV MIN_DOCS=270
+ENV MIN_DOCS=276
 
 EXPOSE 8000
 
