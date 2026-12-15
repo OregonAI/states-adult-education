@@ -24,7 +24,7 @@ issue #145, text set directly inside a list, which found none).
 
 ## 2. Counts
 
-82 seed entries: 67 documents, 8 stubs, 7 watched index pages; 10 `left_out` items. Documents by type: statute 4, rule 1, title_ii_plan 11,
+82 seed entries: 67 documents, 8 stubs, 7 watched index pages; 9 `left_out` items. Documents by type: statute 4, rule 1, title_ii_plan 11,
 policy 9, procedure 37, grant_competition 5. Stubs by cause: blank forms and templates (out by type) 7 (the Student Registration, Progress
 and Exit forms, the Early Progress Test form, the Personal Confidentiality Statement, the Program Improvement Consultation Plan template, the
 HSE consent forms page), a PDF whose text layer holds a lost ligature (U+FFFD) that the shared reader refuses 1 (the grant Question and Answer

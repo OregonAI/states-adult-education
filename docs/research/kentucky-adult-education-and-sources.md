@@ -20,7 +20,7 @@ The statute PDFs are read by the shared PDF reader. Tests: `tests/kentucky/` (Ti
 
 ## 2. Counts
 
-30 seed entries: 27 documents, 0 stubs, 3 watched index pages; 6 `left_out` items. Documents by type: statute 16, title_ii_plan 11.
+30 seed entries: 27 documents, 0 stubs, 3 watched index pages; 5 `left_out` items. Documents by type: statute 16, title_ii_plan 11.
 
 Hosts and requests (fetch log from the portal's home page on): `apps.legislature.ky.gov` 27 (the title list and the KAR title list, six chapter indexes and
 chapter 151B's, two KAR title pages, 16 statute PDFs), `wioaplans.dol.gov` 16 (the plan page and 15 nodes; the home page is counted in Ohio's note), `education.ky.gov` 1:
