@@ -1,0 +1,1214 @@
+# Massachusetts seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: DESE's Adult and Community Learning Services pages, its State Regulations and State Laws lists and the plan portal were fetched first
+# through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below). Every url, title and citation was copied from bytes the Fetcher returned. No drift run was made.
+# The plan is the 2024-2027 plan, the newest the portal shows for Massachusetts (owner ruling G9).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ma-title-ii-plan-b5b-i
+  sha256: "f2a85bd5bf875dd4732d666b7157d3027ebf28673cbb10b25058a7a0fc161551"
+  url: https://wioaplans.dol.gov/node/468821
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state distributes Title II funds (common elements, III.b.5.B.i): the open and competitive request for proposals
+    and its method. The plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: ma-title-ii-plan-b5b-ii
+  sha256: "d49e902ee01f116fe8e24cbfbca4b64b67c9ab401e2fb4700e0d03e7cbd45ff3"
+  url: https://wioaplans.dol.gov/node/469106
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers.
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: ma-title-ii-plan-a
+  sha256: "e595f29a948570f53c9385be4e33c8898dc558e2a5e0e757e62aa7c0ca304326"
+  url: https://wioaplans.dol.gov/node/490196
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's alignment of its content standards (item a). The plan is the 2024-2027 plan, the newest the portal shows for
+    the state (owner ruling G9).
+- id: ma-title-ii-plan-b
+  sha256: "111e0ca9d0cb9e0c36f1be1bfb2c9c650e59fb1abf3e5ce4f6419ae925a1cd22"
+  url: https://wioaplans.dol.gov/node/490481
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's description of its adult education and literacy activities under section 203 (item b). The plan is the 2024-2027
+    plan, the newest the portal shows for the state (owner ruling G9).
+- id: ma-title-ii-plan-c
+  sha256: "087bdbc3cdd1788709d4beb43a278bc39b17fd08c29103fce153deffa67bea3e"
+  url: https://wioaplans.dol.gov/node/490766
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). The
+    plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: ma-title-ii-plan-d
+  sha256: "5c6d49d31bb6cd108d8ea460be094117c2d3a17beabdab1c41ea285b4ebfe16f"
+  url: https://wioaplans.dol.gov/node/491051
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's IELCE program item (item d). The plan is the 2024-2027 plan, the newest the portal shows for the state (owner
+    ruling G9).
+- id: ma-title-ii-plan-e1
+  sha256: "a39b885204a2468d7f8715ae435b4635cf813b2334933b77533d2673b19cbf5f"
+  url: https://wioaplans.dol.gov/node/491336
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    Required state leadership activities under section 223 (item e.1). The plan is the 2024-2027 plan, the newest the portal
+    shows for the state (owner ruling G9).
+- id: ma-title-ii-plan-e2
+  sha256: "1d726697d2556320a52554762731327fbab2b94d3c5b3c7c4756c3cd6ef8bd1a"
+  url: https://wioaplans.dol.gov/node/491621
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    Permissible state leadership activities under section 223 (item e.2). The plan is the 2024-2027 plan, the newest the portal
+    shows for the state (owner ruling G9).
+- id: ma-title-ii-plan-f
+  sha256: "52c346673a2a3088f562479a3e23b775cd506bd9f801a53a3601a09dc1ee1502"
+  url: https://wioaplans.dol.gov/node/491906
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state assesses the quality of its providers (item f). The plan is the 2024-2027 plan, the newest the portal shows
+    for the state (owner ruling G9).
+- id: ma-title-ii-plan-indicators
+  sha256: "4e772e1787986a94dad3860a653c718b4b788b8a888b0c698a573b0156ecc8e2"
+  url: https://wioaplans.dol.gov/node/493331
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2024 and 2025, a table with a footnote.
+- id: ma-title-ii-plan-forms
+  sha256: "ad7456b34aaa142a20f6186b729f125a592f7066641eaace7d9cb30a86eaa01b"
+  url: https://wioaplans.dol.gov/node/492191
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492476
+  - https://wioaplans.dol.gov/node/492761
+  - https://wioaplans.dol.gov/node/493046
+  - https://wioaplans.dol.gov/node/578651
+  - https://wioaplans.dol.gov/node/578936
+  - https://wioaplans.dol.gov/node/579221
+  format: html
+  citation: Massachusetts WIOA Combined State Plan PYs 2024-2027, Title II, forms
+  title: >-
+    Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and
+    General Education Provisions Act Section 427 questions
+  identity_text: Massachusetts PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5) and the four General Education Provisions Act Section
+    427 questions. The seven portal nodes are 492191, 492476, 492761, 493046, 578651, 578936 and 579221.
+- id: ma-mgl-c69-s1h
+  sha256: "0039652954c4cb00e9c580ab64688b7bd3754968e5fd990ad5c563fc374cbce7"
+  url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter69/Section1h
+  format: html
+  citation: M.G.L. c. 69, § 1H
+  title: 'Section 1H: Adult basic education and literacy services system; grants; objectives'
+  doc_type: statute
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts General Court
+  tags:
+  - governance
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The statute that has the Department develop a comprehensive system for adult basic education and literacy services, with
+    grants and objectives. Linked from DESE's page of state laws as the adult basic education statute.
+- id: ma-603-cmr-47
+  sha256: "161d0bfa8e74eefbc9bcc5a965e15a8d4787ec673bb9e01836adec7577c529b1"
+  url: https://www.doe.mass.edu/lawsregs/603cmr47.html?section=all
+  format: html
+  citation: 603 CMR 47.00
+  title: '603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval'
+  identity_text: Licensure of Adult Basic Education Teachers and Preparation Program Approval
+  doc_type: rule
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Board of Elementary and Secondary Education
+  tags:
+  - governance
+  - standards-instruction
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The Board's regulation on the voluntary license for teachers of adult basic education, preparation program approval and
+    the professional standards for adult basic education teachers. Held whole; its title is the second line of the page.
+- id: ma-acls-policy-memo-2025-05
+  sha256: "61baf4e85b720ba82f6575f36a7734c2611cd9c812779d4f075e2869c5d61588"
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memo-2025-05.html
+  format: html
+  citation: ACLS Policy Memo 2025-05
+  title: 'ACLS Policy Memo 2025-05: Space as Part of Match Policy Clarification'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Space as part of a program's match.
+- id: ma-acls-policy-memo-2025-04
+  sha256: "caad08c300bbbd5b08f30e3b2f499856ab12a3df32ae028dcbd106bbd7a99a1a"
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memo-2025-04.html
+  format: html
+  citation: ACLS Policy Memo 2025-04
+  title: 'ACLS Policy Memo 2025-04: Returned Funds'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Returned funds.
+- id: ma-acls-policy-memo-2025-03
+  sha256: "33932fbef44b16acfbebf5b21dec54609166ed882d7bbb5f5c15ab4b7af23b91"
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memo-2025-03.html
+  format: html
+  citation: ACLS Policy Memo 2025-03
+  title: 'ACLS Policy Memo 2025-03: LACES Data Entry Update'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: LACES data entry.
+- id: ma-acls-policy-memo-2025-02
+  sha256: "91ccafddb7b03d8794b699e1da9fd9d3752d0fc0db8c4f510ef1038d2a4949f5"
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memo-2025-02.html
+  format: html
+  citation: ACLS Policy Memo 2025-02
+  title: 'ACLS Policy Memo 2025-02: Records Retention Update'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Records retention.
+- id: ma-acls-policy-memo-2025-01
+  sha256: "620e1a6be2e2cee3bab05891e8d28cac834a7d9fa8a08971440872d853a94ac0"
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memo-2025-01.html
+  format: html
+  citation: ACLS Policy Memo 2025-01
+  title: 'ACLS Policy Memo 2025-01: Financial Audit Requirements'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Financial audit requirements.
+- id: ma-acls-policy-memo-2024-01
+  sha256: "28582156d16dd76d27468fdc69811729002ed93d740999a487d7d46118ef5aae"
+  url: https://www.doe.mass.edu/acls/abeprogram/2024-0119citizenship-education.html
+  format: html
+  citation: ACLS Policy Memo 2024-01
+  title: 'ACLS Policy Memo #2024-01: Citizenship Education'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - english-language
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Citizenship education.
+- id: ma-acls-policy-memo-01-2022
+  sha256: "bf7dab40c5f2c4563af572db8d019be2a9aac53dd967100b016f3756ce9947d3"
+  url: https://www.doe.mass.edu/acls/abeprogram/2022-0505in-person-services.html
+  format: html
+  citation: ACLS Policy Memo 01-2022
+  title: 'ACLS Policy Memo #01-2022: In-Person Services'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: In-person services.
+- id: ma-acls-policy-memo-01-2021
+  sha256: "aa2682ee7b515e68158eeb06e39ecdb64a8eed527e3770904bb73789c5cdf9c8"
+  url: https://www.doe.mass.edu/acls/abeprogram/2021-0813roi-policy-correction.html
+  format: html
+  citation: ACLS Policy Memo 01-2021
+  title: 'ACLS Policy Memo #01-2021: ROI Policy Correction'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: A correction to the release-of-information policy.
+- id: ma-acls-policy-memo-03-2020
+  sha256: "591ad56c8106cf74dde92f5dab35748f77fed5711c929dd7fcdf16aa13691f0e"
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memo-03-2020.html
+  format: html
+  citation: ACLS Policy Memo 03-2020
+  title: 'ACLS Policy Memo #03-2020: Distance Education'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Distance education.
+- id: ma-acls-policy-memo-02-2020
+  sha256: "06f3d10b03a6a5917d03fd7a24abbddefa3c295b938d3f3f12db8e5c23ed877c"
+  url: https://www.doe.mass.edu/news/news.aspx?id=25951
+  format: html
+  citation: ACLS Policy Memo 02-2020
+  title: 'ACLS Policy Memo #02-2020 Curriculum Alignment and PQR Ratings'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - standards-instruction
+  - accountability
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Curriculum alignment and program quality review ratings. Printed on a DESE news page.
+- id: ma-acls-policy-memo-01-2020
+  sha256: "c9194c72ed5fe7c227951672a87f251b87a761b575d2c9aea4c1085cbd88138b"
+  url: https://www.doe.mass.edu/news/news.aspx?id=25937
+  format: html
+  citation: ACLS Policy Memo 01-2020
+  title: 'ACLS Policy Memo #01-2020: Recent Policy Changes'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: >-
+    A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
+    Memos index: Recent policy changes. Printed on a DESE news page.
+- id: ma-acls-policy-memo-2025-09
+  sha256: "17edac6b0d5d416e19843a13ed576410880da0b4d142eb6df5f17649ea0a534e"
+  url: https://www.doe.mass.edu/acls/assessment/2025-1007test-administration-guidance.html
+  format: html
+  citation: ACLS Policy Memo 2025-09 (CLAS-E form C and D test administration)
+  title: 'ACLS Policy Memo 2025-09: CLAS E Test Administration Guidance'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'A policy memo listed on the ACLS Assessment page: CLAS-E form C and D test administration.'
+- id: ma-acls-policy-memo-2025-07-assessment-clarifications
+  sha256: "fc119ce43e0bbb2e231ef1ea3845cbeb81342da2f0e4016600f3003f57e1515f"
+  url: https://www.doe.mass.edu/acls/assessment/2025-0415policy-clarifications.html
+  format: html
+  citation: ACLS Policy Memo 2025-07 (Assessment policy clarifications)
+  title: 'ACLS Policy Memo 2025-07: Assessment Policy Clarifications'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'A policy memo listed on the ACLS Assessment page: Assessment policy clarifications.'
+- id: ma-acls-policy-memo-2025-07-writing-scoring
+  sha256: "0c6a29ac558836596695062a0c21ce0254cabec2616d1122b55756f6c2501987"
+  url: https://www.doe.mass.edu/acls/assessment/2025-0415writing-scoring.html
+  format: html
+  citation: >-
+    ACLS Policy Memo 2025-07 (CLAS-E writing scoring (the page prints the same memo number as the clarifications memo))
+  title: 'ACLS Policy Memo 2025-07: CLAS E Writing Scoring'
+  doc_type: policy
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: >-
+    A policy memo listed on the ACLS Assessment page: CLAS-E writing scoring (the page prints the same memo number as the
+    clarifications memo).
+- id: ma-acls-policies-calc-aeci
+  sha256: "c5134ca21fcefe3fffa9900d126891e13730860c0bd48977e614f98c2449896e"
+  url: https://www.doe.mass.edu/acls/abeprogram/policies.docx
+  format: docx
+  citation: FY24-FY28 Massachusetts Policies for Effective Adult Education in CALCs and AECIs
+  title: >-
+    FY24-FY28 Massachusetts Policies for Effective Adult Education in Community Adult Learning Centers (CALCs) and Correctional
+    Institutions (AECIs), Revised March 2025
+  identity_text: Policies for Effective
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - governance
+  - providers
+  - accountability
+  - learner-eligibility
+  - corrections
+  - hse
+  - funding
+  recheck: quarterly
+  why_relevant: >-
+    The state's policy manual for the adult education programs it funds with Title II and state money: eligibility, enrollment,
+    assessment, accountability, curriculum, correctional institutions, and the HSE and adult diploma options.
+- id: ma-acls-policies-piv
+  sha256: "96c2365ed0a813c5f6b2ec82d9eaffb232651d0456b6f6401e6efb7ce8aeaa73"
+  url: https://www.doe.mass.edu/acls/abeprogram/piv-policies.docx
+  format: docx
+  citation: FY27-30 Massachusetts Policies for Effective Adult Education in Primary Instruction by Volunteers
+  title: FY27-30 Massachusetts Policies for Effective Adult Education in Primary Instruction by Volunteers
+  identity_text: Primary Instruction by Volunteers
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The policies for the volunteer-based adult education programs the state funds.
+- id: ma-acls-policies-workplace
+  sha256: "74bbf93c970b11ca6ee8759ec3c020cf8da08cfac5b6b5149658e9eabea6f07d"
+  url: https://www.doe.mass.edu/acls/workplace/guidelines.docx
+  format: docx
+  citation: Massachusetts Policies for Effective Workplace Education Partnerships, FY2024-FY2026
+  title: Massachusetts Policies for Effective Workplace Education Partnerships, FY2024 - FY2026
+  identity_text: Workplace Education Partnerships
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - governance
+  - providers
+  - funding
+  recheck: quarterly
+  why_relevant: The policies for workplace education partnerships funded by Adult and Community Learning Services.
+- id: ma-acls-policies-massstep
+  sha256: "8b721bbc9d41e19263365282a89d8bfbd6d9652f3a1dee504eacb53c5363d3fa"
+  url: https://www.doe.mass.edu/acls/MassSTEP/policies.docx
+  format: docx
+  citation: FY24-FY28 Policies for Effective MassSTEP Programs
+  title: FY24-FY28 Policies for Effective MassSTEP Programs in Community Adult Learning Centers
+  identity_text: Policies for Effective MassSTEP Programs
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: The policies for the state's integrated education and training programs (MassSTEP).
+- id: ma-fair-share-esol-policies
+  sha256: "801d5ebb74af08d37ca76094d233836f550ed8026ec19e09561651ec63fb0d2c"
+  url: https://www.doe.mass.edu/grants/2027/0342/fair-share-policies.docx
+  format: docx
+  citation: FY27-FY28 Massachusetts Fair Share Adult ESOL Services Policies
+  title: FY27-FY28 Massachusetts Fair Share Adult English for Speakers of Other Languages (ESOL) Services Policies
+  identity_text: Fair Share Adult English
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - english-language
+  - providers
+  - funding
+  recheck: quarterly
+  why_relevant: The policies for the Fair Share adult ESOL services the state funds.
+- id: ma-acls-assessment-policies-fy27
+  sha256: "8cee0ecdd45a3be8128ac2f067e28d64f0422c6c6ced35af481e02e27aa764a2"
+  url: https://www.doe.mass.edu/acls/assessment/fy27-assessment-policies.docx
+  format: docx
+  citation: Massachusetts Adult Education Assessment Policies, Fiscal Year 2027
+  title: Massachusetts Adult Education Assessment Policies, Fiscal Year 2027 (July 1, 2026-June 30, 2027)
+  identity_text: Massachusetts Adult Education Assessment Policies
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: >-
+    The state's assessment policy for adult education: which tests, when, who administers them, and how progress is reported.
+- id: ma-acls-assessment-mapt-ccr-fy27
+  sha256: "a42b263bc099baabaa692a65f5a06a40318d5d950448debd4587616f160e01ff"
+  url: https://www.doe.mass.edu/acls/assessment/fy27-mapt-ccr-procedures.docx
+  format: docx
+  citation: MAPT-CCR Administration Procedures, FY27
+  title: MAPT-CCR Administration Procedures, Fiscal Year 2027
+  identity_text: MAPT-CCR Administration Procedures
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: How a program administers the MAPT-CCR test (the state's FY27 test administration procedures).
+- id: ma-acls-assessment-tabe-fy27
+  sha256: "f680d85e579cfea4852398a2400d93af4e3241217f77d75b863041f33567257b"
+  url: https://www.doe.mass.edu/acls/assessment/fy27-tabe-13-14-procedures.docx
+  format: docx
+  citation: TABE 13 and 14 Administration Procedures, FY27
+  title: TABE 13 and 14 Administration Procedures, Fiscal Year 2027
+  identity_text: TABE 13 and 14
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: How a program administers the TABE 13 and 14 test (the state's FY27 test administration procedures).
+- id: ma-acls-assessment-best-plus-fy27
+  sha256: "ac3d6249fc12d2fda0a1d70f4183b7294d4f30a95ae8767a28ae2887cb4a5b19"
+  url: https://www.doe.mass.edu/acls/assessment/fy27-best-plus-3.0-procedures.docx
+  format: docx
+  citation: BEST Plus 3.0 Test Administration Procedures, FY27
+  title: BEST Plus 3.0 Test Administration Procedures, Fiscal Year 2027
+  identity_text: BEST Plus 3.0 Test Administration Procedures
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: How a program administers the BEST Plus 3.0 test (the state's FY27 test administration procedures).
+- id: ma-acls-assessment-clas-e-fy27
+  sha256: "64d9b8b039ffab5136410dc7d6655570d14c548a956fa25f0a1f26f9c5df8067"
+  url: https://www.doe.mass.edu/acls/assessment/fy27-writing-reading-procedures.docx
+  format: docx
+  citation: CLAS-E Writing and CLAS-E Reading Test Administration Procedures, FY27
+  title: CLAS-E Writing and CLAS-E Reading Test Administration Procedures, Fiscal Year 2027
+  identity_text: CLAS-E Writing and CLAS-E Reading
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: How a program administers the CLAS-E test (the state's FY27 test administration procedures).
+- id: ma-abe-teacher-professional-standards
+  sha256: "763c56442d0af49eaf59dc3f5d54554c1f624455947b177e30d0dbe90fedc4c3"
+  url: https://www.doe.mass.edu/acls/edueffectiveness/prof-standards.docx
+  format: docx
+  citation: Massachusetts Professional Standards for Teachers of Adult Education (May 2021)
+  title: Massachusetts Professional Standards for Teachers of Adult Education, May 2021
+  identity_text: Professional Standards for Teachers of Adult Education
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The standards adult basic education teachers are held to; the Board's licensure regulation (603 CMR 47.08) names them.
+- id: ma-esol-teacher-professional-standards
+  sha256: "4d9698bb13c9007e7d3c9b72afc7bedb2db2fdefdac140d3dc9a27255ad1dbf4"
+  url: https://www.doe.mass.edu/acls/edueffectiveness/esol-prof-standards.pdf
+  format: pdf
+  citation: Massachusetts Professional Standards for Teachers of Adult Speakers of Other Languages (2021)
+  title: Massachusetts Professional Standards for Teachers of Adult Speakers of Other Languages, 2021
+  identity_text: Professional Standards for Teachers of
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - standards-instruction
+  - english-language
+  - providers
+  recheck: quarterly
+  why_relevant: The professional standards for teachers of adult ESOL.
+- id: ma-hqpd-standards
+  sha256: "141e8ca81343e8bc5469aaa1fa65d1732f28e0f9a3358cbcb1801475242721ad"
+  url: https://www.doe.mass.edu/acls/pd/hqpd-standards.pdf
+  format: pdf
+  citation: Massachusetts Adult Education Standards for High Quality Professional Development (HQPD)
+  title: Massachusetts Adult Education Standards for High Quality Professional Development (HQPD)
+  identity_text: High Quality Professional Development
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The standards for the professional development the state funds for adult educators.
+- id: ma-acls-outstationing-policy
+  sha256: "c090075f207511fbd83681a30f54ba4637821b88ce79f9f3e31eedd612f407bf"
+  url: https://www.doe.mass.edu/acls/outstationing/policy.html
+  format: html
+  citation: ACLS, Outstationing Policy (web page)
+  title: Outstationing Policy
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: 'The outstationing policy: adult education staff placed at career centers, their duties and reports.'
+- id: ma-acls-accountability
+  sha256: "dbfd1084ffb26414aa752c5044d03d85678c3a6b66106482bfd75dce5de12002"
+  url: https://www.doe.mass.edu/acls/accountability/default.html
+  format: html
+  citation: ACLS, Accountability System (web page)
+  title: Accountability System
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: >-
+    How the state holds adult education programs accountable: enrollment, student outcomes, program quality and compliance.
+- id: ma-acls-services
+  sha256: "f862bdfa8862f8073549cbda6dea72819c7b0ed4a519f6b10b38e4ec721941d7"
+  url: https://www.doe.mass.edu/acls/systemci.html
+  format: html
+  citation: ACLS, ACLS Services (web page)
+  title: ACLS Services
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - providers
+  - funding
+  - corrections
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: 'The programs available to eligible agencies in Massachusetts: what each grant program funds.'
+- id: ma-hse-testing-program
+  sha256: "e37075b1e7a2c3dd9dcbbce67bac93f84b2e8e375eaf2a42524da1e18ec245e5"
+  url: https://www.doe.mass.edu/hse/default.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, HSE Testing Program (web page)
+  title: HSE Testing Program
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: >-
+    The home page of the HSE testing program, with the rule for combining GED and HiSET subtest scores toward the credential.
+- id: ma-hse-to-take-the-test
+  sha256: "62f5feb294ee3fe9d8ef5556ab900b2c22374631ec3c971a780cb4e90c71d674"
+  url: https://www.doe.mass.edu/hse/generalinfo.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, To Take the Test (web page)
+  title: To Take the Test
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: >-
+    How to take the test: test options, online proctored testing, Spanish testing, registration, costs and retest policies.
+- id: ma-hse-comparison
+  sha256: "cdbe941febb23dc1009643a80e7a47318f17301084075b566704040f7130f66a"
+  url: https://www.doe.mass.edu/hse/comparison.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, HiSET® / GED® Comparisons (web page)
+  title: HiSET® / GED® Comparisons
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The structure, scoring and passing rules of the two tests the state accepts.
+- id: ma-hse-eligibility
+  sha256: "0fa55433c4a7eb43626056e1b4d9b63fa73d5886dd5d5e2d0832f0c8bb872d8c"
+  url: https://www.doe.mass.edu/hse/eligibility.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, Eligibility Requirements (web page)
+  title: Eligibility Requirements
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: 'Who may take the HSE tests: age, enrollment status, residency and identification.'
+- id: ma-hse-under-18
+  sha256: "1ddb89e82ddf2656e97ae391c16281cc8b8d63f711a56398cd3be2a42b9b698c"
+  url: https://www.doe.mass.edu/hse/under18.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, Under-18 Special Requirements (web page)
+  title: Under-18 Special Requirements
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: >-
+    The special requirements for 16 and 17 year olds: the letter of withdrawal and the steps to schedule a test (youth rule,
+    owner ruling G1).
+- id: ma-hse-accommodations
+  sha256: "045c09ae46b4cd97d3d68dd29333887fa01d907c72e48d86f43d249d00fe3b31"
+  url: https://www.doe.mass.edu/hse/accommodations.html
+  format: html
+  citation: >-
+    DESE, High School Equivalency (HSE) Testing Program, Accommodations for Test Takers with Disabilities or Health-related
+    Needs (web page)
+  title: Accommodations for Test Takers with Disabilities or Health-related Needs
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Accommodations for test takers with disabilities, health-related needs, and English language learners.
+- id: ma-hse-preparation
+  sha256: "9f54592c606f40e860d390bae5aece21d8813faaccac26c69feee874eefba1e1"
+  url: https://www.doe.mass.edu/hse/preparation.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, HSE Preparation Options (web page)
+  title: HSE Preparation Options
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The preparation options the state lists for the tests.
+- id: ma-hse-diplomas-transcripts
+  sha256: "89fd31cbfff1c725ea86edb9a02400928aca446a0ab6e646f2751a319bb8bb0b"
+  url: https://www.doe.mass.edu/hse/diplomas-transcripts.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, Diplomas and Transcripts (web page)
+  title: Diplomas and Transcripts
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: How credentials and transcripts are issued and verified.
+- id: ma-hse-faq
+  sha256: "e9de1c80f4ccecf5adfac6d83c946adb94bc76f0be5a0a39e84da042213654a3"
+  url: https://www.doe.mass.edu/hse/faq.html
+  format: html
+  citation: DESE, High School Equivalency (HSE) Testing Program, Frequently Asked Questions (web page)
+  title: Frequently Asked Questions
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Answers on score validity, transcripts, replacement credentials and combining scores.
+- id: ma-fy27-0340-0345-aefl-services
+  sha256: "a590d26a2c26bd798e6dbe00690b8f3c39653fb30b4d3ed0fead1d3dfa1186d9"
+  url: https://www.doe.mass.edu/grants/2027/0345-0340-359a/
+  format: html
+  citation: 'DESE FY2027: Adult Education and Family Literacy Services (Fund Codes: 0340 / 0345 / 359a)'
+  title: 'FY2027: Adult Education and Family Literacy Services'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - providers
+  - english-language
+  - hse
+  recheck: quarterly
+  why_relevant: >-
+    The competition page (the RFP) for the FY27 Adult Education and Family Literacy Services continuation grants, the state's
+    Title II grants to community adult learning centers (fund codes 0340 federal and 0345/359a state).
+- id: ma-fy27-0285-0563-corrections
+  sha256: "6ef0ed3ccaedb7c2c74c641c953c9fcea4419c8243257c6bfc5d309dda35192c"
+  url: https://www.doe.mass.edu/grants/2027/0285-0563/
+  format: html
+  citation: 'DESE FY2027: Adult Education in Correctional Institutions Continuation (Fund Codes: 0285/0563)'
+  title: 'FY2027: Adult Education in Correctional Institutions Continuation'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - providers
+  - corrections
+  recheck: quarterly
+  why_relevant: >-
+    The FY27 Adult Education in Correctional Institutions continuation grants, the section 225 grants to county jails and
+    houses of correction (fund codes 0285 federal and 0563 state).
+- id: ma-fy27-0850-hse
+  sha256: "cb3071df3ec7653f7328d4a4e15aecb2ff574a1a0f91f4b0c9cf70f176fdcc69"
+  url: https://www.doe.mass.edu/grants/2027/0850/
+  format: html
+  citation: 'DESE FY2027: High School Equivalency (Fund Code: 0850)'
+  title: 'FY2027: High School Equivalency'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - hse
+  recheck: quarterly
+  why_relevant: The FY27 state-funded grant to operate High School Equivalency test centers.
+- id: ma-fy27-0342-fair-share-esol
+  sha256: "5baa62920334dd290c5ecb68d692f795cfd811097bcc5a7f1fbb64901852f865"
+  url: https://www.doe.mass.edu/grants/2027/0342/
+  format: html
+  citation: 'DESE FY2027: Fair Share Adult English for Speakers of Other Languages (ESOL) Services (Fund Code: 0342)'
+  title: 'FY2027: Fair Share Adult English for Speakers of Other Languages (ESOL) Services'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - english-language
+  recheck: quarterly
+  why_relevant: The FY27 Fair Share adult ESOL services grant competition.
+- id: ma-fy27-0668-transition-to-college
+  sha256: "9ddc12f0dc32efd744eea4b7e61545bf36e92468726d9922312d93cc97c4654e"
+  url: https://www.doe.mass.edu/grants/2027/0668/
+  format: html
+  citation: 'DESE FY2027: Transition to College (Fund Code: 0668)'
+  title: 'FY2027: Transition to College'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: The FY27 Transition to College grant.
+- id: ma-fy27-0287-piv
+  sha256: "90579dc32147afa22bd2f6bfbf0aff7df89b0c4db2fffb98cd43d2ea7f6d9dbb"
+  url: https://www.doe.mass.edu/grants/2027/0287/
+  format: html
+  citation: 'DESE FY2027: Primary Instruction by Volunteers (PIV) (Fund Code: 0287)'
+  title: 'FY2027: Primary Instruction by Volunteers (PIV)'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The FY27 Primary Instruction by Volunteers grant.
+- id: ma-fy27-0671-massstep
+  sha256: "dd0aa2881a38d44f6ecc1b03021c75c02888564473c220e27985545287757b86"
+  url: https://www.doe.mass.edu/grants/2027/0671-0661-359b/
+  format: html
+  citation: 'DESE FY2027: MassSTEP ABE and MassSTEP ESOL (Fund Codes: 0671/0661/359b)'
+  title: 'FY2027: MassSTEP ABE and MassSTEP ESOL'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: >-
+    The FY27 MassSTEP ABE and MassSTEP ESOL grants (integrated education and training). The RFP index lists this page and
+    a second page for the same grants (-359b-2, below); the two print different 'Last Updated' dates.
+- id: ma-fy27-0671-massstep-2
+  sha256: "d0f49a9c3dd797c75cbfdeaf50e3258c40411317aca6688a78fa9f98d0b97177"
+  url: https://www.doe.mass.edu/grants/2027/0671-0661-359b-2/
+  format: html
+  citation: 'DESE FY2027: MassSTEP ABE and MassSTEP ESOL (Fund Codes: 0671/0661/359b)'
+  title: 'FY2027: MassSTEP ABE and MassSTEP ESOL'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: >-
+    The second FY27 page for the MassSTEP grants, which the RFP index lists as 'MassSTEP QABE and MassSTEP ESOL' (a misprint
+    of its own title); it prints its own 'Last Updated' date.
+- id: ma-fy27-0538-masslinks
+  sha256: "cd9e3ce34961123c8453a6b915f148c5c7d5d39b9439119d0e752c0d18f50a81"
+  url: https://www.doe.mass.edu/grants/2027/0538/
+  format: html
+  citation: 'DESE FY2027: MassLINKS — Adult Education Virtual School (Fund Code: 0538)'
+  title: 'FY2027: MassLINKS — Adult Education Virtual School'
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  tags:
+  - funding
+  - providers
+  - adult-diploma
+  recheck: quarterly
+  why_relevant: The FY27 MassLINKS Adult Education Virtual School continuation grant.
+- id: watch-ma-plan-page
+  url: https://wioaplans.dol.gov/node/452001
+  format: html
+  citation: Massachusetts PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  title: Massachusetts PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: >-
+    Massachusetts Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
+    II nodes (17) held as 11 documents; a modification would appear here.
+- id: watch-ma-acls
+  url: https://www.doe.mass.edu/acls/
+  format: html
+  citation: Adult and Community Learning Services (ACLS)
+  title: Adult and Community Learning Services (ACLS)
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-acls-policies
+  url: https://www.doe.mass.edu/acls/abeprogram/default.html
+  format: html
+  citation: Adult Education Policies
+  title: Adult Education Policies
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-acls-policy-memos
+  url: https://www.doe.mass.edu/acls/abeprogram/policy-memos.html
+  format: html
+  citation: Policy Memos
+  title: Policy Memos
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-acls-assessment
+  url: https://www.doe.mass.edu/acls/assessment/default.html
+  format: html
+  citation: ACLS Assessment
+  title: ACLS Assessment
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-acls-funding
+  url: https://www.doe.mass.edu/acls/rfp/ae-rfp.aspx
+  format: html
+  citation: ACLS Current Funding Opportunities
+  title: ACLS Current Funding Opportunities
+  doc_type: grant_competition
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-acls-educator-effectiveness
+  url: https://www.doe.mass.edu/acls/edueffectiveness/default.html
+  format: html
+  citation: ACLS Educator Effectiveness
+  title: ACLS Educator Effectiveness
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-dese-state-regulations
+  url: https://www.doe.mass.edu/lawsregs/stateregs.html
+  format: html
+  citation: DESE State Regulations (the list of 603 CMR)
+  title: DESE State Regulations (the list of 603 CMR)
+  doc_type: rule
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Board of Elementary and Secondary Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-dese-state-laws
+  url: https://www.doe.mass.edu/lawsregs/statelaws.html
+  format: html
+  citation: DESE State Laws (the list of General Laws)
+  title: DESE State Laws (the list of General Laws)
+  doc_type: statute
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts General Court
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ma-hse-home
+  url: https://www.doe.mass.edu/hse/
+  format: html
+  citation: High School Equivalency (HSE) Testing Program (index page and side navigation)
+  title: High School Equivalency (HSE) Testing Program (index page and side navigation)
+  doc_type: procedure
+  jurisdiction: massachusetts
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+left_out:
+- text: >-
+    DESE's State Regulations list (603 CMR 1.00 to 57.00) and State Laws list were fetched on 2026-12-15 and reconciled by
+    title. Seeded: 603 CMR 47.00 (Licensure of Adult Basic Education Teachers and Preparation Program Approval) and G.L. c.
+    69, s. 1H (adult basic education), the one General Laws section the State Laws list labels adult basic education. Not
+    seeded, judged by title: 603 CMR 1.00 to 46.00 and 48.00 to 57.00, which are charter schools, accountability, school finance,
+    student records, educator licensure for K-12 and the rest of K-12 administration (603 CMR 4.00, career technical education,
+    is corpus 1's); 603 CMR 14.00 (Education of English Learners) is K-12 and was not read. G.L. c. 71A (English language
+    learners) is K-12 and c. 15, s. 1, 1E, 1F, 1G and c. 69, s. 1A, 1B, 1D, 1E are the Board's and Commissioner's general
+    powers, curriculum frameworks and standards, which apply to every program; c. 69, s. 1F (vocational-technical education)
+    is corpus 1's. The Legislature's own index of chapters 15, 69 and 71 was not fetched. Lift: the owner names a section
+    or chapter.
+- text: >-
+    The Adult Education Policies page (/acls/abeprogram/) lists six groups: CALC/AECI policies and policy memos, assessments,
+    MassLINKS (which 'adheres to CALC/AECI policies', so it has no file of its own), outstationing, primary instruction by
+    volunteers and workplace education. Each file is seeded: the three policy files, the assessment page's five Word files
+    and three memos, the outstationing page and the 11 policy memos of the Policy Memos index. The Policy Memos index lists
+    11 memos; two of them (01-2020 and 02-2020) are printed on DESE news pages, a third page template, and are held.
+- text: >-
+    The ACLS pages the index links, fetched on 2026-12-15 and judged: Accountability System and ACLS Services are held. Not
+    seeded: Adult Education Program Directory (a table of providers and their contacts, out by the domain pack: a provider
+    list); Curriculum and Instruction (a one-paragraph index to pages that sit on other pages: about, policy, frameworks,
+    components, evidence-based reading instruction, digital literacy, Teaching Skills That Matter and resources, not fetched;
+    lift: the owner names a page); Fair Share Expansion Grant Program, MassLINKS and MassSTEP program pages (program overviews
+    that link the policies and grant pages held); Literacy, Adult and Community Education System (LACES) (a data system's
+    help page linking a user manual on a vendor site and a dozen Word instructions to staff on entering data, not instruments;
+    not fetched); Mailings (an index of newsletters and special mailings; the newsletters are on a mailing-service host that
+    was not fetched; one 2024 mailing is a Program Quality Review schedule PDF, a calendar); Professional Development (the
+    SABES system page; its standards PDF is held); Related Links/Resources (a list of outside links); Student Ambassadors,
+    Public Adult Education and the Literacy Hotline (public information pages for students).
+- text: >-
+    Files linked from the Educator Effectiveness page and not seeded: the Spanish translation of the teachers' professional
+    standards (the translation of a held file; lift: the owner decides to hold translations), the ELA and mathematics proficiency
+    guides and the NRS level guides for ABE teachers (instructional guides, not fetched), the ESOL standards self-assessment
+    tool (a spreadsheet tool), the classroom visit toolkit (slides) and the pages of the SABES site. The Adult Education Standards
+    for HQPD summary one-pager is on the SABES site, a host that was not fetched.
+- text: >-
+    Files and pages linked from the FY27 competition pages and the RFP index and not seeded: the competitions' Q&A spreadsheets
+    (FY27 Fair Share ESOL, Transition to College, PIV and MassSTEP), the PIV bidder conference slides and the State Director's
+    Letter that goes with the corrections continuation (answers, slides and a cover letter, not the RFP or its scoring; G8).
+    The RFP index also lists the FY2026 and FY2025 competitions (the same grants one and two years earlier; the FY27 pages
+    are the newest and each says 'This RFP is the governing document'), a workplace education phase II competition (FY2026
+    only), the Massachusetts YouthBuild Coalition program (a youth workforce grant), Title I, Part D, Subpart 1 (a K-12 federal
+    program for state correctional educational agencies) and the Perkins V continuation (corpus 1). The 'Pay for Performance:
+    Adult Education Workforce and College Preparation RFR' is posted on the state procurement host (commbuys.com), which was
+    not fetched. Lift: the owner asks for an earlier year or the procurement notice.
+- text: >-
+    The Title II plan: the portal page for the plan shows 'PYs 2024-2027', the newest the portal shows for Massachusetts (owner
+    ruling G9). The 2020-2024 combined plan that DESE's WIOA page links on mass.gov (a Word-file download, 'FY2020 WIOA Massachusetts
+    Combined State Plan, July 1, 2020 through June 30, 2024') is an earlier plan, not held. The WIOA page links the federal
+    statute and rules (federal-reference), joint partner communications on another agency's site and a readiness tool (a Word-file
+    worksheet).
+- text: >-
+    The HSE Testing Program pages: nine of the program's twelve pages are held. Not seeded: the list of test centers (a provider
+    list), HSE College Ready (a list of the community colleges that accept score levels, with their addresses and telephone
+    numbers) and One More To Go (a promotional page of free-test promo codes). All three were fetched on 2026-12-15 and judged.
+    The HSE pages carry GED and HiSET trademark notices that the mirror keeps as published.
+- text: >-
+    Executive orders and Board of Elementary and Secondary Education votes: none about adult education was looked for beyond
+    the pages read; none is held. The Board's own regulation on adult education is 603 CMR 47.00 (held).
+- text: >-
+    Class (e), the Title II grant competition: held, the FY27 pages (9 documents). The plan's 'open and competitive' competition
+    ran for FY2024-FY2028; its original request for proposals, with the fund-code history, is not on the RFP index the Fetcher
+    read (the index starts at FY2025); the FY27 pages are continuation pages that name it. Lift: DESE names where the FY2024
+    competition is posted.
