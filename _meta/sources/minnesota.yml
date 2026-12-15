@@ -1,0 +1,432 @@
+# Minnesota seed list: the Title II items of the state's WIOA plan, the adult education sections of Minnesota Statutes chapter 124D, and the record of what was not reachable (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page and Minnesota's plan page, then two addresses corpus 1's seed list holds (a4bc969): the Revisor of Statutes' page for chapter 124D (read for its adult education sections)
+# and the Department of Education's program approval page (answered by a bot-challenge page, so nothing was read from the Department's site), were fetched through the Fetcher (src/ingest.py make_fetcher)
+# on 2026-12-15 and reconciled row by row (left_out below).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order) and slice (a section cut from a chapter's page).
+# Every url, title and citation was copied from bytes the Fetcher returned. Minnesota's newest plan in the portal is PYs 2026-2027 (Mod); it is a Combined plan. No drift run was made.
+sources:
+- id: mn-title-ii-plan-b5b-i
+  sha256: "37433929eb5c038fbd68453d5b017836a8fada8a5251c131d36ac6367dc3b6e6"
+  url: https://wioaplans.dol.gov/node/600116
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-b5b-ii
+  sha256: "c055dcbe648b6cb7b575389f6b4dfad8370ec24069ec9e1cb16b7f60695550da"
+  url: https://wioaplans.dol.gov/node/600401
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-a
+  sha256: "275e10e9cc7b0dc4dc9d8553d1ad87ea93726cdb551ddca1f5f6fd6a1490fb04"
+  url: https://wioaplans.dol.gov/node/614651
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-b
+  sha256: "ad2ca8f8aa35f4cf7589fab49cb971e48e11d051bfcc9d04cb69769cb026720f"
+  url: https://wioaplans.dol.gov/node/614936
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Minnesota's
+    is a Combined State Plan.
+- id: mn-title-ii-plan-c
+  sha256: "4da5f0f7a17ea965bf5665c1e3ef6d133f2fd9b7c6d8d7725b52fb3c34e721c2"
+  url: https://wioaplans.dol.gov/node/615221
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-d
+  sha256: "f44db0948d5acd0a9fdd7a91362753b093e53d04e0c07a88fbc0fa6181d5943e"
+  url: https://wioaplans.dol.gov/node/615506
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-e1
+  sha256: "a8476b1b9f14549cea031c2e8249a8414a6ffb3edb53b4790e5f846291fd5b48"
+  url: https://wioaplans.dol.gov/node/615791
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-e2
+  sha256: "fb7b9d21ef7cb6e1248d75e4850b470cb779534da82d1126057ff3b5f38ba475"
+  url: https://wioaplans.dol.gov/node/616076
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-f
+  sha256: "0b5762aa2c4212e190434d1c5cc13335551b4931db63a6595bd72b06a7ad1c6b"
+  url: https://wioaplans.dol.gov/node/616361
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Minnesota's is a Combined State Plan.
+- id: mn-title-ii-plan-indicators
+  sha256: "ca1b543d20abfe0e0bbe6afc69ee8d0e4f4f8b64d7ad25c3addac40ccfe29441"
+  url: https://wioaplans.dol.gov/node/618071
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: mn-title-ii-plan-forms
+  sha256: "6941099e6adbaf554931e85ac5f2b04c7a143977bf4f5826a96cdaa4465f44ad"
+  url: https://wioaplans.dol.gov/node/616646
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616931
+  - https://wioaplans.dol.gov/node/617216
+  - https://wioaplans.dol.gov/node/617501
+  - https://wioaplans.dol.gov/node/617786
+  format: html
+  citation: Minnesota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Minnesota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616646, 616931, 617216, 617501 and 617786.'
+- id: mn-stat-124d-51
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.51
+  title: 124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.
+  identity_text: 124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: 124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.
+    section_end_before: '124D.518 '
+  why_relevant: The school board's authority to establish and maintain public evening schools and adult and continuing education
+    programs, open to all persons over 16 years of age who cannot attend the full-time elementary or secondary schools. Cut from
+    the Revisor's page for the whole of chapter 124D.
+- id: mn-stat-124d-518
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.518
+  title: 124D.518 ADULT BASIC EDUCATION AID DEFINITIONS.
+  identity_text: 124D.518 ADULT BASIC EDUCATION AID DEFINITIONS.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  slice:
+    section_start: 124D.518 ADULT BASIC EDUCATION AID DEFINITIONS.
+    section_end_before: '124D.52 '
+  why_relevant: 'The definitions that apply to sections 124D.52 to 124D.531: adult basic education consortium, contact hours,
+    first prior program year, service disruption and unreimbursed expenses. Cut from the Revisor''s page for the whole of chapter
+    124D.'
+- id: mn-stat-124d-52
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.52
+  title: 124D.52 ADULT BASIC EDUCATION.
+  identity_text: 124D.52 ADULT BASIC EDUCATION.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - providers
+  - governance
+  - standards-instruction
+  - hse
+  - english-language
+  - iet-career-pathways
+  recheck: monthly
+  slice:
+    section_start: 124D.52 ADULT BASIC EDUCATION.
+    section_end_before: '124D.521 '
+  why_relevant: 'The adult basic education program: its requirements (academic and English language instruction toward a diploma
+    or equivalency certificate for people not subject to compulsory attendance), program approval, accounts and aid, English as
+    a second language, the performance tracking system and the standard high school diploma for adults. Cut from the Revisor''s
+    page for the whole of chapter 124D.'
+- id: mn-stat-124d-521
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.521
+  title: 124D.521 CONSORTIUM REQUIREMENTS.
+  identity_text: 124D.521 CONSORTIUM REQUIREMENTS.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - providers
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 124D.521 CONSORTIUM REQUIREMENTS.
+    section_end_before: '124D.522 '
+  why_relevant: 'The requirements of an adult basic education consortium: its annual agreement filed with the Department of Education,
+    its members'' contributions and its fiscal agent''s duties. Cut from the Revisor''s page for the whole of chapter 124D.'
+- id: mn-stat-124d-522
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.522
+  title: 124D.522 ADULT BASIC EDUCATION SUPPLEMENTAL SERVICE GRANTS.
+  identity_text: 124D.522 ADULT BASIC EDUCATION SUPPLEMENTAL SERVICE GRANTS.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  slice:
+    section_start: 124D.522 ADULT BASIC EDUCATION SUPPLEMENTAL SERVICE GRANTS.
+    section_end_before: 124D.53
+  why_relevant: The commissioner's authority to make adult basic education supplemental service grants to nonprofit organizations
+    for services the district programs do not offer, and the eligibility criteria and application procedures. Cut from the Revisor's
+    page for the whole of chapter 124D.
+- id: mn-stat-124d-531
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.531
+  title: 124D.531 ADULT BASIC EDUCATION AID.
+  identity_text: 124D.531 ADULT BASIC EDUCATION AID.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - funding
+  recheck: monthly
+  slice:
+    section_start: 124D.531 ADULT BASIC EDUCATION AID.
+    section_end_before: '124D.54 '
+  why_relevant: 'How adult basic education aid is computed and paid: the state total aid, basic population aid, program revenue,
+    the aid limit, payment to the fiscal agent, audits, the administrative cap, fiscal reports and contact hours in a service
+    disruption. Cut from the Revisor''s page for the whole of chapter 124D.'
+- id: mn-stat-124d-549
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.549
+  title: 124D.549 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST.
+  identity_text: 124D.549 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  slice:
+    section_start: 124D.549 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST.
+    section_end_before: '124D.55 '
+  why_relevant: The commissioner's selection of the high school equivalency test and the issue of an equivalency diploma to a
+    resident 19 or older (the commissioner may waive the age with supporting evidence). Cut from the Revisor's page for the whole
+    of chapter 124D.
+- id: mn-stat-124d-55
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.55
+  title: 124D.55 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST FEES.
+  identity_text: 124D.55 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST FEES.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  slice:
+    section_start: 124D.55 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST FEES.
+    section_end_before: '124D.56 '
+  why_relevant: The share of the fee for the high school equivalency tests the commissioner pays for an eligible individual. Cut
+    from the Revisor's page for the whole of chapter 124D.
+- id: mn-stat-124d-96
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. 124D.96
+  title: 124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS.
+  identity_text: 124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS.
+  doc_type: statute
+  jurisdiction: minnesota
+  issuing_body: Minnesota Legislature (Minnesota Statutes, as published by the Revisor of Statutes at revisor.mn.gov)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  slice:
+    section_start: 124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS.
+    section_end_before: 124D.97
+  why_relevant: The requirement that each welfare and correctional institution that offers an elementary, secondary or vocational
+    educational program write a policy for it before July 1 of each year (education of persons held in these institutions). Cut
+    from the Revisor's page for the whole of chapter 124D.
+- id: watch-mn-plan-page
+  url: https://wioaplans.dol.gov/node/585296
+  format: html
+  citation: Minnesota PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  title: Minnesota PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: minnesota
+  issuing_body: Minnesota Department of Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
+    plan''s Title II nodes (15) held as 11 documents.'
+left_out:
+- text: 'The WIOA State Plan Portal home page, https://wioaplans.dol.gov/ (200), was fetched once for the five states of this
+    wave; Minnesota''s plan is node 585296 (watched). The plan page lists 15 Title II nodes, all seeded: 11 documents, the forms
+    merged from 5 nodes.'
+- text: 'https://education.mn.gov/MDE/dse/cte/progApp/index.htm (200), the Department of Education''s program approval page (the
+    address corpus 1''s seed list holds), was fetched once. The Fetcher returned a bot-protection loader page (its title is ''Radware
+    Page'', its description ''Loader page.''), not the Department''s page: a challenge, treated as a refusal, not worked around.
+    No text was read from education.mn.gov, so the Department''s adult basic education pages (its Title II program, ABE policies
+    and guidance, the competition) were not reached, and no address on that host was composed or tried. Lift: the owner decides
+    how the Department''s site is to be read (an address the Department allows a client to fetch, or a permission), and names
+    its adult education pages.'
+- text: 'Minnesota Statutes chapter 124D (the Revisor''s page for the whole chapter, https://www.revisor.mn.gov/statutes/cite/124D/full,
+    200, the address corpus 1''s seed list holds) was fetched once and is held as nine sections cut from it. Sections of chapter
+    124D read by caption on the chapter page and not held: 124D.56 (community education revenue for adults with disabilities:
+    community education), 124D.57 (educational support services for people who are deaf: K-12 and community), 124D.58 to 124D.64
+    (the Education for English Learners Act: K-12), 124D.98 (literacy aid: K-12 reading) and the chapter''s other sections (enrollment
+    options, charter, early learning, career and technical education: the last is corpus 1''s subject). Section 124D.53 is printed
+    in the chapter only as ''Subdivisions renumbered, repealed, or no longer in effect''.'
+- text: 'Not looked for, because no fetched page prints an address for them and none is composed: the Minnesota Rules chapters
+    on adult basic education and the high school equivalency (corpus 1''s leads are the secondary vocational and teacher licensure
+    chapters, 3505, 3517 and 8710); statutes on the education of adults in custody in the corrections chapters (chapter 124D''s
+    section 124D.96 is held; the Department of Corrections'' own statutes were not looked for); the Governor''s executive orders
+    (corpus 1''s lead, the Legislative Reference Library''s page, was not fetched); the Minnesota State colleges and universities''
+    board policies (corpus 1''s leads on minnstate.edu are career and technical education and program approval; adult basic education
+    is the Department of Education''s program, so the host was not fetched). Lift: the owner names the Rules chapters or supplies
+    the Department''s pages.'
+- text: 'The plan''s Title II text prints these addresses, which were not fetched, judged by host and subject: www.literacymn.org
+    and its distance learning pages (a nonprofit''s site), www.atlasabe.org and its Transitions page (a professional development
+    provider), pandamn.org, www.digitalliteracyassessment.org and lincs.ed.gov (federal and vendor pages).'
+- text: 'Class (e), the Title II grant competition: no request for applications or notice of funding was found, because the Department''s
+    site was not reached (above).'
