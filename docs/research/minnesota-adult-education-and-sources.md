@@ -64,3 +64,22 @@ words. The portal prints the answer apart from its prompt and the mirror holds e
 ## 6. Stubs, and what would lift each
 
 None.
+
+## Fill pass (2026-12-15 UTC): Minnesota Rules
+
+The pass was given one starting address, https://www.revisor.mn.gov/rules/3500.3100/ (secondary school equivalency), with the task of
+checking whether it is in force and reconciling chapter 3500's list. The Department of Education's site, which answered the first pass with
+a bot-protection page, was not requested again. Requests: www.revisor.mn.gov 3 (the rule, chapter 3500's table of parts, the Education
+Department's chapter list), all HTTP 200, each address printed by the page before it.
+
+- **3500.3100 is repealed.** The Revisor prints four subparts, each `[Repealed, ...]` (1993 c 224 for three, 2017 1Sp5 art 10 for the
+  last), published electronically 2017-09-05. A repealed rule is not in force: no document and no stub.
+- **Chapter 3500** lists 46 parts: 43 repealed, three in force (inclusive educational program, experimental and flexible school year
+  programs, definitions for pupil fees). None is about adult education or equivalency. Watched.
+- **The Department's 13 rule chapters** (3500 to 3560) are listed by the Revisor's agency page; none is titled for adult basic education or
+  high school equivalency. The other twelve chapters were not fetched. Watched.
+- Class (c), rules: nothing in force found. The first pass's gap stands: the Department's adult basic education guidance and competition
+  (education.mn.gov, bot protection) are not reached; that remains the owner's decision.
+- Changed: `_meta/sources/minnesota.yml` (two watch entries, one `left_out` item), `tests/minnesota/test_minnesota_fill_pass.py` and three real-byte
+  fixtures (the rule page, chapter 3500 and the agency list). No document, snapshot or code changed. Done-check after the pass: (a) 11, (b) nine
+  sections, (c) none in force, (d) none (site not reached), (e) none.
