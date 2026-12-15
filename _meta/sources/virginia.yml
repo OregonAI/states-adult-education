@@ -5,6 +5,8 @@
 # (section 22.1-237), whose breadcrumb prints the link to Title 22.1; every other address is printed on a page fetched (a relative link resolved against its page).
 # Virginia's newest plan in the portal is PYs 2024-2027 (no 2026 modification), a Combined plan. The Department of Education's own web site address is printed on no page fetched:
 # see left_out. No drift run was made.
+# Fill pass, 2026-12-15: three adult education pages of the Department's site (www.doe.virginia.gov, then doe.virginia.gov), given as leads, were each requested once and each refused
+# (HTTP 403): nothing of the Department's site is held; see left_out. Code of Virginia 22.1-254.2 is already held.
 sources:
 - id: va-title-ii-plan-b5b-i
   sha256: "81a88a5208e8e98c117b71be591d854bd664cd2214c22132d5fd0f3ecefa0711"
@@ -448,11 +450,20 @@ left_out:
     the community colleges) and the Department of Corrections'' chapters under Title 6 were not read.'
 - text: 'The Department of Education''s own documents (the Office of Adult Education and Literacy''s program manuals, policies
     and procedures, the assessment guidance, the funding and request-for-proposal documents, the GED and HiSET pages) are not
-    held: no page fetched prints the address of the Department''s web site or of its adult education pages (the plan page and
-    its nodes print only the portal''s own footer and federal links, the Virginia Law portal''s pages print none), and an address
-    that is composed or guessed is not fetched. The corpus 1 seed list''s Department addresses are documents on career and technical
-    education, not adult education. Every plan item is held, so the plan''s own account of the program is. Lift: the owner supplies
-    the Department''s adult education page address (or a page of it that prints the links of its policies), then a new pass.'
+    held. Fill pass: three addresses were given as leads for the Department''s adult education pages and each was requested
+    once through the Fetcher (the toolkit''s User-Agent, its curl transport on a challenge) and refused with HTTP 403 each time:
+    https://www.doe.virginia.gov/teaching-learning-assessment/specialized-instruction/adult-education (403),
+    https://www.doe.virginia.gov/teaching-learning-assessment/specialized-instruction/adult-education/adult-secondary-completion-options
+    (403) and https://doe.virginia.gov/teaching-learning-assessment/specialized-instruction/adult-education/high-school-equivalency-hse-credential
+    (403). No variant of an address was tried, so no link printed on those pages is known, and no document under
+    /home/showpublisheddocument/ is held (such a document is held only when a page that prints its link has been fetched). Before the fill
+    pass no page fetched printed the address of the Department''s web site (the plan page and its nodes print only the portal''s
+    own footer and federal links, the Virginia Law portal''s pages print none). The corpus 1 seed list''s Department addresses
+    are documents on career and technical education, not adult education. Every plan item is held, so the plan''s own account of
+    the program is. Lift: the Department of Education''s site accepts the Fetcher (the owner asks the Department, or approves another
+    way to read the pages), then a new pass; or the owner supplies the pages'' text through a channel the owner approves.'
+- text: 'Code of Virginia 22.1-254.2 (high school equivalency testing, named in the fill pass): already held as va-code-22-1-254-2,
+    so no request was made for it.'
 - text: 'Done-check classes for Virginia: (a) Title II plan items: held, 11 documents (PYs 2024-2027, Combined; the forms merged
     from 7 nodes, with the four Section 427 questions). (b) Statutes: 7 held, listed above. (c) Rules: 8VAC20-30 held. (d) Agency
     policy, manuals and other sub-statutory documents: none held (the Department''s site address is printed nowhere fetched).

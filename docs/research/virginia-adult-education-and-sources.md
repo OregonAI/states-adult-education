@@ -32,7 +32,7 @@ Hosts and requests (fetch log from the plan page on): `law.lis.virginia.gov` 28,
   are merged from 7 nodes (G4), the four Section 427 questions among them. The plan page is watched.
 - (b) Statutes: Code of Virginia 22.1-223, 22.1-224, 22.1-225, 22.1-225.1 (adult education), 22.1-254.2 (high school equivalency testing), 53.1-10.1 (Prison Education Task Force) and 23.1-2906.1 (community college equivalency and workforce training).
 - (c) Rules: 8VAC20-30 Regulations Governing Adult High School Programs. The General Educational Development certificates chapter (8VAC20-360) is repealed.
-- (d) Agency policy and sub-statutory documents: none held. No page fetched prints the address of the Department of Education's web site; it was not guessed.
+- (d) Agency policy and sub-statutory documents: none held. No page fetched printed the address of the Department of Education's web site; the fill pass (section 8) requested the three addresses it was given and all three were refused with HTTP 403.
 - (e) Grant competition: none held; no request for proposal is printed on any page fetched.
 
 ## 4. G6, the pasted-prompt scan
@@ -51,9 +51,18 @@ question node (493191) one of 8 and the performance indicators one of 8. The por
 
 ## 6. Stubs and what lifts them
 
-No stub. The gap is the Department of Education's own site: the owner supplies its adult education address, then a new pass.
+No stub. The gap is the Department of Education's own site: it refuses the Fetcher (section 8). Lift: the Department accepts the Fetcher, or the owner approves another way to read its pages.
 
 ## 7. Dates
 
 Dates in this note are UTC. The toolkit stamps `retrieved` as 2026-12-14 (its own date for the fetch); the first requests of this wave were logged at
 2026-12-15T06:09Z, so the stamp and the note's date differ by one day.
+
+## 8. Fill pass (2026-12-15 UTC): the Department of Education's adult education pages
+
+Three addresses were given as leads: the Department's adult education page, its adult secondary completion options page and its HSE credential page (`www.doe.virginia.gov`, and
+`doe.virginia.gov` for the third, as given). Each was requested once through `make_fetcher` and each was refused with HTTP 403 (the toolkit's curl transport on a challenge is part of
+the Fetcher; the refusal stood). Three requests, three refusals; no variant of an address was tried. Nothing was held from the Department, no link printed on those pages is known, and so
+no document under `/home/showpublisheddocument/` is held. They are recorded in the seed file's `left_out` with their status. No seed entry, document or snapshot changed.
+Code of Virginia 22.1-254.2 was named as a lead "if not already held": it is held (`va-code-22-1-254-2`), so it was not requested.
+The Department of Education's site refused every request made to it (one a second, 07:22:55 to 07:22:57 UTC), so Done-check (d) and (e) for Virginia stay empty on this evidence.
