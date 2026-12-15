@@ -1,30 +1,40 @@
 # STATUS — State Adult Education Policy
 
-Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
 | doc_type | count |
 |---|---|
+| title_ii_plan | 88 |
 | procedure | 59 |
-| title_ii_plan | 44 |
-| statute | 28 |
-| policy | 22 |
+| statute | 43 |
+| policy | 28 |
+| rule | 14 |
 | grant_competition | 14 |
-| rule | 13 |
 
-**Total: 180**
+**Total: 246**
 
 ## Source manifest
 
-249 declared source(s) across 4 group(s) in `sources`.
+346 declared source(s) across 8 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-180 of 180 document(s) overdue for re-verification.
+246 of 246 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
+| fl-fs-1003-435 | statute | never |
+| fl-fs-1004-93 | statute | never |
+| fl-fs-1004-933 | statute | never |
+| fl-fs-1004-94 | statute | never |
+| fl-fs-1004-98 | statute | never |
+| fl-fs-1011-80-1 | statute | never |
+| fl-fs-1011-80-4-5 | statute | never |
+| fl-fs-1011-804 | statute | never |
+| fl-fs-1011-8041 | statute | never |
+| fl-fs-944-801 | statute | never |
 | in-ic-11-10-5 | statute | never |
 | in-ic-20-21-2-11 | statute | never |
 | in-ic-20-22-2-11 | statute | never |
@@ -33,6 +43,11 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | in-ic-22-4-1-18 | statute | never |
 | in-ic-22-4-1-20 | statute | never |
 | ma-mgl-c69-s1h | statute | never |
+| mi-mcl-388-1707 | statute | never |
+| mo-rsmo-161-093 | statute | never |
+| mo-rsmo-161-094 | statute | never |
+| mo-rsmo-161-227 | statute | never |
+| mo-rsmo-167-275 | statute | never |
 | or-ors-336-145 | statute | never |
 | or-ors-341-317 | statute | never |
 | or-ors-341-441 | statute | never |
@@ -54,26 +69,11 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | wa-rcw-28c-18-010 | statute | never |
 | wa-rcw-72-09-460 | statute | never |
 | ma-603-cmr-47 | rule | never |
+| mo-5-csr-20-500-320 | rule | never |
 | or-oar-291-113-0005 | rule | never |
 | or-oar-291-113-0010 | rule | never |
 | or-oar-291-113-0035 | rule | never |
 | or-oar-589-002-0700 | rule | never |
 | or-oar-589-006-0400 | rule | never |
-| or-oar-589-007-0400 | rule | never |
-| or-oar-589-007-0500 | rule | never |
-| or-oar-589-007-0600 | rule | never |
-| wa-wac-131-48 | rule | never |
-| wa-wac-180-51-053 | rule | never |
-| wa-wac-180-72 | rule | never |
-| wa-wac-180-96 | rule | never |
-| in-dwd-policy-2013-07-change-1 | policy | never |
-| in-dwd-policy-2015-11-change-1 | policy | never |
-| in-dwd-policy-2015-12 | policy | never |
-| in-dwd-policy-2016-02-change-1 | policy | never |
-| in-dwd-policy-2017-13-change-7 | policy | never |
-| in-dwd-policy-2017-14 | policy | never |
-| in-dwd-policy-2017-15-change-1 | policy | never |
-| in-dwd-policy-2019-01-change-8 | policy | never |
-| ma-acls-policy-memo-01-2021 | policy | never |
-| … | *130 more* | |
+| … | *196 more* | |
 
