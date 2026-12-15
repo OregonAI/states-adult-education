@@ -9,11 +9,11 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | procedure | 59 |
 | title_ii_plan | 44 |
 | statute | 28 |
-| policy | 22 |
+| policy | 23 |
 | grant_competition | 14 |
 | rule | 13 |
 
-**Total: 180**
+**Total: 181**
 
 ## Source manifest
 
@@ -21,7 +21,7 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-180 of 180 document(s) overdue for re-verification.
+181 of 181 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -74,6 +74,6 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | in-dwd-policy-2017-14 | policy | never |
 | in-dwd-policy-2017-15-change-1 | policy | never |
 | in-dwd-policy-2019-01-change-8 | policy | never |
-| ma-acls-policy-memo-01-2021 | policy | never |
-| … | *130 more* | |
+| ma-acls-policy-memo-01-2020 | policy | never |
+| … | *131 more* | |
 

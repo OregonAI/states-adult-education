@@ -17,6 +17,8 @@ SRC = ROOT / "src"
 SPEC_FILES = {"html_reader.py", "dol_portal.py", "pdf_pages.py", "pdf_ligatures.py", "perkins_pdf.py",
               "ingest_common.py", "states/__init__.py"}
 SPEC_COMMIT = "a4bc969"
+# One file was refreshed from corpus 1's later fix (#145, the HTML reader keeps text set directly inside a list).
+REFRESHED = {"html_reader.py": "e860b22"}
 ROW = re.compile(r"^\| `(?P<file>[\w/]+\.py)` \| (?P<commit>[0-9a-f]{7,40}) \| (?P<sha>[0-9a-f]{64}) \|$", re.M)
 HEADER = re.compile(r"^# Copied unchanged from OregonAI/states-career-technical-education src/(?P<file>[\w/]+\.py) at "
                     r"(?P<commit>[0-9a-f]{7,40}); the rest of the file is that commit's, see src/COPIED\.md$")
@@ -52,8 +54,8 @@ def test_the_record_lists_exactly_the_files_the_spec_says_are_copied_unchanged()
     assert set(ROWS) == SPEC_FILES
 
 
-def test_every_copied_file_names_the_corpus_1_commit_of_the_spec():
-    assert {commit for commit, _ in ROWS.values()} == {SPEC_COMMIT}
+def test_every_copied_file_names_the_corpus_1_commit_of_the_spec_except_the_refreshed_one():
+    assert {name: commit for name, (commit, _) in ROWS.items()} == {n: REFRESHED.get(n, SPEC_COMMIT) for n in SPEC_FILES}
 
 
 def test_every_copied_file_is_corpus_1s_bytes_after_its_one_header_line():

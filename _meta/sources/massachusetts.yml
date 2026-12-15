@@ -425,6 +425,7 @@ sources:
     A numbered policy memo of Adult and Community Learning Services, listed on the Adult Education Policies page's Policy
     Memos index: Curriculum alignment and program quality review ratings. Printed on a DESE news page.
 - id: ma-acls-policy-memo-01-2020
+  sha256: "c9194c72ed5fe7c227951672a87f251b87a761b575d2c9aea4c1085cbd88138b"
   url: https://www.doe.mass.edu/news/news.aspx?id=25937
   format: html
   citation: ACLS Policy Memo 01-2020
@@ -432,15 +433,6 @@ sources:
   doc_type: policy
   jurisdiction: massachusetts
   issuing_body: Massachusetts Department of Elementary and Secondary Education, Adult and Community Learning Services
-  stub: true
-  stub_reason: >-
-    A reader defect: the page sets text directly inside a list (a `<b>Note:</b>` and the sentences after it sit in a `<ul>`
-    outside any `<li>`, and one `</b>Note:</b>` is malformed). The `html_reader` copied from corpus 1 drops that loose text,
-    so about 150 words of the memo (the notes on entering attendance, on enrolling students, on FY21 desk reviews, and the
-    "What HAS changed" and "What HAS NOT changed" passages on pre- and post-testing) would be missing from `## Full text`.
-    A mirror holds the whole text or none, so the memo is not held (found by the review of 2026-12-15). Lift: a corpus 1
-    `html_reader` fix that keeps text directly inside a list, then the copied reader is refreshed here and this entry
-    is re-ingested.
   tags:
   - governance
   recheck: quarterly
