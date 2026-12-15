@@ -466,6 +466,6 @@ left_out:
     so no request was made for it.'
 - text: 'Done-check classes for Virginia: (a) Title II plan items: held, 11 documents (PYs 2024-2027, Combined; the forms merged
     from 7 nodes, with the four Section 427 questions). (b) Statutes: 7 held, listed above. (c) Rules: 8VAC20-30 held. (d) Agency
-    policy, manuals and other sub-statutory documents: none held (the Department''s site address is printed nowhere fetched).
+    policy, manuals and other sub-statutory documents: none held (the Department''s three adult education pages given as leads were each refused with HTTP 403; see left_out).
     (e) Title II grant competition: none held; no request for proposal is printed on any page fetched. Executive orders: none
     looked for.'

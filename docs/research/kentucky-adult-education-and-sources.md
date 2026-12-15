@@ -66,16 +66,16 @@ Dates in this note are UTC. The toolkit stamps `retrieved` as 2026-12-14 (its ow
 
 The first build concluded that no regulation of adult education exists, because it read only Titles 785 and 784 (repealed and expired). A fill pass was given two
 addresses as leads (13 KAR 3:050 and 13 KAR 3:010). Both are under Title 013, Chapter 003 (Adult Education and Literacy), whose list the 13 KAR 3:050 page links
-(`Chapter 003`) and which prints six regulations, all Current. All six are held as `rule` documents (`rules/kentucky/ky-kar-13-3-010` to `-060`; the first four are
-recodified from 785 KAR 1:010 to 1:120). Eight requests, all 200, none refused: the two leads, the chapter list and the other four regulation pages, plus a second
+(`Chapter 003`) and which prints six regulations, all Current. All six are held as `rule` documents (`rules/kentucky/ky-kar-13-3-010` to `-060`; five of them (3:010 to 3:050) are
+recodified from 785 KAR 1:010, 1:100, 1:110, 1:120 and 1:130). Eight requests, all 200, none refused: the two leads, the chapter list and the other four regulation pages, plus a second
 request of 13 KAR 3:010 at the address the chapter list prints, because the lead address (`.../kar/013/003/010.pdf`) answered with that HTML page by a redirect and not with a PDF.
 
 - **Reader.** A regulation page holds the current text (`div#regular-content`) and, hidden, the text before engrossment with the changes marked (`div#alternate-content`), then
   menus, download links and an expiration line. Only the current text is held; the hidden text prints struck and inserted wording side by side (for example Skills U in 13 KAR 3:050's marked
-  version) with the current. The downloadable PDF and Word versions under `/law/kar/downloads/docs/` were not fetched (the brief holds the current text, not those drafts).
+  version) with the current. The downloadable PDF and Word versions under `/law/kar/downloads/docs/` were not fetched (the brief holds the current text, not those files).
 - **Dates.** `effective_date` is the newest date the history note prints after `eff.` or `TAm`; 13 KAR 3:020 to 3:060 end with a technical amendment of 2022-11-10, and
   13 KAR 3:010 and 3:050 end with their last filing (2022-04-05 for 3:010: `eff. 4-5-2022`; 2023-04-04 for 3:050).
 - **The Office's site.** None of the six pages prints the web address of Kentucky Adult Education (they print a street address, a telephone number and an ky.gov e-mail address),
   so its policy pages were not fetched: left_out, as before. Lift: the owner supplies the address.
 - **Wording differences.** 13 KAR 3:010 calls the program Kentucky Skills U and 3:020 to 3:060 Kentucky Adult Education, as each page prints it; both are kept as printed.
-- **Not read.** The title page of Title 013 and its other chapters (postsecondary education).
+- **Not read.** The title page of Title 013 and its other chapters.

@@ -21,7 +21,7 @@ Tests: `tests/virginia/` (Title II plan fixtures from real portal nodes, with th
 
 ## 2. Counts
 
-23 seed entries: 19 documents, 0 stubs, 4 watched index pages; 6 `left_out` items. Documents by type: title_ii_plan 11, statute 7, rule 1.
+23 seed entries: 19 documents, 0 stubs, 4 watched index pages; 7 `left_out` items. Documents by type: title_ii_plan 11, statute 7, rule 1.
 
 Hosts and requests (fetch log from the plan page on): `law.lis.virginia.gov` 28, `wioaplans.dol.gov` 18 (the plan page and 17 nodes; the home page is counted in Ohio's note): 46 requests,
 46 distinct addresses, all recorded in the seed file (46 fetched, 46 recorded, reconciled by a script against the file). HTTP 200 for all.
