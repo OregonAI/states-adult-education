@@ -3,6 +3,7 @@
 # Process: the portal's home page and Idaho's plan page, then the Division of Career Technical Education's programs and adult education pages (an address corpus 1's
 # seed list holds, a4bc969, and the page the plan page's agency runs), the Legislature's Title 33 and chapter 22 indexes, and every page and file those pages link for adult education,
 # were fetched through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below).
+# The fill pass of 2026-12-15 added the GED starting address and the Rules Division's current-rules and cumulative-index pages (left_out).
 # Every url, title and citation was copied from bytes the Fetcher returned. Idaho's newest plan in the portal is PYs 2026-2027 (Mod); it is a Combined plan. No drift run was made.
 sources:
 - id: id-title-ii-plan-b5b-i
@@ -380,6 +381,11 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. The page lists
     no rule by name in its HTML (the rules list is drawn by script).'
 left_out:
+- text: |-
+    FILL PASS 2026-12-15 (starting addresses given to this pass, each fetched once through the Fetcher; then only links printed on fetched official pages). Requests: cte.idaho.gov 1, adminrules.idaho.gov 2, all HTTP 200.
+    https://cte.idaho.gov/students/ged/ (200): the GED page's starting address. It redirected to the Division's page already held as id-cte-ged, and the bytes returned are identical to that snapshot, so nothing is added.
+    https://adminrules.idaho.gov/cumulative-index/ (200): printed by the watched current-rules page (fetched again in this pass, 200). Both pages draw their rule lists by script from a service behind the page; neither prints the address of any IDAPA chapter. Their printed standalone PDFs (the index of active rulemaking, the 8-year review schedule, the bulletin publication schedule) list rulemaking, not rule text, and were not fetched. The service behind the page was not called (no API behind the page).
+    IDAPA 08.02.01 (State Board of Education, subsection 650 high school equivalency): not held, and no stub, because no fetched page prints the address of its text and an address built from the chapter number would be a guess. Class (c), rules, stays empty. Lift: the Rules Division prints chapter addresses in plain HTML or an owner supplies the official address of IDAPA 08.02.01; the section in scope is then subsection 650 only (spec, large rule chapters).
 - text: 'The WIOA State Plan Portal home page, https://wioaplans.dol.gov/ (200), was fetched once for the five states of this
     wave; Idaho''s plan is node 585241 (watched). The plan page lists 15 Title II nodes, all seeded: 11 documents, the forms merged
     from 5 nodes.'

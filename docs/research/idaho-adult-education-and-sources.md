@@ -73,3 +73,19 @@ The Legislature's Title 33 Chapter 22 index prints the section links without a t
 and 2203, 2205, 2211). The build fetched `SECT33-2202/`, `SECT33-2203/`, `SECT33-2205/` and `SECT33-2211/`, with a slash, following corpus 1's
 form for `SECT33-123/`. All four answered 200 and the seed records the addresses as fetched. The slash is an address variant no page printed, so
 it is disclosed here; no text is affected and nothing was re-fetched.
+
+## 8. Fill pass (2026-12-15 UTC): the starting addresses
+
+The pass was given the Division's GED address (https://cte.idaho.gov/students/ged/) and the rule IDAPA 08.02.01 (State Board of
+Education; subsection 650 is high school equivalency), to be found from the Rules Division's pages the first pass had fetched.
+Requests: cte.idaho.gov 1, adminrules.idaho.gov 2 (the current-rules page again, and the cumulative index it prints), all HTTP 200.
+
+- **GED.** The address redirected to the page already held as `id-cte-ged`; the returned bytes are identical to its snapshot. No change.
+- **IDAPA 08.02.01: not held.** Both Rules Division pages draw their lists of rules by script from a service behind the page, so the
+  HTML prints no address for any IDAPA chapter. The service was not called (the brief forbids an API behind the page), and an address
+  built from the chapter number would be a guess. Class (c), rules, stays empty for Idaho. Owner decision: supply the official address of
+  IDAPA 08.02.01, or accept that the Rules Division's site cannot be read without script. If it is supplied, subsection 650 only is in
+  scope.
+- Changed: `_meta/sources/idaho.yml` (one `left_out` item), `tests/idaho/test_idaho_fill_pass.py`. No document, snapshot or code changed.
+- Done-check after the pass is as the first pass recorded it (the seed list's left_out): (a) 11, (b) two sections, (c) none, (d) three procedures, (e) none posted
+  (the continuing grant application is a .zip).
