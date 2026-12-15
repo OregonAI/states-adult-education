@@ -1,0 +1,3 @@
+type: Added
+
+Idaho: the seed list (`_meta/sources/idaho.yml`: 23 entries, 16 documents, 1 stub, 6 watched index pages, and a `left_out` list that reconciles the Division of Career Technical Education's adult education pages, the Legislature's Title 33 indexes, the State Board's IDAPA index and the rules index) and the 16 documents it names: Idaho Code 33-123 and 33-2202, the Division's GED page and two guidance PDFs (barriers to employment data, supplemental employment and earnings data), and 11 Title II items of the Combined State Plan for PYs 2026-2027 (the forms merged into one). `src/states/idaho.py` is corpus 1's file adapted (`docs/research/idaho-adult-education-and-sources.md`); `tests/idaho/` holds its tests and real-byte fixtures.
