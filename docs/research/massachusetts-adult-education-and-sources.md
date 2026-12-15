@@ -25,9 +25,9 @@ Word and PDF sources use the shared readers.
 
 ## 2. Counts
 
-71 seed entries: 60 documents, 1 stub, 10 watched index pages; 9 `left_out` items. Documents by type: statute 1, rule 1, policy 13 (10 of the 11
+71 seed entries: 61 documents, 0 stubs, 10 watched index pages; 9 `left_out` items. Documents by type: statute 1, rule 1, policy 14 (11 of the 11
 ACLS policy memos of the Policy Memos index and 3 memos on the Assessment page), procedure 25, title_ii_plan 11, grant_competition 9.
-Every source the seed list names was read. One entry is a stub: ACLS Policy Memo #01-2020 (`ma-acls-policy-memo-01-2020`), whose page sets text directly inside a list, which the copied `html_reader` drops (about 150 words); its `stub_reason` names the defect and the lift (a corpus 1 `html_reader` fix).
+Every source the seed list names was read. ACLS Policy Memo #01-2020 (`ma-acls-policy-memo-01-2020`) was a stub for a reader defect (its page sets text directly inside a list, which the copied `html_reader` dropped: 153 words). Corpus 1 fixed the reader (issue #145, PR #146), the copy here was refreshed at `e860b22`, and the memo is a document again. Its page is byte for byte the page held before the stub (the snapshot hashes to `cf798124f9ca...` in both), so the page did not change; only the reader did. The page splits a word across a list item (`policy man</li>ual.`), so `## Full text` prints "man" and "ual." on two lines, as the page's markup does; the malformed `</b>Note:</b>` reads as "Note: What HAS NOT changed: ...".
 
 Hosts and requests (all HTTP 200, no refusal, no challenge, no retry): `www.doe.mass.edu` 71, `wioaplans.dol.gov` 18 (the plan page and its 17
 Title II nodes), `malegislature.gov` 1.
@@ -70,7 +70,7 @@ None. Every file the seed list names was read by the shared readers. The ESOL te
 
 1. Whether to hold the competition pages of earlier years (FY2026, FY2025) the RFP index lists, or only the newest (G8 as read here).
 2. Whether the training and data-entry Word files (LACES instructions) and the program overview pages are in scope (left out here).
-3. Whether to hold the ACLS policy memos that restate or correct an earlier memo (01-2021 corrects an ROI policy); all are held, except 01-2020, a stub for the reader defect above.
+3. Whether to hold the ACLS policy memos that restate or correct an earlier memo (01-2021 corrects an ROI policy); all are held (01-2020 was a stub for a reader defect until the reader was refreshed).
 
 ## Dates
 

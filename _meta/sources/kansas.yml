@@ -1,0 +1,788 @@
+# Kansas seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page and Kansas's plan page, then the Board of Regents' workforce development index (an address corpus 1's seed list holds, a4bc969),
+# the Revisor of Statutes' chapter 72, 74, 75 and 76 indexes (the first two corpus 1's addresses, the others printed on the Revisor's own pages), and every page and file those
+# pages link for adult education, were fetched through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below).
+# Every url, title and citation was copied from bytes the Fetcher returned. Kansas's newest plan in the portal is PYs 2026-2027 (Mod); it is a Combined plan. No drift run was made.
+sources:
+- id: ks-title-ii-plan-b5b-i
+  sha256: "5d08756b19ecc24cd7fb15317f8ac551d12f2d0b5e908a6fd0af7c9531d1abba"
+  url: https://wioaplans.dol.gov/node/600081
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-b5b-ii
+  sha256: "f848e046a9412442664c480dc50606923d97abac6c82df59614acdc36844d1f6"
+  url: https://wioaplans.dol.gov/node/600366
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-a
+  sha256: "b90fc00648eff2eb5bf88fb11a51a2de51c5bfa3749f6246f246e2e418a01f4d"
+  url: https://wioaplans.dol.gov/node/614616
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-b
+  sha256: "490191a2af37036e9be2cad8b4c7dee6f045f4ef67c3944406adb2ea58b8d663"
+  url: https://wioaplans.dol.gov/node/614901
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Kansas's is
+    a Combined State Plan.
+- id: ks-title-ii-plan-c
+  sha256: "371804c6f43c25142d9e1415a4035eb21f075b2eec8877635a84e852ffd282e7"
+  url: https://wioaplans.dol.gov/node/615186
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-d
+  sha256: "f0d6cd43bf53f8aa1b04549f9761e83c76efe19d390e3c84edb605fbb802ee62"
+  url: https://wioaplans.dol.gov/node/615471
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-e1
+  sha256: "511c0ac104738eb544cf2005400e635d7b8ce9d5049190b043516108466a6ef9"
+  url: https://wioaplans.dol.gov/node/615756
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-e2
+  sha256: "ef93dcc280c9587224adb4295fc55bb1c56db11dec9c91d1aabb2de28e120615"
+  url: https://wioaplans.dol.gov/node/616041
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-f
+  sha256: "e8175e770d5d8170438ef96531eda58bbae55bb6cf393c81642435163cc3ea57"
+  url: https://wioaplans.dol.gov/node/616326
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Kansas's is a Combined State Plan.
+- id: ks-title-ii-plan-indicators
+  sha256: "3ee144c8b98fef6ff917b89a1951deb265034a3a16a01045d794c483676e7e65"
+  url: https://wioaplans.dol.gov/node/618036
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: ks-title-ii-plan-forms
+  sha256: "74b375c75969edce8a464bbb4dd07c29d106f30ae2dadce850208ccc29b42efd"
+  url: https://wioaplans.dol.gov/node/616611
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616896
+  - https://wioaplans.dol.gov/node/617181
+  - https://wioaplans.dol.gov/node/617466
+  - https://wioaplans.dol.gov/node/617751
+  format: html
+  citation: Kansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Kansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616611, 616896, 617181, 617466 and 617751.'
+- id: ks-ksa-74-32-143
+  sha256: "3570b9630735d3ff61cb4be231707d4171e68e21bada9310d5c248efb6fe82fa"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0143.html
+  format: html
+  citation: K.S.A. 74-32,143
+  title: K.S.A. 74-32,143. Adult education programs; supervision and administration; state plan preserved; powers, duties and
+    functions of governing boards preserved
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The 1999 transfer of the administration and supervision of adult basic education and adult supplementary education
+    programs from the State Board of Education to the Board of Regents, with the state plan and rules preserved.
+- id: ks-ksa-74-32-253
+  sha256: "a29f9dd5b355946669bdfd3a2d7c50be744424a7bea4980d18de29dd4c28de08"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0253.html
+  format: html
+  citation: K.S.A. 74-32,253
+  title: K.S.A. 74-32,253. Definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The definitions of the adult education act (adult basic education, adult supplementary education, state board,
+    eligible participants).
+- id: ks-ksa-74-32-254
+  sha256: "5b6bf95db16bfd14d58bc6f3a5a5d468ee95d321402ab2decbeda7281af6eb01"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0254.html
+  format: html
+  citation: K.S.A. 74-32,254
+  title: K.S.A. 74-32,254. Acceptance of benefits of federal law; administration and supervision by state board; state plan; agreements
+    with federal agencies authorized
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  why_relevant: The Board of Regents' authority to accept federal adult education law, administer and supervise the programs,
+    adopt the state plan and make agreements with federal agencies.
+- id: ks-ksa-74-32-255
+  sha256: "cd89428eccfd3681d4c2b89f0e69cfa53d0781f5a717d7e3a84329d1d98199b4"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0255.html
+  format: html
+  citation: K.S.A. 74-32,255
+  title: K.S.A. 74-32,255. State and federal funds; allocation and distribution; where deposited; payments; rules and regulations
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: How state and federal adult education funds are allocated and distributed and where they are deposited.
+- id: ks-ksa-74-32-256
+  sha256: "4452cbb2a14b0efbb23bef17aa414294dfd0aff1c6864a658e4f207963659e08"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0256.html
+  format: html
+  citation: K.S.A. 74-32,256
+  title: K.S.A. 74-32,256. Basic education programs; establishment and operation by local boards; standards and criteria; cooperative
+    agreements
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - providers
+  - standards-instruction
+  recheck: monthly
+  why_relevant: Who may establish and operate adult basic education programs and the standards and criteria the Board of Regents
+    sets.
+- id: ks-ksa-74-32-257
+  sha256: "2ae5d68d9c2c40b0c46f23bc7ca5641a95b34b485dffe8c0d95370bb4deca054"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0257.html
+  format: html
+  citation: K.S.A. 74-32,257
+  title: K.S.A. 74-32,257. Establishment and operation agreements with state board; approval of applications and programs
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - providers
+  - governance
+  recheck: monthly
+  why_relevant: The agreements and approvals through which a local board establishes and operates an adult basic education program.
+- id: ks-ksa-74-32-258
+  sha256: "268599d0e9a5927c1b045d45aca933932f3bbda52fe71c9984547108d9bdaa87"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0258.html
+  format: html
+  citation: K.S.A. 74-32,258
+  title: K.S.A. 74-32,258. Determination of entitlements; learning needs survey
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: How a program's entitlement is determined and the learning needs survey it rests on.
+- id: ks-ksa-74-32-259
+  sha256: "5e4b50a8940b8151590aa960cc7d4da72e5d8be28553b49e11c787a136cf6f39"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0259.html
+  format: html
+  citation: K.S.A. 74-32,259
+  title: K.S.A. 74-32,259. Tax levy authorized; limitations; disposition of proceeds; adult education fund; protest petition
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: The local tax levy for adult basic education, the adult education fund of the school district and the protest
+    petition.
+- id: ks-ksa-74-32-260
+  sha256: "1cc6c8ddb681a6378b83e264639228d0bec4657ba0002a3e42e951c42308b2e6"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0260.html
+  format: html
+  citation: K.S.A. 74-32,260
+  title: K.S.A. 74-32,260. Rules and regulations; records; reports
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - governance
+  - accountability
+  recheck: monthly
+  why_relevant: The Board of Regents' power to adopt rules and require records and reports of adult basic education programs.
+- id: ks-ksa-74-32-261
+  sha256: "faeda5582fcdd7e35970f550cc6e21893a93a2df571a6cd1ecdd0683e08f9ab3"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0261.html
+  format: html
+  citation: K.S.A. 74-32,261
+  title: K.S.A. 74-32,261. Supplementary education programs; establishment, maintenance; tuition, fees; fund, establishment and
+    sources; expenses
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - providers
+  - funding
+  recheck: monthly
+  why_relevant: 'Adult supplementary education programs: how they are established and maintained, tuition and fees, and the fund
+    that pays for them.'
+- id: ks-ksa-74-32-262
+  sha256: "81bcdfd141537d45078b183d424fc90a6a77d9569e285e0e3c8ccef0bc31d5c7"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0262.html
+  format: html
+  citation: K.S.A. 74-32,262
+  title: K.S.A. 74-32,262. Teacher qualifications; certificate of accomplishment; regulations; participation by nonresidents;
+    authority of teachers and administrators
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - providers
+  recheck: monthly
+  why_relevant: Teacher qualifications for adult education programs, the certificate of accomplishment and participation by nonresidents.
+- id: ks-ksa-74-32-263
+  sha256: "8c366cd405ed9b308c709ca10de6b3fc27596bb530fb646aec9720c48affd073"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0263.html
+  format: html
+  citation: K.S.A. 74-32,263
+  title: K.S.A. 74-32,263. General educational development credentials; verification of credentials; fees, amount and disposition;
+    fees fund, establishment, expenditures
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  why_relevant: The Board of Regents' issue and verification of general educational development credentials, the fees and the
+    fees fund.
+- id: ks-ksa-74-32-267
+  sha256: "48ee6fe4fdcbc55168521691fb6f00534f19b6324f6f05fe57f36a4cba388bcd"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0267.html
+  format: html
+  citation: K.S.A. 74-32,267
+  title: K.S.A. 74-32,267. Establishment of program; definitions; requirements; rules and regulations
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  tags:
+  - hse
+  - iet-career-pathways
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The AO-K to Work program: a career pathways model through which a qualified student earns a Kansas high school
+    equivalency credential, the requirements and the fee.'
+- id: ks-kar-88-24
+  sha256: "3685796cada360a7a2040a68d02e2e52db67a3480c784c2977d89390b5817965"
+  url: https://kansasregents.gov/about/rules-regulations/ged-rules-regulations
+  format: html
+  citation: K.A.R. 88-24-1 and 88-24-2
+  title: K.A.R. 88-24-1 and 88-24-2. GED rules and regulations
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (Kansas Administrative Regulations, as published on the Board's site)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'Article 24 whole: who may take the GED test (16 and over, the conditions for 16 and 17 year olds) and the test
+    score requirements for the Kansas state high school diploma. The Board''s page prints both rules.'
+- id: ks-kar-88-25-1
+  sha256: "e7044ef6a483fb013c44d06089c65f26bf779f5b7d889e07606dc5438b3fc88c"
+  url: https://kansasregents.gov/about/rules-regulations/ao-k-to-work?start=1
+  format: html
+  citation: K.A.R. 88-25-1
+  title: K.A.R. 88-25-1. Program title
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (Kansas Administrative Regulations, as published on the Board's site)
+  tags:
+  - hse
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: Names the AO-K to Work program, also called the Kansas pathway to career, as the way to earn a Kansas high school
+    equivalency credential.
+- id: ks-kar-88-25-2
+  sha256: "e3f8a6137c237a3b2b4efd7843f0bf3e1aace6098e888a25acd665dd477db47a"
+  url: https://kansasregents.gov/about/rules-regulations/ao-k-to-work?start=2
+  format: html
+  citation: K.A.R. 88-25-2
+  title: K.A.R. 88-25-2. AO-K career pathways; industry-recognized credentials
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (Kansas Administrative Regulations, as published on the Board's site)
+  tags:
+  - hse
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: The approved AO-K career pathways and the five categories of industry-recognized credentials, by the Board's document.
+- id: ks-kar-88-25-3
+  sha256: "e69767fd75472e387479f5e634d7d262bae0b37e74d1226ab4a8662d41e79bb9"
+  url: https://kansasregents.gov/about/rules-regulations/ao-k-to-work?start=3
+  format: html
+  citation: K.A.R. 88-25-3
+  title: K.A.R. 88-25-3. Career readiness certificate
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (Kansas Administrative Regulations, as published on the Board's site)
+  tags:
+  - hse
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: The career readiness certificates that count toward the Kansas pathway to career credential.
+- id: ks-kar-88-25-4
+  sha256: "e20e0bd00b072bc53ee7d14b71b4d1fee59f09a93a65250fd2be41f387d3dc8d"
+  url: https://kansasregents.gov/about/rules-regulations/ao-k-to-work?start=4
+  format: html
+  citation: K.A.R. 88-25-4
+  title: K.A.R. 88-25-4. High school equivalency requirements
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (Kansas Administrative Regulations, as published on the Board's site)
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: What a student must show in math, English language arts and civics to earn the Kansas high school equivalency
+    credential.
+- id: ks-kar-88-25-5
+  sha256: "f0ab9d882029358e0bf444c561f0fb5055948bbceb13a0e139b3b5f6221eae2e"
+  url: https://kansasregents.gov/about/rules-regulations/ao-k-to-work?start=5
+  format: html
+  citation: K.A.R. 88-25-5
+  title: K.A.R. 88-25-5. Fee
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents (Kansas Administrative Regulations, as published on the Board's site)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: The fee for issuing or duplicating a Kansas high school equivalency credential.
+- id: ks-title-ii-policy-manual
+  sha256: "9181ad90db55265b2a110900fe78bf0e2d7cc93703c8f807bc8660408298817a"
+  url: https://kansasregents.gov/resources/Kansas_WIOA_Title_II_Policy_Manual.docx
+  format: docx
+  citation: Kansas Board of Regents, Kansas WIOA Title II Policy Manual (July 1, 2025 - June 30, 2030)
+  title: Kansas WIOA Title II Policy Manual
+  identity_text: Kansas WIOA Title II Policy Manual
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The state''s policy manual for the providers it funds under Title II: oversight, funding and fiscal rules, staff,
+    assessment, data and reporting, for the award period July 1, 2025 to June 30, 2030.'
+- id: ks-title-ii-assessment-policy-2026-27
+  sha256: "ea30e0c7d9e3244bb0fc032e309c3073db1f8f0c31bd840efa6e2258ff489e5d"
+  url: https://kansasregents.gov/resources/Kansas_WIOA_Title_II_Assessment_Policy_2026-2027.docx
+  format: docx
+  citation: Kansas Board of Regents, Kansas WIOA Title II Assessment Policy (July 1, 2026 - June 30, 2027)
+  title: Kansas WIOA Title II Assessment Policy
+  identity_text: Kansas WIOA Title II Assessment Policy
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The state''s assessment policy for Title II providers for FY2027: who is assessed, when, with which tests, and
+    how measurable skill gains are determined.'
+- id: ks-ao-k-handbook
+  sha256: "d9fdac811d99544b008e60ab8f2a1648f5d0a8244d5cbe0987f7753ee82b3399"
+  url: https://kansasregents.gov/resources/AO-K_Policy_Manual_updated_July_2026.docx
+  format: docx
+  citation: Kansas Board of Regents, AO-K Handbook (updated July 2026)
+  title: AO-K Handbook
+  identity_text: AO-K Handbook
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - iet-career-pathways
+  - hse
+  recheck: quarterly
+  why_relevant: 'The Board''s handbook for Accelerating Opportunity: Kansas, the integrated education and training model of its
+    adult education centers, and the Kansas pathway to career high school equivalency: student qualifications, pathways and credentials.
+    The newest edition the Board posts; the resources page''s link to an earlier PDF answers 404 (left_out).'
+- id: ks-title-ii-practitioner-roles
+  sha256: "beaa15a6798dffc4fcabfd7f7c580a276e518d0e3830125fa794655e9b7a036d"
+  url: https://kansasregents.gov/resources/Kansas_WIOA_Title_II_Practitioner_Roles_Descriptions.pdf
+  format: pdf
+  citation: Kansas Board of Regents, Kansas WIOA Title II Practitioner Roles Descriptions (July 1, 2025 - June 30, 2030)
+  title: Kansas WIOA Title II Practitioner Roles Descriptions
+  identity_text: Practitioner Roles Descriptions
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: The Board's guidance on the roles of a Title II program's staff (program leader, instructor, data specialist,
+    career navigator, administrative assistant, paraprofessional), given as guidance and not required to be identical.
+- id: ks-kbor-ged-information
+  sha256: "c2354cd612530565391841b64e73b3bd3e41407b927924624fa640797f82aade"
+  url: https://kansasregents.gov/students/kansas-high-school-diploma/kansas-ged-information
+  format: html
+  citation: Kansas Board of Regents, Kansas GED Information
+  title: Kansas GED Information
+  identity_text: Kansas GED Information
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'How the Board administers the GED test and issues the Kansas State High School Diploma: age requirements (including
+    16 and 17 year olds), fees, testing, scores, retesting and records.'
+- id: ks-kbor-pathway-to-career-hse
+  sha256: "b53d90977a04f1eeae6b5b4087c864940d5e85781326ab4c6f799d821d31ac26"
+  url: https://kansasregents.gov/students/kansas-high-school-diploma/pathway-career-high-school-equivalency
+  format: html
+  citation: Kansas Board of Regents, Kansas Pathway to Career High School Equivalency
+  title: Kansas Pathway to Career High School Equivalency
+  identity_text: Kansas Pathway to Career High School Equivalency
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - hse
+  - iet-career-pathways
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Kansas Pathway to Career high school equivalency program for adults 21 or older: admissions requirements
+    and the programs that take part.'
+- id: ks-kbor-hse-options
+  sha256: "3bae18cf9a6fb6eac0d2f712e14fc6022f7e507b6f93b53344a4ed1c22c607b1"
+  url: https://kansasregents.gov/workforce_development/adult-education/ged
+  format: html
+  citation: Kansas Board of Regents, Kansas Pathway to Career High School Equivalency (adult education page)
+  title: Kansas Pathway to Career High School Equivalency
+  identity_text: Kansas Pathway to Career High School Equivalency
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The adult education page that sets the two routes to a Kansas high school equivalency side by side: the GED test
+    for ages 16 and over and the Kansas Pathway to Career for ages 21 and over.'
+- id: ks-kbor-obtaining-ged-records
+  sha256: "29fa2ca9c92059b58b402e80e0683a7072cf7adf022b85a8c88d41f294aa6a69"
+  url: https://kansasregents.gov/students/kansas-high-school-diploma/kansas-ged-information/obtaining-official-ged-records
+  format: html
+  citation: Kansas Board of Regents, Obtaining Official GED Records
+  title: Obtaining Official GED Records
+  identity_text: Obtaining Official GED Records
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: How a person obtains official GED records (transcript and diploma) for the Kansas State High School Diploma.
+- id: ks-pathway-to-career-requirements-checklist
+  url: https://kansasregents.gov/resources/PDF/Students/GED/KS_Pathway_to_Career_Checklist.docx
+  format: docx
+  citation: Kansas Board of Regents, Kansas Pathway to Career Requirements
+  title: Kansas Pathway to Career Requirements (checklist form)
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - hse
+  - iet-career-pathways
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Blank form (a checklist with fields for the student''s name, address, courses, grades and credential date): out
+    by type (docs/spec.md, document types). Lift: the owner rules that blank forms are held.'
+  why_relevant: 'The checklist the pathway page links under ''High school equivalency credential requirements'': a fill-in form.'
+- id: ks-ao-k-pathways-and-credentials-list
+  url: https://kansasregents.gov/resources/AO-K_pathways_2-11-2026.xls
+  format: xlsx
+  citation: Kansas Board of Regents, AO-K Pathways and Credentials List (February 11, 2026)
+  title: AO-K Pathways and Credentials List
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  tags:
+  - iet-career-pathways
+  - hse
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Legacy Excel workbook (.xls): this corpus reads .xlsx only and has no reader for the older format, so the file
+    was not fetched. Lift: a reader for .xls in corpus-toolkit, or the Board posting an .xlsx or PDF copy.'
+  why_relevant: The Board's list of approved AO-K career pathways and industry-recognized credentials, dated February 11, 2026
+    on the AO-K page. K.A.R. 88-25-2 adopts by reference the Board's list of that name dated August 30, 2019, so this is the current
+    list the rule points to by title, not the dated one it adopts.
+- id: watch-ks-plan-page
+  url: https://wioaplans.dol.gov/node/585261
+  format: html
+  citation: Kansas PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  title: Kansas PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
+    plan''s Title II nodes (15) held as 11 documents.'
+- id: watch-ks-kbor-adult-education
+  url: https://kansasregents.gov/workforce_development/adult-education
+  format: html
+  citation: Adult Education (Kansas Board of Regents)
+  title: Adult Education (Kansas Board of Regents)
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ks-kbor-adult-education-resources
+  url: https://kansasregents.gov/workforce_development/adult-education/adult-education-resources
+  format: html
+  citation: Adult Education Resources (Kansas Board of Regents)
+  title: Adult Education Resources (Kansas Board of Regents)
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
+    Policy Manual, the Assessment Policy, the AO-K Handbook and the practitioner roles.'
+- id: watch-ks-kbor-workforce-development
+  url: https://kansasregents.gov/workforce_development
+  format: html
+  citation: Workforce Development (Kansas Board of Regents)
+  title: Workforce Development (Kansas Board of Regents)
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ks-kbor-rules-regulations
+  url: https://kansasregents.gov/about/rules-regulations
+  format: html
+  citation: Rules & Regulations (Kansas Board of Regents)
+  title: Rules & Regulations (Kansas Board of Regents)
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ks-kbor-policy-manual
+  url: https://kansasregents.gov/about/policies-by-laws-missions/board_policy_manual_2
+  format: html
+  citation: Board Policy Manual (Kansas Board of Regents)
+  title: Board Policy Manual (Kansas Board of Regents)
+  doc_type: policy
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. The manual (a
+    PDF) was read and prints no adult education policy (left_out).'
+- id: watch-ks-revisor-ksa-ch72
+  url: https://www.ksrevisor.gov/statutes/ksa_ch72.html
+  format: html
+  citation: 'K.S.A. Chapter 72: Schools'
+  title: 'K.S.A. Chapter 72: Schools'
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-ks-revisor-ksa-ch74
+  url: https://www.ksrevisor.gov/statutes/ksa_ch74.html
+  format: html
+  citation: 'K.S.A. Chapter 74: State Boards, Commissions and Authorities'
+  title: 'K.S.A. Chapter 74: State Boards, Commissions and Authorities'
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature (Kansas Statutes Annotated, as published by the Revisor of Statutes at ksrevisor.gov)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+left_out:
+- text: 'The WIOA State Plan Portal home page, https://wioaplans.dol.gov/ (200), was fetched once for the five states of this
+    wave; Kansas''s plan is node 585261 (watched). The plan page lists 15 Title II nodes, all seeded: 11 documents, the forms
+    merged from 5 nodes.'
+- text: |-
+    Addresses printed by the Board of Regents' site, fetched on 2026-12-15 and not held (Board of Regents page, status, reason):
+    https://kansasregents.gov/workforce_development/adult-education/adult-education-centers (200): the list of adult education providers (a provider list, out by scope).
+    https://kansasregents.gov/workforce_development/adult-education/adult-ed-data (200): a list of links to data portals and fact sheets of other hosts.
+    https://kansasregents.gov/workforce_development/adult-education/meet-the-team (200): the Board's staff and contact details.
+    https://kansasregents.gov/workforce_development/adult-education/accelerating-opportunity-kansas (200): the AO-K program page (what the model is, the participating colleges, links). Its rules are K.A.R. 88-25 and the Handbook, both held; the page itself is a description of the program.
+    https://kansasregents.gov/students/adult-education (200): a student-facing page (what adult education centers help adults do, with links to the held pages).
+    https://kansasregents.gov/about/rules-regulations/ao-k-to-work (200): page 1 of 6 of the AO-K to Work rules, an introduction with no rule (pages 2 to 6 are K.A.R. 88-25-1 to 88-25-5, held).
+    https://kansasregents.gov/resources/2025_AO-K_policy_manual.pdf (404): the Adult Education Resources page's link for the AO-K Handbook answers 404; the AO-K page links the updated Handbook, which is held (ks-ao-k-handbook).
+- text: 'The Adult Education Resources page also links, and these were not fetched, judged by their link text: the NRS online
+    trainings (nrsweb.org), the Kansas AEFLA YouTube channel, the AO-K Career Pathway Application (a Microsoft Form: a blank form),
+    the College and Career Readiness Standards and English Language Proficiency Standards (federal PDFs on lincs.ed.gov, out as
+    federal), the Northstar and DART digital literacy tools, the TABE vendor pages, the Kansas Adult Education Association and
+    LINCS. The Pathway to Career page links a Civics Study Guide (a PDF study guide for the civics test: test preparation content,
+    out by R17) and a webinar (video). The Kansas GED page links ged.com and Parchment (vendor pages, out by R17).'
+- text: 'The Board''s Rules & Regulations index (watched) lists ten rows: Coordinated Institutions, Phased Retirement, Qualified
+    Admissions, Private Postsecondary, Residency, Student Health Insurance and the Promise Scholarship were judged by their titles
+    and not read (none is adult education or high school equivalency); the GED and the AO-K to Work rules are held (K.A.R. 88-24,
+    88-25-1 to 88-25-5); the proposed Qualified Admissions amendments (two PDFs) are proposals, out by scope.'
+- text: 'https://kansasregents.gov/resources/PDF/About/Policies_ByLaws_Missions/11232026_Policy_Manual.pdf (200, 186 pages, Board
+    Policy Manual last revised November 23rd, 2026): fetched and scanned for ''adult education'', ''high school equivalency'',
+    ''adult basic'', ''adult learner'', ''GED'' and ''AO-K''; none is printed, so no Board policy of adult education exists in
+    it to hold. The Board''s adult education policy is the Title II Policy Manual (held). The manual''s page is watched.'
+- text: |-
+    Addresses printed by the Revisor of Statutes' site, fetched and not held:
+    https://www.ksrevisor.gov/ksa.html (200): the statute index of chapters.
+    https://www.ksrevisor.gov/statutes/ksa_ch75.html (200): chapter 75 (State Departments; Public Officers and Employees), read by the captions of its sections.
+    https://www.ksrevisor.gov/statutes/ksa_ch76.html (200): chapter 76 (State Institutions and Agencies), read by the captions of its sections.
+    https://www.ksrevisor.gov/statutes/chapters/ch75/075_052_0010.html (200): K.S.A. 75-5210, treatment of inmates: it directs the secretary of corrections to establish programs 'of classification and diagnosis, education, casework' and so on; it names education among a list and says nothing of adult education or equivalency, so it is the corrections code's general provision, not a statute on the education of adults in custody (ruling G2 holds those by subject). Not held.
+    https://www.ksrevisor.gov/statutes/chapters/ch75/075_052_0067.html (200): K.S.A. 75-5267, work and educational release programs: release from confinement for education or training; not adult education by subject. Not held.
+    No statute on adult education in custody was found by its caption in chapters 72, 74, 75 or 76; lift: the owner names one.
+- text: 'K.S.A. 72-1111 (compulsory attendance, whose exceptions K.A.R. 88-24-1 cites for 16 and 17 year olds) was not fetched:
+    general K-12 attendance law, boundary row 7.3 of docs/research/08, which is not among the seven approved rows (spec Open table,
+    G13). K.S.A. 72-64,99 (school bus transportation for adult students) is K-12 transportation. Other sections of chapter 74''s
+    article whose captions were read on the chapter index and not held: 74-32,252 (a higher education loan program), 74-32,264
+    to 74-32,266 (the Midwestern Higher Education Compact), 74-32,272 (the Promise scholarship), 74-32,283 and 74-32,288 (the
+    adult learner grant: aid paid to students, boundary row 6.2) and 74-32,291 to 74-32,293 (the literacy advisory committee,
+    the director of literacy education and reading specialists: K-12 reading).'
+- text: 'Class (e), the Title II grant competition: no request for applications, notice of funding or scoring rubric is posted
+    on the Board''s pages read; the Policy Manual says the award period runs July 1, 2025 to June 30, 2030. Lift: the Board names
+    the page that holds the competition.'
+- text: 'Executive orders: none about adult education was looked for beyond the pages read; none is held. The Kansas Administrative
+    Regulations site (sos.ks.gov) was not fetched: the Board''s own pages print the rules held.'
