@@ -1,0 +1,460 @@
+# Virginia seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page (its settings JSON maps each state's plans to nodes) and Virginia's plan page were fetched through the Fetcher (src/ingest.py make_fetcher)
+# on 2026-12-15, then the plan page's Title II nodes. The Virginia Law portal's pages were reached from a section page of the Code that corpus 1's Virginia seed list holds
+# (section 22.1-237), whose breadcrumb prints the link to Title 22.1; every other address is printed on a page fetched (a relative link resolved against its page).
+# Virginia's newest plan in the portal is PYs 2024-2027 (no 2026 modification), a Combined plan. The Department of Education's own web site address is printed on no page fetched:
+# see left_out. No drift run was made.
+sources:
+- id: va-title-ii-plan-b5b-i
+  sha256: "81a88a5208e8e98c117b71be591d854bd664cd2214c22132d5fd0f3ecefa0711"
+  url: https://wioaplans.dol.gov/node/468966
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The plan is PYs 2024-2027, the newest
+    the portal shows for the state (owner ruling G9; the portal lists no 2026 modification for Virginia). Virginia's is a Combined
+    State Plan.
+- id: va-title-ii-plan-b5b-ii
+  sha256: "529a83f6e2cad4ece17a34a7c04a1acb167d0032825561ead6e27335a1b9c352"
+  url: https://wioaplans.dol.gov/node/469251
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers.
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9; the portal lists no 2026 modification
+    for Virginia). Virginia's is a Combined State Plan.
+- id: va-title-ii-plan-a
+  sha256: "8590332994f96f75dff6846b92058ca162d4774fb5c4d4b82eddd9c25d3e7117"
+  url: https://wioaplans.dol.gov/node/490341
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). The plan is PYs 2024-2027, the newest the portal shows
+    for the state (owner ruling G9; the portal lists no 2026 modification for Virginia). Virginia's is a Combined State Plan.
+- id: va-title-ii-plan-b
+  sha256: "b5c39e6c2446ce71fe9b3bbd50b6cadd79c56c9d5575d322681a9f016e3de32b"
+  url: https://wioaplans.dol.gov/node/490626
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is
+    PYs 2024-2027, the newest the portal shows for the state (owner ruling G9; the portal lists no 2026 modification for Virginia).
+    Virginia's is a Combined State Plan.
+- id: va-title-ii-plan-c
+  sha256: "4287814cf707c17607b2e75c39e3f37e18d1a63dcd833942765aa70980827e59"
+  url: https://wioaplans.dol.gov/node/490911
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9; the portal lists no 2026 modification
+    for Virginia). Virginia's is a Combined State Plan.
+- id: va-title-ii-plan-d
+  sha256: "98082e4a52baa13a3f3de83ce922d99def90f425fd94a80a108dca5dcf863f7a"
+  url: https://wioaplans.dol.gov/node/491196
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). The plan is PYs 2024-2027, the newest the portal shows for the state
+    (owner ruling G9; the portal lists no 2026 modification for Virginia). Virginia's is a Combined State Plan.
+- id: va-title-ii-plan-e1
+  sha256: "4dd6799ae8890245f199af1824e204484a7a686a4d29a0659025a9932d66927f"
+  url: https://wioaplans.dol.gov/node/491481
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is PYs 2024-2027, the newest the portal
+    shows for the state (owner ruling G9; the portal lists no 2026 modification for Virginia). Virginia's is a Combined State
+    Plan.
+- id: va-title-ii-plan-e2
+  sha256: "2f9117ad3a5b6ba3297dd80d5de14456243a9b569321dfcb41ae73eef2dee016"
+  url: https://wioaplans.dol.gov/node/491766
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is PYs 2024-2027, the newest the
+    portal shows for the state (owner ruling G9; the portal lists no 2026 modification for Virginia). Virginia's is a Combined
+    State Plan.
+- id: va-title-ii-plan-f
+  sha256: "20173f9ae1cc57c74153c5ad63bd11f50838e1d472a39ebe3c0b9026ec4556ae"
+  url: https://wioaplans.dol.gov/node/492051
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is PYs 2024-2027, the newest the portal
+    shows for the state (owner ruling G9; the portal lists no 2026 modification for Virginia). Virginia's is a Combined State
+    Plan.
+- id: va-title-ii-plan-indicators
+  sha256: "05b8612017a198c896b2ce5c6f77cb908a12be87af927102cb31b0fec3a4ba84"
+  url: https://wioaplans.dol.gov/node/493476
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2024 to 2027, a table.
+- id: va-title-ii-plan-forms
+  sha256: "80ca7144f9c94060e1213c275b9caf4208644052ece2b3af95a1ba63a67f5d21"
+  url: https://wioaplans.dol.gov/node/492336
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492621
+  - https://wioaplans.dol.gov/node/492906
+  - https://wioaplans.dol.gov/node/493191
+  - https://wioaplans.dol.gov/node/578796
+  - https://wioaplans.dol.gov/node/579081
+  - https://wioaplans.dol.gov/node/579366
+  format: html
+  citation: Virginia WIOA Combined State Plan PYs 2024-2027, Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provisions Act Section 427 questions
+  identity_text: Virginia PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the four General Education Provisions Act Section
+    427 questions. The seven portal nodes are 492336, 492621, 492906, 493191, 578796, 579081 and 579366.'
+- id: va-code-22-1-223
+  sha256: "062343236bc7194deca5a77c3f0b244bc218e354fe6fd2968d06f32d8c8cce3d"
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-223/
+  format: html
+  citation: Code of Virginia § 22.1-223
+  title: § 22.1-223. Definitions.
+  identity_text: § 22.1-223
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The definitions of the adult education article of the Code (Title 22.1, chapter 13, article 3).
+- id: va-code-22-1-224
+  sha256: "f7e679eb1a6d06addd9d087b818bad839acec9149101e291b047c0c8f4dabb0f"
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-224/
+  format: html
+  citation: Code of Virginia § 22.1-224
+  title: § 22.1-224. Duties of State Board.
+  identity_text: § 22.1-224
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - governance
+  - providers
+  - adult-diploma
+  recheck: monthly
+  why_relevant: 'The duties of the Board of Education for adult education: the programs, the rules for adult high school programs
+    and the State Board''s authority.'
+- id: va-code-22-1-225
+  sha256: "860150e9ac4242892f1381c242b6a6f49e13a8d20548ce721aad05fd94a96cab"
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-225/
+  format: html
+  citation: Code of Virginia § 22.1-225
+  title: § 22.1-225. Authority of school boards.
+  identity_text: § 22.1-225
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - providers
+  - adult-diploma
+  recheck: monthly
+  why_relevant: What school boards may do to provide adult education.
+- id: va-code-22-1-225-1
+  sha256: "fccff9bd1764c87e9a2950951d70581da9db207e592d35a04a7e641b92c5079a"
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-225.1/
+  format: html
+  citation: Code of Virginia § 22.1-225.1
+  title: § 22.1-225.1. Department; Virginia-based nonprofit organizations; schools for adults to earn credentials, college credit,
+    and high school diplomas.
+  identity_text: § 22.1-225.1
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - providers
+  - adult-diploma
+  - funding
+  recheck: monthly
+  why_relevant: The Department's agreements with Virginia-based nonprofit organizations that run schools for adults to earn credentials,
+    college credit and high school diplomas.
+- id: va-code-22-1-254-2
+  sha256: "cf2b503998f96f63d138db8596d535928e686df66dbac05e800b3d0fc46990a1"
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.2/
+  format: html
+  citation: Code of Virginia § 22.1-254.2
+  title: § 22.1-254.2. Testing for high school equivalency; eligibility; guidelines.
+  identity_text: § 22.1-254.2
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: Who may take a high school equivalency test in Virginia, by age and school status, and the Board's guidelines.
+- id: va-code-53-1-10-1
+  sha256: "8fa0f7765ed3eb880eba95cf98a0fa2be232f65d833e502cf1f9d28f4c4fb9c8"
+  url: https://law.lis.virginia.gov/vacode/title53.1/chapter1/section53.1-10.1/
+  format: html
+  citation: Code of Virginia § 53.1-10.1
+  title: § 53.1-10.1. Virginia Prison Education Task Force.
+  identity_text: § 53.1-10.1
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  why_relevant: Establishes the Virginia Prison Education Task Force (education of adults in custody).
+- id: va-code-23-1-2906-1
+  sha256: "81be3668a617310f16b19452ea9f886988ee0013a163c0ab2defc5e814cb39a5"
+  url: https://law.lis.virginia.gov/vacode/title23.1/chapter29/section23.1-2906.1/
+  format: html
+  citation: Code of Virginia § 23.1-2906.1
+  title: § 23.1-2906.1. Dual enrollment; high school equivalency; workforce training.
+  identity_text: § 23.1-2906.1
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - hse
+  - providers
+  recheck: monthly
+  why_relevant: The community colleges' dual enrollment, high school equivalency and workforce training duties.
+- id: va-8vac20-30
+  sha256: "e7e26732c6f9a547a343e0f3fcb6d3f461023bb371d24db628b5411f6236b9f1"
+  url: https://law.lis.virginia.gov/admincodefull/title8/agency20/chapter30
+  format: html
+  citation: 8VAC20-30
+  title: Regulations Governing Adult High School Programs
+  identity_text: Chapter 30. Regulations Governing Adult High School Programs
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Virginia Administrative Code, as published
+    on the Virginia Law portal)
+  tags:
+  - adult-diploma
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Board of Education''s regulations for adult high school programs: responsibility, minimum requirements, credit
+    and diploma standards. The chapter is held whole (seven rules).'
+- id: watch-va-wioa-plan-2024
+  url: https://wioaplans.dol.gov/node/452146
+  format: html
+  citation: Virginia PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  title: Virginia PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The plan page: lists the plan''s Title II nodes (17) held as 11 documents.'
+  watch_only: true
+- id: watch-va-code-title22-1-chapter13
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter13/
+  format: html
+  citation: Code of Virginia, Title 22.1, Chapter 13 Programs, Courses of Instruction and Textbooks (index)
+  title: Code of Virginia, Title 22.1, Chapter 13 Programs, Courses of Instruction and Textbooks (index)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The chapter''s section list: article 3, Adult Education (22.1-223 to 22.1-226), is held section by section.'
+  watch_only: true
+- id: watch-va-code-title22-1-chapter14
+  url: https://law.lis.virginia.gov/vacode/title22.1/chapter14/
+  format: html
+  citation: Code of Virginia, Title 22.1, Chapter 14 Pupils (index)
+  title: Code of Virginia, Title 22.1, Chapter 14 Pupils (index)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Code of Virginia, as published on the Virginia
+    Law portal)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The chapter''s section list: 22.1-254.2 (high school equivalency testing) is held.'
+  watch_only: true
+- id: watch-va-admincode-8vac20-30
+  url: https://law.lis.virginia.gov/admincode/title8/agency20/chapter30/
+  format: html
+  citation: Virginia Administrative Code, 8VAC20-30 Regulations Governing Adult High School Programs (index)
+  title: Virginia Administrative Code, 8VAC20-30 Regulations Governing Adult High School Programs (index)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: Virginia General Assembly, Division of Legislative Automated Systems (Virginia Administrative Code, as published
+    on the Virginia Law portal)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The chapter's rule list and its page of documents incorporated by reference; the whole chapter is held.
+  watch_only: true
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above: https://wioaplans.dol.gov/ (200; the
+    portal home page, fetched once for the five states of this wave; Virginia''s newest plan is 2024, node 452146, watched above);
+    http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-237/ (200, redirected to https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-237/;
+    an address from corpus 1''s Virginia seed list, fetched only to read the links its page prints; not held, career and technical
+    education projects, corpus 1''s); https://law.lis.virginia.gov/vacode/title22.1/ (200; Title 22.1 Education, the chapter list;
+    not held, an index), https://law.lis.virginia.gov/vacode/ (200; the Code''s table of contents, printed on every section page;
+    not held), https://law.lis.virginia.gov/vacode/title22.1/chapter2/ (200; Board of Education, searched for adult education
+    sections and found none; not held), https://law.lis.virginia.gov/vacode/title53.1/ (200; Title 53.1 Prisons and Other Methods
+    of Correction), https://law.lis.virginia.gov/vacode/title53.1/chapter1/ (200; its chapter 1, which holds 53.1-10.1), https://law.lis.virginia.gov/vacode/title53.1/chapter2/
+    (200; State Correctional Facilities, searched for education sections: 53.1-40.16 education for pregnant prisoners, 53.1-41
+    and 53.1-42 employment and training and career and technical education of prisoners, 53.1-60 extending limits of confinement
+    for work and educational programs, not held), https://law.lis.virginia.gov/vacode/title23.1/chapter29/ (200; the Virginia
+    Community College System, whose 23.1-2906 (duties; workforce) is general and not held), https://law.lis.virginia.gov/admincode
+    (200, redirected to https://law.lis.virginia.gov/admincode/; the Administrative Code''s table of contents), https://law.lis.virginia.gov/admincode/title8/
+    (200; Title 8 Education), https://law.lis.virginia.gov/admincode/title8/agency20/ (200; Agency 20 State Board of Education,
+    the chapter list), https://law.lis.virginia.gov/admincode/title8/agency20/chapter30/section9999/ (200; the documents incorporated
+    by reference into 8VAC20-30: none), https://law.lis.virginia.gov/admincode/title8/agency20/chapter360/ (200; Regulations Governing
+    General Educational Development Certificates, every section marked repealed, not held).'
+- text: 'Three section pages were fetched (200) in error and are not held, because the Code''s chapter index prints each section''s
+    caption after its number and the first reading of the index paired the captions with the wrong numbers: https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-255/
+    (Nonresident children, which is a pupil section, not high school equivalency testing, which is 22.1-254.2), https://law.lis.virginia.gov/vacode/title53.1/chapter1/section53.1-11/
+    (Bond of Director, not the Prison Education Task Force, which is 53.1-10.1) and https://law.lis.virginia.gov/vacode/title23.1/chapter29/section23.1-2906.2/
+    (veterans advisors and veterans resource centers, not high school equivalency, which is 23.1-2906.1). A fourth page, https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-226/
+    (200), is section 22.1-226, which the Code marks Repealed (Acts 2010, c. 61): no instrument, not held.'
+- text: 'Code of Virginia, adult education and equivalency: held are 22.1-223, 22.1-224, 22.1-225 and 22.1-225.1 (Title 22.1,
+    chapter 13, article 3, Adult Education), 22.1-254.2 (high school equivalency testing), 53.1-10.1 (the Virginia Prison Education
+    Task Force) and 23.1-2906.1 (community college dual enrollment, high school equivalency and workforce training). Left out,
+    each by reason: 22.1-254.01 (compulsory attendance, K-12; not fetched), the Standards of Quality (22.1-253.13:1 to 22.1-253.13:10,
+    K-12 and held by corpus 1 for CTE; not fetched), 22.1-200.03 and the other chapter 13 instruction sections (K-12; not fetched),
+    Title 22.1 chapter 18 (Department of Correctional Education, repealed; not fetched), 53.1-32.2 (classification and program
+    assignments of prisoners, not fetched, not an education section by its caption), 53.1-40.16, 53.1-41, 53.1-42 and 53.1-60
+    (see the request items above; employment, training and work release of prisoners, with career and technical education that
+    corpus 1 holds, not fetched). The Code''s other titles were not scanned. Lift: the owner names a section.'
+- text: 'Virginia Administrative Code: held is 8VAC20-30 (Regulations Governing Adult High School Programs), whole chapter. The
+    chapter list of Agency 20 (State Board of Education) was read for adult, equivalency, diploma and correctional education chapters;
+    the General Educational Development certificates chapter (360) is repealed; chapter 330 (Rules Governing Alternative Education)
+    and the diploma and transcript chapters are K-12 and not fetched. Other agencies of Title 8 (the State Council of Higher Education,
+    the community colleges) and the Department of Corrections'' chapters under Title 6 were not read.'
+- text: 'The Department of Education''s own documents (the Office of Adult Education and Literacy''s program manuals, policies
+    and procedures, the assessment guidance, the funding and request-for-proposal documents, the GED and HiSET pages) are not
+    held: no page fetched prints the address of the Department''s web site or of its adult education pages (the plan page and
+    its nodes print only the portal''s own footer and federal links, the Virginia Law portal''s pages print none), and an address
+    that is composed or guessed is not fetched. The corpus 1 seed list''s Department addresses are documents on career and technical
+    education, not adult education. Every plan item is held, so the plan''s own account of the program is. Lift: the owner supplies
+    the Department''s adult education page address (or a page of it that prints the links of its policies), then a new pass.'
+- text: 'Done-check classes for Virginia: (a) Title II plan items: held, 11 documents (PYs 2024-2027, Combined; the forms merged
+    from 7 nodes, with the four Section 427 questions). (b) Statutes: 7 held, listed above. (c) Rules: 8VAC20-30 held. (d) Agency
+    policy, manuals and other sub-statutory documents: none held (the Department''s site address is printed nowhere fetched).
+    (e) Title II grant competition: none held; no request for proposal is printed on any page fetched. Executive orders: none
+    looked for.'
