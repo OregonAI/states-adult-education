@@ -1,0 +1,1254 @@
+# Oregon seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the HECC and Department of Education index pages, the Oregon Administrative Rules list pages, the ORS chapter pages and the plan portal were fetched first through the Fetcher
+# (src/ingest.py make_fetcher) on 2026-12-14 and reconciled row by row (left_out below). Every url, title and citation was copied from bytes the Fetcher returned. A few candidate
+# files were also fetched to be judged (the left_out items say which); no address was fetched that a fetched page did not print. No drift run was made.
+# erf_id: the matching document in executive-regulatory-frameworks (public repo, documents looked up by citation; ORS 351.768 is not held there).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order) and no_text_pages (shared PDF reader).
+sources:
+- id: or-ors-336-145
+  sha256: "14120b36efe50264904283a86fd0becb66ea5929c0bbe1098d44ebeed3e79781"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors336.html
+  format: html
+  citation: ORS 336.145
+  title: 'ORS 336.145: Adult education classes; fees'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  - funding
+  - providers
+  recheck: monthly
+  slice:
+    section_start: '336.145'
+    section_end_before: '336.150'
+  erf_id: ors-336.145
+  why_relevant: 'School districts may establish adult education classes, employ personnel for them and charge fees. Scope
+    note: ORS chapter 336 is district school law; this one section is the adult education part.'
+- id: or-ors-341-317
+  sha256: "a351e628c3848d80e43ec22b43d553a51d729925f490f9560c3322727e9f1b2e"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors341.html
+  format: html
+  citation: ORS 341.317
+  title: 'ORS 341.317: Educational services to adults in custody at correctional institutions; reimbursement'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - corrections
+  - funding
+  recheck: monthly
+  slice:
+    section_start: '341.317'
+    section_end_before: '341.319'
+  erf_id: ors-341.317
+  why_relevant: Community colleges that deliver educational services to adults in custody are reimbursed from the Community
+    College Support Fund. The statute behind OAR 589-002-0700.
+- id: or-ors-341-441
+  sha256: "a351e628c3848d80e43ec22b43d553a51d729925f490f9560c3322727e9f1b2e"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors341.html
+  format: html
+  citation: ORS 341.441
+  title: 'ORS 341.441: Academic programs for adults in custody; limitations on programs'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  slice:
+    section_start: '341.441'
+    section_end_before: '341.442'
+  erf_id: ors-341.441
+  why_relevant: The Department of Corrections may agree with community colleges and others to offer academic programs to adults
+    in custody. Education of adults in custody is in scope by subject (owner ruling 2026-12-14).
+- id: or-ors-344-760-770
+  sha256: "7043002116104ba70a07602bfec6945cb8e503c9241ed1d2b61ba2773aef53b6"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors344.html
+  format: html
+  citation: ORS 344.760 to 344.770
+  title: 'ORS 344.760 to 344.770: Adult Literacy Act'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  slice:
+    section_start: '344.760'
+    section_end_before: '344.810'
+  erf_id:
+  - ors-344.760
+  - ors-344.765
+  - ors-344.770
+  why_relevant: 'The Adult Literacy Act: legislative findings, the coordination of community adult literacy services and the
+    short title. These three sections are a slice of ORS chapter 344, which corpus 1 (states-career-technical-education) holds
+    whole as or-ors-344; this corpus holds the slice again with its erf_id (spec, Corpus rules 4; owner decision 2).'
+  held_whole_in:
+    corpus: states-career-technical-education
+    id: or-ors-344
+- id: or-ors-350-175
+  sha256: "9ca213e24b6cb2659a0990e2ddeecc2197d4b24c04a51898dc26f8cb1b21fdd9"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors350.html
+  format: html
+  citation: ORS 350.175
+  title: 'ORS 350.175: Certificates for passing approved high school equivalency tests; rules; fees'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - hse
+  - governance
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: '350.175'
+    section_end_before: '350.176'
+  erf_id: ors-350.175
+  why_relevant: The Director of the Office of Community Colleges and Workforce Development may issue certificates for passing
+    approved high school equivalency tests, and the statute sets the Higher Education Coordinating Commission's rule and fee
+    powers over them. The authority behind OAR 589-007-0400 and 589-007-0500. The section's history note reads [Formerly 351.768],
+    the number OAR 589-007-0600 still cites.
+- id: or-ors-350-176
+  sha256: "9ca213e24b6cb2659a0990e2ddeecc2197d4b24c04a51898dc26f8cb1b21fdd9"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors350.html
+  format: html
+  citation: ORS 350.176
+  title: 'ORS 350.176: Unemancipated students may take high school equivalency test'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: '350.176'
+    section_end_before: '350.200'
+  erf_id: ors-350.176
+  why_relevant: A 16 or 17 year old who is not emancipated may take a high school equivalency test with a parent's or guardian's
+    consent. The slice ends at the caption STUDENT POLICIES (Generally), which the page prints after the section and the cut
+    cannot separate.
+- id: or-ors-421-074
+  sha256: "c8b67187887689f1c83053d651c63a04eaf413b4d19e4a2abb802b697aa3db4d"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors421.html
+  format: html
+  citation: ORS 421.074
+  title: 'ORS 421.074: Online access to educational and development programs; rules'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - corrections
+  recheck: monthly
+  slice:
+    section_start: '421.074'
+    section_end_before: '421.075'
+  erf_id: ors-421.074
+  why_relevant: The Department of Corrections must give adults in custody at two named facilities online access to educational
+    and development programs. The section is a printed Note that the Legislature did not add to chapter 421; the page says
+    so and the slice keeps that line.
+- id: or-ors-421-081
+  sha256: "c8b67187887689f1c83053d651c63a04eaf413b4d19e4a2abb802b697aa3db4d"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors421.html
+  format: html
+  citation: ORS 421.081
+  title: 'ORS 421.081: Correctional education system'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  slice:
+    section_start: '421.081'
+    section_end_before: '421.082'
+  erf_id: ors-421.081
+  why_relevant: The Administrator of Correctional Education plans and runs the correctional education system inside the adult
+    institutions.
+- id: or-ors-421-084
+  sha256: "c8b67187887689f1c83053d651c63a04eaf413b4d19e4a2abb802b697aa3db4d"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors421.html
+  format: html
+  citation: ORS 421.084
+  title: 'ORS 421.084: Adult basic skills development program; contents'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - corrections
+  - accountability
+  recheck: monthly
+  slice:
+    section_start: '421.084'
+    section_end_before: '421.085'
+  erf_id: ors-421.084
+  why_relevant: 'The adult basic skills development program for everyone in Department of Corrections custody: testing, mandatory
+    participation below an 8.0 grade equivalent, the exemptions. OAR 291-113-0005 implements it.'
+- id: or-oar-589-007-0400
+  sha256: "22a7abe1c9339ae533f8db7c857239c4620c7a0062b0b5fb6602dab50f1977e1"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0400
+  format: html
+  citation: OAR 589-007-0400
+  title: 'OAR 589-007-0400: Oregon GED® Program and Certificates of High School Equivalency'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - hse
+  - governance
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  erf_id: oar-589-007-0400
+  why_relevant: 'The Commission''s rule on the Oregon GED program: the test series, who may take it in Oregon (age 18, or
+    16 and over with a parent''s permission, marriage or emancipation), and the Certificate of High School Equivalency. The
+    Oregon Department of Education''s pages print its link as OAR 589-077-0400; the link goes to this rule (note 04''s open
+    point is settled).'
+- id: or-oar-589-007-0500
+  sha256: "382432ce27016beb187b677c4dada394ec3e52f0aaa143fb79cc1393eb2ae142"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0500
+  format: html
+  citation: OAR 589-007-0500
+  title: 'OAR 589-007-0500: State GED Fees'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  erf_id: oar-589-007-0500
+  why_relevant: The state fees for the GED tests and certificates.
+- id: or-oar-589-007-0600
+  sha256: "69e80c32251a010d75ad9e475c29d94de76d4c4928150276dc53ce6543ec3548"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0600
+  format: html
+  citation: OAR 589-007-0600
+  title: 'OAR 589-007-0600: Adult High School Diploma Program'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - adult-diploma
+  - governance
+  - providers
+  recheck: monthly
+  erf_id: oar-589-007-0600
+  why_relevant: 'The rule that sets the Adult High School Diploma program: its purpose, its definitions and the requirements
+    for a community college''s approved program. It cites ORS 351.768, a number that now prints only as a former provision
+    of ORS 350.175.'
+- id: or-oar-589-002-0700
+  sha256: "d23c462c060d4c3c6d609a4177c0d6c55ab39913295885112ea96bf60c368053"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-002-0700
+  format: html
+  citation: OAR 589-002-0700
+  title: 'OAR 589-002-0700: Community College Services for Adults in Custody of State Penitentiary and Correctional Institutions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - corrections
+  - funding
+  recheck: monthly
+  erf_id: oar-589-002-0700
+  why_relevant: The Commission's rule on adult basic education for adults in custody, implementing ORS 341.317.
+- id: or-oar-589-006-0400
+  sha256: "62b41aeae4f69f06cb5e341654edf33f9580ebc588400bfbd6ff8b45014f2348"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0400
+  format: html
+  citation: OAR 589-006-0400
+  title: 'OAR 589-006-0400: Approval of Other Education Courses'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - adult-diploma
+  - governance
+  recheck: monthly
+  erf_id: oar-589-006-0400
+  why_relevant: 'The Commission''s delegation to the Office to approve other education courses, with the standards: courses
+    for adults, including adult basic education and adult high school completion. Approval is what lets a community college
+    receive state funding for them.'
+- id: or-oar-291-113-0005
+  sha256: "49f4c7b162f5ce199310989146decf69f49603286127bf62e68d6e7782183b19"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=291-113-0005
+  format: html
+  citation: OAR 291-113-0005
+  title: 'OAR 291-113-0005: Authority, Purpose and Policy'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Corrections
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  erf_id: oar-291-113-0005
+  why_relevant: 'Division 113 of the Department of Corrections'' rules, the education and training programs: authority, purpose
+    and policy, including mandatory adult basic skills development below the 8.0 grade equivalent (implements ORS 421.084).'
+- id: or-oar-291-113-0010
+  sha256: "3930624618a88ee4ac5fa822f3b0dd676a728739a53b9eae45485377fab4b084"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=291-113-0010
+  format: html
+  citation: OAR 291-113-0010
+  title: 'OAR 291-113-0010: Definitions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Corrections
+  tags:
+  - corrections
+  recheck: monthly
+  erf_id: oar-291-113-0010
+  why_relevant: Definitions for the Department of Corrections' education rules, including Adult Basic Education (ABE, also
+    called Adult Basic Skills Development) and Reading Literacy.
+- id: or-oar-291-113-0035
+  sha256: "e33882d841795b8251e4a243cfc406ac32d6bc52c243a44c0bd88ba460df0181"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=291-113-0035
+  format: html
+  citation: OAR 291-113-0035
+  title: 'OAR 291-113-0035: Adult Basic Education (ABE) Programs'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Corrections
+  tags:
+  - corrections
+  - accountability
+  recheck: monthly
+  erf_id: oar-291-113-0035
+  why_relevant: 'How the Department of Corrections runs adult basic education: need, placement by assessment, the mandatory
+    reading program and the review after a year without a level gain.'
+- id: or-abs-policy-manual-2026-27
+  sha256: "b96ff7d77698457ddae6abe66f01f49a759a9f0f312e5ecd0d31ef756188deef"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/adult-basic-skills/2026-2027%20ABS%20Policy%20Manual%20updated%20formatting%20only%207.30.pdf
+  format: pdf
+  citation: Oregon ABS Policy Manual 2026-27
+  title: 2026-27 Policy Manual, Oregon Adult Basic Skills, Title II Adult Education and Family Literacy Grant
+  identity_text: 2026-27 POLICY MANUAL OREGON ADULT BASIC SKILLS
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  - providers
+  - accountability
+  - funding
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The state's policy manual for its Title II Adult Education and Family Literacy grant, effective July 1, 2026
+    to June 30, 2027. Staff names and contact lines print in it and are kept as published.
+- id: or-oregon-assessment-policy-2026-27
+  sha256: "53f537f4167fedb7ed38bbc00056cd39712e72c25c8aca87bc93a2bca946dc79"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/abs-resources/Oregon%20Assessment%20Policy%202026-2027.pdf
+  format: pdf
+  citation: Oregon WIOA Title II Assessment Policy PY 2026-2027
+  title: WIOA Title II Assessment Policy PY 2026-2027
+  identity_text: WIOA TITLE II Assessment Policy PY 2026
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The state''s assessment policy: the state context, which assessments are permitted, who is tested and when
+    (pretests, posttests, periods of participation), and the alignment of scores with National Reporting System levels.'
+- id: or-data-manual-2025-26
+  sha256: "cca47eb1b2f34b0035ddc6d2cf22b2f10be1f0ab94ff8cc761747aab1087ffc1"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/abs-resources/2025-26%20Oregon%20Data%20Manual%20for%20WIOA%20Title%20II%20Providers.pdf
+  format: pdf
+  citation: Oregon Data Manual for WIOA Title II Providers 2025-26
+  title: 2025-26 Data Manual for WIOA Title II Providers in Oregon
+  identity_text: 2025-26 DATA MANUAL FOR WIOA TITLE II PROVIDERS IN OREGON
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: 'How providers collect student data and keep it accurate: data element definitions, Oregon-specific definitions,
+    data integrity checks and measurable skill gains. It is effective July 1, 2025 to June 30, 2026, and the HECC page still
+    lists it as the current data manual; no 2026-27 edition was found on the page.'
+- id: or-oaccrs-language-arts-handbook
+  sha256: "7ebd9d9e400c64d92f993e3b43d0484259ec3f308cbad7cc262156496d6baa62"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/abs-resources/OACCRS-LA%20Handbook%20for_2026_ADA.pdf
+  format: pdf
+  citation: OACCRS Language Arts Handbook (updated and published July 1, 2025)
+  title: 'Oregon Adult College and Career Readiness Standards (OACCRS): Language Arts Handbook'
+  identity_text: 'OREGON ADULT COLLEGE & CAREER READINESS STANDARDS (OACCRS): Language Arts Handbook'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Oregon's adult content standards for English language arts, the standards document itself.
+- id: or-oaccrs-mathematics-handbook
+  sha256: "0543d29e5fae5b1083838e37afeaa7cb5d00e7752800175eb9b9e8916e4980fa"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/abs-resources/OACCRS%20Mathematics%20Handbook%20Updated%20for%20July%201%202025.pdf
+  format: pdf
+  citation: OACCRS Mathematics Handbook (updated for July 1, 2025)
+  title: 'Oregon Adult College and Career Readiness Standards (OACCRS): Mathematics Handbook'
+  identity_text: OACCRS
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Oregon's adult content standards for mathematics. The reader refuses the file's last page as having no text
+    layer; the seed names that page (no_text_pages) after it was rendered and found blank.
+  no_text_pages:
+  - 140
+- id: or-oaelps-handbook
+  sha256: "e3a943e599d67802ed1fb4a510d8baee620e235453631c4504247e37d9148260"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/abs-resources/OAELPS%20Handbook%20Updated%20for%20July%201%202025.pdf
+  format: pdf
+  citation: OAELPS Handbook (updated and published July 1, 2025)
+  title: Oregon Adult English Language Proficiency Standards (OAELPS) Handbook
+  identity_text: OREGON ADULT ENGLISH LANGUAGE PROFICIENCY STANDARDS (OAELPS)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: Oregon's adult English language proficiency standards, for English language acquisition and IELCE programs
+    under Title II.
+- id: or-abs-pd-plan-2022-2027
+  sha256: "8f842c62d25fbd7bf4755b3703fbdc1ae6ad590485b119154ad8745f0d283973"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/ABS/2022-2027_PD_Plan_Framework.pdf
+  format: pdf
+  citation: Oregon ABS Professional Development Plan and Framework 2022-2027 (published March 2023)
+  title: Oregon Adult Basic Skills Professional Development Plan and Framework 2022-2027
+  identity_text: Professional Development Plan and Framework
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The state's plan for professional learning and development for adult basic skills staff, a state leadership
+    activity under section 223. It names the IET Design Toolkit as one resource (the toolkit itself is left out, see left_out).
+- id: or-ahsd-program-manual-2026-27
+  sha256: "e9858f4af601747ec493fc196c8df8346bf361e9e9a3d52396f0dad28bbfeba5"
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/ahsd-resources/Program%20Manual%20AHSD%202026-27.pdf
+  format: pdf
+  citation: Oregon Adult High School Diploma 2026-27 Program Manual (revised 5/15/2026)
+  title: Oregon Adult High School Diploma 2026-27 Program Manual
+  identity_text: Oregon Adult High School Diploma
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - adult-diploma
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: 'The program manual for approved Adult High School Diploma programs: certification, program plan requirements,
+    accountability. It carries Appendices A to K in full, which the HECC page also posts as separate files.'
+- id: or-ode-ged-option-faq
+  sha256: "75a132e26a41235366b34e1e0e63eb2f5e8109b8eb3dcb0251f17af9e56e4233"
+  url: https://www.oregon.gov/ode/learning-options/GED/Documents/Oregon%20GED%20Option%20Program%20Questions%20and%20Answers%20for%20website.pdf
+  format: pdf
+  citation: Oregon GED Option Program Questions and Answers (updated 8-1-2024)
+  title: Oregon GED Option Program Questions and Answers
+  identity_text: Oregon GED Option Program Questions and Answers
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Department of Education's answers on the GED Option, the program for 16 and 17 year olds, under the 2026-12-14
+    ruling that the GED Option is in by subject.
+- id: or-ode-ged-resources-for-testers
+  sha256: "f71bd2fab3e798947adcee1c0e0d3340bec65b178813c6059ae9c2e50dcff7f8"
+  url: https://www.oregon.gov/ode/learning-options/GED/Pages/Resources-for-Testers.aspx
+  format: html
+  citation: 'ODE, Oregon GED Option Program: Resources for Testers'
+  title: Resources for Testers (age 16-18), Oregon GED Option Program
+  identity_text: GED Option / High School Equivalency Programs (for youth ages 16-18)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Who between 16 and 18 may test, and the links a tester needs. The page's related rule prints OAR 589-077-0400,
+    a label that links to OAR 589-007-0400.
+- id: or-ode-ged-resources-for-districts
+  sha256: "00fd371e5c752d76979d96153795b9f2b82b94f66a67230db72f1606fce31f1a"
+  url: https://www.oregon.gov/ode/learning-options/GED/Pages/Resources-for-Districts-and-Education-Service-Districts.aspx
+  format: html
+  citation: 'ODE, Oregon GED Option Program: Resources for Districts and Education Service Districts'
+  title: Resources for Districts and Education Service Districts, Oregon GED Option Program
+  identity_text: School districts, education service districts, community-based organizations, and charter schools may operate
+    high school equivalency programs
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: What a district, education service district or school may do to run a GED Option program, including how it
+    earns State School Fund money.
+- id: or-rfa-26-011-title-ii-comprehensive
+  sha256: "0d8a39ce6582adc667a5524b1f4bf64bd1af50d92df02d6424791fe0cb69b2bc"
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/26-011-RFA%20WIOA%20II%20ABS%202027-2032%20Comprehensive%20RFA.pdf
+  format: pdf
+  citation: 'RFA #26-011'
+  title: 'Request for Applications #26-011: WIOA Title II ABS Grants, Comprehensive'
+  identity_text: 'Request for Applications (“RFA”) #26-011'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The competition for Oregon''s 2027-2032 comprehensive Title II grants: who may apply, scoring, the grant
+    terms. It governs the next grant period; the 2022 competition for the period now running is not on the HECC page (see
+    left_out). The cover prints Applications Due 2/5/2026 and the HECC page says 2/5/2027; both are mirrored as printed.'
+- id: or-rfa-26-094-title-ii-corrections
+  sha256: "2832941b2667f44e72741818723c9e74baf256633743037d27eb81d0cfa83eaf"
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/26-094-RFA%20WIOA%20II%20ABS%202027-2032%20Corrections.pdf
+  format: pdf
+  citation: RFA 26-094
+  title: 'Request for Applications 26-094: WIOA Title II ABS Grants, Corrections'
+  identity_text: Request for Applications (“RFA”) 26-094
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - corrections
+  recheck: quarterly
+  why_relevant: The competition for the 2027-2032 Title II corrections education grants (section 225). Same dating note as
+    RFA 26-011.
+- id: or-rfa-26-095-title-ii-ielce
+  sha256: "ac91b1d53c5e96157a009a539cb73726a7baf3adcc3f1fd3e433cf71f55a9f86"
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/26-095-RFA%20WIOA%20II%20ABS%202027-2032%20IELCE%20RFA.pdf
+  format: pdf
+  citation: 'RFA #26-095'
+  title: 'Request for Applications #26-095: WIOA Title II ABS Grants, Integrated English Literacy and Civics Education (IELCE)'
+  identity_text: 'Request for Applications (“RFA”) #26-095'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - english-language
+  recheck: quarterly
+  why_relevant: 'The competition for the 2027-2032 IELCE grants (section 243). The HECC page labels this file 26-295-RFA;
+    the file prints #26-095.'
+- id: or-title-ii-plan-b5b-i
+  sha256: "959fa1333bb09699be5ba367d35fa524abd98d70f3d803925100689a060495af"
+  url: https://wioaplans.dol.gov/node/600191
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text
+    for the section 231 competition.
+- id: or-title-ii-plan-b5b-ii
+  sha256: "059e29952ddfc96dc9f7a3bf1e8b17361f5836f10d02111d0e890b34d3f8cdbd"
+  url: https://wioaplans.dol.gov/node/600476
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements,
+    III.b.5.B.ii).
+- id: or-title-ii-plan-a
+  sha256: "90fd65046d6bfa05d40da37d30b870a372db73df06c828eb943d5cefb5054b67"
+  url: https://wioaplans.dol.gov/node/614726
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: or-title-ii-plan-b
+  sha256: "e2401e8dad626c411b19583601948f02d4eab2dd698446fae7227555e942d939"
+  url: https://wioaplans.dol.gov/node/615011
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The text
+    is mirrored as published, and it still mentions the 2022 competition and the Unified State Plan.
+- id: or-title-ii-plan-c
+  sha256: "babd06ba77cc19222b2b857aaaa7865570e7fa5291163ac4f12d6aa7298d7641"
+  url: https://wioaplans.dol.gov/node/615296
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c).
+- id: or-title-ii-plan-d
+  sha256: "cadbe9e8e916fba32ae48f3e016ce516f3a200f8208139e6af179944d069961e"
+  url: https://wioaplans.dol.gov/node/615581
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: or-title-ii-plan-e1
+  sha256: "97c64dc9e7b6febeef415bb998d7c08c1e2afc8843c71d337cc864d15b1f85ed"
+  url: https://wioaplans.dol.gov/node/615866
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section
+    223 of WIOA
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: or-title-ii-plan-e2
+  sha256: "2267d2b2e3d663f3d3f44810871dc6c8c8e01606b4c5cec8c98ed7b07045ded6"
+  url: https://wioaplans.dol.gov/node/616151
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section
+    223 of WIOA, if applicable
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: or-title-ii-plan-f
+  sha256: "6c6717c5911a7a6a768ec9273117705220bc2e686421f7af3f6bb2f4de8ee3f0"
+  url: https://wioaplans.dol.gov/node/616436
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: or-title-ii-plan-indicators
+  sha256: "e1a269beff563683aebda7bbb0999d4c4f99703d3fdfc0a5b4c2377912d8241d"
+  url: https://wioaplans.dol.gov/node/618146
+  format: html
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table with a footnote.
+- id: or-title-ii-plan-forms
+  sha256: "ddbee1a05fd85dba596c068fb8f14ad46ce35494cf74808f434b319c36c07b74"
+  url: https://wioaplans.dol.gov/node/616721
+  format: html
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617006
+  - https://wioaplans.dol.gov/node/617291
+  - https://wioaplans.dol.gov/node/617576
+  - https://wioaplans.dol.gov/node/617861
+  citation: Oregon WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Oregon PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer.
+    The five portal nodes are 616721, 617006, 617291, 617576 and 617861.'
+- id: watch-or-plan-page
+  url: https://wioaplans.dol.gov/node/585371
+  format: html
+  citation: Oregon 2026 plan page on the DOL State Plan Portal
+  title: Oregon PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-adult-basic-skills
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/adult-basic-skills.aspx
+  format: html
+  citation: HECC, Adult Basic Skills page
+  title: Adult Basic Skills (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-abs-resources
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/abs-resources.aspx
+  format: html
+  citation: HECC, ABS Resources page
+  title: ABS Resources (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-hs-equivalency
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/hs-equivalency.aspx
+  format: html
+  citation: HECC, Oregon High School Equivalency page
+  title: Oregon High School Equivalency (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-ahsd-resources
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/ahsd-resources.aspx
+  format: html
+  citation: HECC, AHSD Resources page
+  title: Adult High School Diploma Resources (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-ged-option-program
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Pages/GED-option-program.aspx
+  format: html
+  citation: HECC, GED Option Program page
+  title: GED Option Program (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-abs-professional-development
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/abs-professional-development.aspx
+  format: html
+  citation: HECC, ABS Professional Development page
+  title: ABS Professional Development (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-grants-contracts
+  url: https://www.oregon.gov/highered/about/pages/grants-contracts.aspx
+  format: html
+  citation: HECC, Grant and Contract Opportunities page
+  title: Grant and Contract Opportunities (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-hecc-rules-statutes
+  url: https://www.oregon.gov/highered/about/Pages/rules-statutes.aspx
+  format: html
+  citation: HECC, Rules and Statutes page
+  title: Rules and Statutes (HECC)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-ode-ged
+  url: https://www.oregon.gov/ode/learning-options/GED/Pages/default.aspx
+  format: html
+  citation: ODE, Oregon General Equivalency Diploma (GED) page
+  title: Oregon General Equivalency Diploma (GED) (ODE)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-ode-ged-statutes-rules
+  url: https://www.oregon.gov/ode/learning-options/GED/Pages/Relevant-Statutes-and-Rules.aspx
+  format: html
+  citation: ODE, GED Relevant Statutes and Rules page
+  title: Relevant Statutes and Rules (ODE GED)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: watch-or-oard-589-div-7
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2686
+  format: html
+  citation: OAR chapter 589, division 7 listing
+  title: Oregon Administrative Rules, chapter 589, division 7 (Programs)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
+    a document.'
+- id: or-nrs-federal-reporting-tables-2026-05
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/adult-basic-skills/NRS-Federal-Reporting-Tables-May-2026-508.pdf
+  format: pdf
+  citation: NRS Federal Reporting Tables, May 2026 (repost)
+  title: NRS Federal Reporting Tables, May 2026 (HECC repost of Appendix D of the NRS Technical Assistance Guide)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - accountability
+  - repost
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'A repost on the state''s site of the federal blank reporting tables (Appendix D of the National Reporting
+    System Technical Assistance Guide, AEFLA Information Collection OMB 1830-0027). The file is a set of blank tables with
+    no state text; federal text belongs to federal-reference. Lift: the owner decides to hold reposted federal tables, or
+    the state posts a filled state table.'
+- id: or-abs-pd-handbook
+  url: https://docs.google.com/document/d/16pl1QwwPb-lN3gvIbvpiXh38cY83sYMECR88I6-oYWI/edit?usp=sharing
+  format: html
+  citation: Oregon ABS Professional Development Handbook
+  title: ABS Professional Development Handbook
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - standards-instruction
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'The HECC page links this handbook as a Google Doc on a third-party host, not an official state site, and the
+    fetcher is not pointed at it. Lift: HECC posts the handbook as a file on oregon.gov, or the owner approves the Google
+    Docs host for this source.'
+- id: or-rfa-26-011-attachment-a
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/26-011%20ATTACHMENT%20A%20WIOA%20II%20ABS%202027-2032%20Comprehensive%20Application.docx
+  format: docx
+  citation: RFA 26-011, Attachment A, application form
+  title: 'RFA 26-011 (Comprehensive): Attachment A, application form'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank application form the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
+    Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-011-attachment-e
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/26-011%20ATTACHMENT%20E%20WIOA%20II%20ABS%202027-2032%20Comprehensive%20Uniform%20Grant%20Budget%20Template.xlsx
+  format: xlsx
+  citation: RFA 26-011, Attachment E, uniform grant budget template
+  title: 'RFA 26-011 (Comprehensive): Attachment E, uniform grant budget template'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank budget template the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
+    Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-011-attachment-f
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/ATTACHMENT%20F%20Application%20Certification%20Sheet.pdf
+  format: pdf
+  citation: RFA 26-011, Attachment F, application certification sheet
+  title: 'RFA 26-011 (Comprehensive): Attachment F, application certification sheet'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank certification sheet the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents
+    (G8). Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-094-attachment-a
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/26-094%20ATTACHMENT%20A%20WIOA%20II%20ABS%202027-2032%20Corrections%20Application.docx
+  format: docx
+  citation: RFA 26-094, Attachment A, application form
+  title: 'RFA 26-094 (Corrections): Attachment A, application form'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - corrections
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank application form the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
+    Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-094-attachment-e
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/26-094%20ATTACHMENT%20E%20WIOA%20II%20ABS%202027-2032%20Corrections%20Uniform%20Grant%20Budget%20Template.xlsx
+  format: xlsx
+  citation: RFA 26-094, Attachment E, uniform grant budget template
+  title: 'RFA 26-094 (Corrections): Attachment E, uniform grant budget template'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - corrections
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank budget template the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
+    Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-094-attachment-f
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/ATTACHMENT%20F%20Application%20Certification%20Sheet.pdf
+  format: pdf
+  citation: RFA 26-094, Attachment F, application certification sheet
+  title: 'RFA 26-094 (Corrections): Attachment F, application certification sheet'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - corrections
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank certification sheet the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents
+    (G8). Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-095-attachment-a
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/26-095%20ATTACHMENT%20A%20WIOA%20II%20ABS%202027-2032%20IELCE%20Application.docx
+  format: docx
+  citation: RFA 26-095, Attachment A, application form
+  title: 'RFA 26-095 (IELCE): Attachment A, application form'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - english-language
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank application form the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
+    Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-095-attachment-e
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/26-095%20ATTACHMENT%20E%20WIOA%20II%20ABS%202027-2032%20IELCE%20Uniform%20Grant%20Budget%20Template.xlsx
+  format: xlsx
+  citation: RFA 26-095, Attachment E, uniform grant budget template
+  title: 'RFA 26-095 (IELCE): Attachment E, uniform grant budget template'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - english-language
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank budget template the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
+    Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-rfa-26-095-attachment-f
+  url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/ATTACHMENT%20F%20Application%20Certification%20Sheet.pdf
+  format: pdf
+  citation: RFA 26-095, Attachment F, application certification sheet
+  title: 'RFA 26-095 (IELCE): Attachment F, application certification sheet'
+  doc_type: grant_competition
+  jurisdiction: oregon
+  issuing_body: Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - funding
+  - providers
+  - english-language
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the page as a blank certification sheet the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents
+    (G8). Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
+- id: or-ode-ged-option-application
+  url: https://www.oregon.gov/ode/learning-options/GED/Documents/GED%20Option%20Program%20Application%202024.docx
+  format: docx
+  citation: ODE, GED Option Program Application
+  title: GED Option Program Application (ODE, Oregon GED Option Program)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
+    the owner decides to hold blank forms.'
+- id: or-ode-ged-request-additional-site
+  url: https://www.oregon.gov/ode/learning-options/GED/Documents/Request%20for%20Additional%20GED%20Option%20site.docx
+  format: docx
+  citation: ODE, Request for Additional GED Program Site
+  title: Request for Additional GED Program Site (ODE, Oregon GED Option Program)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
+    the owner decides to hold blank forms.'
+- id: or-ode-ged-site-closure-notification
+  url: https://www.oregon.gov/ode/learning-options/GED/Documents/Notification%20of%20GED%20Option%20Site%20Closure.docx
+  format: docx
+  citation: ODE, Notification of Site Closure
+  title: Notification of Site Closure (ODE, Oregon GED Option Program)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
+    the owner decides to hold blank forms.'
+- id: or-ode-ged-parent-permission-form
+  url: https://www.oregon.gov/ode/learning-options/GED/Documents/Parent%20or%20Guardian%20Consent%20Form%20for%20underage%20GED%20tester_fillable.pdf
+  format: pdf
+  citation: ODE, Parent/Guardian Permission Form
+  title: Parent/Guardian Permission Form (ODE, Oregon GED Option Program)
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it; the stub_reason
+    says why it has no document and what would lift it.
+  stub: true
+  stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
+    the owner decides to hold blank forms.'
+left_out:
+- text: 'HECC ''Rules and Statutes'' page, reconciled row by row (fetched 2026-12-14). It lists ORS chapters 350, 341, 345,
+    348, 352, 353 and 660 and OAR chapters 575, 583, 589 and 715. Chapters 341 and 350 are read and seeded by section (see
+    the entries). Chapters 345, 348, 352, 353 and 660 were not fetched: no adult education page, ODE page, rule or plan item
+    names a section of them, so there is no address for them in this seed list; the owner can name a section to add (a lead
+    from the ERF index: ORS 660.353, workforce services). OAR chapters 575 and 583 were not fetched for the same reason.'
+- text: 'OAR chapter 715 (HECC; the list page was read): its divisions 1, 11, 12, 13, 15, 17, 20, 25, 30, 45, 100, 101 and
+    102 have no rule whose title is about adult education, high school equivalency or adults in custody. Reconciled, none
+    seeded.'
+- text: 'OAR chapter 589, rows reconciled from the chapter''s list page. Seeded: 589-002-0700, 589-006-0400, 589-007-0400,
+    589-007-0500, 589-007-0600. Out by subject (they apply to every program, so they go to the corpus that owns the subject,
+    or they are about other programs): division 1 (589-001-0000 to 0300, procedure and definitions); 589-002-0100 to 0130,
+    0200, 0300, 0500, 0600, 0800 and 0900 (community college funding, reimbursement, contracts, audit and reporting; 589-002-0600
+    was read and names adult basic education funds in one subsection only); division 3 (capital); division 4 (student records);
+    division 5 (district formation); 589-006-0050, 0100, 0150, 0200, 0300 and 0350 (general and career and technical course
+    and program approval); 589-007-0100 to 0180 (apprenticeship related training), 0300 (veterans programs), 0700 (National
+    Career Readiness Certificate, out of scope in the domain pack) and 0800 (on-the-job training); division 8 (personnel);
+    division 9 (immunizations).'
+- text: 'OAR 589-020-0300, 0320 and 0330 (WIOA non-criminal complaint procedure against the Commission, Social Security numbers,
+    confidentiality): known by title from the chapter list, not fetched. They cover every WIOA program, not Title II alone,
+    and no Title II document or seeded rule cites them. Lift: the owner names them.'
+- text: The Department of Education's printed link 'OAR 589-077-0400' (labelled 'Requirements for testers under 18' on the
+    Relevant Statutes and Rules page and 'Requirements' on the two resource pages) resolves, when followed, to the page of
+    OAR 589-007-0400; there is no OAR 589-077-0400. The rule is seeded as or-oar-589-007-0400. This settles the open point
+    in note 04.
+- text: 'OAR 581-022-2025 (Credit Options), printed on the Department of Education''s Relevant Statutes and Rules page: a
+    general high school diploma credit rule that applies to all districts; out by the all-programs rule (reconciled in the
+    boundary register, G13 row 5.3). OAR 581-022-2000 (diploma requirements) and 581-021-0076 are cited by the AHSD rule and
+    the manual and are likewise general K-12 rules.'
+- text: 'Department of Corrections, OAR 291-113: seeded 0005, 0010 and 0035. Not seeded: 291-113-0015 (post-secondary education),
+    0021 (work-based education) and 0030 (vocational and apprenticeship), which are career and technical or college programs
+    for adults in custody and belong to corpus 1 or corpus 3; they were found by a search of the executive-regulatory-frameworks
+    index and were not fetched.'
+- text: 'ORS sections found as leads in the executive-regulatory-frameworks index and not seeded: ORS 350.018 (educational
+    attainment goals for adult Oregonians not enrolled in school; the chapter 350 page was read; the text uses none of the
+    domain pack''s adult education terms, so it goes to the postsecondary attainment corpus), ORS 350.075 (Commission powers;
+    applies to all programs) and ORS 350.432 (developmental education and placement tests at public institutions of higher
+    education, which accepts a GED certificate; a corpus 3 provision). ORS 421.121 (sentencing credit), 339.460 and 339.505
+    to 339.520 (school enrollment and student accounting), 417.859 (youth reengagement), 411.139, 329.007, 326.310 and 807.066
+    were found only as leads and were not fetched: none was named on an adult education page. ORS 351.768 is not held: it
+    prints only as a former provision (renumbered to ORS 350.175 in 2015) and the Executive Regulatory Frameworks corpus holds
+    no ORS 351; OAR 589-007-0600 still cites the old number, mirrored as published.'
+- text: 'OAR 166-450 (records retention) and OAR 291-097 appeared as leads in the ERF index and were not fetched: records
+    and general Department of Corrections rules, not adult education.'
+- text: 'The IET (Integrated Education and Training) Toolkit and its parts on the HECC ABS Resources page (How to Use the
+    IET Toolkit, Understanding IETs in Oregon, the other numbered sections and the combined file), the IET Frequently Asked
+    Questions, the IETs in Oregon brief and the list of IETs offered by college (a workbook): out under owner ruling G3 (the
+    toolkit is mirrored only where a state instrument requires its use). The ABS Policy Manual does not print the word toolkit,
+    no plan node or rule seeded here requires it, and only the Professional Development Plan lists the IET Design Toolkit
+    as a resource. Lift: an instrument that requires the toolkit''s use, or the owner''s decision to hold it.'
+- text: 'HECC ABS Resources page, other files (listed on the page, reconciled): the Master Calendar 2026-2027, provider lists
+    (ABE 2026-27, AHSD 2023), the software list, Federal Table 7, the Burlington reporting file, the Assessment Signature
+    Form, the Local Lead report and position description, the financial forms (reimbursement, budget amendment, timeline rules,
+    FFSR, funds expended), the Policy Manual Changes file and the Assessment Policy change list (change lists, G3 default),
+    the Data Quality Standards Checklist, Collecting Barriers to Employment (an excerpt of the federal NRS guidance) and Saving
+    Exit Populations in TOPSpro Enterprise (a software how-to): calendars and provider lists are out of scope by the domain
+    pack; the others are forms, checklists or software instructions, not instruments. Two of them (Collecting Barriers and
+    Saving Exit Populations) were fetched once to judge them.'
+- text: 'The 12 separate Adult High School Diploma appendix files on the HECC AHSD Resources page (Appendices A to K, with
+    F and F1): each appendix is held whole inside the Program Manual (or-ahsd-program-manual-2026-27), whose text was compared
+    with the files (the six-word-sequence overlap was 71 to 100 percent per file, measured on pdftotext -layout output). They were fetched once to apply G3 and
+    are not seeded separately; a separate file would double the text.'
+- text: 'NRS Technical Assistance Guide (National Reporting System, nrsweb.org): a federal document held by federal-reference,
+    not an Oregon instrument. Not fetched. The HECC repost of its Appendix D is a stub (or-nrs-federal-reporting-tables-2026-05).'
+- text: 'HECC ABS Technical Assistance Providers Additional Information (December 11, 2026, a file on the RFA 26-011 page):
+    a list of providers with contractor contacts; out by type (provider list). It was fetched once to judge it.'
+- text: 'The December 4, 2026 information session slides and video recording on the HECC Grant and Contract Opportunities
+    page: a slide deck and a recording, not the competition''s instrument; the video is not text.'
+- text: 'The 2022 competition (the NOFO) for the Title II grants of the period now running, 2022-2027: not on the HECC Grant
+    and Contract Opportunities page, which lists only the three open 2027-2032 requests for applications. Owner decision to
+    make: spec G8 holds the competition ''in force for the current grant period'', and this one is not published where the
+    page was read. Lift: CCWD names where the 2022 competition is posted, or posts it.'
+- text: 'The three 2027-2032 requests for applications (RFA 26-011, 26-094 and 26-095) are seeded but belong to the next grant
+    period (starting July 2027), not the one now running. Whether a competition in progress counts as ''in force'' under G8
+    is the owner''s decision. The RFA covers print ''Applications Due: 2/5/2026'' and ''Date Issued: 11/23/2026''; the HECC
+    page says due 2/5/2027. Mirrored as printed.'
+- text: 'Other grant and contract competitions on the HECC page (Oregon Conservation Corps, Oregon Youth Corps, AmeriCorps,
+    State Apprenticeship Expansion, and others): not adult education.'
+- text: 'HECC ABS Annual Conference page and the Oregon ABS Conference pages (an events page), the ABS Professional Development
+    Calendar (a Google Sheet on a third-party host) and the ABS Professional Development page''s other links: events and calendars,
+    out by the domain pack. The Professional Development Handbook (a Google Doc) is a stub. The OCABSD page: not fetched,
+    a directors'' association page that is not a state instrument.'
+- text: 'Department of Education GED pages: the landing page (Oregon General Equivalency Diploma (GED)) and Relevant Statutes
+    and Rules are index pages (watch_only); the two resource pages and the FAQ are seeded; the four forms the pages link are
+    stubs. The GED Option Program page on the HECC site (an index page) is watch_only. ged.com, the GED test vendor''s state
+    policy pages and its tester pages: out by the domain pack (vendor material); not fetched.'
+- text: The HECC High School Equivalency page lists a testing-centre list and links to the vendor; testing-centre lists are
+    provider lists and out by the domain pack.
+- text: 'Oregon Department of Education adult-related material found only as links on the pages above and not fetched: the
+    Correctional, Hospital and Treatment Sites (CHaTS) page and the Oregon Diploma page, which are ODE''s general programs;
+    the K-12 corpus owns them.'
+- text: 'The Oregon Legislature''s 2026 session changes: the 2026 Oregon Laws amended-and-repealed table is not watched in
+    this seed list (it is corpus 1''s watch entry, watch-or-2026-orlaw-ar); the ORS chapters seeded here print the 2025 Edition
+    and carry no 2026 amendments. Lift: a drift run after a 2026 amendment of a seeded section (the owner''s schedule).'

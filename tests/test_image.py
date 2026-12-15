@@ -204,13 +204,13 @@ tags: [hse]
 
 ## Full text
 
-High school equivalency testing for adult education learners.
+High school equivalency testing for adult education learners. Marker word: quillfeather.
 """
 
 
 def test_server_answers_from_the_image_context_alone(image_tree):
     """No `_meta/snapshots`, no prebuilt index: the framework must build its index from the
-    content roots and serve search and full text from it. The repo holds no document yet, so one synthetic document is
+    content roots and serve search and full text from it. One synthetic document is
     written into this temporary copy of the context (corpus 1 ran this over its 1,800 documents)."""
     assert not (image_tree / "_meta" / "snapshots").exists()
     folder = image_tree / "statutes" / "oregon"
@@ -224,7 +224,9 @@ def test_server_answers_from_the_image_context_alone(image_tree):
     # healthcheck runs against fts.db
     db = sqlite3.connect(f"file:{image_tree}/_meta/.cache/fts.db?mode=ro", uri=True)
     assert db.execute("select count(*) from docs").fetchone()[0] == on_disk
-    hits = fw.search_corpus("high school equivalency", limit=3)
+    # Searched by a word only the synthetic document holds: since Oregon's documents landed, "high school equivalency"
+    # also ranks Oregon's own rule first, so the old query no longer singled the synthetic document out.
+    hits = fw.search_corpus("quillfeather", limit=3)
     assert hits, hits
     assert hits[0]["id"] == "or-synthetic-statute"
     doc = fw.get_document(hits[0]["id"], part="auto")
