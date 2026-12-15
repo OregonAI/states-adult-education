@@ -53,3 +53,37 @@ document was requested. **Lift: the owner names the official address of each**; 
   competition planned for spring 2025 (item b, as published; the plan is not corrected here). That RFA, if posted, is class (e) for the owner's
   address.
 - The representative node prints the Division director's name and email as published (G5).
+
+## 7. Fill pass (2026-12-15 UTC): the Department's Adult Education Division
+
+Sections 1 to 6 describe the first pass, which had no starting address for a state host. The fill pass was given starting addresses
+(leads from a web search): the HSE page, two PDFs, two State Records Center rule pages. Each was fetched once through `make_fetcher`;
+from there only links printed on fetched official pages were followed. Section 5's "not held" is superseded where this section holds
+something; it still stands for statutes and for the Division's assessment, distance education, data and business-procedure policies.
+
+**Code.** `src/states/new-mexico.py` now also reads a Department page (`hed_html_to_text`): the `<h1>` and `#main-content`, through the
+shared `html_reader` (the same shape as Idaho's Division page reader), with the identity check on the page's heading. Fixtures: the HSE
+and the workforce preparation pages, unchanged bytes of the committed snapshots. PDFs and Word files are the shared readers.
+
+**Held (7 documents).** Procedures: the HSE page, the Workforce Preparation & Career Pathways page, the IET Policy (file name 2024; the
+text prints no date; no fetched page links it, so it is the file the starting address named, not shown to be the Division's current
+edition). Grant competitions: the 2025-2029 AEFLA RFA (the PDF the competition page prints, "Updated 3/6/2025"), the 2026-2028 adult
+literacy RFA (Word), the Santa Fe County adult literacy RFA (Word, the current opportunity) and the adult education professional
+development RFP (a procurement; held as the competition for the state leadership work it describes). The two literacy competitions are
+state adult literacy programs, not section 231 money; they are held under G8 ("one document per published file of the competition").
+
+**Stubs (6).** Five blank forms (the FY26 IET application, the Underage Permission Form in English and Spanish, two budget approval
+forms), not fetched; and 6.30.3 NMAC, whose page the State Records Center refused (HTTP 403). The rule stub's title is the starting
+address's label, not read from the page.
+
+**Refused.** www.srca.nm.gov, both rule pages, HTTP 403, one request each, not retried. 5.9.2 NMAC was therefore not read, its scope is
+undecided and it has no entry; the Title 5 and Title 6 chapter lists were not obtained. Owner decision: how the State Records Center's
+rule pages are to be read.
+
+**Starting address not held.** `New_Mexico_AE_RFA_2025-2029_1.pdf` was fetched; the competition page prints `_2.pdf` as current, which is held.
+
+**Hosts and requests.** hed.nm.gov 15 (HTTP 200), www.srca.nm.gov 2 (403). All recorded in `_meta/sources/new-mexico.yml`.
+
+**Done-check after the pass.** (a) 11 documents. (b) none: no printed address; the plan names "the Inmate Literacy Act" without a number.
+(c) a stub for 6.30.3 and 5.9.2 unread, both HTTP 403. (d) three procedures; the other Division policies are not linked from any page
+fetched. (e) four documents and two budget form stubs.

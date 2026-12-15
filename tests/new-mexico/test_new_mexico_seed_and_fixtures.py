@@ -13,3 +13,8 @@ def test_the_portal_fixtures_are_the_committed_snapshots_or_nodes_inside_the_for
     forms = (SNAP / "nm-title-ii-plan-forms.html").read_bytes()
     for name in ("certifications", "representative", "gepa-question-1"):
         assert (FIX / f"portal-title-ii-{name}.html").read_bytes() in forms
+
+
+def test_the_division_page_fixtures_are_the_committed_snapshots():
+    assert (FIX / "hed-high-school-equivalency.html").read_bytes() == (SNAP / "nm-hed-high-school-equivalency.html").read_bytes()
+    assert (FIX / "hed-iet-career-pathways.html").read_bytes() == (SNAP / "nm-hed-iet-career-pathways.html").read_bytes()
