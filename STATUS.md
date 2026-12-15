@@ -1,6 +1,6 @@
 # STATUS — State Adult Education Policy
 
-Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
@@ -9,11 +9,11 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | title_ii_plan | 99 |
 | procedure | 81 |
 | statute | 52 |
-| policy | 22 |
+| policy | 23 |
 | rule | 21 |
 | grant_competition | 19 |
 
-**Total: 294**
+**Total: 295**
 
 ## Source manifest
 
@@ -21,7 +21,7 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-294 of 294 document(s) overdue for re-verification.
+295 of 295 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | wa-rcw-28b-50-535 | statute | never |
 | wa-rcw-28b-50-815 | statute | never |
 | wa-rcw-28b-50-912 | statute | never |
-| … | *244 more* | |
+| … | *245 more* | |
 

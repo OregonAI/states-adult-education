@@ -1,4 +1,4 @@
-# Copied unchanged from OregonAI/states-career-technical-education src/html_reader.py at a4bc969; the rest of the file is that commit's, see src/COPIED.md
+# Copied unchanged from OregonAI/states-career-technical-education src/html_reader.py at e860b22; the rest of the file is that commit's, see src/COPIED.md
 """The HTML tree reader every state's page readers share: HTML to a forgiving tree (`parse`), a tree to lines
 (`render`), and the finders (`find`, `find_all`). One line per block (paragraph, heading, list item, table row); a
 list item opens with `- ` in a bullet list and `n. ` in a numbered one; a table row is one line, its cells joined by
@@ -343,6 +343,8 @@ class Writer:
                     self.marker = None
                 elif isinstance(li, Node) and li.tag not in SKIP and not self.skip(li):
                     self.element(li, n)
+                elif isinstance(li, str) and (li.strip() or self.cur):     # text set directly in the list: kept in place, and joined to a loose inline element before it
+                    self.cur.append(li)
             self.depth -= 1
             self.flush()
         elif tag == "li":                              # a list item outside any list: a bullet
