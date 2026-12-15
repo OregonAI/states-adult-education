@@ -1,0 +1,787 @@
+# Florida seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 3, 2026-12-15 UTC): the plan's address was read from the portal's home page (the address the research notes give), the plan page (the newest the portal maps for Florida, PYs 2026-2027 (Mod))
+# printed the Title II node addresses; the Department of Education's page (the brief's start) was refused (HTTP 403); the rule 6A-6.0201 page (the brief's start) printed its chapter's address, the chapter page printed the
+# rules of the chapter, and the division page printed the chapters. Corpus 1's chapter indexes for ss. 1003, 1004, 1009 and 1011 (leads) printed the part pages, which printed the section pages; the Title index pages printed
+# the address of chapter 944. Every url and title below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC. No drift run was made.
+# A slice's section_start and section_end_before are the lines of the section's page that begin with the given label (the first is the first line that begins with it, the second the first later line that begins with it).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: fl-title-ii-plan-b5b-i
+  sha256: "e07b35f76a7f15b1c76841edb3e2c2c724b9592a2a802ae4c82646ae96c2763b"
+  url: https://wioaplans.dol.gov/node/600041
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section
+    231 competition.
+- id: fl-title-ii-plan-b5b-ii
+  sha256: "7611ab46e15b0231fd22076dcf3b5e3b53c260f4f651ed2676e91b8efb928d00"
+  url: https://wioaplans.dol.gov/node/600326
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: fl-title-ii-plan-a
+  sha256: "99c84e90e5e21afb88e35d5acf5f86f5b10d4c7698ceafee179ababa905ce38a"
+  url: https://wioaplans.dol.gov/node/614576
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: fl-title-ii-plan-b
+  sha256: "8501ff4cfbf2e3e9985eefc7c1140c047f58d3a1e8ed4779c80c05e032021618"
+  url: https://wioaplans.dol.gov/node/614861
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: fl-title-ii-plan-c
+  sha256: "6afef954ec23867ddf65b8b929cff1c014129126ebbe98d5a1a717ab96b4cb10"
+  url: https://wioaplans.dol.gov/node/615146
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: >-
+    c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: fl-title-ii-plan-d
+  sha256: "143069d1f7f7a560eeb92e3b2d3784645aa4eec232a3f5b49dd992b1e8ae3d2b"
+  url: https://wioaplans.dol.gov/node/615431
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: fl-title-ii-plan-e1
+  sha256: "b4566eef312b744223391cadef98f49d665a5563ca98e16712d6d159c9a68abb"
+  url: https://wioaplans.dol.gov/node/615716
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: fl-title-ii-plan-e2
+  sha256: "f0011abc301dffe0cf42a45eda735606627779f6014447a8c260557cc331810d"
+  url: https://wioaplans.dol.gov/node/616001
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of
+    WIOA, if applicable
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: fl-title-ii-plan-f
+  sha256: "e8dae167738615ff4024bfb263afd3d3fa05f2072e6881d15ba860b50e07c317"
+  url: https://wioaplans.dol.gov/node/616286
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: fl-title-ii-plan-forms
+  sha256: "d4d604d291849ec6e515bf0119ff4070814e701a6c72e52d543dd796eddd2541"
+  url: https://wioaplans.dol.gov/node/616571
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616856
+  - https://wioaplans.dol.gov/node/617141
+  - https://wioaplans.dol.gov/node/617426
+  - https://wioaplans.dol.gov/node/617711
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: >-
+    Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and
+    General Education Provision Act Section 427 Assurance
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The 5
+    portal nodes are 616571, 616856, 617141, 617426 and 617711.
+- id: fl-title-ii-plan-indicators
+  sha256: "b3dcc3ae101cf027701593525f20b19cfd2d959ad25a446109f11a6b72dd374b"
+  url: https://wioaplans.dol.gov/node/617996
+  format: html
+  citation: Florida WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Florida PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: fl-fs-1004-93
+  sha256: "8b213950fb7d1b23b133be61bc3857afaab3577e033698852008764e4b2418fb"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.93.html
+  format: html
+  citation: s. 1004.93, Florida Statutes (2026)
+  title: 1004.93 Adult general education.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - governance
+  - providers
+  - hse
+  - adult-diploma
+  recheck: monthly
+  why_relevant: >-
+    The adult general education program's intent and the priority in which it serves students (basic literacy, functional literacy,
+    credit for a diploma or preparation for the high school equivalency examination).
+- id: fl-fs-1004-933
+  sha256: "4d627e15b0e31b1d41009c0bd2c45aeade2a8ff365e7809c72bdac3147dede14"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.933.html
+  format: html
+  citation: s. 1004.933, Florida Statutes (2026)
+  title: 1004.933 Graduation Alternative to Traditional Education (GATE) Program.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The GATE Program, the alternative pathway for students who withdrew from high school before graduating to complete a standard
+    diploma with a career education program.
+- id: fl-fs-1004-94
+  sha256: "2de07284cd8c042ecb658afa610c5fe142c07410e4c70ba4f9cf119efe360e40"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.94.html
+  format: html
+  citation: s. 1004.94, Florida Statutes (2026)
+  title: 1004.94 Adult literacy.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - providers
+  - accountability
+  - funding
+  recheck: monthly
+  why_relevant: >-
+    The adult literacy program for adults below the ninth grade level: local programs, reports, grants and the state adult literacy
+    plan.
+- id: fl-fs-1004-98
+  sha256: "bcf301e97ec502ac85017189c0b801d71f425491139509f65630c561a3d73b08"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.98.html
+  format: html
+  citation: s. 1004.98, Florida Statutes (2026)
+  title: 1004.98 Workforce literacy programs.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - providers
+  - funding
+  recheck: monthly
+  why_relevant: >-
+    The workforce literacy program of Florida College System institutions and school districts, which gives adults communication
+    and computation skills.
+- id: fl-fs-1003-435
+  sha256: "c6cbc62978cb0cba53f4076bbd916bb41faa6512dec5aa4e473801bffb716f2d"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1003/Sections/1003.435.html
+  format: html
+  citation: s. 1003.435, Florida Statutes (2026)
+  title: 1003.435 High school equivalency diploma program.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The State Board's duty to set the high school equivalency standards and examinations, the district school board's duties
+    and the age-16 provision (high school equivalency for 16 and 17 year olds, Ruling G1).
+- id: fl-fs-944-801
+  sha256: "6bef5f731ba04c5a514e4fd70cedaca32e0a80196330f093daff05df0613db30"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0900-0999/0944/Sections/0944.801.html
+  format: html
+  citation: s. 944.801, Florida Statutes (2026)
+  title: 944.801 Education for state prisoners.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - corrections
+  - governance
+  recheck: monthly
+  why_relevant: The Department of Corrections' Correctional Education Program (education of adults in custody, Ruling G2).
+- id: fl-fs-1011-80-1
+  sha256: "0aee02ca8baf51abfc855270d318dadd10415bb47f0eff377ada8f0313fe47a5"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1011/Sections/1011.80.html
+  format: html
+  citation: s. 1011.80(1), Florida Statutes (2026)
+  title: >-
+    1011.80(1) Funds for operation of workforce education programs: the definition of workforce education programs.
+  slice:
+    section_start: (1) As used
+    section_end_before: (2) Any workforce
+  identity_text: (1) As used in this section
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The part of s. 1011.80 that names adult general education programs among the workforce education programs the section funds.
+    The rest of the section funds workforce education generally.
+- id: fl-fs-1011-80-4-5
+  sha256: "0aee02ca8baf51abfc855270d318dadd10415bb47f0eff377ada8f0313fe47a5"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1011/Sections/1011.80.html
+  format: html
+  citation: s. 1011.80(4)-(5), Florida Statutes (2026)
+  title: >-
+    1011.80(4) and (5) Funds for operation of workforce education programs: programs for disabled adults, cost categories and
+    the performance measures for adult general education.
+  slice:
+    section_start: (4) If a program for disabled adults
+    section_end_before: (6) State funding
+  identity_text: (4) If a program for disabled adults
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - funding
+  - accountability
+  recheck: monthly
+  why_relevant: >-
+    The part of s. 1011.80 on funding of programs for disabled adults under s. 1004.93 and the performance output and outcome
+    measures for adult general education.
+- id: fl-fs-1011-804
+  sha256: "01a45ecd33bfe38b6c80217546534f9d2a75acc2335d4568f976a7f67652b0e9"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1011/Sections/1011.804.html
+  format: html
+  citation: s. 1011.804, Florida Statutes (2026)
+  title: 1011.804 GATE Startup Grant Program.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - funding
+  - adult-diploma
+  recheck: monthly
+  why_relevant: >-
+    The grant program that funds the startup of GATE programs combining adult basic education, adult secondary education and
+    career education (a grant competition set in statute).
+- id: fl-fs-1011-8041
+  sha256: "dda8658dd9b697a3d573efad3e6150800573c3705c5a7c1fab4308210ef4f6c4"
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1011/Sections/1011.8041.html
+  format: html
+  citation: s. 1011.8041, Florida Statutes (2026)
+  title: 1011.8041 GATE Program Performance Fund.
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  tags:
+  - funding
+  - adult-diploma
+  recheck: monthly
+  why_relevant: >-
+    The performance fund that pays institutions for each GATE student who earns a standard diploma or a high school equivalency
+    diploma.
+- id: fl-fac-6a-6-014
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31132361&file=6A-6.014.doc
+  format: doc
+  citation: Rule 6A-6.014, Florida Administrative Code (effective 8/5/2026)
+  title: 6A-6.014 General Requirements for Adult General Education Program
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31132361&file=6A-6.014.doc
+    (effective 8/5/2026). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Adult general education program requirements: the State Board of Education rule for the program that s. 1004.93 creates.
+- id: fl-fac-6a-6-020
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=12483820&file=6A-6.020.doc
+  format: doc
+  citation: Rule 6A-6.020, Florida Administrative Code (effective 1/23/2013)
+  title: 6A-6.020 Granting High School Credits and Diplomas to Adults
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=12483820&file=6A-6.020.doc
+    (effective 1/23/2013). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - adult-diploma
+  recheck: monthly
+  why_relevant: High school credits and diplomas for adults.
+- id: fl-fac-6a-6-0200
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30611277&file=6A-6.0200.doc
+  format: doc
+  citation: Rule 6A-6.0200, Florida Administrative Code (effective 3/26/2026)
+  title: 6A-6.0200 Graduation Alternative to Traditional Education Program
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30611277&file=6A-6.0200.doc
+    (effective 3/26/2026). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The rule for the GATE Program that s. 1004.933 creates.
+- id: fl-fac-6a-6-0201
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28859554&file=6A-6.0201.doc
+  format: doc
+  citation: Rule 6A-6.0201, Florida Administrative Code (effective 10/29/2024)
+  title: 6A-6.0201 State of Florida High School Diplomas
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28859554&file=6A-6.0201.doc
+    (effective 10/29/2024). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    The high school equivalency diploma rule: the high school equivalency diploma rule adopted under s. 1003.435 (the rule's
+    detail page names s. 1003.435 as the law implemented and lists the underage testing form).
+- id: fl-fac-6a-6-0202
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=13841529&file=6A-6.0202.doc
+  format: doc
+  citation: Rule 6A-6.0202, Florida Administrative Code (effective 12/3/2013)
+  title: 6A-6.0202 Awarding High School Diplomas to Honorably Discharged Veterans
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=13841529&file=6A-6.0202.doc
+    (effective 12/3/2013). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - adult-diploma
+  recheck: monthly
+  why_relevant: Diplomas awarded to honorably discharged veterans (an adult diploma rule).
+- id: fl-fac-6a-6-0203
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28859651&file=6A-6.0203.doc
+  format: doc
+  citation: Rule 6A-6.0203, Florida Administrative Code (effective 10/29/2024)
+  title: >-
+    6A-6.0203 Awarding High School Diplomas to Eligible Persons Previously Confined to the Dozier School for Boys or Okeechobee
+    School
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28859651&file=6A-6.0203.doc
+    (effective 10/29/2024). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - adult-diploma
+  recheck: monthly
+  why_relevant: Diplomas awarded to eligible adults who were confined to two state schools (an adult diploma rule).
+- id: fl-fac-6a-6-0571
+  url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954269&file=6A-6.0571.doc
+  format: doc
+  citation: Rule 6A-6.0571, Florida Administrative Code (effective 6/17/2026)
+  title: 6A-6.0571 Career and Technical Education and Adult General Education Standards and Industry-Driven Benchmarks
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the chapter page of 6A-6 (https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6,
+    fetched 2026-12-15, HTTP 200) links the latest version as https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954269&file=6A-6.0571.doc
+    (effective 6/17/2026). A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reads .docx only) and no unofficial
+    copy is used. That .doc address was not requested. Lift: the Department of State publishes the rule in a format this corpus
+    reads, or the toolkit reads .doc.
+  tags:
+  - standards-instruction
+  recheck: monthly
+  why_relevant: >-
+    The rule that adopts the adult general education standards and benchmarks (shared with career and technical education, corpus
+    1).
+- id: fl-form-fged-01
+  url: https://flrules.org/gateway/reference.asp?No=Ref-17062
+  format: html
+  citation: Form FGED-01, Florida GED Testing Program Underage Testing Form (incorporated by Rule 6A-6.0201)
+  title: Form FGED-01, Florida GED Testing Program Underage Testing Form
+  doc_type: procedure
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  stub: true
+  stub_reason: >-
+    A blank form (the underage testing form that rule 6A-6.0201 incorporates, listed on that rule's detail page https://www.flrules.org/gateway/RuleNo.asp?ID=6A-6.0201
+    as Ref-17062, whose printed link is /gateway/reference.asp?No=Ref-17062). A blank form stays a stub (out by type); its reference
+    page was not requested. Lift: the owner decides to hold blank forms.
+  tags:
+  - hse
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The underage testing form that the high school equivalency diploma rule incorporates.
+- id: watch-fl-plan-page
+  url: https://wioaplans.dol.gov/node/585221
+  format: html
+  citation: Florida 2026 plan page on the DOL State Plan Portal
+  title: Florida PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: florida
+  issuing_body: >-
+    Florida Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
+    II nodes (15) held as 11 documents.
+- id: watch-fl-fs-title-xlviii
+  url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Index&Title_Request=XLVIII
+  format: html
+  citation: Florida Statutes Title XLVIII (Early Learning-20 Education Code)
+  title: Florida Statutes Title XLVIII, chapters 1000 to 1013
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fs-1004-part-iv
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/1004PARTIVContentsIndex.html
+  format: html
+  citation: Florida Statutes chapter 1004, Part IV
+  title: >-
+    Chapter 1004 Part IV: Workforce Development Education (ss. 1004.91-1004.98)
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fs-1003-part-iv
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1003/1003PARTIVContentsIndex.html
+  format: html
+  citation: Florida Statutes chapter 1003, Part IV
+  title: >-
+    Chapter 1003 Part IV: Public K-12 Educational Instruction (ss. 1003.41-1003.49966)
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fs-1011-part-iii
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1011/1011PARTIIIContentsIndex.html
+  format: html
+  citation: Florida Statutes chapter 1011, Part III
+  title: >-
+    Chapter 1011 Part III: Funding for Workforce Education (ss. 1011.80-1011.8041)
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fs-1009-part-ii
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1009/1009PARTIIContentsIndex.html
+  format: html
+  citation: Florida Statutes chapter 1009, Part II
+  title: >-
+    Chapter 1009 Part II: Postsecondary Student Fees (ss. 1009.21-1009.31)
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fs-944-index
+  url: >-
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0944/0944ContentsIndex.html&StatuteYear=2026&Title=%2D%3E2026%2D%3EChapter%20944
+  format: html
+  citation: Florida Statutes chapter 944
+  title: >-
+    Chapter 944: State Correctional System
+  doc_type: statute
+  jurisdiction: florida
+  issuing_body: Florida Legislature (the Florida Statutes, Online Sunshine)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fac-6a-6
+  url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6
+  format: html
+  citation: Florida Administrative Code chapter 6A-6
+  title: >-
+    Chapter 6A-6: Special Programs I
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+- id: watch-fl-fac-6a-division
+  url: https://www.flrules.org/gateway/organization.asp?divid=195
+  format: html
+  citation: Florida Administrative Code Division 6A (State Board of Education)
+  title: >-
+    Division 6A: State Board of Education, chapters
+  doc_type: rule
+  jurisdiction: florida
+  issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument.
+left_out:
+- text: >-
+    Plan chosen: the newest plan the portal maps for Florida is PYs 2026-2027 (Mod), a Combined Plan (the home page maps 2016,
+    2018, 2020, 2022, 2024 and 2026 for Florida). Its 15 Title II nodes (the plan page printed their addresses; none was computed)
+    are held as 11 documents: 600041, 600326, 614576, 614861, 615146, 615431, 615716, 616001, 616286 and 617996 one document
+    each, and 616571, 616856, 617141, 617426 and 617711 merged into fl-title-ii-plan-forms.
+- text: >-
+    Refused: https://www.fldoe.org/academics/career-adult-edu/career-adult-edu-technical-assistance-.stml (the Department of
+    Education's adult education technical assistance page; the brief's start and corpus 1's address) answered the Fetcher with
+    HTTP 403, requested once on 2026-12-15 UTC. Nothing else was done: no retry, no variant, no other client. The host refuses,
+    so no other fldoe.org address was requested. Two more fldoe.org addresses printed in the plan's answers were not requested
+    for that reason: http://www.fldoe.org/academics/career-adult-edu/adult-edu (node 614861, item b) and https://www.fldoe.org/academics/career-adult-edu/research-evaluation/perkins.stml
+    (node 616286, item f; the Perkins page). Lift: the Department of Education lifts the 403 for the corpus's honest User-Agent,
+    or the owner asks it to. Until then no Department of Education policy, technical assistance paper, manual, or grant announcement
+    can be listed: classes (d) and (e) have nothing seeded.
+- text: >-
+    Class (d), agency policy, manuals and other sub-statutory documents: nothing is held. The Department's own pages (fldoe.org)
+    are refused (above); the plan's answers name Department publications only by the refused address. The only sub-statutory
+    instruments reached are the State Board of Education's rules in the Florida Administrative Code, which are stubs (below).
+- text: >-
+    Class (e), the Title II grant competition: nothing is held and no announcement is named. The competition is announced on
+    Department pages, which are refused. The one competition set in statute that was found is s. 1011.804 (the GATE Startup
+    Grant Program, held as a statute). Lift: the fldoe.org lift above.
+- text: >-
+    Class (c), rules: the chapter page of 6A-6 (Special Programs I) was read row by row (136 rules). Stubs (legacy Word files
+    only): 6A-6.014 General Requirements for Adult General Education Program, 6A-6.020 Granting High School Credits and Diplomas
+    to Adults, 6A-6.0200 Graduation Alternative to Traditional Education Program, 6A-6.0201 State of Florida High School Diplomas
+    (with the form it incorporates), 6A-6.0202 Awarding High School Diplomas to Honorably Discharged Veterans, 6A-6.0203 Awarding
+    High School Diplomas to Eligible Persons Previously Confined to the Dozier School for Boys or Okeechobee School, and 6A-6.0571
+    Career and Technical Education and Adult General Education Standards and Industry-Driven Benchmarks. Marked (Repealed) on
+    the chapter page, so not held: 6A-6.010 General Adult Education, 6A-6.011 Definition of Adult Student, 6A-6.012 Plans of
+    Organization and Administration of Local Adult General Education Program, 6A-6.0131 and 6A-6.0132 (Education for the Handicapped
+    Adult Program), 6A-6.015 Professional Requirements for Administrators and Supervisors of Adult General Education Program,
+    6A-6.021 State of Florida High School Diplomas (the earlier rule, 6/25/2014), 6A-6.055 Definitions of Terms Used in Vocational
+    Education and Adult Programs, 6A-6.084 Adult Fees in School Districts, 6A-6.065 Instructional Components of Vocational Education,
+    and 6A-6.0900 Programs for English Language Leaners (the page prints "Leaners"). Not held, judged by title and not read
+    (the text is a legacy .doc): 6A-6.0212 Performance-Based Exit Option Model and State of Florida High School Performance-Based
+    Diploma (judged by its title alone, since its text is a legacy .doc that was not read; the owner decides whether it is in
+    scope, and it would be a stub like its neighbours), 6A-6.0901 to 6A-6.09091 (programs for English language learners), 6A-6.03011
+    to 6A-6.0361 (exceptional student education), 6A-6.052 to 6A-6.0528 (dropout prevention and related K-12 programs), 6A-6.05281
+    (educational programs for students in Department of Juvenile Justice programs: students, not adults in custody), 6A-6.0573
+    to 6A-6.0578 (industry certification, dual enrollment and postsecondary career centers: career and technical education,
+    corpus 1), and the rest of the chapter's rules (reading, scholarships, virtual schools and others), which are general K-12
+    rules judged by title. The other chapters of Division 6A (the division page, fetched, lists 6A-1 to 6A-25) were judged by
+    title and not fetched: 6A-10 Miscellaneous and 6A-14 Community Colleges may hold adult education provisions that this pass
+    did not read; 6A-20 Student Financial Assistance, 6A-23 and 6A-24 (apprenticeship) are out. Lift: the owner names a chapter.
+- text: >-
+    Class (b), statutes: Title XLVIII (the Early Learning-20 Education Code, chapters 1000 to 1013) was reconciled from its
+    index page by chapter and part: read and held, s. 1004.93, 1004.933, 1004.94, 1004.98 (chapter 1004, Part IV, Workforce
+    Development Education), s. 1003.435 (chapter 1003, Part IV), s. 1011.80 (two cuts), 1011.804 and 1011.8041 (chapter 1011,
+    Part III), and s. 944.801 (Title XLVII, chapter 944). Read and not held: s. 1004.91 (basic skills required for career education
+    programs: a word-bounded scan of its text for the domain terms found none), s. 1004.935 (the Adults with Disabilities Workforce
+    Education Program in four counties: workforce education, no domain term), s. 1004.96 (community education: no domain term),
+    s. 1003.4286 (diplomas for honorably discharged veterans: no domain term), s. 1009.22 (workforce education postsecondary
+    student fees: one sentence of subsection (3)(a) sets the fee for applied academics for adult education instruction equal
+    to the fee for adult general education programs; the rest is fees for all workforce education, so it is not held, and the
+    section's cut cannot be cited by the check that reads subsection labels). Judged by title and not fetched: s. 1004.92 (purpose
+    of career education, corpus 1), 1004.01 to 1004.0982 (Part I) and Parts II and III of chapter 1004 (universities, college
+    system), the rest of chapter 1003 Part IV including s. 1003.4282 (requirements for a standard high school diploma, applies
+    to all high school students), chapter 1002 (student and parental rights and educational choices), chapters 1000, 1001, 1005,
+    1006, 1007, 1008, 1010 and 1012, the rest of chapter 1009 and chapter 1011. The rest of Title XLVII (criminal procedure
+    and corrections) was judged by title: only chapter 944's s. 944.801 is education of people in custody. Statute reconciliation
+    limit: titles and section headings were read from the Legislature's index pages and the sections named above were read in
+    full; no section outside them was read.
+- text: >-
+    Rules by number, not seeded and not fetched: the rule 6A-6.0201 detail page (https://www.flrules.org/gateway/RuleNo.asp?ID=6A-6.0201,
+    fetched, HTTP 200) prints the rule's history and the form it incorporates; its text link is a legacy .doc (stub fl-fac-6a-6-0201).
+- text: >-
+    G6, prompt text pasted into the state's answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item a (node 614576) shares one run of 14 words with its prompt; item b (node 614861) shares runs
+    of 8, 9, 9, 11, 8, 9, 13, 8, 8, 29 and 86 words (the last is most of the Guide's list of activities); item c (node 615146)
+    one of 12; item d (node 615431) runs of 14 and 20; the Section 427 node 617426 one of 8 words (the form's own sentence).
+    No other Florida node shares a run of 8 words. Every answer is mirrored whole; no removal rule was written.
+- text: |-
+    Addresses fetched through the Fetcher on 2026-12-15 UTC while the indexes above were read and reconciled, and neither seeded nor watched (chapter indexes read to find the part pages, and sections read to judge them; each is described above by title or section). None is held. The merge approves them only as fetched and read.
+    http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1004/1004ContentsIndex.html (200)
+    http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/1003ContentsIndex.html (200)
+    http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1009/1009ContentsIndex.html (200)
+    http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/1011ContentsIndex.html (200)
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.91.html (200)
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.935.html (200)
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/Sections/1004.96.html (200)
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1003/Sections/1003.4286.html (200)
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1009/Sections/1009.22.html (200)
+    https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Index&Title_Request=XLVII (200)
+- text: >-
+    The portal's home page https://wioaplans.dol.gov/ (HTTP 200) was requested once, in the New York pass, and read for Florida's
+    plan address as well; it is recorded in _meta/sources/new-york.yml.
