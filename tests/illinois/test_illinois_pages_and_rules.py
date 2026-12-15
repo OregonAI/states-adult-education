@@ -85,3 +85,25 @@ def test_a_part_is_the_cited_one_when_it_opens_on_its_number_and_title():
 
 def test_the_version_is_the_compilations_month_as_its_page_headers_print_it():
     assert states.source_version(rule(S1506), "rule", "illinois", "pdf") == "ICCB compilation of December 2026"
+
+
+def test_a_part_heading_printed_twice_is_refused():
+    from src.ingest_common import pdf_to_text
+    from src.states import illinois
+    twice = pdf_to_text(COMPILATION) + "\n" + S1506["section_start"] + "\n"
+    with pytest.raises(ValueError, match="printed 2 times"):
+        illinois.slice_text(twice, S1506)
+
+
+def test_a_compilation_that_prints_two_months_has_no_version():
+    text = rule(S1506)
+    head = next(l for l in text.splitlines() if "DECEMBER 2026" in l)
+    mixed = text.replace(head, head.replace("DECEMBER 2026", "NOVEMBER 2026"), 1)
+    assert states.source_version(mixed, "rule", "illinois", "pdf") == ""
+
+
+def test_the_notes_of_a_page_name_what_its_text_has_and_claim_no_link_targets():
+    from src import ingest
+    src = {"id": "il-x", "jurisdiction": "illinois", "doc_type": "procedure", "citation": "c", "title": "t", "format": "html"}
+    notes = ingest.conversion_notes(src, "html", page(HSE))
+    assert "link's target" not in notes and "[Image:" in notes

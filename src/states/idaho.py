@@ -66,8 +66,8 @@ def _check_section(src, text, what_is, number):
 
 def cte_html_to_text(raw: bytes) -> str:
     """The page's heading (`<h1>`) and its `<main>` content, read by the shared reader (`html_reader`): one line per block (paragraph,
-    <br>, list item, table row), a list item with its '- ' marker as the reader writes it, and each link's target in brackets after
-    its text. The site's menus, breadcrumbs, search bar, scripts and footer around `<main>` are not read."""
+    <br>, list item, table row), a list item with its '- ' marker as the reader writes it, an image as [Image: its alt text], and each link as
+    its text only (no target). The site's menus, breadcrumbs, search bar, scripts and footer around `<main>` are not read."""
     tree = hr.parse(raw)
     main = hr.find(tree, lambda n: n.tag == "main")
     h1 = hr.find(tree, lambda n: n.tag == "h1")
@@ -133,7 +133,7 @@ def notes(src, fmt, text):
                 "source paragraph; markup, scripts, navigation and the page footer removed.")
     if src["doc_type"] == "procedure" and fmt == "html":
         return ("Text taken from the page's heading and its main content on the Division of Career Technical Education's site: one line "
-                "per paragraph, <br> or list item (a list item with its '- ' marker), and each link's target in brackets after its text. "
+                "per paragraph, <br> or list item (a list item with its '- ' marker), and an image as [Image: its alt text] where the page prints one; links are read as their text only. "
                 "The menus, breadcrumbs, search bar, scripts and footer around the main content are not read. The page's "
                 "questions and answers (an accordion) are in the page's own order.")
     return None

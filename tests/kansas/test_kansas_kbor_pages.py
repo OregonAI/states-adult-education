@@ -110,3 +110,9 @@ def test_a_page_that_prints_another_heading_is_not_the_cited_instrument():
 def test_a_page_with_no_article_body_is_refused():
     with pytest.raises(ValueError, match="no article body"):
         page(b"<html><body><main><h1>Nothing</h1></main></body></html>", "procedure")
+
+
+def test_the_notes_of_a_page_say_how_an_image_is_written():
+    from src import ingest
+    src = {"id": "ks-x", "jurisdiction": "kansas", "doc_type": "procedure", "citation": "c", "title": "t", "format": "html"}
+    assert "[Image:" in ingest.conversion_notes(src, "html", "x")

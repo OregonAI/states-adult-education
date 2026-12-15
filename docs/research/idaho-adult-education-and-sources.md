@@ -66,3 +66,10 @@ words. The portal prints the answer apart from its prompt and the mirror holds e
 
 The grant package (a `.zip`) is recorded in `left_out`, not as a stub: the seed list has no archive format. Lift: the Division posts the
 files singly, or the owner rules that archives are opened and each file read.
+
+## 7. Four section addresses fetched in a form the index does not print
+
+The Legislature's Title 33 Chapter 22 index prints the section links without a trailing slash (`/statutesrules/idstat/Title33/T33CH22/SECT33-2202`,
+and 2203, 2205, 2211). The build fetched `SECT33-2202/`, `SECT33-2203/`, `SECT33-2205/` and `SECT33-2211/`, with a slash, following corpus 1's
+form for `SECT33-123/`. All four answered 200 and the seed records the addresses as fetched. The slash is an address variant no page printed, so
+it is disclosed here; no text is affected and nothing was re-fetched.

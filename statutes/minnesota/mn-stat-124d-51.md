@@ -20,10 +20,10 @@ conversion_notes: 'The Revisor of Statutes serves one page for the whole chapter
   this document is one section cut from it: the edition heading and the chapter heading the page prints,
   then the lines from the section''s heading to the line before the next section''s heading, read by the
   shared reader (one line per paragraph, a subdivision''s number and headnote joined to its text, the
-  History line). The chapter''s table of sections, the Revisor''s navigation, resource box and footer
-  are not read. The snapshot is the whole chapter''s page; this document is the part of it from the line
-  that opens ''124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.'' to the line before ''124D.518
-  ''.'
+  History line; the Revisor''s `§` permalink before each subdivision is not read). The chapter''s table
+  of sections, the Revisor''s navigation, resource box and footer are not read. The snapshot is the whole
+  chapter''s page; this document is the part of it from the line that opens ''124D.51 EVENING SCHOOLS;
+  ADULT AND CONTINUING EDUCATION.'' to the line before ''124D.518 ''.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -56,4 +56,4 @@ History: Ex1959 c 71 art 4 s 17; 1961 c 225 s 1; 1967 c 173 s 2; 1969 c 21 s 1; 
 
 ## Curator notes
 
-The Revisor of Statutes serves one page for the whole chapter (`/statutes/cite/124D/full`); this document is one section cut from it: the edition heading and the chapter heading the page prints, then the lines from the section's heading to the line before the next section's heading, read by the shared reader (one line per paragraph, a subdivision's number and headnote joined to its text, the History line). The chapter's table of sections, the Revisor's navigation, resource box and footer are not read. The snapshot is the whole chapter's page; this document is the part of it from the line that opens '124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.' to the line before '124D.518 '.
+The Revisor of Statutes serves one page for the whole chapter (`/statutes/cite/124D/full`); this document is one section cut from it: the edition heading and the chapter heading the page prints, then the lines from the section's heading to the line before the next section's heading, read by the shared reader (one line per paragraph, a subdivision's number and headnote joined to its text, the History line; the Revisor's `§` permalink before each subdivision is not read). The chapter's table of sections, the Revisor's navigation, resource box and footer are not read. The snapshot is the whole chapter's page; this document is the part of it from the line that opens '124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.' to the line before '124D.518 '.

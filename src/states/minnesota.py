@@ -151,7 +151,7 @@ def notes(src, fmt, text):
         return ("The Revisor of Statutes serves one page for the whole chapter (`/statutes/cite/124D/full`); this document is one section "
                 "cut from it: the edition heading and the chapter heading the page prints, then the lines from the section's heading to "
                 "the line before the next section's heading, read by the shared reader (one line per paragraph, a subdivision's number and "
-                "headnote joined to its text, the History line). The chapter's table of sections, the Revisor's navigation, resource "
+                "headnote joined to its text, the History line; the Revisor's `§` permalink before each subdivision is not read). The chapter's table of sections, the Revisor's navigation, resource "
                 "box and footer are not read.")
     return None
 

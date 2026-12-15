@@ -19,9 +19,9 @@ content_mode: verbatim
 conversion_notes: 'Text taken from the page''s heading and its body on the Board of Regents'' site: the
   article body (`com-content-article__body`) or, on a category page, the category description; where the
   page''s heading is the site''s category, the title printed under it is the second line. One line per
-  paragraph, <br> or list item, a table row on one line with its cells joined by '' | '', and each link''s
-  target in brackets after its text. Menus, breadcrumbs, the page counter and the Previous and Next links
-  of a paged article, scripts and the footer are not read.'
+  paragraph, <br> or list item, a table row on one line with its cells joined by '' | '', each link''s
+  target in brackets after its text, and an image as [Image: its alt text]. Menus, breadcrumbs, the page
+  counter and the Previous and Next links of a paged article, scripts and the footer are not read.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -59,4 +59,4 @@ START NOW by contacting a Kansas adult education center [/workforce_development/
 
 ## Curator notes
 
-Text taken from the page's heading and its body on the Board of Regents' site: the article body (`com-content-article__body`) or, on a category page, the category description; where the page's heading is the site's category, the title printed under it is the second line. One line per paragraph, <br> or list item, a table row on one line with its cells joined by ' | ', and each link's target in brackets after its text. Menus, breadcrumbs, the page counter and the Previous and Next links of a paged article, scripts and the footer are not read.
+Text taken from the page's heading and its body on the Board of Regents' site: the article body (`com-content-article__body`) or, on a category page, the category description; where the page's heading is the site's category, the title printed under it is the second line. One line per paragraph, <br> or list item, a table row on one line with its cells joined by ' | ', each link's target in brackets after its text, and an image as [Image: its alt text]. Menus, breadcrumbs, the page counter and the Previous and Next links of a paged article, scripts and the footer are not read.

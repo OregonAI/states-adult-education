@@ -65,3 +65,10 @@ def test_a_page_is_the_cited_one_when_its_heading_is_the_seed_entrys_identity_te
     states.check_identity(src, page(GED), "html")
     with pytest.raises(ValueError, match="not the cited page"):
         states.check_identity({**src, "identity_text": "Manage an Adult Education Program"}, page(GED), "html")
+
+
+def test_the_notes_of_a_page_name_what_its_text_has_and_claim_no_link_targets():
+    from src import ingest
+    src = {"id": "id-x", "jurisdiction": "idaho", "doc_type": "procedure", "citation": "c", "title": "t", "format": "html"}
+    notes = ingest.conversion_notes(src, "html", page(GED))
+    assert "link's target" not in notes and "[Image:" in notes

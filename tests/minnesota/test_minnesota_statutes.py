@@ -64,3 +64,9 @@ def test_a_slice_that_is_not_printed_once_at_the_start_of_a_line_is_refused():
         section(HSE, {**S549, "section_start": "124D.999 NO SUCH SECTION."})
     with pytest.raises(ValueError, match="does not begin a line"):
         section(HSE, {**S549, "section_end_before": "124D.9999 "})
+
+
+def test_the_notes_say_the_revisors_section_permalink_is_not_read():
+    from src import ingest
+    src = {"id": "mn-x", "jurisdiction": "minnesota", "doc_type": "statute", "citation": "Minn. Stat. 124D.51", "title": "t", "format": "html"}
+    assert "permalink" in ingest.conversion_notes(src, "html", "x")

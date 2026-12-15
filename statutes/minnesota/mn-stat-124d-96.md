@@ -20,10 +20,10 @@ conversion_notes: 'The Revisor of Statutes serves one page for the whole chapter
   this document is one section cut from it: the edition heading and the chapter heading the page prints,
   then the lines from the section''s heading to the line before the next section''s heading, read by the
   shared reader (one line per paragraph, a subdivision''s number and headnote joined to its text, the
-  History line). The chapter''s table of sections, the Revisor''s navigation, resource box and footer
-  are not read. The snapshot is the whole chapter''s page; this document is the part of it from the line
-  that opens "124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS'' POLICIES FOR EDUCATIONAL PROGRAMS." to the
-  line before ''124D.97''.'
+  History line; the Revisor''s `§` permalink before each subdivision is not read). The chapter''s table
+  of sections, the Revisor''s navigation, resource box and footer are not read. The snapshot is the whole
+  chapter''s page; this document is the part of it from the line that opens "124D.96 WELFARE AND CORRECTIONAL
+  INSTITUTIONS'' POLICIES FOR EDUCATIONAL PROGRAMS." to the line before ''124D.97''.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -56,4 +56,4 @@ History: 1982 c 470 s 2; 1Sp1995 c 3 art 16 s 13; 1998 c 398 art 5 s 55; 2003 c 
 
 ## Curator notes
 
-The Revisor of Statutes serves one page for the whole chapter (`/statutes/cite/124D/full`); this document is one section cut from it: the edition heading and the chapter heading the page prints, then the lines from the section's heading to the line before the next section's heading, read by the shared reader (one line per paragraph, a subdivision's number and headnote joined to its text, the History line). The chapter's table of sections, the Revisor's navigation, resource box and footer are not read. The snapshot is the whole chapter's page; this document is the part of it from the line that opens "124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS." to the line before '124D.97'.
+The Revisor of Statutes serves one page for the whole chapter (`/statutes/cite/124D/full`); this document is one section cut from it: the edition heading and the chapter heading the page prints, then the lines from the section's heading to the line before the next section's heading, read by the shared reader (one line per paragraph, a subdivision's number and headnote joined to its text, the History line; the Revisor's `§` permalink before each subdivision is not read). The chapter's table of sections, the Revisor's navigation, resource box and footer are not read. The snapshot is the whole chapter's page; this document is the part of it from the line that opens "124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS." to the line before '124D.97'.

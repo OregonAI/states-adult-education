@@ -18,9 +18,9 @@ status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s heading and its main content on the Division of Career
   Technical Education''s site: one line per paragraph, <br> or list item (a list item with its ''- ''
-  marker), and each link''s target in brackets after its text. The menus, breadcrumbs, search bar, scripts
-  and footer around the main content are not read. The page''s questions and answers (an accordion) are
-  in the page''s own order.'
+  marker), and an image as [Image: its alt text] where the page prints one; links are read as their text
+  only. The menus, breadcrumbs, search bar, scripts and footer around the main content are not read. The
+  page''s questions and answers (an accordion) are in the page''s own order.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -144,4 +144,4 @@ Technical Records Specialist I
 
 ## Curator notes
 
-Text taken from the page's heading and its main content on the Division of Career Technical Education's site: one line per paragraph, <br> or list item (a list item with its '- ' marker), and each link's target in brackets after its text. The menus, breadcrumbs, search bar, scripts and footer around the main content are not read. The page's questions and answers (an accordion) are in the page's own order.
+Text taken from the page's heading and its main content on the Division of Career Technical Education's site: one line per paragraph, <br> or list item (a list item with its '- ' marker), and an image as [Image: its alt text] where the page prints one; links are read as their text only. The menus, breadcrumbs, search bar, scripts and footer around the main content are not read. The page's questions and answers (an accordion) are in the page's own order.

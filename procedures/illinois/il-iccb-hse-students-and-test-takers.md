@@ -18,8 +18,8 @@ status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s heading and its main content on the Illinois Community
   College Board''s site: one line per paragraph, <br> or list item (a list item with its ''- '' marker),
-  and each link''s target in brackets after its text. The menus, social links, scripts and footer around
-  the main content are not read.'
+  and an image as [Image: its alt text] where the page prints one; links are read as their text only.
+  The menus, social links, scripts and footer around the main content are not read.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -358,4 +358,4 @@ Back to Top
 
 ## Curator notes
 
-Text taken from the page's heading and its main content on the Illinois Community College Board's site: one line per paragraph, <br> or list item (a list item with its '- ' marker), and each link's target in brackets after its text. The menus, social links, scripts and footer around the main content are not read.
+Text taken from the page's heading and its main content on the Illinois Community College Board's site: one line per paragraph, <br> or list item (a list item with its '- ' marker), and an image as [Image: its alt text] where the page prints one; links are read as their text only. The menus, social links, scripts and footer around the main content are not read.

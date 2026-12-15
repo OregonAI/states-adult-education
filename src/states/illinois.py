@@ -20,8 +20,8 @@ MARKER = "il-node"
 
 def iccb_html_to_text(raw: bytes) -> str:
     """The page's heading (`<h1>`) and its main content (`<div id="main-content">`), read by the shared reader (`html_reader`): one line
-    per block (paragraph, <br>, list item, table row), a list item with its '- ' marker as the reader writes it, and each link's target
-    in brackets after its text. The site's menus, social links, scripts and footer around the main content are not read."""
+    per block (paragraph, <br>, list item, table row), a list item with its '- ' marker as the reader writes it, an image as [Image: its alt text],
+    and each link as its text only (no target). The site's menus, social links, scripts and footer around the main content are not read."""
     tree = hr.parse(raw)
     body = hr.find(tree, lambda n: n.tag == "div" and n.attrs.get("id") == "main-content")
     h1 = hr.find(tree, lambda n: n.tag == "h1")
@@ -132,7 +132,7 @@ def notes(src, fmt, text):
                 "changes; the Title, Subtitle and Chapter lines above this Part's own heading are in the PDF, not here.")
     if src["doc_type"] in ("procedure", "grant_competition") and fmt == "html":
         return ("Text taken from the page's heading and its main content on the Illinois Community College Board's site: one line per "
-                "paragraph, <br> or list item (a list item with its '- ' marker), and each link's target in brackets after its text. "
+                "paragraph, <br> or list item (a list item with its '- ' marker), and an image as [Image: its alt text] where the page prints one; links are read as their text only. "
                 "The menus, social links, scripts and footer around the main content are not read.")
     return None
 
