@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 287,
+ "n_nodes": 294,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -899,6 +899,24 @@
    "path": "procedures/massachusetts/ma-hse-under-18.md"
   },
   {
+   "id": "nm-hed-high-school-equivalency",
+   "title": "High School Equivalency (HSE)",
+   "doc_type": "procedure",
+   "path": "procedures/new-mexico/nm-hed-high-school-equivalency.md"
+  },
+  {
+   "id": "nm-hed-iet-career-pathways",
+   "title": "Workforce Preparation & Career Pathways",
+   "doc_type": "procedure",
+   "path": "procedures/new-mexico/nm-hed-iet-career-pathways.md"
+  },
+  {
+   "id": "nm-hed-iet-policy-2024",
+   "title": "Integrated Education and Training (IET) Policy",
+   "doc_type": "procedure",
+   "path": "procedures/new-mexico/nm-hed-iet-policy-2024.md"
+  },
+  {
    "id": "or-abs-pd-plan-2022-2027",
    "title": "Oregon Adult Basic Skills Professional Development Plan and Framework 2022-2027",
    "doc_type": "procedure",
@@ -1707,6 +1725,30 @@
    "title": "FY2027: High School Equivalency",
    "doc_type": "grant_competition",
    "path": "grant-competitions/massachusetts/ma-fy27-0850-hse.md"
+  },
+  {
+   "id": "nm-hed-ae-professional-development-rfp-fy27-30",
+   "title": "Request for Proposals: Adult Education Professional Development (RFP# 26-950-6819-00035)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-ae-professional-development-rfp-fy27-30.md"
+  },
+  {
+   "id": "nm-hed-aefla-rfa-2025-2029",
+   "title": "Adult Education and Family Literacy Request for Application, July 1, 2025 - June 30, 2029 (funding application packet)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-aefla-rfa-2025-2029.md"
+  },
+  {
+   "id": "nm-hed-literacy-rfa-2026-2028",
+   "title": "Adult Literacy Program Providers Request for Applications, July 1, 2026 - June 30, 2028",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-literacy-rfa-2026-2028.md"
+  },
+  {
+   "id": "nm-hed-literacy-rfa-santa-fe-2027-2028",
+   "title": "Adult Literacy Program Providers Request for Applications, Santa Fe County, February 1, 2027 - June 30, 2028",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-literacy-rfa-santa-fe-2027-2028.md"
   },
   {
    "id": "or-rfa-26-011-title-ii-comprehensive",

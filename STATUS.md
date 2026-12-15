@@ -7,21 +7,21 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | doc_type | count |
 |---|---|
 | title_ii_plan | 99 |
-| procedure | 78 |
+| procedure | 81 |
 | statute | 52 |
 | policy | 22 |
 | rule | 21 |
-| grant_competition | 15 |
+| grant_competition | 19 |
 
-**Total: 287**
+**Total: 294**
 
 ## Source manifest
 
-381 declared source(s) across 9 group(s) in `sources`.
+398 declared source(s) across 9 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-287 of 287 document(s) overdue for re-verification.
+294 of 294 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-14. Non-authoritative; see DISCLAIMER.md.
 | wa-rcw-28b-50-535 | statute | never |
 | wa-rcw-28b-50-815 | statute | never |
 | wa-rcw-28b-50-912 | statute | never |
-| … | *237 more* | |
+| … | *244 more* | |
 
