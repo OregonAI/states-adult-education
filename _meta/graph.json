@@ -1,9 +1,57 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 42,
+ "n_nodes": 180,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
+  {
+   "id": "in-ic-11-10-5",
+   "title": "IC 11-10-5: Chapter 5. Academic and Vocational Education",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-11-10-5.md"
+  },
+  {
+   "id": "in-ic-20-21-2-11",
+   "title": "IC 20-21-2-11: Adult education program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-21-2-11.md"
+  },
+  {
+   "id": "in-ic-20-22-2-11",
+   "title": "IC 20-22-2-11: Adult education program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-22-2-11.md"
+  },
+  {
+   "id": "in-ic-20-30-8-5",
+   "title": "IC 20-30-8.5: Chapter 8.5. High School Equivalency Pilot Program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-30-8-5.md"
+  },
+  {
+   "id": "in-ic-20-43-2-6",
+   "title": "IC 20-43-2-6: Adult education; transfer to fund obligations",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-43-2-6.md"
+  },
+  {
+   "id": "in-ic-22-4-1-18",
+   "title": "IC 22-4.1-18: Chapter 18. Indiana High School Equivalency Diploma Program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-22-4-1-18.md"
+  },
+  {
+   "id": "in-ic-22-4-1-20",
+   "title": "IC 22-4.1-20: Chapter 20. Adult Education",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-22-4-1-20.md"
+  },
+  {
+   "id": "ma-mgl-c69-s1h",
+   "title": "Section 1H: Adult basic education and literacy services system; grants; objectives",
+   "doc_type": "statute",
+   "path": "statutes/massachusetts/ma-mgl-c69-s1h.md"
+  },
   {
    "id": "or-ors-336-145",
    "title": "ORS 336.145: Adult education classes; fees",
@@ -59,6 +107,78 @@
    "path": "statutes/oregon/or-ors-421-084.md"
   },
   {
+   "id": "wa-rcw-28a-175-100",
+   "title": "RCW 28A.175.100 to 28A.175.115: Statewide dropout reengagement program. (and 3 more sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-175-100.md"
+  },
+  {
+   "id": "wa-rcw-28a-305-190",
+   "title": "RCW 28A.305.190: Eligibility to take test to earn a high school equivalency certificate.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-305-190.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-020",
+   "title": "RCW 28B.50.020 to 28B.50.030: Purpose. (28B.50.030: Definitions.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-020.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-091",
+   "title": "RCW 28B.50.091 to 28B.50.092: Board to waive fees for students finishing their high school education. (28B.50.092: Program for military personnel—Restrictions as to high school completion program.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-091.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-250",
+   "title": "RCW 28B.50.250 to 28B.50.254: Adult education programs in common school districts, limitations—Certain federal programs, administration. (and 2 more sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-250.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-522",
+   "title": "RCW 28B.50.522: Office for adult literacy.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-522.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-535",
+   "title": "RCW 28B.50.535 to 28B.50.536: Community or technical college—Issuance of high school diploma or certificate. (28B.50.536: Test to earn a high school equivalency certificate—Rules—Issuance of high school equivalency certificate.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-535.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-815",
+   "title": "RCW 28B.50.815: Associate degree education for incarcerated adults.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-815.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-912",
+   "title": "RCW 28B.50.912: Transfer of powers from superintendent of public instruction and state board of education to state board for community and technical colleges.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-912.md"
+  },
+  {
+   "id": "wa-rcw-28c-18-010",
+   "title": "RCW 28C.18.010: Definitions.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28c-18-010.md"
+  },
+  {
+   "id": "wa-rcw-72-09-460",
+   "title": "RCW 72.09.460 to 72.09.465: Incarcerated individual participation in education and work programs—Postsecondary degree education opportunities—Legislative intent—Priorities—Rules—Payment of costs. (72.09.465: Postsecondary degree education programs.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-72-09-460.md"
+  },
+  {
+   "id": "ma-603-cmr-47",
+   "title": "603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval",
+   "doc_type": "rule",
+   "path": "rules/massachusetts/ma-603-cmr-47.md"
+  },
+  {
    "id": "or-oar-291-113-0005",
    "title": "OAR 291-113-0005: Authority, Purpose and Policy",
    "doc_type": "rule",
@@ -105,6 +225,372 @@
    "title": "OAR 589-007-0600: Adult High School Diploma Program",
    "doc_type": "rule",
    "path": "rules/oregon/or-oar-589-007-0600.md"
+  },
+  {
+   "id": "wa-wac-131-48",
+   "title": "Chapter 131-48 WAC — HIGH SCHOOL EQUIVALENCY CERTIFICATE",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-131-48.md"
+  },
+  {
+   "id": "wa-wac-180-51-053",
+   "title": "WAC 180-51-053: Community college high school diploma programs.",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-180-51-053.md"
+  },
+  {
+   "id": "wa-wac-180-72",
+   "title": "Chapter 180-72 WAC — ADULT EDUCATION",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-180-72.md"
+  },
+  {
+   "id": "wa-wac-180-96",
+   "title": "Chapter 180-96 WAC — GENERAL EDUCATIONAL DEVELOPMENT (GED) TEST",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-180-96.md"
+  },
+  {
+   "id": "in-dwd-policy-2013-07-change-1",
+   "title": "DWD Policy 2013-07, Change 1: Adult Education Program Standards",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2013-07-change-1.md"
+  },
+  {
+   "id": "in-dwd-policy-2015-11-change-1",
+   "title": "DWD Policy 2015-11, Change 1: Adult Education (AE) Professional Qualifications and Development Policy",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2015-11-change-1.md"
+  },
+  {
+   "id": "in-dwd-policy-2015-12",
+   "title": "DWD Policy 2015-12: Adult Education Funding Policy",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2015-12.md"
+  },
+  {
+   "id": "in-dwd-policy-2016-02-change-1",
+   "title": "DWD Policy 2016-02, Change 1: Requirements for High School Equivalency Testing Center Monitoring and Incident Reporting",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2016-02-change-1.md"
+  },
+  {
+   "id": "in-dwd-policy-2017-13-change-7",
+   "title": "DWD Policy 2017-13, Change 7: Educational Functioning Level Assessment Policy",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2017-13-change-7.md"
+  },
+  {
+   "id": "in-dwd-policy-2017-14",
+   "title": "DWD Policy 2017-14: Distance Education",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2017-14.md"
+  },
+  {
+   "id": "in-dwd-policy-2017-15-change-1",
+   "title": "DWD Policy 2017-15, Change 1: Adult Education Data Collection and Reporting",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2017-15-change-1.md"
+  },
+  {
+   "id": "in-dwd-policy-2019-01-change-8",
+   "title": "DWD Policy 2019-01, Change 8: High School Equivalency Testing",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-dwd-policy-2019-01-change-8.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-01-2021",
+   "title": "ACLS Policy Memo #01-2021: ROI Policy Correction",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-01-2021.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-01-2022",
+   "title": "ACLS Policy Memo #01-2022: In-Person Services",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-01-2022.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-02-2020",
+   "title": "ACLS Policy Memo #02-2020 Curriculum Alignment and PQR Ratings",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-02-2020.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-03-2020",
+   "title": "ACLS Policy Memo #03-2020: Distance Education",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-03-2020.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2024-01",
+   "title": "ACLS Policy Memo #2024-01: Citizenship Education",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2024-01.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-01",
+   "title": "ACLS Policy Memo 2025-01: Financial Audit Requirements",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-01.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-02",
+   "title": "ACLS Policy Memo 2025-02: Records Retention Update",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-02.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-03",
+   "title": "ACLS Policy Memo 2025-03: LACES Data Entry Update",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-03.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-04",
+   "title": "ACLS Policy Memo 2025-04: Returned Funds",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-04.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-05",
+   "title": "ACLS Policy Memo 2025-05: Space as Part of Match Policy Clarification",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-05.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-07-assessment-clarifications",
+   "title": "ACLS Policy Memo 2025-07: Assessment Policy Clarifications",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-07-assessment-clarifications.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-07-writing-scoring",
+   "title": "ACLS Policy Memo 2025-07: CLAS E Writing Scoring",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-07-writing-scoring.md"
+  },
+  {
+   "id": "ma-acls-policy-memo-2025-09",
+   "title": "ACLS Policy Memo 2025-09: CLAS E Test Administration Guidance",
+   "doc_type": "policy",
+   "path": "policies/massachusetts/ma-acls-policy-memo-2025-09.md"
+  },
+  {
+   "id": "wa-sbctc-policy-4-50",
+   "title": "SBCTC Policy Manual 4.50 to 4.50.30: 4.50 Basic Education for Adults; 4.50.10 Certificate of High School Equivalency (HSE); 4.50.20 High school completion; 4.50.30 College issued high school diploma",
+   "doc_type": "policy",
+   "path": "policies/washington/wa-sbctc-policy-4-50.md"
+  },
+  {
+   "id": "in-ae-financial-definitions",
+   "title": "Financial Definitions for ABE",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-financial-definitions.md"
+  },
+  {
+   "id": "in-ae-ielce-guidance",
+   "title": "Guidance for Section 231 and 243 Providers: IELCE Definition",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-ielce-guidance.md"
+  },
+  {
+   "id": "in-ae-iet-wei-definitions",
+   "title": "Workforce Education Initiative (WEI) Definition | Process for Submission",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-iet-wei-definitions.md"
+  },
+  {
+   "id": "in-ae-monitoring-protocol",
+   "title": "Indiana Adult Education Monitoring Protocol",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-monitoring-protocol.md"
+  },
+  {
+   "id": "in-ae-pii-guidelines",
+   "title": "Personally Identified Information (PII) – Procedures to Protect Student Information",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-pii-guidelines.md"
+  },
+  {
+   "id": "in-ae-programs-of-excellence-metrics",
+   "title": "Programs of Excellence 2024-25 Metrics",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-programs-of-excellence-metrics.md"
+  },
+  {
+   "id": "in-ae-remote-testing-guidance",
+   "title": "Indiana Adult Education | Remote TABE Testing",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-remote-testing-guidance.md"
+  },
+  {
+   "id": "in-ae-rvr-remote-testing-guide",
+   "title": "RVR Remote Testing Guide",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-ae-rvr-remote-testing-guide.md"
+  },
+  {
+   "id": "in-hse-page",
+   "title": "The Indiana High School Equivalency Exam (HSE)",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-hse-page.md"
+  },
+  {
+   "id": "in-hse-testing-requirements-memo",
+   "title": "Indiana High School Equivalency Testing Requirements (IC 22-4.1-18-1)",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-hse-testing-requirements-memo.md"
+  },
+  {
+   "id": "ma-abe-teacher-professional-standards",
+   "title": "Massachusetts Professional Standards for Teachers of Adult Education, May 2021",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-abe-teacher-professional-standards.md"
+  },
+  {
+   "id": "ma-acls-accountability",
+   "title": "Accountability System",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-accountability.md"
+  },
+  {
+   "id": "ma-acls-assessment-best-plus-fy27",
+   "title": "BEST Plus 3.0 Test Administration Procedures, Fiscal Year 2027",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-assessment-best-plus-fy27.md"
+  },
+  {
+   "id": "ma-acls-assessment-clas-e-fy27",
+   "title": "CLAS-E Writing and CLAS-E Reading Test Administration Procedures, Fiscal Year 2027",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-assessment-clas-e-fy27.md"
+  },
+  {
+   "id": "ma-acls-assessment-mapt-ccr-fy27",
+   "title": "MAPT-CCR Administration Procedures, Fiscal Year 2027",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-assessment-mapt-ccr-fy27.md"
+  },
+  {
+   "id": "ma-acls-assessment-policies-fy27",
+   "title": "Massachusetts Adult Education Assessment Policies, Fiscal Year 2027 (July 1, 2026-June 30, 2027)",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-assessment-policies-fy27.md"
+  },
+  {
+   "id": "ma-acls-assessment-tabe-fy27",
+   "title": "TABE 13 and 14 Administration Procedures, Fiscal Year 2027",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-assessment-tabe-fy27.md"
+  },
+  {
+   "id": "ma-acls-outstationing-policy",
+   "title": "Outstationing Policy",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-outstationing-policy.md"
+  },
+  {
+   "id": "ma-acls-policies-calc-aeci",
+   "title": "FY24-FY28 Massachusetts Policies for Effective Adult Education in Community Adult Learning Centers (CALCs) and Correctional Institutions (AECIs), Revised March 2025",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-policies-calc-aeci.md"
+  },
+  {
+   "id": "ma-acls-policies-massstep",
+   "title": "FY24-FY28 Policies for Effective MassSTEP Programs in Community Adult Learning Centers",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-policies-massstep.md"
+  },
+  {
+   "id": "ma-acls-policies-piv",
+   "title": "FY27-30 Massachusetts Policies for Effective Adult Education in Primary Instruction by Volunteers",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-policies-piv.md"
+  },
+  {
+   "id": "ma-acls-policies-workplace",
+   "title": "Massachusetts Policies for Effective Workplace Education Partnerships, FY2024 - FY2026",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-policies-workplace.md"
+  },
+  {
+   "id": "ma-acls-services",
+   "title": "ACLS Services",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-acls-services.md"
+  },
+  {
+   "id": "ma-esol-teacher-professional-standards",
+   "title": "Massachusetts Professional Standards for Teachers of Adult Speakers of Other Languages, 2021",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-esol-teacher-professional-standards.md"
+  },
+  {
+   "id": "ma-fair-share-esol-policies",
+   "title": "FY27-FY28 Massachusetts Fair Share Adult English for Speakers of Other Languages (ESOL) Services Policies",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-fair-share-esol-policies.md"
+  },
+  {
+   "id": "ma-hqpd-standards",
+   "title": "Massachusetts Adult Education Standards for High Quality Professional Development (HQPD)",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hqpd-standards.md"
+  },
+  {
+   "id": "ma-hse-accommodations",
+   "title": "Accommodations for Test Takers with Disabilities or Health-related Needs",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-accommodations.md"
+  },
+  {
+   "id": "ma-hse-comparison",
+   "title": "HiSET® / GED® Comparisons",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-comparison.md"
+  },
+  {
+   "id": "ma-hse-diplomas-transcripts",
+   "title": "Diplomas and Transcripts",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-diplomas-transcripts.md"
+  },
+  {
+   "id": "ma-hse-eligibility",
+   "title": "Eligibility Requirements",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-eligibility.md"
+  },
+  {
+   "id": "ma-hse-faq",
+   "title": "Frequently Asked Questions",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-faq.md"
+  },
+  {
+   "id": "ma-hse-preparation",
+   "title": "HSE Preparation Options",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-preparation.md"
+  },
+  {
+   "id": "ma-hse-testing-program",
+   "title": "HSE Testing Program",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-testing-program.md"
+  },
+  {
+   "id": "ma-hse-to-take-the-test",
+   "title": "To Take the Test",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-to-take-the-test.md"
+  },
+  {
+   "id": "ma-hse-under-18",
+   "title": "Under-18 Special Requirements",
+   "doc_type": "procedure",
+   "path": "procedures/massachusetts/ma-hse-under-18.md"
   },
   {
    "id": "or-abs-pd-plan-2022-2027",
@@ -173,6 +659,216 @@
    "path": "procedures/oregon/or-oregon-assessment-policy-2026-27.md"
   },
   {
+   "id": "wa-adult-education-state-plan-2024-27",
+   "title": "Washington State Adult Education 4-year Plan – 2024-2027",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-adult-education-state-plan-2024-27.md"
+  },
+  {
+   "id": "wa-assessment-policy-2026-27",
+   "title": "Washington State Basic Education for Adults Assessment Policy, July 1, 2026, to June 30, 2027",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-assessment-policy-2026-27.md"
+  },
+  {
+   "id": "wa-assessment-policy-user-guide-2026-27",
+   "title": "User Guide PY2026-27: Washington State Basic Education for Adults (BEdA) Assessment Policy",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-assessment-policy-user-guide-2026-27.md"
+  },
+  {
+   "id": "wa-beda-handbook-aefla-activities",
+   "title": "Adult Education and Family Literacy Act (AEFLA) Activities",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-aefla-activities.md"
+  },
+  {
+   "id": "wa-beda-handbook-eligible-students",
+   "title": "Eligible BEdA Students",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-eligible-students.md"
+  },
+  {
+   "id": "wa-beda-handbook-funding",
+   "title": "BEdA Funding",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-funding.md"
+  },
+  {
+   "id": "wa-beda-handbook-grants",
+   "title": "BEdA Grants and Application Processes",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-grants.md"
+  },
+  {
+   "id": "wa-beda-handbook-instructional-support",
+   "title": "BEdA Instructional Support and Strategies",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-instructional-support.md"
+  },
+  {
+   "id": "wa-beda-handbook-program-requirements",
+   "title": "Program Requirements for Approved BEdA Providers",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-program-requirements.md"
+  },
+  {
+   "id": "wa-beda-handbook-reporting-compliance",
+   "title": "BEdA Reporting and Compliance",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-reporting-compliance.md"
+  },
+  {
+   "id": "wa-beda-handbook-training",
+   "title": "BEdA Training and Technical Assistance",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook-training.md"
+  },
+  {
+   "id": "wa-beda-handbook",
+   "title": "BEdA Handbook & Program Requirements",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-handbook.md"
+  },
+  {
+   "id": "wa-beda-program-monitoring",
+   "title": "Basic Education for Adults Program Monitoring",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-beda-program-monitoring.md"
+  },
+  {
+   "id": "in-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-a.md"
+  },
+  {
+   "id": "in-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-b.md"
+  },
+  {
+   "id": "in-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "in-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "in-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-c.md"
+  },
+  {
+   "id": "in-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-d.md"
+  },
+  {
+   "id": "in-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-e1.md"
+  },
+  {
+   "id": "in-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-e2.md"
+  },
+  {
+   "id": "in-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-f.md"
+  },
+  {
+   "id": "in-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-forms.md"
+  },
+  {
+   "id": "in-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/indiana/in-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ma-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-a.md"
+  },
+  {
+   "id": "ma-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-b.md"
+  },
+  {
+   "id": "ma-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ma-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ma-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-c.md"
+  },
+  {
+   "id": "ma-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-d.md"
+  },
+  {
+   "id": "ma-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ma-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ma-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-f.md"
+  },
+  {
+   "id": "ma-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provisions Act Section 427 questions",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ma-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/massachusetts/ma-title-ii-plan-indicators.md"
+  },
+  {
    "id": "or-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -237,6 +933,138 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/oregon/or-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "wa-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-a.md"
+  },
+  {
+   "id": "wa-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-b.md"
+  },
+  {
+   "id": "wa-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "wa-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "wa-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-c.md"
+  },
+  {
+   "id": "wa-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-d.md"
+  },
+  {
+   "id": "wa-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-e1.md"
+  },
+  {
+   "id": "wa-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-e2.md"
+  },
+  {
+   "id": "wa-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-f.md"
+  },
+  {
+   "id": "wa-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-forms.md"
+  },
+  {
+   "id": "wa-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/washington/wa-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "in-py24-abe-rfa",
+   "title": "Multi-Year Adult Education Competitive Grant Application (Request for Application)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/indiana/in-py24-abe-rfa.md"
+  },
+  {
+   "id": "in-py24-ielce-rfa",
+   "title": "Multi-Year Integrated English Literacy and Civics Education (IELCE) Grant Application (Request for Application)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/indiana/in-py24-ielce-rfa.md"
+  },
+  {
+   "id": "ma-fy27-0285-0563-corrections",
+   "title": "FY2027: Adult Education in Correctional Institutions Continuation",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0285-0563-corrections.md"
+  },
+  {
+   "id": "ma-fy27-0287-piv",
+   "title": "FY2027: Primary Instruction by Volunteers (PIV)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0287-piv.md"
+  },
+  {
+   "id": "ma-fy27-0340-0345-aefl-services",
+   "title": "FY2027: Adult Education and Family Literacy Services",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0340-0345-aefl-services.md"
+  },
+  {
+   "id": "ma-fy27-0342-fair-share-esol",
+   "title": "FY2027: Fair Share Adult English for Speakers of Other Languages (ESOL) Services",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0342-fair-share-esol.md"
+  },
+  {
+   "id": "ma-fy27-0538-masslinks",
+   "title": "FY2027: MassLINKS — Adult Education Virtual School",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0538-masslinks.md"
+  },
+  {
+   "id": "ma-fy27-0668-transition-to-college",
+   "title": "FY2027: Transition to College",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0668-transition-to-college.md"
+  },
+  {
+   "id": "ma-fy27-0671-massstep-2",
+   "title": "FY2027: MassSTEP ABE and MassSTEP ESOL",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0671-massstep-2.md"
+  },
+  {
+   "id": "ma-fy27-0671-massstep",
+   "title": "FY2027: MassSTEP ABE and MassSTEP ESOL",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0671-massstep.md"
+  },
+  {
+   "id": "ma-fy27-0850-hse",
+   "title": "FY2027: High School Equivalency",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/massachusetts/ma-fy27-0850-hse.md"
   },
   {
    "id": "or-rfa-26-011-title-ii-comprehensive",

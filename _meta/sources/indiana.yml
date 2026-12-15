@@ -1,0 +1,1001 @@
+# Indiana seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: DWD's adult education pages, its Active and Archived Policies pages, the Indiana Code title files and the plan portal were fetched first
+# through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below). Every url, title and citation was copied from bytes the Fetcher returned. No drift run was made.
+# A slice's section_start and section_end_before are the section numbers the title file prints (the end is the first section after the range).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: in-title-ii-plan-b5b-i
+  sha256: "b966e3994b7fbbff4b695cbd00eb61341fa069d4ef709e73028ee0a6eb5f7301"
+  url: https://wioaplans.dol.gov/node/600071
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-b5b-ii
+  sha256: "2d12ec4e96c119e2b47a85fcd8bc2ec58f8a291380919f7545450a4a68ca4752"
+  url: https://wioaplans.dol.gov/node/600356
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-a
+  sha256: "6b5b409e4b72864f54ea222a6271f0b50e647aff8a92d703bf8555deaed8e9b3"
+  url: https://wioaplans.dol.gov/node/614606
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-b
+  sha256: "24515aefc956a73b43340cf33d0eb34bfd12906472d7aad8c2d8195e14d0ea0d"
+  url: https://wioaplans.dol.gov/node/614891
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: >-
+    The state's description of its adult education and literacy activities under section 203 (item b). Indiana's is a Unified
+    State Plan.
+- id: in-title-ii-plan-c
+  sha256: "0f7944eb4a6a71c86a22db75b6e57db34b12b9fc03ec68b7e8540682226173a6"
+  url: https://wioaplans.dol.gov/node/615176
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: >-
+    c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Indiana's
+    is a Unified State Plan.
+- id: in-title-ii-plan-d
+  sha256: "88d052df76b2d2e1dcc74c852327e2ad940dbfa62c96ccb9786c18704da61a27"
+  url: https://wioaplans.dol.gov/node/615461
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-e1
+  sha256: "8925f5fe1eddc2a3464b9e58dc966042897a8992ab318b3f0e4eee0d39733342"
+  url: https://wioaplans.dol.gov/node/615746
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-e2
+  sha256: "52a1a3b753420256c10147c02c9f8a6fecddc04891e68a41e8505197a1dc53e0"
+  url: https://wioaplans.dol.gov/node/616031
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-f
+  sha256: "66628b2205e2d5b8c413b60c05e1c1668f984e6bada213d87b0c4c9f360b24d2"
+  url: https://wioaplans.dol.gov/node/616316
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Indiana's is a Unified State Plan.
+- id: in-title-ii-plan-indicators
+  sha256: "b618c9aef75e90b6ebb35b8f8531ad8eb2f6e72609fa6a215da9b61dcfdb88c9"
+  url: https://wioaplans.dol.gov/node/618026
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: in-title-ii-plan-forms
+  sha256: "9714a793cc6ca37db2d6823dbf592cc58ced76851ee805038a22d0dfabd305cb"
+  url: https://wioaplans.dol.gov/node/616601
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616886
+  - https://wioaplans.dol.gov/node/617171
+  - https://wioaplans.dol.gov/node/617456
+  - https://wioaplans.dol.gov/node/617741
+  format: html
+  citation: Indiana WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: >-
+    Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and
+    General Education Provision Act Section 427 Assurance
+  identity_text: Indiana PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5), the Section 427 assurance and its pointer. The five
+    portal nodes are 616601, 616886, 617171, 617456 and 617741.
+- id: in-ic-22-4-1-18
+  sha256: "f09b26dc86492332c6abdef4a6667d27d2ebe79e4e2c41eba2cdeb65b020a2a7"
+  url: https://iga.in.gov/ic/2026/Title_22.html
+  format: html
+  citation: IC 22-4.1-18
+  title: 'IC 22-4.1-18: Chapter 18. Indiana High School Equivalency Diploma Program'
+  identity_text: 'Sec. 1. This chapter applies to an individual who is:'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - hse
+  - youth-16-17
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 22-4.1-18-1
+    section_end_before: 22-4.1-20-0.5
+  why_relevant: >-
+    The chapter that has the department administer the high school equivalency testing program: who may take it, the vendor
+    requirements, rules, and the equivalence of the certificate and GED diplomas. Read from the Indiana Code Title 22 file
+    for 2026 (iga.in.gov/ic/2026/Title_22.html), which prints the 2026 session's amendments and, for a section amended to
+    take effect later, both versions with a Note line.
+- id: in-ic-22-4-1-20
+  sha256: "f09b26dc86492332c6abdef4a6667d27d2ebe79e4e2c41eba2cdeb65b020a2a7"
+  url: https://iga.in.gov/ic/2026/Title_22.html
+  format: html
+  citation: IC 22-4.1-20
+  title: 'IC 22-4.1-20: Chapter 20. Adult Education'
+  identity_text: Sec. 0.5. (a) As used in this chapter, "adult education and literacy activities" means instructional
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - funding
+  - providers
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 22-4.1-20-0.5
+    section_end_before: 22-4.1-21-1
+  why_relevant: >-
+    The chapter on adult education: the definition of adult education and literacy activities and of an eligible provider,
+    the state distribution formula, the program an eligible provider conducts, the adult education grant, services to students
+    with disabilities and the pathway to a high school diploma. Read from the Indiana Code Title 22 file for 2026 (iga.in.gov/ic/2026/Title_22.html),
+    which prints the 2026 session's amendments and, for a section amended to take effect later, both versions with a Note
+    line.
+- id: in-ic-20-30-8-5
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-30-8.5
+  title: 'IC 20-30-8.5: Chapter 8.5. High School Equivalency Pilot Program'
+  identity_text: 'Sec. 1. This chapter applies to the following school corporations:'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - hse
+  - youth-16-17
+  - funding
+  recheck: monthly
+  slice:
+    section_start: 20-30-8.5-1
+    section_end_before: 20-30-9-1
+  why_relevant: >-
+    The pilot program through which an eligible student may complete the high school equivalency in lieu of graduation requirements,
+    with an adult education provider under contract: eligibility, requirements, funding, the report and the expiration. Read
+    from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), which prints the 2026 session's amendments
+    and, for a section amended to take effect later, both versions with a Note line.
+- id: in-ic-20-43-2-6
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-43-2-6
+  title: 'IC 20-43-2-6: Adult education; transfer to fund obligations'
+  identity_text: Sec. 6. (a) If money appropriated in a fiscal year by the general assembly for adult education is in
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - funding
+  recheck: monthly
+  slice:
+    section_start: 20-43-2-6
+    section_end_before: 20-43-2-7
+  why_relevant: >-
+    What happens when the money the General Assembly appropriates for adult education is insufficient to fund the obligations:
+    a transfer, after review. Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), which
+    prints the 2026 session's amendments and, for a section amended to take effect later, both versions with a Note line.
+- id: in-ic-20-21-2-11
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-21-2-11
+  title: 'IC 20-21-2-11: Adult education program'
+  identity_text: Sec. 11. (a) The school may establish an adult education program.
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - providers
+  - funding
+  recheck: monthly
+  slice:
+    section_start: 20-21-2-11
+    section_end_before: 20-21-2-12
+  why_relevant: >-
+    The Indiana School for the Blind and Visually Impaired may establish an adult education program and a fee for it. Read
+    from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), which prints the 2026 session's amendments
+    and, for a section amended to take effect later, both versions with a Note line.
+- id: in-ic-20-22-2-11
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-22-2-11
+  title: 'IC 20-22-2-11: Adult education program'
+  identity_text: Sec. 11. (a) The school may establish an adult education program.
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - providers
+  - funding
+  recheck: monthly
+  slice:
+    section_start: 20-22-2-11
+    section_end_before: 20-22-2-12
+  why_relevant: >-
+    The Indiana School for the Deaf may establish an adult education program and a fee for it. Read from the Indiana Code
+    Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), which prints the 2026 session's amendments and, for a section
+    amended to take effect later, both versions with a Note line.
+- id: in-ic-11-10-5
+  sha256: "dbbe3d81d12190369cb1d8dcbf8e367414f29f54b8587c030f2a215018661f69"
+  url: https://iga.in.gov/ic/2026/Title_11.html
+  format: html
+  citation: IC 11-10-5
+  title: 'IC 11-10-5: Chapter 5. Academic and Vocational Education'
+  identity_text: Sec. 1. The department shall, after consulting with the secretary of education and the Indiana commi
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  slice:
+    section_start: 11-10-5-1
+    section_end_before: 11-10-6-1
+  why_relevant: >-
+    The Department of Correction's academic and vocational education programs for committed persons: curricula and funding,
+    licensing of teachers, certificates, and educational assistance. Education of adults in custody is in by subject (owner
+    ruling G2); the chapter's vocational parts are career and technical education (corpus 1) and are not separated. Read from
+    the Indiana Code Title 11 file for 2026 (iga.in.gov/ic/2026/Title_11.html), which prints the 2026 session's amendments
+    and, for a section amended to take effect later, both versions with a Note line.
+- id: in-dwd-policy-2019-01-change-8
+  sha256: "1a6c2827501ec4365feb88d8c5cfef6c3a47b241959cc9cfa381e4f80706eb00"
+  url: https://www.in.gov/dwd/files/activepolicies/2019-01-PC8_HSE_Testing-1.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2019-01, Change 8
+  title: 'DWD Policy 2019-01, Change 8: High School Equivalency Testing'
+  identity_text: High School Equivalency Testing
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: >-
+    The state's HSE testing policy, at its newest change (dated July 1, 2026; it rescinds Change 7): eligibility (the 16 and
+    17 year old conditions), registration, accommodations, fees, identity, passing scores and retesting.
+- id: in-dwd-policy-2016-02-change-1
+  sha256: "684a694e54256cdcddaf987507dc196a4049b00dcf50738ea424fc5b9575a4c1"
+  url: https://www.in.gov/dA/eeabea3d58/2016-02-PC1_Requirements_HSE_Monitoring.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2016-02, Change 1
+  title: >-
+    DWD Policy 2016-02, Change 1: Requirements for High School Equivalency Testing Center Monitoring and Incident Reporting
+  identity_text: High School Equivalency Testing Center Monitoring
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - hse
+  - accountability
+  recheck: quarterly
+  why_relevant: 'What the state requires of HSE testing centers: monitoring and incident reporting.'
+- id: in-dwd-policy-2013-07-change-1
+  sha256: "0443de8cb522c93bcc8a2804241d12577fd4b3c97132c80454235e05385da9b5"
+  url: https://www.in.gov/dA/32b5056e50/2013-07-PC1_AE_Program_Standards.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2013-07, Change 1
+  title: 'DWD Policy 2013-07, Change 1: Adult Education Program Standards'
+  identity_text: Adult Education Program Standards
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The standards adult education programs are monitored and evaluated against.
+- id: in-dwd-policy-2015-11-change-1
+  sha256: "7fbf34de08465c6aac331fb8d2bb26e882f6d43d9440b4adf2e7f80e873534b5"
+  url: >-
+    https://www.in.gov/dA/895de7ea5a/2015-11-PC1_Adult_Education_Professional_Qualifications_and_Development_Change_1.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2015-11, Change 1
+  title: 'DWD Policy 2015-11, Change 1: Adult Education (AE) Professional Qualifications and Development Policy'
+  identity_text: Professional Qualifications and Development
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The qualifications and professional development required of adult education staff.
+- id: in-dwd-policy-2015-12
+  sha256: "6bcc4351401c88dc0fbb1f4f01d088c747412dfb6c9924bd91a3d4808f222903"
+  url: https://www.in.gov/dA/257933e293/2015-12-P_Adult_Education_Funding.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2015-12
+  title: 'DWD Policy 2015-12: Adult Education Funding Policy'
+  identity_text: DWD Policy 2015-12
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How adult education funds are allocated and what providers may spend them on.
+- id: in-dwd-policy-2017-13-change-7
+  sha256: "782e225dfe2bb5edb44524904274c43d9de4da72adb27c1dd5b742f7f521bb27"
+  url: https://www.in.gov/dwd/files/activepolicies/2017-13-PC7_Educational_Functioning_Level_Assessment_Policy.pdf
+  format: pdf
+  citation: DWD Policy 2017-13, Change 7
+  title: 'DWD Policy 2017-13, Change 7: Educational Functioning Level Assessment Policy'
+  identity_text: Educational Functioning Level
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: >-
+    The state's assessment policy at its newest change (issued 5/21/2026, per DWD's Active Policies page; it replaces Change
+    6, the file the Amplify AE policy page still links): which assessments, when, and how educational functioning levels are
+    set.
+- id: in-dwd-policy-2017-14
+  sha256: "7e43832fb697e47aed48ffb4d5881ad1e0139629f01f019982894fa9afb1e148"
+  url: https://www.in.gov/dA/1db29ffab2/2017-14-P_Distance_Education.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2017-14
+  title: 'DWD Policy 2017-14: Distance Education'
+  identity_text: Distance Education
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - providers
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's distance education policy for adult education.
+- id: in-dwd-policy-2017-15-change-1
+  sha256: "121d1216ac44465dee5b19cc6eaa560d56049e1855bfc4280870e0edbfcaad52"
+  url: https://www.in.gov/dA/7b56ab3f99/2017-15-PC1_AE_Data_Collection_Reporting.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2017-15, Change 1
+  title: 'DWD Policy 2017-15, Change 1: Adult Education Data Collection and Reporting'
+  identity_text: Data Collection
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: What data adult education providers collect and report.
+- id: in-hse-page
+  sha256: "14c3231163d2fb85536630cb2866d82ea1899d4e403e059f35fb04df68b5a450"
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/indiana-hse
+  format: html
+  citation: DWD, The Indiana High School Equivalency Exam (web page)
+  title: The Indiana High School Equivalency Exam (HSE)
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: >-
+    The state's HSE page: who can take the exam, how to sign up, free testing, forms, testing centers and the policy that
+    governs it.
+- id: in-hse-testing-requirements-memo
+  sha256: "220752f7eed2ef215c6f0a6847aa3696dee0f33559ffa6e2e81c297b78ddc1a1"
+  url: https://www.in.gov/dA/cefae87e44/IN-High-School-Equivalency-Testing-Requirements-IC-22-4.1.pdf?language_id=1
+  format: pdf
+  citation: Indiana High School Equivalency Testing Requirements (IC 22-4.1-18-1), memo of October 22, 2021
+  title: Indiana High School Equivalency Testing Requirements (IC 22-4.1-18-1)
+  identity_text: High School Equivalency Testing Requirements
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: >-
+    A memo to superintendents and principals from the State Attendance Officer and the Director of Adult Education on the
+    HSE testing requirements for students under 18.
+- id: in-ae-financial-definitions
+  sha256: "a1d6b18f96e6aa9b00e5bcb9d411ea2890af8520bb545de595daf5e409488c7a"
+  url: https://www.in.gov/dA/5fc7f6263e/FinancialDefinitionsABE.pdf?language_id=1
+  format: pdf
+  citation: DWD memo, Financial Definitions for ABE
+  title: Financial Definitions for ABE
+  identity_text: Financial
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The financial definitions the adult education finance office gives providers.
+- id: in-ae-pii-guidelines
+  sha256: "683ee59e63ded304210ec9959f009b1f6f9604c603ae4a05a7ffe3734ee6e325"
+  url: https://www.in.gov/dA/342710a653/Personally_Identified_Information_Indiana_Adult_Education.pdf?language_id=1
+  format: pdf
+  citation: 'DWD, Personally Identified Information (PII): Procedures to Protect Student Information'
+  title: Personally Identified Information (PII) – Procedures to Protect Student Information
+  identity_text: Personally Identified Information
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: How adult education programs protect student information when they collect data remotely.
+- id: in-ae-ielce-guidance
+  sha256: "5a00672a75b8c9775fa00f1e38b5e7ee02679094f6161a9d6250b9615ee2f6cd"
+  url: https://www.in.gov/dA/f6ba74da1a/IELCE_Definition_Guidance_6-2020.pdf?language_id=1
+  format: pdf
+  citation: DWD, IELCE Definitions and Guidance (June 2020)
+  title: 'Guidance for Section 231 and 243 Providers: IELCE Definition'
+  identity_text: IELCE Definition
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - english-language
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: The state's definition of IELCE and its guidance to providers funded under sections 231 and 243.
+- id: in-ae-iet-wei-definitions
+  sha256: "2a1ab6ad9d2bb9975d26fa02651260fefd23e637eb6d71a136325f827ec8f066"
+  url: https://www.in.gov/dA/d36752c23e/IETWEI-Definition-and-Process.docx?language_id=1
+  format: docx
+  citation: DWD, Workforce Education Initiative (WEI) Definition and Process for Submission
+  title: Workforce Education Initiative (WEI) Definition | Process for Submission
+  identity_text: Workforce Education Initiative (WEI) Definition
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The state's definition of a Workforce Education Initiative (a partnership with an employer) and how a provider submits
+    one.
+- id: in-ae-remote-testing-guidance
+  sha256: "cf996a5210cffaed0870e5bea019e12b12c44be3ce85b8497f5aae1303563e01"
+  url: https://www.in.gov/dA/930e84cf7e/Indiana_ADULT_EDUCATION_Remote_Testing_Guidance.pdf?language_id=1
+  format: pdf
+  citation: 'DWD, Indiana Adult Education Remote TABE Testing: Required Administrative Procedures'
+  title: Indiana Adult Education | Remote TABE Testing
+  identity_text: Remote TABE Testing
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The required administrative procedures for remote TABE testing.
+- id: in-ae-rvr-remote-testing-guide
+  sha256: "0d7f261a2ac44ba95100ee09eadc06b5448f29bb546f80c90bba071cf9e5c151"
+  url: https://www.in.gov/dA/e7d2cf2487/RVR_Remote_Testing_Guide.pdf?language_id=1
+  format: pdf
+  citation: DWD, RVR Remote Testing Guide
+  title: RVR Remote Testing Guide
+  identity_text: RVR Remote Testing Guide
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The steps for a remote testing session, as the program page's Remote Testing section lists it.
+- id: in-ae-programs-of-excellence-metrics
+  sha256: "bb061524955ad35f9b9dbd5c486d5439d61b229fd0bbb5bc3e8d4036bbfdfa08"
+  url: https://www.in.gov/dA/112ec482c5/Program_of_Excellence_Core_Metrics_PY24-25.pdf?language_id=1
+  format: pdf
+  citation: DWD, Programs of Excellence 2024-25 Metrics
+  title: Programs of Excellence 2024-25 Metrics
+  identity_text: Programs of Excellence 2024-25 Metrics
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The metrics a program must meet to be a Program of Excellence in 2024-25.
+- id: in-ae-monitoring-protocol
+  sha256: "683173d831168c6cf39b4c924851392fa901d719ee8bb6a540a63b3bef01e24d"
+  url: https://www.in.gov/dA/e07743016c/Indiana-Adult-Education-Monitoring-Protcol-2018.xlsx?language_id=1
+  format: xlsx
+  citation: DWD, Indiana Adult Education Monitoring Protocol (2018)
+  title: Indiana Adult Education Monitoring Protocol
+  identity_text: Monitoring
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The protocol the state uses to monitor adult education providers (a workbook).
+- id: in-py24-abe-rfa
+  sha256: "2d172051e86d3ea541a83a8b4a2cf7b6a41d5b9e601cbaf84d076a004bec2bb8"
+  url: https://www.in.gov/dA/4da7e3f8fe/PROVIDER-NAME_PY24-Adult-Education-RFA_ABE2.docx?language_id=1
+  format: docx
+  citation: DWD, Multi-Year Adult Education Competitive Grant Application (Request for Application), PY24, ABE
+  title: Multi-Year Adult Education Competitive Grant Application (Request for Application)
+  identity_text: Multi-Year Adult Education Competitive Grant Application
+  doc_type: grant_competition
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The request for application of DWD's Adult Education 2024 Grant Competition (ABE; RFA issued January 19, 2024, as the
+    Grants & Forms page lists it): the multi-year competitive grant application.
+- id: in-py24-ielce-rfa
+  sha256: "11917dd621bb69c6e2380c3665d6f98eebd73cad7eac4228c0ea4bdb81df763b"
+  url: https://www.in.gov/dA/d1c92d5e99/PROVIDER-NAME_PY24-Adult-Education-RFA_IELCE2.docx?language_id=1
+  format: docx
+  citation: >-
+    DWD, Multi-Year Integrated English Literacy and Civics Education (IELCE) Grant Application (Request for Application),
+    PY24
+  title: >-
+    Multi-Year Integrated English Literacy and Civics Education (IELCE) Grant Application (Request for Application)
+  identity_text: Integrated English Literacy and Civics Education
+  doc_type: grant_competition
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  tags:
+  - funding
+  - english-language
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The request for application of DWD's Adult Education 2024 Grant Competition for IELCE (issued January 19, 2024, as the
+    Grants & Forms page lists it).
+- id: in-dwd-policy-2014-04
+  url: https://www.in.gov/dA/5c4d15fb10/2014-04-P_Adult_Edu_Monitoring_Improvement.pdf?language_id=1
+  format: pdf
+  citation: DWD Policy 2014-04
+  title: 'DWD Policy 2014-04: Adult Education Program Monitoring and Improvement Policy'
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  stub: true
+  stub_reason: >-
+    A scan: the PDF's first three pages have no text layer (the reader's check, fetched through the Fetcher on 2026-12-15),
+    and there is no OCR in this corpus yet. Lift: OCR, or DWD posts the policy with a text layer.
+  tags:
+  - accountability
+  - providers
+  why_relevant: >-
+    The numbered policy on monitoring and improvement of adult education programs, linked from the program policy page. Kept
+    as a stub so the corpus lists it.
+- id: in-ae-quick-start-to-weis
+  url: https://www.in.gov/dA/062f12655d/Quick_Start_to_WEIs.pdf?language_id=1
+  format: pdf
+  citation: DWD, Quick Start Guide to Workforce Education Initiatives
+  title: 'Workforce Education Initiatives: Quick Start Guide'
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  stub: true
+  stub_reason: >-
+    The PDF's text layer puts a space inside many words and drops others ("W o rkfo rce", "Ed ucat io n Init iat ives", "Wh
+    o can h elp you con n ect w it h em ployer s?"): the text the reader gets is the file's own and is not the page's words.
+    Mirroring it would print garbled words. Lift: DWD posts a file with a clean text layer, or OCR.
+  tags:
+  - iet-career-pathways
+  - providers
+  why_relevant: >-
+    The guide that tells providers how to start a Workforce Education Initiative. Kept as a stub so the corpus lists it.
+- id: in-adult-education-state-plan-pdf
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/abe/files/IndianaStatePlan.pdf
+  format: pdf
+  citation: DWD, Indiana State Plan (link on the program policy page)
+  title: Indiana State Plan
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  stub: true
+  stub_reason: >-
+    The program policy page links 'Indiana State Plan' at ../abe/files/IndianaStatePlan.pdf; that address, resolved against
+    the page as a browser does, answers 404 (fetched through the Fetcher on 2026-12-15). The state's Title II plan is held
+    from the DOL portal. Lift: DWD repairs the link.
+  tags:
+  - governance
+  why_relevant: A link on the program policy page whose target does not exist. Kept as a stub so the corpus lists it.
+- id: in-iac-511-11
+  url: https://iar.iga.in.gov/code/2026/511/11
+  format: html
+  citation: 511 IAC 11 (Indiana Administrative Code; article named in the research notes, not read)
+  title: 511 IAC 11 (not read)
+  doc_type: rule
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana State Board of Education (rules published in the Indiana Administrative Code by the Legislative Services Agency)
+  stub: true
+  stub_reason: >-
+    The Indiana Administrative Code is served as a JavaScript application: the address answered HTTP 200 with a 735-byte shell
+    ('You need to enable JavaScript to run this app') and no rule text (fetched once through the Fetcher on 2026-12-15, the
+    check the brief asks for; corpus 1 issue #121 records the same shell). The article number comes from a research note's
+    search snippet and is unconfirmed (the page prints nothing); which rules govern Indiana adult education is therefore unconfirmed.
+    Lift: corpus 1 issue #121 (a reader or another published route to the code), or the owner accepts the application's data
+    service.
+  tags:
+  - governance
+  why_relevant: >-
+    The one address the research notes name for Indiana's administrative rules on adult education. Kept as a stub so the corpus
+    lists it.
+- id: in-py25-abe-continuation-application
+  url: https://www.in.gov/dA/a8b98f84d0/PROVIDER-NAME_IN-Grant-Cont-App-PY25_ABE.docx?language_id=1
+  format: docx
+  citation: DWD, Adult Education 2025 Grant Continuation Application, ABE (blank application)
+  title: Provider Name IN Grant Continuing Application PY 25 (ABE)
+  doc_type: grant_competition
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  stub: true
+  stub_reason: >-
+    Named on the Grants & Forms page as the ABE continuation application, a blank application the provider fills in (the file
+    was not fetched); the spec holds no blank forms or templates as documents (G8). Lift: the owner decides to hold blank
+    forms, or DWD posts the continuation notice as a document of its own.
+  tags:
+  - funding
+  - providers
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
+- id: in-py25-idoc-continuation-application
+  url: https://www.in.gov/dA/5e053b3e02/IDOC-IN-Grant-Cont.-App-PY25.docx?language_id=1
+  format: docx
+  citation: DWD, Adult Education 2025 Grant Continuation Application, IDOC (blank application)
+  title: IDOC IN grant Continuing Application PY 25
+  doc_type: grant_competition
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  stub: true
+  stub_reason: >-
+    Named on the Grants & Forms page as the Department of Correction continuation application, a blank application the provider
+    fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8). Lift: the owner decides
+    to hold blank forms, or DWD posts the continuation notice as a document of its own.
+  tags:
+  - funding
+  - providers
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
+- id: in-py25-ielce-continuation-application
+  url: https://www.in.gov/dA/dc91a5ac74/PROVIDER-NAME_IN-Grant-Cont-App-PY25_IELCE.docx?language_id=1
+  format: docx
+  citation: DWD, Adult Education 2025 Grant Continuation Application, IELCE (blank application)
+  title: Provider Name IN Grant Continuing Application PY 25 (IELCE)
+  doc_type: grant_competition
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  stub: true
+  stub_reason: >-
+    Named on the Grants & Forms page as the IELCE continuation application, a blank application the provider fills in (the
+    file was not fetched); the spec holds no blank forms or templates as documents (G8). Lift: the owner decides to hold blank
+    forms, or DWD posts the continuation notice as a document of its own.
+  tags:
+  - funding
+  - providers
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
+- id: watch-in-plan-page
+  url: https://wioaplans.dol.gov/node/585251
+  format: html
+  citation: Indiana PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  title: Indiana PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: >-
+    Indiana Department of Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
+    II nodes (15) held as 11 documents.
+- id: watch-in-adult-ed
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed
+  format: html
+  citation: Indiana Adult Education (DWD)
+  title: Indiana Adult Education (DWD)
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-in-amplifyae
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae
+  format: html
+  citation: Amplify Adult Education (AE)
+  title: Amplify Adult Education (AE)
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-in-ae-program-management
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/program-management
+  format: html
+  citation: Program Management (Amplify AE)
+  title: Program Management (Amplify AE)
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-in-ae-policy-and-guidance
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/program-policy-and-guidance/
+  format: html
+  citation: Program Policy and Guidance (Amplify AE)
+  title: Program Policy and Guidance (Amplify AE)
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-in-ae-grants-and-forms
+  url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/grants-and-forms
+  format: html
+  citation: Grants & Forms (Amplify AE)
+  title: Grants & Forms (Amplify AE)
+  doc_type: grant_competition
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-in-dwd-active-policies
+  url: https://www.in.gov/dwd/compliance-policy/policy/active
+  format: html
+  citation: DWD Active Policies
+  title: DWD Active Policies
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-in-dwd-rules-laws
+  url: https://www.in.gov/dwd/about-dwd/rules-laws
+  format: html
+  citation: DWD Rules and Laws
+  title: DWD Rules and Laws
+  doc_type: rule
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+left_out:
+- text: >-
+    The Indiana Code Titles 11, 20 and 22 (2026 files) were fetched on 2026-12-15 and every section was scanned for 'adult
+    education', 'adult basic education', 'high school equivalency', 'general educational development', 'GED' and 'adult literacy'.
+    Held: IC 22-4.1-18 (the high school equivalency program) and 22-4.1-20 (adult education), the only sections of Title 22
+    that print a term; IC 20-30-8.5 (the HSE pilot program), 20-43-2-6, 20-21-2-11 and 20-22-2-11; and IC 11-10-5, the Department
+    of Correction's education chapter (found by its title: its sections print none of the terms). Printed a term in passing
+    and judged by title, not read: IC 20-19-3-4 and 20-19-3-34 (Department of Education reporting duties), 20-20.5-5-9, 20-23-14-5,
+    20-26-13-5, 20-26-13-10 and 20-26-13-16.5 (the graduation rate and the pilot's students), 20-35-6-3, 20-51.4-4.5-1 and
+    20-51.4-4.5-3 (education scholarship accounts), 11-10-16-2, 11-12-6.5-1 and 11-13-9-4. Titles 21 (higher education) and
+    the rest of the Code were not fetched. Lift: the owner names a section.
+- text: >-
+    The Indiana Administrative Code: 511 IAC 11 is a stub (the application answers with a 735-byte JavaScript shell; corpus
+    1 issue #121). DWD's Rules and Laws page (fetched and read) links the Code and the rulemaking docket and prints a schedule
+    of fines under IC 22-4 and 646 IAC; none of it is adult education. No administrative rule of adult education or HSE is
+    held or named by any page read. Lift: corpus 1 issue #121.
+- text: >-
+    DWD's Active Policies page was fetched and reconciled by program. Its 'Adult Education' rows: 2019-01 Change 8 (HSE testing),
+    2013-07 Change 1 (program standards), 2016-02 Change 1 (HSE center monitoring), 2015-11 Change 1 (professional qualifications),
+    2017-14 (distance education) and 2015-12 (funding) are held; 2014-04 (monitoring and improvement) is a stub (a scan);
+    2016-02 Change 1 Attachment A, the HSE Site Monitoring Template (a blank monitoring form, a Word file, not fetched), is
+    not held (lift: the owner decides to hold blank forms). 2017-13 Change 7 (educational functioning level assessment) and
+    2017-15 Change 1 (data collection and reporting) carry the program labels 'Workforce System' and 'EO' on that page and
+    are held by subject. The Amplify AE policy page links Change 6 of 2017-13, which the Active Policies page replaces with
+    Change 7 (issued 5/21/2026); Change 7 is held. Policy 2021-11 (data for the Effectiveness in Serving Employers indicator),
+    which the Amplify AE page still links, is on the Archived Policies page, rescinded by DWD Memorandum 2025-02 on 7/31/2025,
+    and is not held; the memo (which rescinds guidance of every DWD program) is not held. The archived changes of 2019-01
+    and 2017-13 and 2014-02 are replaced and not held.
+- text: >-
+    Files linked from the Amplify AE Program Policy and Guidance page and not held, judged by their link text and not fetched
+    unless noted: the NRS Technical Guide (a federal guide on another host) and the Adult Education State Plan link (a stub);
+    the DWD Professional Development attendance waiver request form, the IET/WEI application, the IET, WEI and IELCE curriculum
+    templates, the WEI additional funding request, the IELCE application, the sample learner registration form and the state
+    exit interview form (blank forms and templates); the IETWEI MSG guidance (a Word file of guidance, left out by default
+    under G3); the Adult Education monitoring protocol is held; the federal expenditure report for incarcerated individuals
+    and the program income final report (spreadsheet and Word report forms); the records retention schedule; the 2012-2013
+    fiscal guidance (a program year long past; the link is to the old abe directory); DWD's Property Management and Surplus
+    Property Policy 2024-12 (DWD-wide, not adult education); the grant recipient inventory spreadsheet; the 10 Promising Practices
+    for Online Teaching, Distance Education Resources and Virtual Proctoring guides (teaching and testing tips: the Remote
+    Testing guidance and RVR guide are held; these are not); the Adult Education COVID-19 update (a link to the RVR guide,
+    held); Program of Excellence Core Metrics is held; the monthly webinars (videos). The Quick Start Guide to WEIs is a stub.
+- text: >-
+    The Amplify AE pages Program Management, Accountability (InTERS) and Assessments (TABE) and the Adult Education home page
+    were fetched on 2026-12-15 and judged: link lists to system manuals, videos, a teacher's manual and the TABE vendor's
+    PDFs on another host, promotional blocks and contact lists, not instruments. The Amplify AE pages News and Events, Professional
+    Development and Social Media Library were not fetched (news, trainings and social media assets by their titles). The HSE
+    page is held; its forms (the Superintendent Recommendation, the HSE Exit Interview Form and Exit Interview FAQ) and the
+    list of testing centers (a provider list) are not. InTERS resource files (accounts and permissions, error references,
+    delete reason codes, update notes) are data-system manuals.
+- text: >-
+    Grants & Forms page (fetched, watched; its text is a mixed page): it holds the Adult Education 2025 Grant Continuation
+    Application section (timeline, ABE and IELCE continuation applications, assurances, negotiation and subcontractor forms
+    and a Q&A), the Adult Education 2024 Grant Competition RFA section (the ABE and IELCE RFAs, held; GEPA notices, assurances,
+    demonstrated effectiveness, budgets, partnerships and subcontractor forms, blank forms not held; an FAQ spreadsheet; the
+    town hall slides), the 2020-2021 Adult Education Competitive Application (PY20 RFAs, an earlier competition, not held)
+    and the Office of Work-Based Learning and Apprenticeship's 2026 SAEF 3 grant application for education and manufacturing
+    (an apprenticeship related technical instruction grant of another DWD office, not adult education). The three 2025 continuation
+    applications are stubs (blank applications). Class (e) is held by the two PY24 RFAs; no request for applications later
+    than PY24 for the program is published on the page (the page prints a 2025 continuation notice only). Lift: DWD names
+    the competition that governs the next period.
+- text: 'Executive orders: none about adult education was looked for beyond the pages read; none is held.'
+- text: |-
+    Addresses fetched through the Fetcher on 2026-12-15 while the index pages above were read and reconciled, and not seeded
+    (added after the review of 2026-12-15, which found them described above by title but not recorded by address). None is
+    held and none is watched; the merge approves them only as fetched and read.
+    The grants-and-forms address below was a guess made while looking for the Grants & Forms page and answered 404; the
+    page's real address is the watched seed entry. Lift: the owner names an address to
+    hold or watch.
+    https://www.in.gov/dwd/files/2019-01-PC8_HSE_Testing%20Update.pdf?language_id=1 (200)
+    https://www.in.gov/dwd/files/2013-07-PC1_AE_Program_Standards.pdf (200)
+    https://www.in.gov/dA/ccbedeac0e/2017-13-PC6_Educational_Functioning_Level_Assessment_Policy.pdf?language_id=1 (200)
+    https://www.in.gov/dA/8d1543d94a/2021-11-P-Data_Collection_EISE_Adult_Education_Providers.pdf?language_id=1 (200)
+    https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/program-management/grants-and-forms (404)
+    https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/accountability-inters (200)
+    https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/assessments-tabe (200)
+    https://www.in.gov/dwd/compliance-policy/policy/archived (200)
+    https://www.in.gov/dA/fa9d7fdecb/2025-02-M_Rescission_of_Various_DWD_Guidance.pdf?language_id=1 (200)

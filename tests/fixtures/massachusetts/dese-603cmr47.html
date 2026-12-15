@@ -1,0 +1,1451 @@
+
+<!-- ####### DO NOT COPY TO PROD, MAKE CHANGES TO BOTH LOCATIONS SEPARATELY ###### -->
+<!doctype html>
+<html lang="en-US">
+	<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=11; IE=10; IE=9; IE=8; IE=7; IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="The goal of the Massachusetts public K-12 education system is to prepare all students for success after high school. Massachusetts public school students are leading the nation in reading and math and are at the top internationally in reading, science, and math according to the national NAEP and international PISA assessments." /><meta name="keywords" content="Massachusetts Department of Elementary and Secondary Education, Massachusetts Department of Education, Elementary Education, Secondary Education, DOE, DESE, ESE, Massachusetts, public, education, K-12, curriculum, frameworks, learning, standards, school, choice, district, Turnaround, teaching, learning, instruction, testing, assessment, MCAS, elementary, secondary, NAEP, PISA, TIMSS, special, English, language, learners, students, disabilities, IEPs, adult, accountability, data, college, career, readiness, digital" /><meta name="author" content="Massachusetts Department of Elementary and Secondary Education" /><title>
+	603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval - Education Laws and Regulations
+</title><link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet" /><link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/header.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/main.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/media.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/footer.css" /><link href="/css/bootstrap/earlyliteracy.css" rel="stylesheet" type="text/css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+		<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+		 <link rel="stylesheet" href="https://static.cloud.coveo.com/searchui/v2.10099/css/CoveoFullSearch.css" />
+		<script class="coveo-script" src="https://static.cloud.coveo.com/searchui/v2.10099/js/CoveoJsSearch.Lazy.min.js"></script>
+		<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+			<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+			<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>  
+			<script src="https://kit.fontawesome.com/2fdc558176.js" crossorigin="anonymous"></script>
+			<script>
+					$(document).ready(function() {
+					$(".megamenu").on("click", function(e) {
+					e.stopPropagation();
+					});
+					});
+			</script>
+		<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+		<script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const searchBoxRoot = document.getElementById("searchbox");
+                // 2. Configure a search endpoint
+                Coveo.SearchEndpoint.configureCloudV2Endpoint("", "xx721c88d7-596e-4345-b1f1-2a57d16fa992");
+                // 3. Initialize a Searchbox component
+                Coveo.initSearchbox(searchBoxRoot, "/search.html")
+            });
+        </script>
+		<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			<script>
+			        $(document).ready(function() {
+			            $('#arrowup').hide();
+			            $(window).scroll(function() {
+			
+			                if ($(this).scrollTop()>500)
+			                    {
+			                $('#arrowup').fadeIn();
+			                }
+			                else
+			                {
+			                $('#arrowup').fadeOut();
+			                }
+			                });
+			        });
+					
+<!-- ##### Function for School Finder Language selection to carryover from Profiles to DESE (/ccte/cvte/cte-families/...)##### -->
+					function openPdf(programPdfId) {
+					    //step 1: Get the language code passed from school finder.
+					    var languageCodeToUse = 'en';
+					    var localizeSelectedString = Localize.getLanguage();
+					
+					    if (null != localizeSelectedString && '' != localizeSelectedString) {
+					        languageCodeToUse = localizeSelectedString;
+					    }
+					
+					    var contentPdfLocation = "/ccte/cvte/cte-families/one-pager/" + programPdfId + ".pdf";
+					  
+					    //step 2 update the contentlink/pdf location based on language selected
+					    switch (languageCodeToUse) {
+					        case "es":
+					            contentPdfLocation=contentPdfLocation.replace('.pdf', '-es.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "pt":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-pt.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "ht":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-ht.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "zh-Hans":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-zh-Hans.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "vi":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-vi.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        default:
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-en.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					    }
+					
+					    return false;
+					};
+            </script>
+<!-- ##### Localize Script -- NOTE Keys are different from DEV to PROD !!!!NEVER COPY!!!!  ##### -->
+			<script src="https://global.localizecdn.com/localize.js"></script>
+			<script>!function(a){if(!a.Localize){a.Localize={};for(var e=["translate","untranslate","phrase","initialize","translatePage","setLanguage","getLanguage","getSourceLanguage","detectLanguage","getAvailableLanguages","untranslatePage","bootstrap","prefetch","on","off","hideWidget","showWidget"],t=0;t<e.length;t++)a.Localize[e[t]]=function(){}}}(window);</script>
+
+			<script>
+					Localize.initialize({
+						key: '23exxAnas5CNs',
+						rememberLanguage: true,
+						autoApprove: true,
+					});
+			</script>
+	
+	<style>
+		.CoveoSearchButton {
+		  background-color: white;
+		  border: 1px solid #7e8c9a;
+		  border-left: none;
+		  text-decoration: none;
+		  text-align: center;
+		  vertical-align: middle;
+		  overflow: hidden;
+		  height: 50px;
+		  width: 60px;
+		  cursor: pointer;
+		  line-height: 0;
+		}
+		.CoveoSearchButton:hover .coveo-magnifier-circle-svg {
+		  fill: #1d4f76;
+		}
+		.CoveoSearchButton:hover {
+			background-color: #edf7fd;
+		}
+		.coveo-visible-to-screen-reader-only {
+			background-color: white;
+		}
+		
+	</style>
+			
+	
+       <script>
+              $(function () {
+                      setNavigation();
+              });
+              function setNavigation() {
+                      var path = window.location.pathname;
+                      path = path.replace(/\/$/, "");
+                      path = decodeURIComponent(path);
+
+                  $(".collapsable-nav-link a").each(function () {
+                             var href = $(this).attr('href');
+                             if (path.substring(0, href.length) === href) {
+                                    $(this).closest('li').addClass('active');
+									$(this).closest('ul').show();
+                             }
+				  });
+                  $(".left-nav-link").each(function () {
+                      var href = $(this).attr('href');
+                      if (path.substring(0, href.length) === href) {
+                          $(this).addClass('active');
+                      }
+                  });
+
+        }
+       </script>
+</head>
+
+	<body>
+			<nav class="skip-links" aria-label="Skip navigation links">
+				<a href="#main" class="skip-link">Skip to main content</a>
+				<a href="#footer" class="skip-link">Skip to footer</a>
+			</nav>
+			
+			<!-- Localize accessibility controls starts -->
+
+            <div id="lang-selector-fixed" role="application" aria-label="Language selector">
+  				<div class="custom-lang-selector" id="custom-lang-selector">
+			    <button id="lang-select-btn" type="button"
+			            aria-haspopup="listbox"
+			            aria-expanded="false"
+			            aria-describedby="lang-current-desc">
+			      <span class="lang-btn-icon" aria-hidden="true"></span>
+			      <span id="lang-current-text">English</span>
+			    </button>
+			    <!-- NVDA ignores aria-label on a button that has visible child text,
+			         but reliably reads aria-describedby â€” kept in sync by setCurrentLanguage() -->
+			    <span id="lang-current-desc" class="sr-only">
+			        Select language, current language English</span>
+			    <ul id="lang-dropdown" role="listbox" aria-label="Available languages"></ul>
+			  </div>
+			</div>
+
+<!-- Localize accessibility controls end -->
+			<div id="high"></div>
+			<!-- Google Analytics -->
+					<!-- Google tag (gtag.js) -->
+					<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZW6FX4NK09"></script>
+					<script>
+					  window.dataLayer = window.dataLayer || [];
+					  function gtag(){dataLayer.push(arguments);}
+					  gtag('js', new Date());
+					
+					  gtag('config', 'G-ZW6FX4NK09');
+					</script>
+
+			
+  		<form name="aspnetForm" method="post" action="./603cmr47.html?section=all" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTExMzUxMTMxMDRkZOOECrMUtwhRe6qFnhXF36aB1vjZHnFCsbyVLJjyMTzF" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D2CCBB5B" />
+</div>
+		<header>
+<!-- **** Utility Nav **** -->		
+		<div class="row" id="utility-bar">
+			<div class="col-md-4"> 
+				<a href="/"><img src="/images/logo-dese-master.png" alt="Link to Department of Elementary and Secondary Education Home" width="300" height="86" class="ml-1"/></a>
+			</div><!-- end of col-md-4 --> 	
+		
+			<div class="col-md-8 utility-bar">
+				<div class="d-flex justify-content-end mr-2 mt-5">
+					<div class="pt-2 pb-2 pr-2"><a href="https://gateway.edu.state.ma.us/">Security Portal</a></div>
+					<div class="pt-2 pb-2 pr-2"> | </div>
+					<div class="pt-2 pb-2 pr-2"><a href="https://profiles.doe.mass.edu/">School Profiles</a></div>
+				</div>
+			</div><!--col-md-8 -->  
+		</div><!--end of row  -->
+
+		
+<!-- **** Notification Bar **** -->
+
+		<div class="notification pt-3 pr-3 pl-3 pb-3" id="notification">
+			<div class="media">
+				<!-- <i class="fa fa-exclamation-triangle fa-xl mt-3 ml-4 mr-3" style="color:#ffffff;"></i>
+			
+					<div class="body-left">
+						<p><b>The School and District Profiles website will be unavailable from 3:00 PM ET on Monday, September 21, until 11:00 AM ET on Tuesday, September 22. Please visit the <a href="https://educationtocareer.data.mass.gov/" target="_blank" aria-describedby="externalWebsite" class="text-black"><span class="text-black">E2C Hub <i class="fas fa-external-link"></i></span></a> for data during that time. We apologize for the inconvenience.</b></p>
+					</div> -->
+			</div>
+		</div><!--end of notification -->
+
+
+<!-- **** Navigation Bar **** -->
+
+		<nav class="navbar navbar-expand-sm bg-color" aria-label="mega-menu" id="myHeader">
+			<div id="navbar">
+				<ul class="navbar-nav1">
+					<li class="nav-item dropdown megamenu-li">
+						<!-- ** Updated on 6/17/26 for screen reader accessibility ** -->
+						<div class="dropdown-toggle text-white" id="dropdown01" aria-haspopup="true">
+							<div class="menu-btn">
+								<button class="menu-button--burger ml-5" id="menuIconToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="dropdownMenu">
+									<i class="fa-solid fa-bars fa-lg mr-2" style="font-size: 28px;" aria-hidden="true"></i><span class="button-text">Menu</span>
+								</button>
+							</div>
+						</div>
+						<div id="menuStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+						<div class="dropdown-menu megamenu" aria-labelledby="dropdown01">
+							<div class="row">
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="administration-finance">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/finance/">Administration and Finance</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/finance/accounting/default.html">Accounting and Auditing</a></li>
+													<li><a class="dropdown-item" href="/finance/chapter70/default.html">Chapter 70 Program</a></li>
+													<li><a class="dropdown-item" href="/ccte/policies/admissions/default.html">Chapter 74 Nonresident Tuition</a></li>
+													<li><a class="dropdown-item" href="/charter/finance/default.html">Charter Finance and Enrollment</a></li>
+													<li><a class="dropdown-item" href="/finance/ESEbudget/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Budget</a></li>
+													<li><a class="dropdown-item" href="/federalgrants/">Federal Grant Programs</a></li>
+													<li><a class="dropdown-item" href="/cnp/">Food and Nutrition</a></li>
+													<li><a class="dropdown-item" href="/grants/">Grants/Funding Opportunities</a></li>
+													<li><a class="dropdown-item" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+													<li><a class="dropdown-item" href="/finance/regional/default.html">Regional Districts</a></li>
+													<li><a class="dropdown-item" href="/finance/sbuilding/default.html">School Buildings</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/603cmr10.html">School Finance Regulations</a></li>
+													<li><a class="dropdown-item" href="/finance/circuitbreaker/default.html">Special Ed. Circuit Breaker</a></li>
+													<li><a class="dropdown-item" href="/finance/transportation/default.html">Transportation</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of administration-finance-nav  -->
+								<br />
+									<nav aria-label="commissioner-office">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/commissioner/">Commissioner's Office</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/commissioner/about.html">About the Commissioner</a></li>
+													<li><a class="dropdown-item" href="/commissioner/Back-to-School/default.html">Back to School</a></li>
+													<li><a class="dropdown-item" href="/commissioner/updates.html">Commissioner's Update</a></li>
+													<li><a class="dropdown-item" href="/commissioner/checklist.html">Education Leaders Checklist</a></li>
+													<li><a class="dropdown-item" href="/commissioner/spec-advisories/default.html">Special Advisories</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of commissioner-office-nav  -->
+								<br />
+									<nav aria-label="district-support">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/district-support.html">District Support</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/accountability/lists-tools/default.html">Accountability Lists, Materials, and Tools</a></li>
+													<li><a class="dropdown-item" href="/oases/">Approved Special Education Schools</a></li>
+													<li><a class="dropdown-item" href="/sip/">Boston Public Schools Systemic Improvement Plan (<abbr>SIP</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/level5/">Chronically Underperforming Schools and Districts</a></li>
+													<li><a class="dropdown-item" href="/DataAccountability.html">Data and Accountability</a></li>
+													<li><a class="dropdown-item" href="/accountability/district-review/default.html">District Reviews</a></li>
+													<li><a class="dropdown-item" href="/accountability/district-review/reports.html">District Review Reports</a></li>
+													<li><a class="dropdown-item" href="/language-access/">Language Access</a></li>
+													<li><a class="dropdown-item" href="/leap/">Leading Educational Access Project (<abbr>LEAP</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/sfss/">Multi-Tiered System of Support (<abbr>MTSS</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/psm/">Public School Monitoring</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/">School and District Profiles</a></li>
+													<li><a class="dropdown-item" href="/accountability/report-cards/default.html">School and District Report Cards</a></li>
+													<li><a class="dropdown-item" href="/specialeducation/">Special Education</a></li>
+													<li><a class="dropdown-item" href="/seis/">Special Education in Institutional Settings</a></li>
+													<li><a class="dropdown-item" href="/turnaround/">Statewide System of Support</a></li>
+													<li><a class="dropdown-item" href="/soa/">Student Opportunity Act</a>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of district-support-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="educational-options">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/educational-options.html">Educational Options</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/acls/">Adult and Community Learning Services</a></li>
+													<li><a class="dropdown-item" href="/alted/">Alternative Education</a></li>
+													<li><a class="dropdown-item" href="/ccte/courses-learning/advanced.html"><span class="visually-hidden">Advanced Placement </span><abbr>AP</abbr> Subsidy Program</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/cte/default.html">Career Technical Education (<abbr>CTE</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/charter/">Charter Schools</a></li>
+													<li><a class="dropdown-item" href="/ccte/">College Career, and Technical Education</a></li>
+													<li><a class="dropdown-item" href="/cmvs/">Commonwealth Virtual Schools</a></li>
+													<li><a class="dropdown-item" href="/ccte/sec-supports/massgrad/default.html">Dropout Prevention and Reengagement</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/early-college/default.html">Early College</a></li>
+													<li><a class="dropdown-item" href="/edcollaboratives/">Educational Collaboratives</a></li>
+													<li><a class="dropdown-item" href="/families/">Family Portal</a></li>
+													<li><a class="dropdown-item" href="/hse/">High School Equivalency (<abbr>HSE</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/homeschool/">Home Schooling</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/innovation-pathways/default.html">Innovation Career Pathways</a></li>
+													<li><a class="dropdown-item" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+													<li><a class="dropdown-item" href="http://www.massacademy.org/" target="_blank" aria-describedby="externalWebsite">Mass Academy of Math and Science at <span class="visually-hidden">Worcester Polytechnic Institute </span><abbr>WPI</abbr></a></li>
+													<li><a class="dropdown-item" href="/metco/"><span class="visually-hidden">Metropolitan Council for Educational Opportunity </span><abbr>METCO</abbr></a></li>
+													<li><a class="dropdown-item" href="/prs/">Problem Resolution System</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/search/search_link.aspx?orgType=5,12&runOrgSearch=Y&leftNavId=11238">Public School Districts</a>
+													<li><a class="dropdown-item" href="/sfs/rhs/default.html">Recovery High Schools</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/search/get_closest_orgs.aspx">School Finder</a></li>
+													<li><a class="dropdown-item" href="/redesign/">School Redesign</a></li>																	
+													<li><a class="dropdown-item" href="/sfs/">Student and Family Support</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of educational-options-nav  -->
+									<br />
+									<nav aria-label="instructional-support">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/instruction/">Instructional Support</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/csdp/roadmap/default.html">Acceleration Roadmap</a></li>
+													<li><a class="dropdown-item" href="/instruction/culturally-sustaining/default.html">Culturally and Linguistically Sustaining Practices</a></li>
+													<li><a class="dropdown-item" href="/instruction/curate/default.html"><span class="visually-hidden">Curriculum Ratings by Teachers </span><abbr>CURATE</abbr></a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/">Educator Effectiveness</a></li>
+													<li><a class="dropdown-item" href="/edeval/">Educator Evaluation</a></li>
+													<li><a class="dropdown-item" href="/licensure/">Educator Licensure</a></li>
+													<li><a class="dropdown-item" href="/edprep/">Educator Preparation</a></li>
+													<li><a class="dropdown-item" href="/amazingeducators/">Educator Recognition</a></li>
+													<li><a class="dropdown-item" href="/ele/">English Learner Education</a>
+													<li><a class="dropdown-item" href="/edeffectiveness/equitableaccess/default.html">Equitable Access</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/mentor/default.html">Induction and Mentoring</a></li>
+													<li><a class="dropdown-item" href="/instruction/impd/default.html">Instructional Materials</a></li>
+													<li><a class="dropdown-item" href="/frameworks/default.html">Learning Standards</a></li>
+													<li><a class="dropdown-item" href="/instruction/literacy-humanities.html">Literacy and Humanities</a>
+													<li><a class="dropdown-item" href="/massliteracy/">Mass Literacy</a></li>
+													<li><a class="dropdown-item" href="/mtel/"><span class="visually-hidden">Massachusetts Tests for Educator Licensure </span><abbr>MTEL</abbr></a></li>
+													<li><a class="dropdown-item" href="/pal/"><span class="visually-hidden">Performance Assessment for Leaders </span><abbr>PAL</abbr></a></li>
+													<li><a class="dropdown-item" href="/pd/">Professional Development</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/prof-learning/default.html">Professional Learning</a></li>
+													<li><a class="dropdown-item" href="/retell/"><span class="visually-hidden">Rethinking Equity and Teaching for English Language Learners </span><abbr>RETELL</abbr></a></li>
+													<li><a class="dropdown-item" href="/sfs/sel/default.html">Social and Emotional Learning</a></li>
+													<li><a class="dropdown-item" href="/stem/default.html"><span class="visually-hidden">Science, Technology Engineering, and Mathematics </span><abbr>STEM</abbr></a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/talent-guide/default.html">Talent Guide</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/leadership/default.html">Teacher Leadership</a></li>
+													<li><a class="dropdown-item" href="/worldlanguages/">World Languages</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of instructional-support-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="kaleidoscope-collective">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/kaleidoscope/">Kaleidoscope Collective</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/kaleidoscope/overview.html">What is Deeper Learning?</a></li>
+													<li><a class="dropdown-item" href="/kaleidoscope/planning/default.html">Planning for Deeper Learning</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of kaleidoscope-collective-nav  -->
+									<br />
+									<nav aria-label="legal">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/lawsregs/">Legal</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/lawsregs/arbitration/default.html">Arbitration Awards</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/fedlaws.html">Federal Laws</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/advisories.html">Legal Advisories</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/litigation/default.html">Litigation Reports</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/statelaws.html">State Laws</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/stateregs.html">State Regulations</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of legal-nav  -->
+									<br />
+									<nav aria-label="planning-research">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/research/">Planning and Research</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/research/success/default.html">Planning for Success</a></li>
+													<li><a class="dropdown-item" href="/research/research-eval.html">Research and Evaluation</a></li>
+													<li><a class="dropdown-item" href="/research/allocation/default.html">Resource Allocation</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of planning-research-nav  -->
+									<br />
+									<nav aria-label="strategic-initiatives">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/csi/">Strategic Initiatives</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/csi/dei.html"><span class="visually-hidden">Diversity, Equity, and Inclusion </span><abbr>DEI</abbr> Policies and Practices at <span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr></a></li>
+													<li><a class="dropdown-item" href="/csi/diverse-workforce/default.html">Diverse Workforce</a></li>
+													<li><a class="dropdown-item" href="/csi/equitable-stu-access.html">Equitable Student Access</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of strategic-initiatives-nav  -->
+									<br />
+									<nav aria-label="student-assessment">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/assessment/">Student Assessment</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/scholarships/adams/default.html">John and Abigail Adams Scholarship</a></li>
+													<li><a class="dropdown-item" href="/mcas/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr></a></li>
+													<li><a class="dropdown-item" href="/mcas/accessibility/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr> Accessibility and Accommodations</a></li>
+													<li><a class="dropdown-item" href="/mcas/alt/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr> Alternate Assessment</a></li>
+													<li><a class="dropdown-item" href="/mcas/natl-intl/default.html">National/International Tests</a></li>
+													<li><a class="dropdown-item" href="/mcas/parents/default.html">Parent/Guardian Information</a></li>
+													<li><a class="dropdown-item" href="/scholarships/mastery/default.html">Stanley Z. Koplik Award</a></li>
+													<li><a class="dropdown-item" href="/mcas/training.html">Training Opportunities</a></li>
+													<li><a class="dropdown-item" href="/mcas/TestingMatters.html">Why Testing Matters</a></li>
+													<li><a class="dropdown-item" href="/mcas/access/default.html"><span class="visually-hidden">World-Class Instructional Design and Assessment </span><abbr>WIDA</abbr> <span class="visually-hidden">Assessing Comprehension and Communication in English State-to-State </span><abbr>ACCESS</abbr></a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of student-assessment-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3 bg-blue-color">
+									<nav aria-label="secondary">
+										<ul class="list-unstyled">
+											<li class="ml-1 pb-3"><a href="/bese/"><b class="megamenu-font">Board of Education</b></a></li>
+
+										
+											<li class="ml-1 pt-3"><a href="/news/"><b class="megamenu-font">News and Media</b></a></li>
+											<li class="ml-1 pt-3"><a href="/DataAccountability.html"><b class="megamenu-font">Data and Accountability</b></a></li>
+											<li class="ml-1 pt-3"><a href="/families/"><b class="megamenu-font">Family Portal</b></a></li>
+											<li class="ml-1 pt-3 pb-3"><a href="/EducatorsAdmins.html"><b class="megamenu-font">Educators and Administrators</b></a><br /><br /></li>
+
+
+											<li><b class="megamenu-font mt-5 mb-2" style="color:#facc8d;">Public Awareness Campaigns</b><br />
+												<a class="campaign-link" href="/amazingeducators/"><img src="/images/www/amazingeducators-menu-white.png" alt="Link to aMAzing Educators" width="100" class="mt-3 mb-3 ml-1"/></a>									
+												<a class="campaign-link" href="/kaleidoscope/overview.html"><img src="/images/www/deeperlearning-menu-white.png" alt="Link to Deeper Learning" width="100" class="mt-3 mb-3 ml-1"/></a>
+												<a class="campaign-link" href="/teach/"><img src="/images/www/teachmass-menu-white.png" alt="Link to Teach Massachusetts" width="100" class="mt-3 mb-3 ml-1"/></a></li>
+										</ul>
+									</nav><!-- End of secondary-nav  -->
+									<br />
+									
+									<div class="mt-3" id="most-requested-links">
+										<nav aria-label="most-requested">
+											<ul class="list-unstyled">
+												<li><b class="megamenu-font mt-5 mb-2" style="color:#facc8d;">Most Requested</b>
+													<ul class="list-unstyled">
+														<li><a class="dropdown-item" href="/licensure/">Licensure</a></li>
+														<li><a class="dropdown-item" href="/frameworks/">Learning Standards</a></li>
+														<li><a class="dropdown-item" href="/mcas/"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr></a></li>
+														<li><a class="dropdown-item" href="/edeval/">Educator Evaluation</a></li>
+														<li><a class="dropdown-item" href="/mtel/"><span class="visually-hidden">Massachusetts Tests for Educator Licensure </span><abbr>MTEL</abbr></a></li>
+													</ul>
+												</li>
+											</ul>
+										</nav><!-- End of most-requested-nav  -->
+										<br />
+									</div><!-- end most-frequent --> 
+										
+										   
+								</div><!-- end of col-sm-6 col-lg-3  -->
+							</div><!-- end of row -->
+					</li>
+				</ul>
+    		</div><!-- End Navbar -->
+
+
+    		<!-- Search -->
+			<div class="mt-1 mr-1 menu-text--white ml-auto">
+				<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+				
+				<div id="searchbox">
+    <div class="CoveoAnalytics" data-search-hub="my_main_search_page_search_hub"></div>
+    <div class="CoveoSearchbox">
+	
+	
+	</div>
+  </div>
+				<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			</div>
+	
+		</nav><!-- end of nav -->
+		</header>
+
+
+		<main id="main" tabindex="-1">
+<!-- Start Main Content -->
+
+
+
+			<div>
+				
+
+<section class="programname" id="programname"><a href="/lawsregs/">Education Laws and Regulations</a></section>
+
+
+<section>
+
+	<div class="row">
+		<!-- Start Side Navigation -->
+		<div class="col-lg-3 mb-5">
+			<div class="left-nav-bgcolor" id="left-nav">
+				<ul class="nav flex-column ml-2 left-nav-border">
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/stateregs.html">State Regulations</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/statelaws.html">State Laws</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/fedlaws.html">Federal Laws</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/advisories.html">Legal Advisories</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/arbitration/default.html">Arbitration Awards</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/litigation/default.html">Litigation Reports</a></li>
+				</ul>
+			</div>
+		</div><!-- end div col-md-3-->
+		<!-- End Side Navigation -->
+		
+		
+		<!-- Start Main Content Column -->
+		<div class="col-md-9">
+		
+			
+
+			 
+	<meta name="MetaDate" content="Nov 24 2005 12:00AM" />
+
+<!-- Start Content -->
+
+<!-- 
+If trim(Request.QueryString("flag")) = "abe" then
+	Response.Write("<h1>Adult Basic Education</h1>" & vbCrLf)
+Else
+	Response.Write("<h1>Education Laws and Regulations</h1>" & vbCrLf)
+End If
+ -->
+
+
+<h1>603 CMR 47.00</h1>
+
+<h2>Licensure of Adult Basic Education Teachers and Preparation Program Approval</h2>
+
+<p><b>Section:</b></p>
+
+	<ul class="list-unstyled">
+		<li><a href="?section=01">47.01:</a> Purpose and Authority</li>
+		<li><a href="?section=02">47.02:</a> Definitions</li>
+		<li><a href="?section=03">47.03:</a> Adult Basic Education Teacher Preparation Program Approval</li>
+		<li><a href="?section=04">47.04:</a> Adult Basic Education Panel Review for Licensure</li>
+		<li><a href="?section=05">47.05:</a> Types of Licenses, Requirements for Licensure, and Requirements for Field-Based Experience</li>
+		<li><a href="?section=06">47.06:</a> Routes to Professional Licensure of Adult Basic Education Teachers</li>
+		<li><a href="?section=07">47.07:</a> Subject Matter Knowledge Requirements for Adult Basic Education Teachers</li>
+		<li><a href="?section=08">47.08:</a> Professional Standards for Adult Basic Education Teachers</li>
+		<li><a href="?section=09">47.09:</a> Standards for Orientation of Adult Basic Education Teachers</li>
+		<li><a href="?section=10">47.10:</a> Licensure Renewal and Professional Development for Adult Basic Education Teachers</li>
+		<li><a href="?section=11">47.11:</a> General Provisions</li>
+		<li><a href="?section=all">View All Sections</a></li>
+	</ul><br />
+
+<p>Adopted by the Board of Education April 24, 2001, effective October 1, 2001<br />
+	Most Recently Amended by the Board of Education June 22, 2004</p>
+
+
+
+<hr />
+
+
+
+<!-- SECTION 47.01 -->
+
+<h3>47.01: Purpose and Authority</h3>
+
+<p>(1) <b>Purpose</b>.  603 CMR 47.00 is intended to accomplish the following objectives:</p>
+
+	<ol class="list-none">
+		<li><p>(a) provide a voluntary license for teachers of adult basic education;</p></li>
+		<li><p>(b) establish a minimum educational standard for licensed adult basic education teachers;</p></li>
+		<li><p>(c) define a foundation of subject matter knowledge requirements and professional standards for licensed teachers of adult basic education;</p></li>
+		<li><p>(d) prepare licensed adult basic educators to help all learners achieve their goals;</p></li>
+		<li><p>(e) provide a flexible system of licensure to encourage participation by prospective and experienced adult basic education teachers;</p></li>
+		<li><p>(f) establish a system of licensure that recognizes the skills and abilities of experienced adult basic education teachers;</p></li>
+		<li><p>(g) provide multiple routes to licensure; and,</p></li>
+		<li><p>(h) provide multiple ways to demonstrate proficiency in the standards.</p></li>
+	</ol>
+
+<p>(2) <b>Authority</b>. 603 CMR 47.00 is promulgated by the Board of Education pursuant to M.G.L. c. 69 &sect; 1H.</p>
+
+
+
+ <!-- SECTION 47.02 -->
+
+<h3>47.02: Definitions</h3>
+
+<p>As used in 603 CMR 47.00, the following terms shall have the following meanings:</p>
+
+<p><b>Adult Basic Education (ABE)</b>: Includes the many forms of instruction provided to academically underprepared and limited English proficient adults, including adult literacy, secondary education, and English for speakers of other languages.</p>
+
+<p><b>Adult Basic Education Field Supervisor</b>: A teacher or other educator holding a Professional license in ABE, or who meets one of the sets of criteria as outlined in guidelines set forth by the Department, under whose immediate supervision the candidate for licensure practices during a practicum.</p>
+
+<p><b>Adult Basic Education Panel Review</b>: A process for reviewing and recommending for licensure teachers of adult basic education who have not participated in and graduated from an approved ABE teacher preparation program, as set forth in 603 CMR 47.04. The Panel consists of experienced ABE practitioners recommended by their peers, and others who are trained and convened by the Department to evaluate their performance.</p>
+
+<p><b>Adult Basic Education Subject Matter Test</b>: The test of adult basic education subject matter knowledge included in the MTEL.</p>
+
+<p><b>Adult Basic Education Teacher</b>: Any person employed in or volunteering in an ABE context (e.g., community adult learning centers, corrections, family literacy, homeless shelters, workplace education).</p>
+
+<p><b>Aggregate Pass Rate</b>: The number of educator preparation program completers who passed all the Massachusetts Tests of Educator Licensure they took in a category of tests divided by the number of completers who took one or more of the tests in that category, expressed as a percent.</p>
+
+<p><b>Bachelor's Degree</b>: A bachelor's degree from an accredited college or university.</p>
+
+<p><b>Board</b>: The Massachusetts Board of Education.</p>
+
+<p><b>Commissioner</b>: The Massachusetts Commissioner of Education or his or her designee.</p>
+
+<p><b>Communication and Literacy Skills Test</b>: The test of communication and literacy skills included in the Massachusetts Tests for Educator Licensure.</p>
+
+<p><b>Department</b>: The Massachusetts Department of Elementary and Secondary Education.</p>
+
+<p><b>Educator Preparation Program Supervisor</b>: The supervisor from the ABE teacher preparation program, who meets one of the sets of criteria as outlined in guidelines set forth by the Department, under whose immediate supervision the candidate for licensure practices during the practicum.</p>
+
+<p><b>English for Speakers of Other Languages (ESOL)</b>: English language acquisition in oral fluency, reading, writing, and numeracy for speakers of other languages.</p>
+
+<p><b>Field-Based Experience</b>: Experiences such as observations of a variety of ABE classrooms, pre-practicum or practicum, that are integral components of any approved program for the professional preparation of educators.</p>
+
+<p><b>Individual Professional Development Plan</b>: A five-year plan completed by licensed ABE teachers that outlines the professional development activities to be undertaken for the renewal of the teacher's license.</p>
+
+<p><b>License</b>: Any credential issued to an educator under 603 CMR 7.00 and 603 CMR 47.00.</p>
+
+<p><b>Massachusetts Tests for Educator Licensure (MTEL)</b>: Examinations required of applicants as designated by the route to the Adult Basic Education Teacher's License. The examination covers: communication and literacy skills, and subject matter knowledge.</p>
+
+<p><b>Master's Degree</b>: A master's degree from an accredited college or university.</p>
+
+<p><b>Performance Assessment</b>: Assessment of educator performance as a component of an approved preparation program for licensure, or as part of the Adult Basic Education Panel Review for Licensure.</p>
+
+<p><b>Performance Criteria</b>: The measures by which teachers may demonstrate proficiency in the Professional Standards set forth in 603 CMR 47.08. The performance criteria are outlined in guidelines provided by the Department.</p>
+
+<p><b>Performance Portfolio</b>: Assembled materials, exhibits, and documentation from a candidate's practice that evidences proficiency in the Professional Standards for ABE teachers.</p>
+
+<p><b>Practicum</b>: A supervised field-based experience in the role of an ABE teacher, as set forth in 603 CMR 47.05(3)(a)2.</p>
+
+<p><b>Practicum Equivalent</b>: A period of supervised teaching in an ABE program. The duration of any equivalent to a practicum should be no fewer hours than provided for the practicum in 603 CMR 47.05.</p>
+
+<p><b>Pre-Practicum</b>: Early field-based experiences in a variety of ABE settings, integrated into courses or seminars that address the Professional Standards for Teachers as set forth in 603 CMR 47.08. See 603 CMR 47.05(3)(a)1 for pre-practicum hours and requirements.</p>
+
+<p><b>Professional License</b>: A teacher's license issued to a person who has met the eligibility requirements for the license, passed a performance assessment, and met other requirements established by the Board set forth in 603 CMR 47.05. The Professional license is valid for five years and renewable for additional five-year terms as set forth in 603 CMR 47.10.</p>
+
+<p><b>Professional Standards</b>: The Professional Standards for ABE teachers as set forth in 603 CMR 47.08.</p>
+
+<p><b>Program Approval</b>: State authorization of an educator preparation program or its sponsoring organization to endorse and recommend program completers for ABE teacher licensure. Also, the process through which a program or sponsoring organization may receive state approval.</p>
+
+<p><b>Program Completer</b>: An individual who has completed all the requirements of a state-approved preparation program (i.e., instruction/course work and practicum), regardless of whether that person has taken and passed state tests or assessments for licensure or has been recommended for licensure by the program or its sponsoring organization.</p>
+
+<p><b>Provisional License</b>: A teacher license issued to a person who holds a bachelor's or a master's degree and has passed the Massachusetts Tests for Educator Licensure (MTEL) and met other eligibility requirements established by the Board in 603 CMR 47.05(2)(a). The Provisional license is valid for five years from the date of issue.</p>
+
+<p><b>Routes to Licensure</b>: The four routes through which prospective and experienced ABE teachers may pursue an Adult Basic Education Teacher's License, as set forth in 603 CMR 47.06.</p>
+
+<p><b>Single Assessment Pass Rate</b>: The number of educator preparation program completers who passed a MTEL test divided by the number of all completers who took that test, expressed as a percent.</p>
+
+<p><b>Sponsoring Organization</b>: College, university, school district, professional association, or other organization that provides, or seeks to provide, an approved ABE teacher preparation program.</p>
+
+<p><b>Subject Matter Knowledge Requirements</b>: Topics that form the content of a discipline or field as set forth in 603 CMR 47.07. These topics do not necessarily coincide with academic courses or imply a specific number of credit hours.</p>
+
+<p><b>Summary Pass Rate</b>: The number of a sponsoring organization's teacher preparation program completers who passed all the MTEL tests they took divided by the number of the sponsoring organization's completers who took one or more tests, expressed as a percent.</p>
+
+<p><b>Teacher Preparation Program</b>: An ABE teacher preparation program approved by the Commissioner to prepare individuals for the Adult Basic Education Teacher's License.</p>
+
+
+
+<!-- SECTION 47.03 -->
+
+<h3>47.03: Adult Basic Education Teacher Preparation Program Approval</h3>
+
+<p>(1) <b>Program Approval</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Candidates may qualify for licensure through successful completion of an approved preparation program leading to the Adult Basic Education Teacher's License, provided that they meet all other requirements.</p></li>
+		<li><p>(b) Sponsoring organizations with an approved ABE teacher preparation program have the authority to review prior course work and work experience of their candidates and waive otherwise required coursework when designing programs of study for them. Granting such waivers is the official responsibility of the sponsoring organization. Records of candidates for whom coursework has been waived must be available during onsite review.</p></li>
+		<li><p>(c) A sponsoring organization that has received approval of its ABE teacher preparation program is authorized to do the following:</p>
+				<ol>
+					<li>Endorse a candidate who has completed an approved program. </li>
+					<li>Recommend a candidate for licensure, provided that such candidate has both completed an approved program and passed all MTEL tests required for the Massachusetts license.</li>
+				</ol><br />
+			</li>
+		<li><p>(d) A sponsoring organization seeking approval of its ABE teacher preparation program shall invite the Department to review it. The sponsoring organization shall provide written evidence that it satisfies the requirements set forth in 603 CMR 47.03(2) and (3) for the program for which approval is sought. The Department of Elementary and Secondary Education shall review the written information for the proposed program and verify it through an onsite review at the sponsoring organization. The Department shall use the same standards in reviewing all programs and sponsoring organizations for approval.</p></li>
+		<li><p>(e) Program approval will be for a period of five years, unless the program ceases to meet the requirements set forth in 603 CMR 47.03(2) and (3).</p></li>
+	</ol>
+	
+<p>(2) <b>Required Program Components</b><br />Approved programs leading to the Professional license for ABE teachers shall provide the following components:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Preparation that satisfies the requirements for a bachelor's or master's degree program.</p></li>
+		<li><p>(b) Preparation that addresses the following:</p>
+				<ol>
+					<li>Subject matter knowledge requirements for the license, including six hours of coursework covering each of the following subject areas: English or literature (beyond freshman English), history, social science, science, and mathematics (college algebra or above); and three credit hours in mathematics methods, instructional technology, and language structure and acquisition.</li>
+					<li>Knowledge of student learning standards in the Massachusetts Adult Basic Education Curriculum Frameworks.</li>
+					<li>Professional Standards for Adult Basic Education Teachers (603 CMR 47.08) using guidelines developed by the Department, including the use of the Massachusetts Adult Basic Education Curriculum Frameworks in instruction.</li>
+					<li>Application of knowledge in practice.</li>
+				</ol><br />
+			</li>
+		<li><p>(c) Pre-practicum, including a field-survey component.</p></li>
+		<li><p>(d) Practicum or practicum equivalent.</p></li>
+		<li><p>(e) Assessment of candidate performance during the practicum, using guidelines developed by the Department.</p></li>
+		<li><p>(f) Appropriate services for advising candidates.</p></li>
+		<li><p>(g) Official transcripts of all candidates enrolled in each program.</p></li>
+		<li><p>(h) An annual report to the Department that includes the following information:</p>
+				<ol>
+					<li>Substantial changes in program components previously approved.</li>
+					<li>Responses to any recommendations for improvement and citations of weakness stated in previous program approval reports.</li>
+					<li>Standards for admission, student teaching, and exit from each program.</li>
+					<li>Number of candidates admitted to each program.</li>
+					<li>Number of candidates admitted to the practicum for each program.</li>
+					<li>Number and total list of program completers for each program.</li>
+					<li>Number and total list of program completers taking Massachusetts educator licensure tests and explanation for any difference between 603 CMR 47.03(2)(h)6 and 7.</li>
+					<li>Number and total list of program completers who sought and obtained a teaching position in Massachusetts within the first year after program completion.</li>
+					<li>Single assessment and aggregate pass rates of program completers of all programs leading to Professional educator licensure on licensing tests or assessments required by the Board.</li>
+					<li>The sponsoring organization's summary pass rate for program completers of all programs leading to Professional licensure as a teacher on licensing tests or assessments required by the Board.</li>
+				</ol><br />
+			</li>
+	</ol>
+	
+<p>(3) <b>Required Minimum Pass Rate</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) All sponsoring organizations with an approved program shall demonstrate an 80% pass rate of program completers who take state licensing tests and assessments required for Professional licensure in the field of preparation.</p>
+				<ol>
+					<li>For sponsoring organizations, this shall be the summary pass rate. </li>
+					<li>For the approved program, this shall be the single assessment pass rate for the subject matter test or the aggregate pass rate for the Communication and Literacy Skills Test.</li>
+				</ol><br />
+			</li>
+		<li><p>(b) The sponsoring organization and its approved program shall report pass rates only when there are ten or more in a cohort of completers who take a test.</p></li>
+		<li><p>(c) The sponsoring organization shall publish, in official organizational publications, the initial and cumulative pass rates for each cohort of program completers who take required state licensure tests:</p>
+				<ol>
+					<li>Communication and Literacy Skills Test (aggregate pass rate).</li>
+					<li>ABE Subject Matter Knowledge Test (single assessment pass rate). </li>
+				</ol><br />
+			</li>
+		<li><p>(d) Organizations with fewer than ten program completers in any cohort shall aggregate the pass/fail status of test-takers over multiple years until the number of completers who take tests reaches ten. At that point, an organization shall be subject to the requirements set forth in 603 CMR 47.03(5), except that approval shall not be revoked until the organization has a second total of at least ten new program completers who take required state licensure tests.</p></li>
+		<li><p>(e) Programs with fewer than ten program completers in any cohort are not obligated to report pass rates for such programs. Those with at least ten program completers in any cohort shall be subject to the requirements set forth in 603 CMR 47.03(4).</p></li>
+	</ol>
+	
+<p>(4) <b>Revoking Approval of Individual Preparation Programs</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Any program that fails to demonstrate that it satisfies all of the requirements set forth in 603 CMR 47.03(2) and (3) shall be subject to review and possible revocation of approval.</p></li>
+		<li><p>(b) The Department may initiate a review of such a program and request an improvement plan. The Department shall offer technical assistance where appropriate.</p></li>
+		<li><p>(c) The sponsoring organization shall submit an improvement plan to the Department for programs that are under review. The Department will monitor progress in meeting the goals of the improvement plan. If, after two years under review, a program has not made satisfactory progress, its approval may be revoked. The Commissioner may extend the review for a third year if additional data must be collected, e.g., for small programs.</p></li>
+		<li><p>(d) The Commissioner will make the final determination regarding revocation of state approval of an individual program.</p></li>
+	</ol>
+
+<p>(5) <b>Revoking Approval of Sponsoring Organizations</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Any sponsoring organization that fails to meet an 80% pass rate on all required state licensure tests taken by its program completers in any year (summary pass rate), or to demonstrate that it satisfies any other Program Components set forth in 603 CMR 47.03(2), shall be subject to revocation of approval of all its programs and shall be referred to the Commissioner for review.</p></li>
+		<li><p>(b) The Commissioner shall initiate a review of all the programs offered by a sponsoring organization that has been referred for review and issue a report. Such report shall identify potential areas for improvement of those programs and offer technical assistance where appropriate.</p></li>
+		<li><p>(c) A sponsoring organization that has been referred for review shall have 60 days to submit an improvement plan to the Department. The Department will monitor progress in meeting the goals of the improvement plan for two years. At the end of two years the Commissioner shall make a determination as to whether the organization has made satisfactory progress.</p>
+				<ol>
+					<li>Sponsoring organizations whose programs have achieved an 80% pass rate on all required state licensure tests taken by program completers (summary pass rate) and satisfy all other Program Components set forth in 603 CMR 47.03(2) shall be taken off review. </li>
+					<li>Sponsoring organizations whose programs have not achieved an 80% pass rate on all required state licensure tests taken by program completers (summary pass rate) but have made satisfactory progress shall be monitored for one more year.</li>
+					<li>Sponsoring organizations whose programs have not achieved an 80% pass rate on all required state licensure tests taken by program completers (summary pass rate) and who have not made satisfactory progress shall be designated as &quot;at risk of becoming low performing&quot; in the state's annual report to the U.S. Department of Education.</li>
+				</ol><br />
+			</li>
+		<li><p>(d) If, after three years under review, a sponsoring organization fails to achieve an 80% pass rate on all required state licensure tests taken by program completers (summary pass rate), the Commissioner shall designate the organization as &quot;low performing&quot; and recommend that the Board of Education revoke approval of all of the sponsoring organization's educator preparation programs. The Board will make the final determination.</p></li>
+	</ol>
+	
+<p>(6) <b>Restoring Approval of Individual Programs and Sponsoring Organizations</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) A sponsoring organization must wait two years after revocation before it can apply to the Department to restore approval. The sponsoring organization shall submit written documentation of how it will address the requirements set forth in 603 CMR 47.03(2) and (3).</p></li>
+		<li><p>(b) The Department will review the written documentation to determine whether the organization and its program satisfies all of the requirements set forth in 603 CMR 47.03(2) and (3). Programs that demonstrate that they satisfy the requirements set forth in 603 CMR 47.03(2) will be allowed to recruit students.</p></li>
+		<li><p>(c) Upon demonstration of an 80% pass rate on all required state licensure tests taken by the first cohort of program completers (summary pass rate), the Commissioner will restore approval to the program or sponsoring organization, provided that it continues to satisfy the requirements set forth in 603 CMR 47.03(2) and (3).</p></li>
+	</ol>
+
+
+
+<!-- SECTION 47.04 -->
+
+<h3>47.04: Adult Basic Education Panel Review for Licensure</h3>
+
+<p>(1) <b>Eligibility for Panel Review</b><br />Candidates may be eligible for review if they have met the following requirements:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Filed completed application for the ABE Teacher's License and paid the requisite fee;</p></li>
+		<li><p>(b) Achieved a passing score on the requisite MTEL test(s), as set forth within the routes to licensure in 603 CMR 47.06;</p></li>
+		<li><p>(c) Acquired evidence of meeting the subject matter knowledge requirements, as set forth in 603 CMR 47.07;</p></li>
+		<li><p>(d) Acquired evidence of meeting the Professional Standards for the license, as set forth in 603 CMR 47.08; and</p></li>
+		<li><p>(e) Submitted proof of a bachelor's degree or a master's degree, or that such educational requirement has been waived by the Commissioner, pursuant to 603 CMR 47.11(4).</p></li>
+	</ol>
+	
+<p>(2) <b>Composition and Training of the Review Panel</b><br />The Review Panel shall meet the following standards:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Panelists must meet the eligibility requirements as set forth in guidelines established by the Department.</p></li>
+		<li><p>(b) Panelists who personally know a candidate shall excuse themselves from that review. In instances where there may be a conflict of interest in reviewing a candidate, for whatever reason, panelists shall excuse themselves.</p></li>
+		<li><p>(c) Panelists will receive orientation and training as approved and provided by the Department, including &quot;norming&quot; session(s) for review of proficiency of standards.</p></li>
+	</ol>
+	
+<p>(3) <b>Components of the Review</b><br />The candidates must complete the following as part of the Review:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Documentation of having met the subject matter requirements set forth in 603 CMR 47.07, if required by the route to licensure as set forth in 603 CMR 47.06;</p></li>
+		<li><p>(b) Documentation of having met the Professional Standards as set forth in 603 CMR 47.08;</p></li>
+		<li><p>(c) Submission of letter(s) of reference from employer(s)/supervisor(s) attesting to the applicant's relevant professional experience; and</p></li>
+		<li><p>(d) Interview with the Panel following guidelines developed by the Department, if needed.</p></li>
+	</ol>
+
+<p>(4) <b>Panel Recommendations</b><br />After completion of the review, the Panel will make one of the following recommendations:</p>
+
+	<ol class="list-none">
+		<li><p>(a) The candidate be licensed.</p></li>
+		<li><p>(b) The candidate be licensed only after meeting certain condition(s), in which case the Panel will make specific recommendations for meeting the final requirements.</p></li>
+		<li><p>(c) The candidate not be licensed at this time.</p></li>
+	</ol>
+
+
+
+<!-- SECTION 47.05 -->
+
+<h3>47.05: Types of Licenses, Requirements for Licensure, and Requirements for Field-Based Experience</h3>
+
+<p>(1) <b>Types of Licenses</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Provisional, valid for five calendar years, and is generally not renewable; however, this license may be renewed after the initial five year period at the discretion of the Commissioner for an additional five calendar years, but only if the candidate has worked under the license for less than three calendar years, or the equivalent.</p></li>
+		<li><p>(b) Professional, valid for five years, and renewable for additional five-year terms as set forth in 603 CMR 47.10.</p></li>
+	</ol>
+
+<p>(2) <b>Requirements for Licensure</b><br />Applicants may choose to apply initially for a Provisional Adult Basic Education Teacher's License or directly for a Professional Adult Basic Education Teacher's License.</p>
+	
+	<ol class="list-none">
+		<li><p>(a) Provisional:</p>
+				<ol>
+					<li>Possession of a bachelor's or a master's degree, in any discipline, from an accredited college or university;</li>
+					<li>Passing score on the Communication and Literacy Skills Test; and</li>
+					<li>Evidence of sound moral character.</li>
+				</ol><br />
+			</li>
+		<li><p>(b) Professional:</p>
+				<ol>
+					<li>Possession of a bachelor's or a master's degree, in any discipline, from an accredited college or university;</li>
+					<li>Passing score on the Communication and Literacy Skills Test, if required by the route to licensure, as set forth in 603 CMR 47.06;</li>
+					<li>Passing score on the ABE subject matter test, as required by the route to licensure as set forth in 603 CMR 47.06, based on the ABE subject matter knowledge requirements set forth in 603 CMR 47.07;</li>
+					<li>Successful completion of a supervised 75-hour pre-practicum, and/or the field survey portion of the pre-practicum, and a 150-hour practicum, as required by the route to licensure;</li>
+					<li>One of the following:
+							<ol type="a">
+								<li>Completion of an approved ABE teacher preparation program, as approved by the Department; or </li>
+								<li>Recommendation for licensure by the ABE Review Panel, using guidelines provided by the Department;</li>
+							</ol>
+						</li>
+					<li>Proficiency in the Professional Standards for ABE Teachers as set forth in 603 CMR 47.08, determined through a performance assessment that includes a demonstration of teaching; and</li>
+					<li>Evidence of sound moral character. </li>
+				</ol><br />
+			</li>
+	</ol>
+
+<p>(3) <b>Requirements for Field-Based Experience</b><br />Field-based experiences (pre-practicum and practicum, whether pre-service, in-service, or practicum equivalent) are an integral component of any approved program for the professional preparation of teachers. They must be integrated into the courses or seminars that address the Professional Standards for Adult Basic Education Teachers. A practicum must be supervised jointly by the Educator Preparation Program Supervisor in the preparatory program in which the candidate is enrolled and the ABE Field Supervisor in the ABE program in which the field-based experience is being conducted. Or, for candidates who are not affiliated with a preparatory program, the candidate must be supervised jointly by an ABE Field Supervisor, as approved by the Department, and the Director of the ABE program. The ABE Field Supervisor, together with the Educator Preparation Program Supervisor or the ABE Program Director, will evaluate the candidate on the basis of the applicable professional standards (603 CMR 47.06 and 603 CMR 47.08) based on the Department's guidelines. Disagreement between the ABE Field Supervisor and the Educator Preparation Program Supervisor or ABE Program Director will be resolved by the decision of a third person chosen jointly by them. The Supervisors must provide evidence of qualifications (603 CMR 47.11(3)) consistent with guidelines provided by the Department.</p>
+
+	<ol class="list-none">
+		<li><p>(a) Types of Field-Based Preparation:</p>
+				<ol>
+					<li><b>Pre-Practicum.</b> A 75-hour field-based experience for prospective or novice ABE teachers. The pre-practicum shall include fulfilling field survey requirements, consistent with guidelines provided by the Department.<br />
+						<b>Field survey.</b>  In order to become familiar with the diversity of ABE populations and contexts in which ABE is conducted, novice ABE teachers, or preK-12 teachers entering the field of ABE, shall conduct a minimum of 15 hours of observation in a variety of ABE settings, observe several levels of ABE classes, and include reflection on practice. Such observations include:
+							<ol type="a">
+								<li><b>Adult basic education settings.</b> A minimum of three hours of observation in three or more of the following ABE settings, no observation shall be less than one hour:
+										<ol type="i">
+											<li>Community-based organizations (e.g., homeless, family literacy, workplace education, volunteer services, citizenship);</li>
+											<li>Community colleges (e.g., an ABE or ESOL program within a community college); </li>
+											<li>Local Education Agency Programs (e.g., school district-based ABE program); or</li>
+											<li>A correctional facility (e.g., county house of correction, state correctional institution).</li>
+										</ol></li>
+								<li><b>Adult basic education classes.</b> Observations of basic literacy, ESOL, pre-GED, and GED classes must be conducted in any of the above settings. An observation of at least one mathematics class shall be conducted in either a basic literacy, pre-GED, or GED classroom.</li>
+							</ol></li>
+					<li><b>Practicum.</b> A 150-hour field-based experience in ABE. The practicum may be conducted either pre-service or in-service, or a practicum equivalent may be substituted. The practicum, with the guidance of a supervisor, will consist of candidates' practice in the following areas: understanding the adult learner, diversity and equity, instructional design and teaching approaches, learner assessment and evaluation, facilitating the adult learning environment, and professionalism/continuing education. The practicum may consist of any activity that would normally be undertaken by an ABE teacher in the course of her or his duties (e.g., teaching, classroom preparation, staff meetings); however, no less than 100 hours of the practicum must be direct instruction. The practicum shall include reflection on practice and a demonstration of teaching.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(b) <b>Field-Based Preparation According to Route to Licensure:</b><br />Pre-practicum and practicum requirements are as follows, based on the route to ABE teacher licensure:</p>
+				<ol>
+					<li><b>Route One:</b><br />75-hour pre-practicum (to include a minimum of 15 hours of field survey), 150-hour practicum, and a demonstration of teaching to occur within the practicum or as part of the ABE Panel Review for Licensure.</li>
+					<li><b>Route Two:</b><br />Field survey portion of the pre-practicum, 150-hour practicum, and a demonstration of teaching to occur within the practicum or as part of the ABE Panel Review for Licensure.</li>
+					<li><b>Route Three:</b><br />Field survey portion of the pre-practicum, a demonstration of teaching to occur within a practicum or as part of the ABE Panel Review for Licensure.</li>
+					<li><b>Route Four:</b><br />No pre-practicum or practicum is required; a demonstration of teaching to occur as part of the ABE Panel Review for Licensure.</li>
+				</ol><br />
+			</li>
+	</ol>
+
+
+
+<!-- SECTION 47.06 -->
+
+<h3>47.06: Routes to Professional Licensure of Adult Basic Education Teachers</h3>
+
+<p>Based on the route to licensure, applicants will need to complete the following:</p>
+
+<p>(1) Route One is for candidates who have less than five years, or the equivalent (2,400 instructional hours), of documented ABE teaching experience and who do not hold a teacher license issued under 603 CMR 7.04(3)(a) or (b). Candidates seeking licensure under Route One shall meet the following requirements:</p>
+
+	<ol class="list-none">
+		<li><p>(a) A bachelor's or a master's degree, in any major, from an accredited college or university.</p></li>
+		<li><p>(b) Successful completion of an approved ABE teacher preparation program, or successful completion of an ABE Panel Review for Licensure.</p></li>
+		<li><p>(c) Passing score on the Communication and Literacy Skills Test as set forth in 603 CMR 47.05.</p></li>
+		<li><p>(d) Passing score on the ABE subject matter test for candidates who submit an application on or after the date of the first scheduled ABE subject matter test, based on the ABE subject matter knowledge requirements set forth in 603 CMR 47.07.</p></li>
+		<li><p>(e) Supervised 75-hour pre-practicum, which includes a field survey, and 150-hour practicum, or their equivalent, by an approved ABE teacher preparation program provider, or an ABE field supervisor, as approved by the Department.</p></li>
+		<li><p>(f) Proficiency in the Professional Standards for ABE Teachers as set forth in 603 CMR 47.08 through a performance assessment that includes a demonstration of teaching.</p></li>
+		<li><p>(g) Evidence of sound moral character.</p></li>
+	</ol>
+
+<p>(2) Route Two is for prospective ABE teachers, or novice ABE teachers, who hold a teacher license (any field, at either the Initial or Professional levels) issued under 603 CMR 7.04(3)(a) or (b), but who have less than one year, or the equivalent, of documented ABE teaching experience. Candidates seeking licensure under Route Two shall meet the following requirements:</p>
+
+	<ol class="list-none">
+		<li><p>(a) A bachelor's or a master's degree, in any major, from an accredited college or university.</p></li>
+		<li><p>(b) Successful completion of an approved ABE teacher preparation program, or successful completion of an ABE Panel Review for Licensure.</p></li>
+		<li><p>(c) Passing score on the ABE subject matter test for candidates who submit an application on or after the date of the first scheduled ABE subject matter test, based on the ABE subject matter knowledge requirements set forth in 603 CMR 47.07.</p></li>
+		<li><p>(d) Supervised field survey portion of the pre-practicum, and 150-hour practicum, or their equivalent, by an approved ABE teacher preparation program provider, or an ABE field supervisor, as approved by the Department.</p></li>
+		<li><p>(e) Proficiency in the Professional Standards for ABE Teachers as set forth in 603 CMR 47.08 through a performance assessment that includes a demonstration of teaching.</p></li>
+		<li><p>(f) Passing score on the Communication and Literacy Skills Test for candidates who submit an application on or after October 1, 2006.</p></li>
+		<li><p>(g) Evidence of sound moral character.</p></li>
+	</ol>
+
+<p>(3) Route Three is for candidates with one year, or the equivalent (no fewer than 480 instructional hours), of documented ABE teaching experience and who hold a teacher license (any field, at either the Initial or Professional levels) issued under 603 CMR 7.04(3)(a) and (b). Candidates seeking licensure under Route Three shall meet the following requirements:</p>
+
+	<ol class="list-none">
+		<li><p>(a) A bachelor's or a master's degree, in any major, from an accredited college or university.</p></li>
+		<li><p>(b) Successful completion of an approved ABE teacher preparation program, or successful completion of an ABE Panel Review for Licensure.</p></li>
+		<li><p>(c) Supervised field survey portion of the pre-practicum by an approved ABE teacher preparation program provider, or an ABE field supervisor, as approved by the Department.</p></li>
+		<li><p>(d) Proficiency in the following Professional Standards for ABE Teachers as set forth in 603 CMR 47.08(2)(a)1 through 3; (c)1, 3 and 4 through 7; (d) 1 through 5; (e) 1 through 6; and (f)2; through a performance assessment that includes a demonstration of teaching. Candidates using this route to licensure are deemed to have met the remaining Professional Standards for ABE Teachers.</p></li>
+		<li><p>(e) On or after October 1, 2006, a passing score on the MTEL tests will be required for all candidates applying for licensure.</p></li>
+		<li><p>(f) Evidence of sound moral character.</p></li>
+	</ol>
+
+<p>(4) Route Four is for candidates with five or more years (no fewer than 2,400 instructional hours) of documented ABE teaching experience. Candidates seeking licensure under Route Four shall meet each of the following requirements:</p>
+
+	<ol class="list-none">
+		<li><p>(a) A bachelor's or a master's degree, in any major, from an accredited college or university.</p></li>
+		<li><p>(b) Successful completion of an approved ABE teacher preparation program, or successful completion of an ABE Panel Review for Licensure.</p></li>
+		<li><p>(c) Proficiency in the following Professional Standards for ABE Teachers as set forth in 603 CMR 47.08(2)(a)1 and 2; (c)5 through 7; and (d) 1, 2 and 4; through a performance assessment that includes a demonstration of teaching. Candidates using this route to licensure are deemed to have met the remaining Professional Standards for ABE Teachers.</p></li>
+		<li><p>(d) On or after October 1, 2006, a passing score on the MTEL tests will be required for all candidates applying for licensure.</p></li>
+		<li><p>(e) Evidence of sound moral character.</p></li>
+	</ol>
+
+
+
+<!-- SECTION 47.07 -->
+
+<h3>47.07: Subject Matter Knowledge Requirements for Adult Basic Education Teachers</h3>
+
+<p>(1) <b>English/Reading and Writing</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Literature:</p>
+				<ol>
+					<li>Literature appropriate for a range of adult reading levels.</li>
+					<li>Genres, literary elements, and literary techniques.</li>
+					<li>Nature, history, and structure of the English language: lexicon and grammar.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(b) Reading and Writing:</p>
+				<ol>
+					<li>Knowledge of theories, practices, and programs for developing reading skills and reading comprehension for adult learners.</li>
+					<li>Phonemic awareness and phonics: principles, knowledge, and instructional practices.</li>
+					<li>Vocabulary development.</li>
+					<li>Theories on the relationships between beginning writing and reading.</li>
+					<li>Writing process and formal elements of writing.</li>
+				</ol>
+			</li>
+	</ol>
+	
+<p>(2) <b>English as a Second Language</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Theories of language acquisition and development, including first and second language acquisition and development.</p></li>
+		<li><p>(b) Linguistics, including phonology, morphology, syntax, semantics, and pragmatics of English, other languages, and language variations.</p></li>
+		<li><p>(c) Language assessment procedures and instruments: selection, administration, and interpretation.</p></li>
+	</ol>
+
+<p>(3) <b>Mathematics</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Basic principles and concepts related to mathematics, including algebra.</p></li>
+		<li><p>(b) Number sense and numeration.</p></li>
+		<li><p>(c) Patterns and functions.</p></li>
+		<li><p>(d) Geometry and measurement.</p></li>
+		<li><p>(e) Data analysis.</p></li>
+	</ol>
+	
+<p>(4) <b>History and Social Science</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Major developments and figures in Massachusetts, United States, and world history.</p></li>
+		<li><p>(b) Principles, ideals, institutions, and processes of American government and the Founding Documents of the United States.</p></li>
+		<li><p>(c) Basic geographical principles and concepts:</p>
+				<ol>
+					<li>Major physical features of the world.</li>
+					<li>Key concepts of geography and its effects on various peoples.</li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(5) <b>Science</b></p>
+	
+	<ol class="list-none">
+		<li><p>(a) Basic principles and concepts of physical and life sciences appropriate to the adult secondary curriculum.</p></li>
+		<li><p>(b) Principles and procedures of scientific inquiry.</p></li>
+	</ol>
+
+
+
+<!-- SECTION 47.08 -->
+
+<h3>47.08: Professional Standards for Adult Basic Education Teachers</h3>
+
+<p>(1) <b>Application.</b>  The Professional Standards for Teachers define the pedagogical and other professional knowledge and skills required of ABE teachers. These Standards are used by ABE teacher preparation providers in preparing their candidates, by the Department in reviewing programs seeking state approval, and by the Department as the basis for evaluating applicants' proficiency. Candidates shall demonstrate that they meet the Standards required by the appropriate route to licensure (603 CMR 47.06) and in so doing shall participate in a performance assessment that includes a demonstration of teaching, either in a field-based experience (603 CMR 47.05) or for the ABE Panel Review for Licensure (603 CMR 47.04).</p>
+
+<p>(2) <b>Professional Standards.</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Understanding the Adult Learner</b></p>
+				<ol>
+					<li>Incorporates theories of and research in adult development in designing effective instruction appropriate to the learning environment (e.g., in the classroom, workplace, homeless shelter). </li>
+					<li>Incorporates theories of and research in adult learning and in learning disabilities in designing effective instruction appropriate to the learning environment.</li>
+					<li>Uses knowledge of the factors that influence adult learners' participation and persistence in adult basic education programs to increase learner success.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(b) <b>Diversity and Equity</b></p>
+				<ol>
+					<li>Interacts equitably and responsibly with all learners.</li>
+					<li>Provides learners with strategies and tools to collaborate with other learners, co-workers, and community members.</li>
+					<li>Draws on the range of interests, needs, and approaches of learners in planning instruction.</li>
+					<li>Promotes learner understanding of American civic culture, its underlying ideals, political principles, institutions, procedures, and processes in the design of curriculum.</li>
+					<li>Uses, in appropriate contexts, instructional materials conveying a range of contributions of various immigrant and native groups have made to American society. </li>
+				</ol><br />
+			</li>
+
+		<li><p>(c) <b>Instructional Design and Teaching Approaches</b></p>
+				<ol>
+					<li>Draws on the history, structure, purpose, and critical issues of adult basic education in planning instruction. </li>
+					<li>Uses needs analyses in the design of instruction.</li>
+					<li>Designs curriculum relevant to the experiences, interests, and goals of learners, the particular instructional setting, and the Department's adult basic education curriculum frameworks.</li>
+					<li>Integrates appropriate use of technologies into the adult education teaching and learning process. </li>
+					<li>Sets forth the learning objectives, instructional methods, and their rationale in the design of instruction and makes them available to colleagues and learners.</li>
+					<li>Uses a variety of instructional methods, techniques, and tools that facilitate adult learning.</li>
+					<li>Uses strategies that are effective for learners to develop and use critical thinking and to solve complex problems.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(d) <b>Learner Assessment and Evaluation</b></p>
+				<ol>
+					<li>Creates and uses formal and informal assessments for the purpose of placing learners at the appropriate instructional level. </li>
+					<li>Creates and uses formative and summative assessments to evaluate learner progress.</li>
+					<li>Confers with colleagues, supervisors, and community resources when special assessments are required.</li>
+					<li>Evaluates the effectiveness of instruction and modifies it based upon results and student feedback. </li>
+					<li>Uses data collection systems for program improvement.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(e) <b>Facilitating the Adult Learning Environment</b></p>
+				<ol>
+					<li>Communicates effectively and appropriately with learners.</li>
+					<li>Creates an environment conducive to adult learning.</li>
+					<li>Promotes learner involvement in community and societal issues.</li>
+					<li>Refers adult learners with challenging life issues to the appropriate resources.</li>
+					<li>Uses resources available to learners to develop employment readiness skills.</li>
+					<li>Collaborates effectively with learners, colleagues, and relevant members of various educational settings (e.g., family literacy, corrections, or workplace education) and the community at large.</li>
+					<li>Incorporates the principles of lifelong learning (e.g., modeling self-application methods) to prepare learners for continued education and training outside the classroom.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(f) <b>Professionalism/Continuing Education</b></p>
+				<ol>
+					<li>Reflects critically on the experiences of self and others, such as learners, colleagues, and supervisors.</li>
+					<li>Develops goals for an individual professional development plan.</li>
+				</ol>
+			</li>
+	 </ol>
+
+
+
+ <!-- SECTION 47.09 -->
+
+<h3>47.09: Standards for Orientation of Adult Basic Education Teachers</h3>
+
+<p>(1) In order for ABE teachers newly licensed under Route One or Route Two to be eligible for license renewal in five years as set forth in 603 CMR 47.10, they must complete an ABE orientation that meets the requirements of 603 CMR 47.09(2). In order to meet this requirement, such teachers must be employed by, or be a volunteer in, an ABE program that provides financial and logistical support for their participation in an orientation that meets the standards specified in 603 CMR 47.09(2).</p>
+
+<p>(2) All orientation programs shall meet the following minimum standards:</p>
+
+	<ol class="list-none">
+		<li><p>(a) A 15-hour orientation program, approved by the Department, as outlined in guidelines provided by the Department, for beginning ABE teachers and all other incoming teachers to introduce novice ABE teachers to the field of adult basic education and provide an overview of state and federal ABE regulations and initiatives.</p></li>
+		<li><p>(b) Not less than a three hour orientation, provided by the employing ABE program, that provides an overview of the organization's policies and practices as outlined in guidelines provided by the Department.</p></li>
+	</ol>
+
+
+
+<!--SECTION 47.10  -->
+
+<h3>47.10: Licensure Renewal and Professional Development for Adult Basic Education Teachers</h3>
+
+<p>Each Professional License will be valid for five years and may be renewed every five years thereafter upon the successful completion of an individual professional development plan that meets the subject matter knowledge and teaching skill requirements established by the Board. All licensed ABE teachers in Massachusetts shall have a professional development plan on file with their ABE program, ABE agency director, or district.</p>
+
+
+
+<!-- SECTION 47.11 -->
+
+<h3>47.11: General Provisions</h3>
+
+<p>(1) <b>Performance Assessment.</b><br />All candidates shall participate in a performance assessment, which includes a demonstration of teaching. The assessment may be conducted either in a field-based experience (603 CMR 47.05) or for the ABE Panel Review for Licensure (603 CMR 47.04). Performance assessment must be designed to ensure that practicing teachers apply learning to practice and meet the applicable professional standards in 603 CMR 47.06 and 47.08. The Department will provide guidelines for performance assessment.</p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Methods of Demonstrating Teaching</b></p>
+				<ol>
+					<li>Candidates will choose one of three methods to demonstrate their teaching:
+							<ol type="a">
+								<li>A classroom observation performed by an Educator Preparation Program Supervisor, an ABE Field Supervisor, or someone authorized by the Department as set forth in the guidelines;</li>
+								<li>A videotape of one or two classroom sessions of no less than 20-minutes in length, to be submitted to an Educator Preparation Program Supervisor, to the ABE Panel Review for Licensure, or someone authorized by the Department as set forth in the guidelines; or,</li>
+								<li>A demonstration lesson conducted for the ABE Panel Review for Licensure.</li>
+							</ol></li>
+					<li>Candidates will complete appropriate student releases as set forth in guidelines provided by the Department.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(b) <b>Documentation to Accompany Demonstration of Teaching</b><br />The following documentation must accompany the teaching demonstration:</p>
+				<ol>
+					<li>The teacher's prior planning for the demonstration [e.g., lesson plan, relevant theory, relevant background of learner(s)]; and </li>
+					<li>The teacher's detailed reflections on the experience (including what, if anything, the teacher would do the same or differently in other circumstances).</li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(2) <b>Additional Licenses for Teachers.</b><br />ABE teachers who hold a teacher license issued under 603 CMR 7.04(3)(a) or (b) and are licensed under 603 CMR 47.05 may earn additional licenses as set forth in 603 CMR 7.14.</p>
+
+<p>(3) <b>Educator Preparation Program Supervisors and ABE Field Supervisors.</b><br />Educator Preparation Program Supervisors and ABE Field Supervisors must be approved by the ABE program provider, or by the Department. Educator Preparation Supervisors and ABE Field Supervisors must meet standards required by the Department as set forth in the guidelines.</p>
+
+<p>(4) <b>Waiver.</b><br />The Commissioner may waive the requirements listed in 603 CMR 47.05(2)(a) and (b), except for the passing score on the Massachusetts Tests for Educator Licensure (MTEL) for those whose route to licensure so requires, and the demonstration of sound moral character, for applicants who meet the professional standards in 603 CMR 47.08 and the subject matter requirements in 603 CMR 47.07 through both their experience and their formal education.</p>
+
+<p>(5) <b>Reconsideration.</b><br />An applicant for licensure may request that the Commissioner reconsider the Department's decision not to issue a license. The applicant shall submit a written request for reconsideration to the Commissioner within 30 days of the date that the applicant received notice that his or her application for license has been denied. The decision of the Commissioner shall be final.</p>
+
+<p>(6) <b>Revocation, Suspension, Limitation, and Denial of Licenses</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Grounds for License Action.</b></p>
+				<ol>
+					<li>The Commissioner may suspend or limit, either indefinitely or for a fixed period of time, or revoke a license if after investigation any of the following is determined:
+							<ol type="a">
+								<li>The license was obtained through fraud or misrepresentation of a material fact;</li>
+								<li>The holder of the license is unfit to perform the duties for which the license was granted;  </li>
+								<li>The holder of the license has pleaded guilty, received deferred adjudication, or been convicted in a court of law of a crime involving moral turpitude or of any other crime of such nature that in the opinion of the Commissioner the person so convicted discredits the profession, brings the license into disrepute, or lacks good moral character; </li>
+								<li>The holder has had one or more licenses or certificates revoked, suspended, surrendered, or otherwise limited as part of an administrative proceeding in another jurisdiction or by another licensing body for reasons that are sufficient for limitation of a Massachusetts license, regardless of whether or not the holder obtained a Massachusetts license through the NASDTEC Interstate Contract.</li>
+								<li>There exists other good cause to revoke, suspend, or limit the license including, but not limited to, gross misconduct or negligence in the conduct of the license holder's professional duties and obligations, commitment of an offense against any law of the Commonwealth related to the license holder's professional duties and responsibilities, willful action in violation of Board regulations or Department orders, or dismissal for just cause from a position in a school or child care facility.</li>
+							</ol></li>
+	
+					<li>If any of the above grounds are determined, the Commissioner may put limitations on a license that may include:
+							<ol type="a">
+								<li>Restrictions on the ages of students with whom the certificate or license holder may work;</li>
+								<li>Additional supervision requirements; </li>
+								<li>Education, counseling, or psychiatric examination requirements; </li>
+								<li>Notification to the employer of the circumstances surrounding the	Commissioner's decision to put limitations on the license holder. </li>
+							</ol></li>
+				</ol><br />
+			</li>
+
+		<li><p>(b) <b>Investigatory Subpoenas.</b></p>
+				<ol>
+					<li>At any stage of the investigation, the Department may request that the Commissioner or his designee issue a subpoena requiring the attendance and testimony of a witness, including the license holder, and the production of any evidence, including files, records, correspondence, or documents, relating to any matter in question in the investigation.  The request shall be made in writing.</li>
+					<li>The subpoena shall require a witness to appear at the Department at a specified date and time and shall specify any evidence to be produced.  The licensee shall not be entitled to be present, but the Department shall provide the licensee with a copy of any recorded testimony prior to any hearing under 603 CMR 47.11(6)(e).</li>
+					<li>Failure of a license holder to comply with a duly issued investigatory subpoena shall be grounds for revocation, suspension, limitation, or denial of a license.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(c) <b>Procedure.</b> No license may be revoked, suspended, or limited until:</p>
+				<ol>
+					<li>The Department has determined that there is probable cause to find that the holder's license may be revoked, suspended, or limited for one or more of the grounds set forth in 603 CMR 47.11(6)(a); and </li>
+					<li>The Department sends written notice to the license holder of its determination of probable cause and of the holder's right to request a hearing before the Commissioner in accordance with M.G. L. c. 30A and 801 CMR 1.00:  Adjudicatory Rules of Practice and Procedure.  Notice shall be sent by certified mail and regular mail to the holder's last known address.  The holder shall have 21 days from receipt of the notice to make a written request for a hearing.  If no written request for a hearing is received by the Commissioner in accordance with the above, the holder's license shall be deemed to be revoked, suspended, or limited and the holder shall be so notified by certified mail. </li>
+				</ol><br />
+			</li>
+
+		<li><p>(d) <b>Surrender.</b> A license holder may surrender a license by submitting documentation to the Commissioner in an approved manner.  If a license holder surrenders a license after the Department has found probable cause to revoke, suspend, or limit the license, the surrender will be treated as a revocation.</p></li>
+
+		<li><p>(e) <b>Hearing.</b></p>
+				<ol>
+					<li>If the Commissioner receives a request for a hearing from the license holder in accordance with 603 CMR 47.11 (6) (c), the Commissioner or his designee shall schedule a hearing no later than 60 days after receipt of the request.  The hearing shall be conducted in accordance with M.G.L. c. 30A and 801 CMR 1.00: Adjudicatory Rules of Practice and Procedure. The hearing shall not be open to the public unless the license holder requests a public hearing. </li>
+					<li>Within 30 days of the date the hearing concludes, the Commissioner or his designee shall render a written decision determining whether or not the holder's license shall be revoked, suspended, or limited.  The decision shall comply with the requirements of M.G.L. c. 30A, &sect; 11 and 801 CMR 1.00: Adjudicatory Rules of Practice and Procedure. </li>
+					<li>The Commissioner shall send a copy of the decision to the license holder along with a notice informing him or her of the right of appeal in accordance with the provisions of M.G.L. c. 30A, &sect; 14. </li>
+				</ol><br />
+			</li>
+
+		<li><p>(f) <b>Notice of License Action.</b>  The Department shall send notice of the revocation, suspension, limitation, or surrender of a license to all Massachusetts superintendents of schools and to the certification or licensure officers of every state. </p></li>
+
+		<li><p>(g) <b>Reinstatement.</b></p>
+				<ol>
+					<li>A person whose license has been revoked in accordance with 603 CMR 47.11(6) may again be licensed in Massachusetts only upon a 2/3 vote by the Board.</li>
+					<li>The Department may reinstate a suspended license upon determination by the Commissioner that the condition causing the suspension has been corrected.</li>
+					<li>License limitations or conditions shall remain in effect as determined by the Commissioner.</li>
+				</ol><br />
+			</li>
+
+		<li><p>(h) <b>Administrators' Obligation to Report.</b> Any administrator who has dismissed, declined to renew the employment of, or obtained the resignation of any educator for any of the reasons cited in 603 CMR 47.11 (6) (a) shall report in writing such resignation or dismissal and the reason therefor to the Commissioner within 30 days.  This obligation to report also applies when an administrator acquires relevant information after an educator's dismissal, resignation, or non-renewal.  Failure to make such reports shall be grounds on which the Commissioner may revoke the administrator's license. </p></li>
+
+		<li><p>(i) <b>License Holder's Obligation to Report.</b> Any license holder who has been convicted of a crime in a court of law shall notify the Commissioner of such conviction in writing within ten days of such conviction.  The term &quot;convicted of a crime&quot; shall include any guilty verdict, admission to or finding of sufficient facts, and any plea of guilty or nolo contendere, whether or not a sentence has been imposed.  Any license holder who is the subject of an enforcement action by the Massachusetts Ethics Commission shall notify the Commissioner of such action in writing within ten days of such action.  Any license holder who has surrendered an educator license or any professional license or certificate or who has had such a license or certificate revoked, suspended, or limited in any jurisdiction or by any agency shall notify the Commissioner of such action in writing within ten days of such action.  Failure to do so shall be grounds on which the Commissioner may revoke the holder's license. </p></li>
+
+		<li><p>(j) <b>Records.</b> Nothing herein shall be construed to require the Department to disclose, under the Massachusetts public records law M.G.L. c. 66, &sect; 10 and M.G.L. c. 4, &sect; 7 Clause Twenty-sixth, any information, documents, or evidence sought by or provided to the Commissioner pursuant to his responsibilities under 603 CMR 47.11(6) until final disposition of the matter.</p></li>
+
+		<li><p>(k) <b>License Denial.</b> The Commissioner may deny an applicant's application for a license for the reasons set forth above and for reasons enumerated in 603 CMR 47.00.  If the Commissioner denies an application for a license, an applicant may request reconsideration by the Commissioner under 603 CMR 47.11 (5).  All of the above rules pertaining to investigatory subpoenas apply to license applicants.  Failure of an applicant to comply with a duly issued investigatory subpoena shall be grounds for denial of a license.</p></li>
+	</ol>
+
+<p>(7) <b>General Provisions for Employment.</b><br />M.G. L. c. 69, &sect; 1H states that &quot;nothing herein shall be construed to require certification of teachers of adult education.&quot; Therefore, the licensure of ABE teachers may not be required by the Department, but may be required by individual employers or other agencies that sponsor ABE programs.</p>
+
+
+
+<p><b>Regulatory Authority:</b><br />
+	603 CMR 47.00: M.G.L. c.69, &sect; 1H.</p>
+
+
+<hr />
+
+<!--Start Page specific links-->
+<p><small><b>Disclaimer</b>:<br />For an official copy of these regulations, please contact the State House Bookstore, at 617-727-2834 or visit <a href="https://www.sec.state.ma.us/divisions/bookstore/bookstore.htm" target="_blank" aria-describedby="externalWebsite">Massachusetts State Bookstore <i class="fa-regular fa-arrow-up-right-from-square"></i></a>.</small></p>
+<!--End Page specific links-->
+
+
+<!-- End Content -->
+
+			
+			<div class="space"></div>
+			<div class="space"></div>
+			
+			
+			    <p id="last-updated-date"><small> Last Updated: November 24, 2004</small></p>
+			
+			
+		</div><!-- end of col-md-9 -->
+		<!-- End Main Content Column -->
+	
+	</div><!-- end of row -->
+	
+	<div class="space"></div>
+
+</section><!-- end of section -->
+
+
+
+				
+			</div>
+
+
+			<span id="externalWebsite" class="visually-hidden">This link will take you to an external website which may or may not be accessible and WCAG 2.1 compliant</span>
+			<!-- End Page Content -->
+
+
+
+		</main><!-- end of main content -->
+
+
+		<!-- Arrow Up - Top of page -->
+		<div id="arrowup"><a href="#high" aria-label="Top of Page" class="text-dkteal"><i class="fas fa-solid fa-arrow-up text-dkteal"></i> Top</a></div>
+		
+		<footer id="footer" tabindex="-1">
+			<section class="bg-dkgray">
+				<div class="container">
+				<div class="row py-3">
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">About this Site</h2>
+						<nav aria-label="footer-about">
+							<ul class="footer-ul">
+								<li><a href="/resources/A-Zindex.html">A-Z Site Index</a></li>
+								<li><a href="/resources/designED-playbook/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> DesignED Playbook</a></li>
+								<li><a href="https://www.mass.gov/info-details/enterprise-digital-accessibility-statement?referring_site=dese_website&referring_org=departmentofelementaryandsecondaryeducation&referring_org_sec=eoe&referring_url={REF_URL}" id="DASlink" target="_blank" aria-describedby="externalWebsite">Digital Accessibility Statement</a></li>								
+								<li><a href="/resources/policy.html">Policies</a></li>
+							</ul>
+						</nav>	
+					</div>
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Offices</h2>
+						<nav aria-label="footer-offices">
+							<ul class="footer-ul">
+								<li><a href="/finance/">Administration & Finance</a></li>
+								<li><a href="/commissioner/">Commissioner's Office</a></li>
+								<li><a href="/district-support.html">District Support</a></li>
+								<li><a href="/educational-options.html">Educational Options</a></li>
+								<li><a href="/instruction/">Instructional Support</a></li>
+								<li><a href="/kaleidoscope/">Kaleidoscope Collective</a></li>
+								<li><a href="/lawsregs/">Legal</a></li>
+								<li><a href="/research/">Planning & Research</a></li>
+								<li><a href="/csi/">Strategic Initiatives</a></li>
+								<li><a href="/assessment/">Student Assessment</a></li>
+							</ul>
+						</nav>
+					</div>
+
+
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">Comments/Questions</h2>
+						<nav aria-label="footer-comments">
+							<ul class="footer-ul">
+								<li><a href="/news/">Media and Public Records Requests</a></li>
+								<li><a href="/contact/">Contact the Department</a></li>
+								<li><a href="/bese/contactinfo.html">Contact the Board</a></li>
+								<li><a href="https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11238">Contact a District or School</a></li>
+								<li><a href="/prs/">Problem Resolution</a></li>
+								<li><a href="/jobs/">Job Opportunities</a></li>
+							</ul>
+						</nav>
+					</div>
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">Stay Connected</h2>
+						<nav aria-label="footer-stayconnected">
+							<ul class="footer-ul">
+								<li>
+									<i class="fa fa-twitter fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://twitter.com/maschoolsk12" target="_blank">Follow us on Twitter</a>
+								</li>
+								<li>
+									<i class="fa fa-facebook-square fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.facebook.com/MassachusettsDESE/" target="_blank">Like us on Facebook</a>
+								</li>
+								<li>
+									<i class="fa-brands fa-linkedin fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.linkedin.com/company/ma-department-of-elementary-and-secondary-education/" target="_blank">Connect with us on LinkedIn</a>
+								</li>
+								<li>
+									<i class="fa fa-youtube fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.youtube.com/user/massachusettsese" target="_blank">Watch us on YouTube</a>
+								</li>
+								<li>
+									<i class="fa fa-envelope fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="/news/newsletter-signup.aspx">Sign up to receive updates</a>
+								</li>
+								<li>
+									<i class="fa fa-calendar fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="/events.aspx">Register for a <span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> event</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</div><!-- end of row -->
+			</div><!-- end of container -->
+			</section><!-- end of section -->
+
+										  
+						   
+
+			<section class="container mb-5">
+				<div id="disclaimer">
+					<h2 class="fs-6 text-black mt-4">Contact Us</h2>
+								   
+							 
+			  
+
+					<address class="small">
+						<p>Massachusetts Department of Elementary and Secondary Education<br />
+							135 Santilli Highway, Everett, MA 02149</p>
+						<p>Voice: (781) 338-3000<br />
+							TTY: (800) 439-2370</p>
+					
+					<a href="/contact/dese-directions.html"><i class="fa-solid fa-location-dot"></i> Directions</a>
+					</address>
+					
+					<h2 class="fs-6 text-black mt-4">Disclaimer</h2>
+					<p><small>A reference in this website to any specific commercial products, processes, or services, or the use of any trade, firm, or corporation name is for the information and convenience of the public and does not constitute endorsement or recommendation by the Massachusetts Department of Elementary and Secondary Education.</small></p>
+
+																																																																																																								
+
+				</div><!-- end of disclaimer -->
+				
+			</section><!-- end of section -->
+		</footer><!-- end of footer -->		
+		</form>		
+				
+			<!-- Accordion -->
+			<script>
+			  document.addEventListener("DOMContentLoaded", function() {
+				const accordionButtons = document.querySelectorAll('#accordion .card-header button');
+
+				accordionButtons.forEach(button => {
+				  // Open the accordion section when the button is focused
+				  button.addEventListener('focus', function() {
+					const targetCollapse = document.querySelector(this.getAttribute('data-target'));
+					
+					if (!targetCollapse.classList.contains('show')) {
+					  $(targetCollapse).collapse('show');
+					}
+				  });
+
+				  // Allow Enter and Space keys to open/close the accordion
+				  button.addEventListener('keydown', function(event) {
+					if (event.key === 'Enter' || event.key === ' ') {
+					  event.preventDefault();
+					  this.click(); // Simulates a button click
+					}
+				  });
+
+				  // Move focus to first link inside the expanded section
+				  button.addEventListener('click', function() {
+					const targetCollapse = document.querySelector(this.getAttribute('data-target'));
+
+					// Wait for animation to complete, then move focus to first link in the expanded section
+					setTimeout(() => {
+					  const firstLink = targetCollapse.querySelector('a');
+					  if (firstLink) {
+						firstLink.focus();
+					  }
+					}, 300);
+				  });
+				});
+			  });
+			</script>			
+			
+			<script src="/css/bootstrap/menu.js"></script>
+			<script src="/jscripts/common.js"></script>
+			<script src="/jscripts/lang-widget.js"></script>
+			
+		
+	</body>
+</html>

@@ -1,0 +1,1019 @@
+
+<!-- ####### DO NOT COPY TO PROD, MAKE CHANGES TO BOTH LOCATIONS SEPARATELY ###### -->
+<!doctype html>
+<html lang="en-US">
+	<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=11; IE=10; IE=9; IE=8; IE=7; IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="The goal of the Massachusetts public K-12 education system is to prepare all students for success after high school. Massachusetts public school students are leading the nation in reading and math and are at the top internationally in reading, science, and math according to the national NAEP and international PISA assessments." /><meta name="keywords" content="Massachusetts Department of Elementary and Secondary Education, Massachusetts Department of Education, Elementary Education, Secondary Education, DOE, DESE, ESE, Massachusetts, public, education, K-12, curriculum, frameworks, learning, standards, school, choice, district, Turnaround, teaching, learning, instruction, testing, assessment, MCAS, elementary, secondary, NAEP, PISA, TIMSS, special, English, language, learners, students, disabilities, IEPs, adult, accountability, data, college, career, readiness, digital" /><meta name="author" content="Massachusetts Department of Elementary and Secondary Education" /><title>
+	FY2027 Fund Codes 0671/0661/359b: MassSTEP ABE and MassSTEP ESOL - Grants and Other Financial Assistance Programs
+</title><link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet" /><link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/header.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/main.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/media.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/footer.css" /><link href="/css/bootstrap/earlyliteracy.css" rel="stylesheet" type="text/css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+		<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+		 <link rel="stylesheet" href="https://static.cloud.coveo.com/searchui/v2.10099/css/CoveoFullSearch.css" />
+		<script class="coveo-script" src="https://static.cloud.coveo.com/searchui/v2.10099/js/CoveoJsSearch.Lazy.min.js"></script>
+		<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+			<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+			<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>  
+			<script src="https://kit.fontawesome.com/2fdc558176.js" crossorigin="anonymous"></script>
+			<script>
+					$(document).ready(function() {
+					$(".megamenu").on("click", function(e) {
+					e.stopPropagation();
+					});
+					});
+			</script>
+		<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+		<script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const searchBoxRoot = document.getElementById("searchbox");
+                // 2. Configure a search endpoint
+                Coveo.SearchEndpoint.configureCloudV2Endpoint("", "xx721c88d7-596e-4345-b1f1-2a57d16fa992");
+                // 3. Initialize a Searchbox component
+                Coveo.initSearchbox(searchBoxRoot, "/search.html")
+            });
+        </script>
+		<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			<script>
+			        $(document).ready(function() {
+			            $('#arrowup').hide();
+			            $(window).scroll(function() {
+			
+			                if ($(this).scrollTop()>500)
+			                    {
+			                $('#arrowup').fadeIn();
+			                }
+			                else
+			                {
+			                $('#arrowup').fadeOut();
+			                }
+			                });
+			        });
+					
+<!-- ##### Function for School Finder Language selection to carryover from Profiles to DESE (/ccte/cvte/cte-families/...)##### -->
+					function openPdf(programPdfId) {
+					    //step 1: Get the language code passed from school finder.
+					    var languageCodeToUse = 'en';
+					    var localizeSelectedString = Localize.getLanguage();
+					
+					    if (null != localizeSelectedString && '' != localizeSelectedString) {
+					        languageCodeToUse = localizeSelectedString;
+					    }
+					
+					    var contentPdfLocation = "/ccte/cvte/cte-families/one-pager/" + programPdfId + ".pdf";
+					  
+					    //step 2 update the contentlink/pdf location based on language selected
+					    switch (languageCodeToUse) {
+					        case "es":
+					            contentPdfLocation=contentPdfLocation.replace('.pdf', '-es.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "pt":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-pt.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "ht":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-ht.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "zh-Hans":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-zh-Hans.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "vi":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-vi.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        default:
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-en.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					    }
+					
+					    return false;
+					};
+            </script>
+<!-- ##### Localize Script -- NOTE Keys are different from DEV to PROD !!!!NEVER COPY!!!!  ##### -->
+			<script src="https://global.localizecdn.com/localize.js"></script>
+			<script>!function(a){if(!a.Localize){a.Localize={};for(var e=["translate","untranslate","phrase","initialize","translatePage","setLanguage","getLanguage","getSourceLanguage","detectLanguage","getAvailableLanguages","untranslatePage","bootstrap","prefetch","on","off","hideWidget","showWidget"],t=0;t<e.length;t++)a.Localize[e[t]]=function(){}}}(window);</script>
+
+			<script>
+					Localize.initialize({
+						key: '23exxAnas5CNs',
+						rememberLanguage: true,
+						autoApprove: true,
+					});
+			</script>
+	
+	<style>
+		.CoveoSearchButton {
+		  background-color: white;
+		  border: 1px solid #7e8c9a;
+		  border-left: none;
+		  text-decoration: none;
+		  text-align: center;
+		  vertical-align: middle;
+		  overflow: hidden;
+		  height: 50px;
+		  width: 60px;
+		  cursor: pointer;
+		  line-height: 0;
+		}
+		.CoveoSearchButton:hover .coveo-magnifier-circle-svg {
+		  fill: #1d4f76;
+		}
+		.CoveoSearchButton:hover {
+			background-color: #edf7fd;
+		}
+		.coveo-visible-to-screen-reader-only {
+			background-color: white;
+		}
+		
+	</style>
+			
+	
+       <script>
+              $(function () {
+                      setNavigation();
+              });
+              function setNavigation() {
+                      var path = window.location.pathname;
+                      path = path.replace(/\/$/, "");
+                      path = decodeURIComponent(path);
+
+                  $(".collapsable-nav-link a").each(function () {
+                             var href = $(this).attr('href');
+                             if (path.substring(0, href.length) === href) {
+                                    $(this).closest('li').addClass('active');
+									$(this).closest('ul').show();
+                             }
+				  });
+                  $(".left-nav-link").each(function () {
+                      var href = $(this).attr('href');
+                      if (path.substring(0, href.length) === href) {
+                          $(this).addClass('active');
+                      }
+                  });
+
+        }
+       </script>
+</head>
+
+	<body>
+			<nav class="skip-links" aria-label="Skip navigation links">
+				<a href="#main" class="skip-link">Skip to main content</a>
+				<a href="#footer" class="skip-link">Skip to footer</a>
+			</nav>
+			
+			<!-- Localize accessibility controls starts -->
+
+            <div id="lang-selector-fixed" role="application" aria-label="Language selector">
+  				<div class="custom-lang-selector" id="custom-lang-selector">
+			    <button id="lang-select-btn" type="button"
+			            aria-haspopup="listbox"
+			            aria-expanded="false"
+			            aria-describedby="lang-current-desc">
+			      <span class="lang-btn-icon" aria-hidden="true"></span>
+			      <span id="lang-current-text">English</span>
+			    </button>
+			    <!-- NVDA ignores aria-label on a button that has visible child text,
+			         but reliably reads aria-describedby â€” kept in sync by setCurrentLanguage() -->
+			    <span id="lang-current-desc" class="sr-only">
+			        Select language, current language English</span>
+			    <ul id="lang-dropdown" role="listbox" aria-label="Available languages"></ul>
+			  </div>
+			</div>
+
+<!-- Localize accessibility controls end -->
+			<div id="high"></div>
+			<!-- Google Analytics -->
+					<!-- Google tag (gtag.js) -->
+					<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZW6FX4NK09"></script>
+					<script>
+					  window.dataLayer = window.dataLayer || [];
+					  function gtag(){dataLayer.push(arguments);}
+					  gtag('js', new Date());
+					
+					  gtag('config', 'G-ZW6FX4NK09');
+					</script>
+
+			
+  		<form name="aspnetForm" method="post" action="./" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTExNDk5OTk1NTBkZN/E1IrompC6EAerADYQoyWIfLChNl+Nr9+GMlUOaI3l" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="49A11A96" />
+</div>
+		<header>
+<!-- **** Utility Nav **** -->		
+		<div class="row" id="utility-bar">
+			<div class="col-md-4"> 
+				<a href="/"><img src="/images/logo-dese-master.png" alt="Link to Department of Elementary and Secondary Education Home" width="300" height="86" class="ml-1"/></a>
+			</div><!-- end of col-md-4 --> 	
+		
+			<div class="col-md-8 utility-bar">
+				<div class="d-flex justify-content-end mr-2 mt-5">
+					<div class="pt-2 pb-2 pr-2"><a href="https://gateway.edu.state.ma.us/">Security Portal</a></div>
+					<div class="pt-2 pb-2 pr-2"> | </div>
+					<div class="pt-2 pb-2 pr-2"><a href="https://profiles.doe.mass.edu/">School Profiles</a></div>
+				</div>
+			</div><!--col-md-8 -->  
+		</div><!--end of row  -->
+
+		
+<!-- **** Notification Bar **** -->
+
+		<div class="notification pt-3 pr-3 pl-3 pb-3" id="notification">
+			<div class="media">
+				<!-- <i class="fa fa-exclamation-triangle fa-xl mt-3 ml-4 mr-3" style="color:#ffffff;"></i>
+			
+					<div class="body-left">
+						<p><b>The School and District Profiles website will be unavailable from 3:00 PM ET on Monday, September 21, until 11:00 AM ET on Tuesday, September 22. Please visit the <a href="https://educationtocareer.data.mass.gov/" target="_blank" aria-describedby="externalWebsite" class="text-black"><span class="text-black">E2C Hub <i class="fas fa-external-link"></i></span></a> for data during that time. We apologize for the inconvenience.</b></p>
+					</div> -->
+			</div>
+		</div><!--end of notification -->
+
+
+<!-- **** Navigation Bar **** -->
+
+		<nav class="navbar navbar-expand-sm bg-color" aria-label="mega-menu" id="myHeader">
+			<div id="navbar">
+				<ul class="navbar-nav1">
+					<li class="nav-item dropdown megamenu-li">
+						<!-- ** Updated on 6/17/26 for screen reader accessibility ** -->
+						<div class="dropdown-toggle text-white" id="dropdown01" aria-haspopup="true">
+							<div class="menu-btn">
+								<button class="menu-button--burger ml-5" id="menuIconToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="dropdownMenu">
+									<i class="fa-solid fa-bars fa-lg mr-2" style="font-size: 28px;" aria-hidden="true"></i><span class="button-text">Menu</span>
+								</button>
+							</div>
+						</div>
+						<div id="menuStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+						<div class="dropdown-menu megamenu" aria-labelledby="dropdown01">
+							<div class="row">
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="administration-finance">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/finance/">Administration and Finance</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/finance/accounting/default.html">Accounting and Auditing</a></li>
+													<li><a class="dropdown-item" href="/finance/chapter70/default.html">Chapter 70 Program</a></li>
+													<li><a class="dropdown-item" href="/ccte/policies/admissions/default.html">Chapter 74 Nonresident Tuition</a></li>
+													<li><a class="dropdown-item" href="/charter/finance/default.html">Charter Finance and Enrollment</a></li>
+													<li><a class="dropdown-item" href="/finance/ESEbudget/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Budget</a></li>
+													<li><a class="dropdown-item" href="/federalgrants/">Federal Grant Programs</a></li>
+													<li><a class="dropdown-item" href="/cnp/">Food and Nutrition</a></li>
+													<li><a class="dropdown-item" href="/grants/">Grants/Funding Opportunities</a></li>
+													<li><a class="dropdown-item" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+													<li><a class="dropdown-item" href="/finance/regional/default.html">Regional Districts</a></li>
+													<li><a class="dropdown-item" href="/finance/sbuilding/default.html">School Buildings</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/603cmr10.html">School Finance Regulations</a></li>
+													<li><a class="dropdown-item" href="/finance/circuitbreaker/default.html">Special Ed. Circuit Breaker</a></li>
+													<li><a class="dropdown-item" href="/finance/transportation/default.html">Transportation</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of administration-finance-nav  -->
+								<br />
+									<nav aria-label="commissioner-office">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/commissioner/">Commissioner's Office</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/commissioner/about.html">About the Commissioner</a></li>
+													<li><a class="dropdown-item" href="/commissioner/Back-to-School/default.html">Back to School</a></li>
+													<li><a class="dropdown-item" href="/commissioner/updates.html">Commissioner's Update</a></li>
+													<li><a class="dropdown-item" href="/commissioner/checklist.html">Education Leaders Checklist</a></li>
+													<li><a class="dropdown-item" href="/commissioner/spec-advisories/default.html">Special Advisories</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of commissioner-office-nav  -->
+								<br />
+									<nav aria-label="district-support">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/district-support.html">District Support</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/accountability/lists-tools/default.html">Accountability Lists, Materials, and Tools</a></li>
+													<li><a class="dropdown-item" href="/oases/">Approved Special Education Schools</a></li>
+													<li><a class="dropdown-item" href="/sip/">Boston Public Schools Systemic Improvement Plan (<abbr>SIP</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/level5/">Chronically Underperforming Schools and Districts</a></li>
+													<li><a class="dropdown-item" href="/DataAccountability.html">Data and Accountability</a></li>
+													<li><a class="dropdown-item" href="/accountability/district-review/default.html">District Reviews</a></li>
+													<li><a class="dropdown-item" href="/accountability/district-review/reports.html">District Review Reports</a></li>
+													<li><a class="dropdown-item" href="/language-access/">Language Access</a></li>
+													<li><a class="dropdown-item" href="/leap/">Leading Educational Access Project (<abbr>LEAP</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/sfss/">Multi-Tiered System of Support (<abbr>MTSS</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/psm/">Public School Monitoring</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/">School and District Profiles</a></li>
+													<li><a class="dropdown-item" href="/accountability/report-cards/default.html">School and District Report Cards</a></li>
+													<li><a class="dropdown-item" href="/specialeducation/">Special Education</a></li>
+													<li><a class="dropdown-item" href="/seis/">Special Education in Institutional Settings</a></li>
+													<li><a class="dropdown-item" href="/turnaround/">Statewide System of Support</a></li>
+													<li><a class="dropdown-item" href="/soa/">Student Opportunity Act</a>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of district-support-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="educational-options">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/educational-options.html">Educational Options</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/acls/">Adult and Community Learning Services</a></li>
+													<li><a class="dropdown-item" href="/alted/">Alternative Education</a></li>
+													<li><a class="dropdown-item" href="/ccte/courses-learning/advanced.html"><span class="visually-hidden">Advanced Placement </span><abbr>AP</abbr> Subsidy Program</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/cte/default.html">Career Technical Education (<abbr>CTE</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/charter/">Charter Schools</a></li>
+													<li><a class="dropdown-item" href="/ccte/">College Career, and Technical Education</a></li>
+													<li><a class="dropdown-item" href="/cmvs/">Commonwealth Virtual Schools</a></li>
+													<li><a class="dropdown-item" href="/ccte/sec-supports/massgrad/default.html">Dropout Prevention and Reengagement</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/early-college/default.html">Early College</a></li>
+													<li><a class="dropdown-item" href="/edcollaboratives/">Educational Collaboratives</a></li>
+													<li><a class="dropdown-item" href="/families/">Family Portal</a></li>
+													<li><a class="dropdown-item" href="/hse/">High School Equivalency (<abbr>HSE</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/homeschool/">Home Schooling</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/innovation-pathways/default.html">Innovation Career Pathways</a></li>
+													<li><a class="dropdown-item" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+													<li><a class="dropdown-item" href="http://www.massacademy.org/" target="_blank" aria-describedby="externalWebsite">Mass Academy of Math and Science at <span class="visually-hidden">Worcester Polytechnic Institute </span><abbr>WPI</abbr></a></li>
+													<li><a class="dropdown-item" href="/metco/"><span class="visually-hidden">Metropolitan Council for Educational Opportunity </span><abbr>METCO</abbr></a></li>
+													<li><a class="dropdown-item" href="/prs/">Problem Resolution System</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/search/search_link.aspx?orgType=5,12&runOrgSearch=Y&leftNavId=11238">Public School Districts</a>
+													<li><a class="dropdown-item" href="/sfs/rhs/default.html">Recovery High Schools</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/search/get_closest_orgs.aspx">School Finder</a></li>
+													<li><a class="dropdown-item" href="/redesign/">School Redesign</a></li>																	
+													<li><a class="dropdown-item" href="/sfs/">Student and Family Support</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of educational-options-nav  -->
+									<br />
+									<nav aria-label="instructional-support">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/instruction/">Instructional Support</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/csdp/roadmap/default.html">Acceleration Roadmap</a></li>
+													<li><a class="dropdown-item" href="/instruction/culturally-sustaining/default.html">Culturally and Linguistically Sustaining Practices</a></li>
+													<li><a class="dropdown-item" href="/instruction/curate/default.html"><span class="visually-hidden">Curriculum Ratings by Teachers </span><abbr>CURATE</abbr></a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/">Educator Effectiveness</a></li>
+													<li><a class="dropdown-item" href="/edeval/">Educator Evaluation</a></li>
+													<li><a class="dropdown-item" href="/licensure/">Educator Licensure</a></li>
+													<li><a class="dropdown-item" href="/edprep/">Educator Preparation</a></li>
+													<li><a class="dropdown-item" href="/amazingeducators/">Educator Recognition</a></li>
+													<li><a class="dropdown-item" href="/ele/">English Learner Education</a>
+													<li><a class="dropdown-item" href="/edeffectiveness/equitableaccess/default.html">Equitable Access</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/mentor/default.html">Induction and Mentoring</a></li>
+													<li><a class="dropdown-item" href="/instruction/impd/default.html">Instructional Materials</a></li>
+													<li><a class="dropdown-item" href="/frameworks/default.html">Learning Standards</a></li>
+													<li><a class="dropdown-item" href="/instruction/literacy-humanities.html">Literacy and Humanities</a>
+													<li><a class="dropdown-item" href="/massliteracy/">Mass Literacy</a></li>
+													<li><a class="dropdown-item" href="/mtel/"><span class="visually-hidden">Massachusetts Tests for Educator Licensure </span><abbr>MTEL</abbr></a></li>
+													<li><a class="dropdown-item" href="/pal/"><span class="visually-hidden">Performance Assessment for Leaders </span><abbr>PAL</abbr></a></li>
+													<li><a class="dropdown-item" href="/pd/">Professional Development</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/prof-learning/default.html">Professional Learning</a></li>
+													<li><a class="dropdown-item" href="/retell/"><span class="visually-hidden">Rethinking Equity and Teaching for English Language Learners </span><abbr>RETELL</abbr></a></li>
+													<li><a class="dropdown-item" href="/sfs/sel/default.html">Social and Emotional Learning</a></li>
+													<li><a class="dropdown-item" href="/stem/default.html"><span class="visually-hidden">Science, Technology Engineering, and Mathematics </span><abbr>STEM</abbr></a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/talent-guide/default.html">Talent Guide</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/leadership/default.html">Teacher Leadership</a></li>
+													<li><a class="dropdown-item" href="/worldlanguages/">World Languages</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of instructional-support-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="kaleidoscope-collective">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/kaleidoscope/">Kaleidoscope Collective</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/kaleidoscope/overview.html">What is Deeper Learning?</a></li>
+													<li><a class="dropdown-item" href="/kaleidoscope/planning/default.html">Planning for Deeper Learning</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of kaleidoscope-collective-nav  -->
+									<br />
+									<nav aria-label="legal">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/lawsregs/">Legal</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/lawsregs/arbitration/default.html">Arbitration Awards</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/fedlaws.html">Federal Laws</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/advisories.html">Legal Advisories</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/litigation/default.html">Litigation Reports</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/statelaws.html">State Laws</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/stateregs.html">State Regulations</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of legal-nav  -->
+									<br />
+									<nav aria-label="planning-research">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/research/">Planning and Research</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/research/success/default.html">Planning for Success</a></li>
+													<li><a class="dropdown-item" href="/research/research-eval.html">Research and Evaluation</a></li>
+													<li><a class="dropdown-item" href="/research/allocation/default.html">Resource Allocation</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of planning-research-nav  -->
+									<br />
+									<nav aria-label="strategic-initiatives">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/csi/">Strategic Initiatives</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/csi/dei.html"><span class="visually-hidden">Diversity, Equity, and Inclusion </span><abbr>DEI</abbr> Policies and Practices at <span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr></a></li>
+													<li><a class="dropdown-item" href="/csi/diverse-workforce/default.html">Diverse Workforce</a></li>
+													<li><a class="dropdown-item" href="/csi/equitable-stu-access.html">Equitable Student Access</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of strategic-initiatives-nav  -->
+									<br />
+									<nav aria-label="student-assessment">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/assessment/">Student Assessment</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/scholarships/adams/default.html">John and Abigail Adams Scholarship</a></li>
+													<li><a class="dropdown-item" href="/mcas/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr></a></li>
+													<li><a class="dropdown-item" href="/mcas/accessibility/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr> Accessibility and Accommodations</a></li>
+													<li><a class="dropdown-item" href="/mcas/alt/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr> Alternate Assessment</a></li>
+													<li><a class="dropdown-item" href="/mcas/natl-intl/default.html">National/International Tests</a></li>
+													<li><a class="dropdown-item" href="/mcas/parents/default.html">Parent/Guardian Information</a></li>
+													<li><a class="dropdown-item" href="/scholarships/mastery/default.html">Stanley Z. Koplik Award</a></li>
+													<li><a class="dropdown-item" href="/mcas/training.html">Training Opportunities</a></li>
+													<li><a class="dropdown-item" href="/mcas/TestingMatters.html">Why Testing Matters</a></li>
+													<li><a class="dropdown-item" href="/mcas/access/default.html"><span class="visually-hidden">World-Class Instructional Design and Assessment </span><abbr>WIDA</abbr> <span class="visually-hidden">Assessing Comprehension and Communication in English State-to-State </span><abbr>ACCESS</abbr></a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of student-assessment-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3 bg-blue-color">
+									<nav aria-label="secondary">
+										<ul class="list-unstyled">
+											<li class="ml-1 pb-3"><a href="/bese/"><b class="megamenu-font">Board of Education</b></a></li>
+
+										
+											<li class="ml-1 pt-3"><a href="/news/"><b class="megamenu-font">News and Media</b></a></li>
+											<li class="ml-1 pt-3"><a href="/DataAccountability.html"><b class="megamenu-font">Data and Accountability</b></a></li>
+											<li class="ml-1 pt-3"><a href="/families/"><b class="megamenu-font">Family Portal</b></a></li>
+											<li class="ml-1 pt-3 pb-3"><a href="/EducatorsAdmins.html"><b class="megamenu-font">Educators and Administrators</b></a><br /><br /></li>
+
+
+											<li><b class="megamenu-font mt-5 mb-2" style="color:#facc8d;">Public Awareness Campaigns</b><br />
+												<a class="campaign-link" href="/amazingeducators/"><img src="/images/www/amazingeducators-menu-white.png" alt="Link to aMAzing Educators" width="100" class="mt-3 mb-3 ml-1"/></a>									
+												<a class="campaign-link" href="/kaleidoscope/overview.html"><img src="/images/www/deeperlearning-menu-white.png" alt="Link to Deeper Learning" width="100" class="mt-3 mb-3 ml-1"/></a>
+												<a class="campaign-link" href="/teach/"><img src="/images/www/teachmass-menu-white.png" alt="Link to Teach Massachusetts" width="100" class="mt-3 mb-3 ml-1"/></a></li>
+										</ul>
+									</nav><!-- End of secondary-nav  -->
+									<br />
+									
+									<div class="mt-3" id="most-requested-links">
+										<nav aria-label="most-requested">
+											<ul class="list-unstyled">
+												<li><b class="megamenu-font mt-5 mb-2" style="color:#facc8d;">Most Requested</b>
+													<ul class="list-unstyled">
+														<li><a class="dropdown-item" href="/licensure/">Licensure</a></li>
+														<li><a class="dropdown-item" href="/frameworks/">Learning Standards</a></li>
+														<li><a class="dropdown-item" href="/mcas/"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr></a></li>
+														<li><a class="dropdown-item" href="/edeval/">Educator Evaluation</a></li>
+														<li><a class="dropdown-item" href="/mtel/"><span class="visually-hidden">Massachusetts Tests for Educator Licensure </span><abbr>MTEL</abbr></a></li>
+													</ul>
+												</li>
+											</ul>
+										</nav><!-- End of most-requested-nav  -->
+										<br />
+									</div><!-- end most-frequent --> 
+										
+										   
+								</div><!-- end of col-sm-6 col-lg-3  -->
+							</div><!-- end of row -->
+					</li>
+				</ul>
+    		</div><!-- End Navbar -->
+
+
+    		<!-- Search -->
+			<div class="mt-1 mr-1 menu-text--white ml-auto">
+				<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+				
+				<div id="searchbox">
+    <div class="CoveoAnalytics" data-search-hub="my_main_search_page_search_hub"></div>
+    <div class="CoveoSearchbox">
+	
+	
+	</div>
+  </div>
+				<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			</div>
+	
+		</nav><!-- end of nav -->
+		</header>
+
+
+		<main id="main" tabindex="-1">
+<!-- Start Main Content -->
+
+
+
+			<div>
+				
+
+<section class="programname" id="programname"><a href="/grants/">Grants and Other Financial Assistance Programs</a></section>
+
+
+<section>
+
+	<div class="row">
+		<!-- Start Side Navigation -->
+		<div class="col-lg-3 mb-5">
+			<div class="left-nav-bgcolor" id="left-nav">
+				<ul class="nav flex-column ml-2 left-nav-border">
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/accounting/default.html">Accounting & Auditing</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/chapter70/default.html">Chapter 70 Program</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/charter/finance/default.html">Charter Schools</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/circuitbreaker/default.html">Circuit Breaker</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/edcollaboratives/default.html">Educational Collaboratives</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/ESEbudget/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Budget</a></li>
+					
+					<li class="nav-item">
+						<a class="nav-link text-white left-nav-link" href="/grants/default.html">Grants/Funding Opportunities</a>
+						
+								<ul class="sub-left-nav text-white">
+									<li><a class="nav-link text-white left-nav-link" href="/grants/current.html">Current Grants</a></li>
+									<li><a class="nav-link text-white left-nav-link" href="/grants/pastgrants.aspx">Previous Grants</a></li>
+									<li><a class="nav-link text-white left-nav-link" href="/grants/awards.html">Allocations & Awards</a></li>
+								</ul></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/cnp/nprograms/default.html">Nutrition Programs</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/regional/default.html">Regional Districts</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/sbuilding/default.html">School Buildings</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/603cmr10.html">School Finance Regulations</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/transportation/default.html">Transportation</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/ccte/policies/admissions/default.html">Chapter 74 Nonresident Tuition</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/contactus.html">School Finance Contacts</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/finance/links.html">Related Links</a></li>
+				</ul>
+			</div>
+		</div><!-- end div col-md-3-->
+		<!-- End Side Navigation -->
+		
+		
+		<!-- Start Main Content Column -->
+		<div class="col-md-9">
+		
+			
+
+			 
+	<meta name="MetaDate" content="May 5 2026 12:00AM" />	
+	
+<!-- Start Content -->
+
+
+<h1>FY2027: MassSTEP ABE and MassSTEP ESOL</h1>
+
+
+<h2>Fund Codes: 0671/0661/359b</h2>
+
+	<dl class="row pt-3">
+		<dt class="col-md-3 pb-3">Purpose:</dt>
+		<dd class="col-md-9 pb-3"><p>MassSTEP models offer adults the opportunity to acquire adult education (AE), workforce training (occupational skills training<a href="#1" title="See Footnote #1"><sup>1</sup></a>), and workplace preparation activities simultaneously.</p>
+			
+			<p>MassSTEP ABE<a href="#2" title="See Footnote #2"><sup>2</sup></a> models provide AE concurrently and contextually with workforce preparation activities and workforce training to accelerate learning outcomes, including student attainment of a high school credential, one or more relevant industry-recognized credentials (IRCs), and living wage employment in high-demand occupations.</p>
+			
+			<p>MassSTEP ESOL<a href="#3" title="See Footnote #3"><sup>3</sup></a> models provide ESOL instruction concurrently and contextually with civics education, workforce preparation activities, and workforce training to accelerate learning outcomes, including student attainment of one or more relevant IRCs and living-wage employment in high demand occupations.</p>
+			
+			<p>MassSTEP grants are competitive grants designed for partnerships among education providers, approved workforce training providers, employers, and workforce partners to implement a MassSTEP model. Grants must be developed consistent with <a href="https://www.congress.gov/113/plaws/publ183/PLAW-113publ183.pdf" target="_blank" aria-describedby="externalWebsite">Public Law 113-128, Sections 201 through 243 <i class="far fa-file-pdf"></i></a>.</p>
+			
+			<p>Occupational training partners provide the workforce training component. Occupational training providers are <a href="/ccte/pathways/cte/default.html">State-approved Career Technical Education Chapter 74 (CTE) Programs</a>, apprenticeship programs, postsecondary institutions, and job training programs listed as approved vendors on the <a href="https://trainingpro.dcs.eol.mass.gov/Training.Pro/Login" target="_blank" aria-describedby="externalWebsite">state's approved vendor list <i class="fas fa-external-link"></i></a>. <b>Applications that do not include an approved occupational training partner will not be reviewed.</b></p>
+			
+			<p><b>Please note: Priority will be given to applications with a</b> <a href="/ccte/pathways/cte/default.html">State-approved Career Technical Education Chapter 74 (CTE) Program</a> <b>workforce training partner.</b></p>
+			
+			<p>MassSTEP models are intended to accelerate entry into employment and are generally 16 weeks or less. If the number of weeks are more than 16, applicants must provide a rationale.</p>
+			
+			<p>Programs may submit proposals. For example, an applicant could submit a proposal for a MassSTEP ESOL advanced manufacturing program and another for a MassSTEP ABE welding program. (Note: Each proposal will be reviewed and scored separately, and each must include all required documents.)</p>
+			
+			<p><b><i>Note: Culinary Arts or Hospitality proposals will NOT be accepted in this competition.</i></b></p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Priorities:</dt>
+		<dd class="col-md-9 pb-3"><p>The following priorities have been established for MassSTEP models that are informed by evidence-based practices. Applicants may wish to consult the <a href="https://lincs.ed.gov/sites/default/files/2023-01/IET-Toolkit.pdf" target="_blank" aria-describedby="externalWebsite"><i>Integrated Education and Training Design Toolkit</i> <i class="far fa-file-pdf"></i></a> when reviewing these priorities.</p>
+			
+			<p>Priorities are to support applicants that demonstrate:</p>
+			
+				<ul>
+					<li>A MassSTEP model that is desirable, feasible, and sustainable.</li>
+					<li>Career pathway development in priority occupations as shown in the <a href="https://www.mass.gov/info-details/local-plan-packages-by-area" target="_blank" aria-describedby="externalWebsite">WIOA local plan <i class="fas fa-external-link"></i></a>.</li>
+					<li>A model that includes concurrent and contextualized adult education instruction, workforce preparation activities, civics education (MassSTEP ESOL), and workforce training (requirement).</li>
+					<li>A program design of about 16 weeks or less in length (requirement).</li>
+					<li>Partnership with one or more local area employers in the occupation that includes, but is not limited to, assistance with job placement (requirement).</li>
+					<li>Student attainment of one or more IRCs (requirement) and a high school credential (MassSTEP ABE requirement).</li>
+					<li>Collaborations with local MassHire Workforce Boards, MassHire Career Centers, and/or <a href="/ccte/pathways/cte/default.html">State-approved Career Technical Education Chapter 74 (CTE) Programs</a>.</li>
+					<li>Commitment to delivering a program that adheres to the <i><a href="/acls/MassSTEP/policies.docx">FY24-FY28 Policies for Effective MassSTEP Programs in Community Adult Learning Centers and Correctional Institutions <i class="far fa-file-word"></i></a> and <a href="/acls/MassSTEP/standards-guide.pdf">MassSTEP Brand Standards and Implementation Guide <i class="far fa-file-pdf"></i></a>.</i></li>
+				</ul>
+			
+			<p>Priority will be given to districts and schools in the strategic transformation region.</p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Eligibility:</dt>
+		<dd class="col-md-9 pb-3">
+				<ol type="a">
+					<li>a for profit entity;</li>
+					<li>a local educational agency;</li>
+					<li>public entities that are able to demonstrate effectiveness in operating adult education and/or career and training programs in correctional institutions;</li>
+					<li>a community-based organization or faith-based organization;</li>
+					<li>a volunteer literacy organization;</li>
+					<li>a public or private nonprofit agency;</li>
+					<li>community colleges or other higher education institutions;</li>
+					<li>vocational education institutions;</li>
+					<li>nonprofit education, training, or other service providers;</li>
+					<li>a library;</li>
+					<li>a public housing authority;</li>
+					<li>a nonprofit institution not described in any of subparagraphs which has the ability to provide services to eligible students;</li>
+					<li>a consortium or coalition of the agencies, organizations, institutions, libraries, or authorities described in (a) through (l); a partnership between a for-profit entity and an entity described in (B) through (l).</li>
+				</ol>
+			
+			<p><i>Note: As required by WIOA the applicant must demonstrate past effectiveness by submitting past performance data in serving eligible participants. Applications that do not provide demonstrated effectiveness data in the Adult Education Data Workbook will not be reviewed.</i></p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Funding Type:</dt>
+		<dd class="col-md-9 pb-3"><p>Fund Code 661: State Line Item <a href="https://budget.digital.mass.gov/govbudget/fy27/appropriations/education/education-k-12/70350002/?focus=table" target="_blank" aria-describedby="externalWebsite">7035-0002 <i class="fas fa-external-link"></i></a></p>
+			
+			<p>Fund Code 671 and 359b: Federal CFDA 84.002</p>
+			
+			<p>The receipt of grant funds is contingent upon the grantee being able to certify that it will comply with the Massachusetts General Laws, including G.L. c. 40A, &sect; 3A, the MBTA Communities Act. Compliance with the MBTA Communities Act is determined by the Executive Office of Housing and Livable Communities.</p>
+			
+			<p>Federal grant funds must adhere to:</p>
+			
+				<ul>
+					<li>UGG (2 CFR 200)</li>
+					<li>EDGAR As Applicable</li>
+					<li>EDGAR General Fiscal Administration 34 CFR Part 76</li>
+				</ul>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Funding:</dt>
+		<dd class="col-md-9 pb-3"><p>Approximately $300,000 is available for implementation grants. Applicants may request up to $60,000 per cohort of students for up to two cohorts or $120,000 for grants to deliver MassSTEP ABE or MassSTEP ESOL services. If the costs per cohort are above $60,000, applicants must provide a rationale.</p>
+			
+			<p>The RFP is the governing document for these grant funds.</p>
+			
+			<p>Funding is contingent upon availability. All dollar amounts listed are estimated/approximate and are subject to change. If more funding becomes available, it will be distributed under the same guidelines that appear in this RFP document.</p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Fund Use:</dt>
+		<dd class="col-md-9 pb-3"><p>Funds must be used in accordance with the <a href="/acls/MassSTEP/policies.docx"><i>FY24-FY28 Policies for Effective MassSTEP Programs in Community Adult Learning Centers and Correctional Institutions</i> <i class="far fa-file-word"></i></a> to provide services to eligible students; eligible students are:</p>
+			
+				<ul>
+					<li>at least 16 years of age; and</li>
+					<li>are not enrolled or required to be enrolled in secondary school under state law, and</li>
+					<li>do not have a secondary school diploma or its recognized equivalent and have not acquired an equivalent level of education or are basic skills deficient or are English language learners.</li>
+				</ul>
+			
+			<p>Funding must be used to:</p>
+			
+				<ul>
+					<li>Deliver, manage, and evaluate a multi-year MassSTEP ABE or MassSTEP ESOL program according to the <a href="/acls/MassSTEP/policies.docx"><i>FY24-FY28 Policies for Effective MassSTEP Programs in Community Adult Learning Centers and Correctional Institutions</i> <i class="far fa-file-word"></i></a></li>
+					<li>Develop and document contextualized curriculum</li>
+					<li>Implement NRS-required assessments</li>
+					<li>Collect and input student data into the statewide data management system.</li>
+				</ul>
+			
+			<p>Not less than 95 percent of funds must be spent on adult education direct services and literacy activities; not more than 5 percent may be spent on administrative costs (related to planning, administration, (including carrying out performance accountability requirements), professional development, providing adult education and literacy services in alignment with local workforce plans, carrying out one-stop partner responsibilities, and state approved indirect costs charged to the grant.</p>
+			
+			<p>Programs may negotiate a higher administrative cost percentage by submitting a written request and rationale with application.</p>
+			
+			<p>Adult Education Services is a restricted rate program that is subject to a statutory "supplement not supplant" restriction. Grantees are required to use a restricted indirect cost rate of 8%, unless your calculated indirect cost rate is less than 8%, than you must use the lower rate for your budget. If you have an approved negotiated federal indirect cost rate, it must be submitted to DESE. If you do not have an approved indirect cost rate agreement, you must apply annually to DESE for an approved indirect cost rate.  The indirect cost rate is calculated using costs specified in the grantee's indirect cost plan. Those specified costs may not be charged as direct costs to the grant or to any other grant under any circumstances.</p>
+			
+			
+			<p>Applicants may include <a href="https://www.ecfr.gov/current/title-2/section-200.414" target="_blank" aria-describedby="externalWebsite">indirect cost <i class="fas fa-external-link"></i></a> rates to recover certain business-related expenses necessary to support the proposed services. Please note that indirect costs count as administrative costs. </p>
+			
+				<ul>
+					<li>Local Education Agencies (LEA) may apply the <a href="/grants/IndirectCost/2026rates-district.xlsx">district rate <i class="far fa-file-excel"></i></a>.</li>
+					<li>A non-LEA must <a href="/grants/essential.html">reapply</a> to DESE for an FY27 indirect costs rate (<a href="https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200/subpart-D/subject-group-ECFR031321e29ac5bbd/section-200.332" target="_blank" aria-describedby="externalWebsite">2 CFR 200.332 <i class="fas fa-external-link"></i></a>).</li>
+					<li><a href="/grants/IndirectCost/2027app.html">FY27 Non-LEA's Annual Application for Indirect Cost Rates</a></li>
+				</ul>
+			
+			<p>Applicants are required to provide an auditable matching share of 20% of the total amount of the requested grant award.</p>
+			
+			<p>Funding is contingent upon availability. All dollar amounts listed are estimated/approximate and are subject to change. If more funding becomes available it will be distributed under the same guidelines that appear in this RFP document.</p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Project Duration:</dt>
+		<dd class="col-md-9 pb-3"><p>Upon Approval (no earlier than 7/1/2026) &ndash; 6/30/2027. Pending appropriation and the meeting of grant requirements, awarded grantees may be eligible for continuation grants in Fiscal Year 2028.</p>
+			
+			<p>Renewals are subject to satisfactory performance, the appropriation of state and federal funds, and the continuance of federal authorizing legislation. Total grant award duration will not exceed two years (initial year plus renewal). </p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Program Unit:</dt>
+		<dd class="col-md-9 pb-3"><p><a href="/acls/">Adult and Community Learning Services</a></p></dd>
+		
+		
+		<dt class="col-md-3 pb-3">Contact:</dt>
+		<dd class="col-md-9 pb-3"><p><a href="mailto:Derek.Kalchbrenner@mass.gov">Derek Kalchbrenner <i class="fa fa-envelope-o" aria-hidden="true"></i></a></p></dd>
+		
+		
+		<dt class="col-md-3 pb-3">Bidders' Conference:</dt>
+		<dd class="col-md-9 pb-3"><p>A virtual Bidders' Conference will be held on <b>Friday, May 15, 2026 from 10:00 AM &ndash; 12:00 PM.</b></p>
+			
+			<p>Microsoft Teams meeting. Join on your computer, mobile app or room device:<br /><a href="https://teams.microsoft.com/meet/26435855687433?p=hbCpfcZj7P7JU9HFjm" target="_blank" aria-describedby="externalWebsite">Join the Teams meeting <i class="fas fa-external-link"></i></a>.</p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Date Due:</dt>
+		<dd class="col-md-9 pb-3"><p>Proposals must be received at the Department by 3:00 PM Eastern on <b>Friday, May 29, 2026</b>.</p>
+			
+			<p><b>Proposals must be received at the Department by 3:00 PM. Eastern on the date due.</b></p>
+			
+			<p><a href="/grants/submission-policy.html"><b>DESE Competitive Grant Submission Policy</b></a></p>
+			
+			<p><b>Competitive grant applications are considered submitted when the grant application is submitted by the Superintendent or their designee through the "LEA Superintendent / Chief Executive Approved" step in GEM$.</b> In order to be considered for competitive funding, applicants must submit a grant application through the LEA Superintendent Approved stage by the due date and time listed in the RFP.</p>
+			
+			<p>All responses <b>must</b> be submitted through the proper steps and received by the due date/time listed above. Failure to do so will result in disqualification. Responses not received on time will not be reviewed. Applicants applying after the due date may be notified their application was received late and will not be reviewed. Applications must be submitted as directed in the Submissions Instructions below. Failure to do so may result in disqualification. If you need assistance with submitting your application, please reach out to the contact person listed on this funding opportunity.</p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Required Forms:</dt>
+		<dd class="col-md-9 pb-3">
+				<ul class="list-unstyled">
+					<li><p>Appendix A: Adult Education Curriculum Sample</p></li>
+					<li><p>Appendix B: Workforce Training Curriculum Sample</p></li>
+					<li><p>Employer Letter(s) of Support</p></li>
+				</ul>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Additional Information:</dt>
+		<dd class="col-md-9 pb-3"><p>All inquiries must be submitted in writing to the <a href="https://forms.office.com/pages/responsepage.aspx?id=Fh2GPrdIDkqYBowE2Bt7KnHV50wju09EsBjoVt8ms7RUQzlaOElCQ0tBWFdROU1IMzhUWFc4WVhBUC4u&route=shorturl" target="_blank" aria-describedby="externalWebsite">MassSTEP RFP Questions Form <i class="fas fa-external-link"></i></a> by <b>Friday, May 22, 2026</b>. All answers will be posted to the <a href="/acls/rfp/ae-rfp.aspx">ACLS Funding Opportunities</a> website.</p>
+			
+			<p><a href="/acls/abeprogram/policies.docx"><i>FY24-FY28 Massachusetts Policies for Effective Adult Education in Community Adult Learning Centers and Correctional Institutions</i> <i class="far fa-file-word"></i></a></p>
+			
+			<p>Additional resources can be found on the ACLS <a href="/acls/MassSTEP/default.html">MassSTEP</a> webpage.</p>
+			</dd>
+		
+		
+		<dt class="col-md-3 pb-3">Submission Instructions:</dt>
+		<dd class="col-md-9 pb-3"><p>The FY27 FC 0671/0661/0359b MassSTEP ABE and MassSTEP ESOL Requests for Proposals will be submitted in GEM$. GEM$ is a cloud-based fiscal and program management grant system.</p>
+			<p><a href="https://mass.egrantsmanagement.com/" target="_blank">Grants for Education Management System (GEM$)</a></p>
+			
+			<p><b><i>New organizations that do not have an established LEA with DESE skip to Step 3.</i></b></p>
+			
+			<p><b>Step 1: Establish and assign proper roles before the grant due date/time.</b>  Grant Submission at the LEA level requires roles to be established for Grant writer for the specific fund code, LEA fiscal for financial review/approval, and Superintendent/Chief Executive sign off.  </p>
+			
+			<p>All roles should be established prior to the grant due date and all appropriate forms should be either uploaded to GEM$, maintained at the LEA level or sent in to the DESE RFP contact as described on the individual forms.  The user guidance documents and forms are found on the GEM$ homepage under DESE Resources.  These forms can be accessed without logging in to the system.</p>
+			
+			<p><b>Step 2: Submit the grant through all LEA steps in GEM$.</b> There are three LEA steps a competitive grant must be submitted through by the due date and time to be considered for funding:   </p>
+			
+				<ul>
+					<li>Grantwriter Submitted</li>
+					<li>LEA Fiscal Representative Approved</li>
+					<li>LEA Superintendent / Chief Executive Approved</li>
+				</ul>
+			
+			<p>Competitive grant applications are considered submitted once the grant application is submitted by the Superintendent or their designee through the "LEA Superintendent / Chief Executive Approved" step in GEM$. In order to be considered for competitive funding, applicants must submit a grant application through the LEA Superintendent Approved stage by the due date and time listed in the RFP.  <b>Please plan accordingly.</b></p>
+			
+			<p>The Superintendent / Chief Executive Approved Step allows for the organization lead to review and approve the grant application. Removing the requirement for the Part I Standard Contract Form, this step signifies Superintendent /Chief Executive sign off. Any grant budget changes requiring signature, will re-execute this step when amended signifying the organization lead is approving these changes.</p>
+			
+			<p><b>Step 3: (If applicable) New organizations request temporary organization access.</b>  New organizations are entities that have not been established as an LEA in GEM$. Entities that do not have an organization in GEM$ <b><i>must</i></b> contact the DESE Program Unit issuing this grant <b><i>at a minimum 5 business days prior to the grant due date</i></b> for temporary organization access. </p>
+			
+			<p>Temporary Access will need to be created by DESE before you can then assign the proper roles and submit the grant as outlined in Steps 1 and 2.</p>
+			
+			<p>Failure to provide DESE with <a href="/grants/temp-user-access-form.docx">GEM$ Temp Organization Access Request</a> at least 5 business days prior to the due date may result in not meeting the submission due date listed above.  DESE cannot accept or review applications after the due date.</p>
+			</dd>
+	</dl><br />
+
+
+<hr />
+
+<p id="1"><sup>1</sup> <small>As defined by <a href="https://www.ecfr.gov/current/title-20/chapter-V/part-681/subpart-C/section-681.540" target="_blank" aria-describedby="externalWebsite">WIOA 20 CFR &sect; 681.540 <i class="fas fa-external-link"></i></a>.</small></p>
+
+<p id="2"><sup>2</sup> <small>Massachusetts has branded its WIOA Integrated Education and Training Programs (<a href="https://www.ecfr.gov/current/title-34/section-463.35" target="_blank" aria-describedby="externalWebsite">WIOA 34 CFR &sect;463.35 <i class="fas fa-external-link"></i></a>) as MassSTEP ABE. </small></p>
+
+<p id="3"><sup>3</sup> <small>Massachusetts has branded its WIOA Integrated English Literacy and Civics Education Programs (<a href="https://www.ecfr.gov/current/title-34/subtitle-B/chapter-IV/part-463/subpart-G/section-463.70" target="_blank" aria-describedby="externalWebsite">WIOA 34 CFR 463.70 <i class="fas fa-external-link"></i></a>) as MassSTEP ESOL.</small></p>
+
+
+<!-- End Content -->
+
+			
+			<div class="space"></div>
+			<div class="space"></div>
+			
+			
+			    <p id="last-updated-date"><small> Last Updated: May 5, 2026</small></p>
+			
+			
+		</div><!-- end of col-md-9 -->
+		<!-- End Main Content Column -->
+	
+	</div><!-- end of row -->
+	
+	<div class="space"></div>
+
+</section><!-- end of section -->
+
+
+
+				
+			</div>
+
+
+			<span id="externalWebsite" class="visually-hidden">This link will take you to an external website which may or may not be accessible and WCAG 2.1 compliant</span>
+			<!-- End Page Content -->
+
+
+
+		</main><!-- end of main content -->
+
+
+		<!-- Arrow Up - Top of page -->
+		<div id="arrowup"><a href="#high" aria-label="Top of Page" class="text-dkteal"><i class="fas fa-solid fa-arrow-up text-dkteal"></i> Top</a></div>
+		
+		<footer id="footer" tabindex="-1">
+			<section class="bg-dkgray">
+				<div class="container">
+				<div class="row py-3">
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">About this Site</h2>
+						<nav aria-label="footer-about">
+							<ul class="footer-ul">
+								<li><a href="/resources/A-Zindex.html">A-Z Site Index</a></li>
+								<li><a href="/resources/designED-playbook/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> DesignED Playbook</a></li>
+								<li><a href="https://www.mass.gov/info-details/enterprise-digital-accessibility-statement?referring_site=dese_website&referring_org=departmentofelementaryandsecondaryeducation&referring_org_sec=eoe&referring_url={REF_URL}" id="DASlink" target="_blank" aria-describedby="externalWebsite">Digital Accessibility Statement</a></li>								
+								<li><a href="/resources/policy.html">Policies</a></li>
+							</ul>
+						</nav>	
+					</div>
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Offices</h2>
+						<nav aria-label="footer-offices">
+							<ul class="footer-ul">
+								<li><a href="/finance/">Administration & Finance</a></li>
+								<li><a href="/commissioner/">Commissioner's Office</a></li>
+								<li><a href="/district-support.html">District Support</a></li>
+								<li><a href="/educational-options.html">Educational Options</a></li>
+								<li><a href="/instruction/">Instructional Support</a></li>
+								<li><a href="/kaleidoscope/">Kaleidoscope Collective</a></li>
+								<li><a href="/lawsregs/">Legal</a></li>
+								<li><a href="/research/">Planning & Research</a></li>
+								<li><a href="/csi/">Strategic Initiatives</a></li>
+								<li><a href="/assessment/">Student Assessment</a></li>
+							</ul>
+						</nav>
+					</div>
+
+
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">Comments/Questions</h2>
+						<nav aria-label="footer-comments">
+							<ul class="footer-ul">
+								<li><a href="/news/">Media and Public Records Requests</a></li>
+								<li><a href="/contact/">Contact the Department</a></li>
+								<li><a href="/bese/contactinfo.html">Contact the Board</a></li>
+								<li><a href="https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11238">Contact a District or School</a></li>
+								<li><a href="/prs/">Problem Resolution</a></li>
+								<li><a href="/jobs/">Job Opportunities</a></li>
+							</ul>
+						</nav>
+					</div>
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">Stay Connected</h2>
+						<nav aria-label="footer-stayconnected">
+							<ul class="footer-ul">
+								<li>
+									<i class="fa fa-twitter fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://twitter.com/maschoolsk12" target="_blank">Follow us on Twitter</a>
+								</li>
+								<li>
+									<i class="fa fa-facebook-square fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.facebook.com/MassachusettsDESE/" target="_blank">Like us on Facebook</a>
+								</li>
+								<li>
+									<i class="fa-brands fa-linkedin fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.linkedin.com/company/ma-department-of-elementary-and-secondary-education/" target="_blank">Connect with us on LinkedIn</a>
+								</li>
+								<li>
+									<i class="fa fa-youtube fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.youtube.com/user/massachusettsese" target="_blank">Watch us on YouTube</a>
+								</li>
+								<li>
+									<i class="fa fa-envelope fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="/news/newsletter-signup.aspx">Sign up to receive updates</a>
+								</li>
+								<li>
+									<i class="fa fa-calendar fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="/events.aspx">Register for a <span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> event</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</div><!-- end of row -->
+			</div><!-- end of container -->
+			</section><!-- end of section -->
+
+										  
+						   
+
+			<section class="container mb-5">
+				<div id="disclaimer">
+					<h2 class="fs-6 text-black mt-4">Contact Us</h2>
+								   
+							 
+			  
+
+					<address class="small">
+						<p>Massachusetts Department of Elementary and Secondary Education<br />
+							135 Santilli Highway, Everett, MA 02149</p>
+						<p>Voice: (781) 338-3000<br />
+							TTY: (800) 439-2370</p>
+					
+					<a href="/contact/dese-directions.html"><i class="fa-solid fa-location-dot"></i> Directions</a>
+					</address>
+					
+					<h2 class="fs-6 text-black mt-4">Disclaimer</h2>
+					<p><small>A reference in this website to any specific commercial products, processes, or services, or the use of any trade, firm, or corporation name is for the information and convenience of the public and does not constitute endorsement or recommendation by the Massachusetts Department of Elementary and Secondary Education.</small></p>
+
+																																																																																																								
+
+				</div><!-- end of disclaimer -->
+				
+			</section><!-- end of section -->
+		</footer><!-- end of footer -->		
+		</form>		
+				
+			<!-- Accordion -->
+			<script>
+			  document.addEventListener("DOMContentLoaded", function() {
+				const accordionButtons = document.querySelectorAll('#accordion .card-header button');
+
+				accordionButtons.forEach(button => {
+				  // Open the accordion section when the button is focused
+				  button.addEventListener('focus', function() {
+					const targetCollapse = document.querySelector(this.getAttribute('data-target'));
+					
+					if (!targetCollapse.classList.contains('show')) {
+					  $(targetCollapse).collapse('show');
+					}
+				  });
+
+				  // Allow Enter and Space keys to open/close the accordion
+				  button.addEventListener('keydown', function(event) {
+					if (event.key === 'Enter' || event.key === ' ') {
+					  event.preventDefault();
+					  this.click(); // Simulates a button click
+					}
+				  });
+
+				  // Move focus to first link inside the expanded section
+				  button.addEventListener('click', function() {
+					const targetCollapse = document.querySelector(this.getAttribute('data-target'));
+
+					// Wait for animation to complete, then move focus to first link in the expanded section
+					setTimeout(() => {
+					  const firstLink = targetCollapse.querySelector('a');
+					  if (firstLink) {
+						firstLink.focus();
+					  }
+					}, 300);
+				  });
+				});
+			  });
+			</script>			
+			
+			<script src="/css/bootstrap/menu.js"></script>
+			<script src="/jscripts/common.js"></script>
+			<script src="/jscripts/lang-widget.js"></script>
+			
+		
+	</body>
+</html>

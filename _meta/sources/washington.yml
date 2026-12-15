@@ -1,0 +1,1132 @@
+# Washington seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the Code Reviser's title lists for RCW 28A, 28B, 28C and 72 and WAC 131, 180, 137 and 392, the SBCTC Basic Education for Adults and Policy Manual pages and the plan portal were fetched first
+# through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below). Every url, title and citation was copied from bytes the Fetcher returned. No drift run was made.
+# A slice's section_start and section_end_before are the section numbers the Legislature's chapter page prints (the end is the first section after the range).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: wa-title-ii-plan-b5b-i
+  sha256: "48587a7cce5d35891ef62daaa5e6d1c1169e8d0c30945c1c2d77d5ec9e57dc88"
+  url: https://wioaplans.dol.gov/node/600256
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section
+    231 competition.
+- id: wa-title-ii-plan-b5b-ii
+  sha256: "67362edec698cf33f28555a3843cebbb97a0daedcaa208852c648ba8f63b95a6"
+  url: https://wioaplans.dol.gov/node/600541
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: wa-title-ii-plan-a
+  sha256: "f4b8b8e665ad8e841459f05da1127663cfaf497ed55d331ebe91ac88114d03a5"
+  url: https://wioaplans.dol.gov/node/614791
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: wa-title-ii-plan-b
+  sha256: "0e477f6d52885cbb8705b3ca58b235ba527224f62c17fbe5c037815213a9b59b"
+  url: https://wioaplans.dol.gov/node/615076
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's description of its adult education and literacy activities under section 203 (item b). The text is mirrored
+    as published; it says the next open competition is slated for 2027.
+- id: wa-title-ii-plan-c
+  sha256: "537219447004d317f1a10d1dcb6c1e2bc0eff4ceb0d492a472d911f0bc849e27"
+  url: https://wioaplans.dol.gov/node/615361
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: >-
+    c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: wa-title-ii-plan-d
+  sha256: "96ec3fe029238174df27b942afa0abc8c17c3b460e417e7804d63fcdad4bd2aa"
+  url: https://wioaplans.dol.gov/node/615646
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: wa-title-ii-plan-e1
+  sha256: "7afd664d1475d09200bbfa9467810b14da5877bc820ff03837e50975c4fa5b3e"
+  url: https://wioaplans.dol.gov/node/615931
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: wa-title-ii-plan-e2
+  sha256: "b6791a59ef77a2619a3beb5c174ec4f85ea8a02db189095e87b7bfee5a462e49"
+  url: https://wioaplans.dol.gov/node/616216
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: wa-title-ii-plan-f
+  sha256: "ea7c6e35d30c8e418a021e7cdb73e5e62e269b4e2b0573a5477e408c1415f377"
+  url: https://wioaplans.dol.gov/node/616501
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: wa-title-ii-plan-indicators
+  sha256: "d703e5fe82369a2cc61d68fc426330082391b6a804f02181722027a6ed9dddd7"
+  url: https://wioaplans.dol.gov/node/618211
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table with a footnote.
+- id: wa-title-ii-plan-forms
+  sha256: "22393ad363dc86b24deaf230366239de0c4ed5a8021abff199b5ed4bf5c64718"
+  url: https://wioaplans.dol.gov/node/616786
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617071
+  - https://wioaplans.dol.gov/node/617356
+  - https://wioaplans.dol.gov/node/617641
+  - https://wioaplans.dol.gov/node/617926
+  format: html
+  citation: Washington WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: >-
+    Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and
+    General Education Provision Act Section 427 Assurance
+  identity_text: Washington PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616786, 617071, 617356, 617641 and 617926.
+- id: wa-rcw-28b-50-020
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.020 to 28B.50.030
+  title: 'RCW 28B.50.020 to 28B.50.030: Purpose. (28B.50.030: Definitions.)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  slice:
+    section_start: 28B.50.020
+    section_end_before: 28B.50.040
+  why_relevant: >-
+    The purposes of the community and technical college system, which include adult basic skills and literacy education, and
+    the chapter's definitions, among them 'adult education' (28B.50.030(1)) and 'technical college'. The definitions section
+    defines every term of chapter 28B.50, most of them outside the subject; it is held whole.
+- id: wa-rcw-28b-50-091
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.091 to 28B.50.092
+  title: >-
+    RCW 28B.50.091 to 28B.50.092: Board to waive fees for students finishing their high school education. (28B.50.092: Program
+    for military personnel—Restrictions as to high school completion program.)
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: 28B.50.091
+    section_end_before: 28B.50.093
+  why_relevant: >-
+    A pointer to the fee waiver for students finishing their high school education (RCW 28B.15.520, not held) and the rule
+    that a high school completion program for military personnel and their dependents follows the superintendent's and State
+    Board of Education's standards.
+- id: wa-rcw-28b-50-250
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.250 to 28B.50.254
+  title: >-
+    RCW 28B.50.250 to 28B.50.254: Adult education programs in common school districts, limitations—Certain federal programs,
+    administration. (and 2 more sections)
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 28B.50.250
+    section_end_before: 28B.50.259
+  why_relevant: >-
+    The State Board for Community and Technical Colleges administers the federal programs for adult education and is the state
+    educational agency primarily responsible for supervision of adult education in the public schools (28B.50.250), and the
+    Washington advisory council on adult education (28B.50.254). Section 28B.50.252, which comes between them in the page,
+    is about local advisory committees for vocational programs and is part of this document only because the cut cannot skip
+    it.
+- id: wa-rcw-28b-50-522
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.522
+  title: 'RCW 28B.50.522: Office for adult literacy.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 28B.50.522
+    section_end_before: 28B.50.528
+  why_relevant: >-
+    The college board personnel who administer adult basic skills and literacy programs are the state office for adult literacy.
+- id: wa-rcw-28b-50-535
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.535 to 28B.50.536
+  title: >-
+    RCW 28B.50.535 to 28B.50.536: Community or technical college—Issuance of high school diploma or certificate. (28B.50.536:
+    Test to earn a high school equivalency certificate—Rules—Issuance of high school equivalency certificate.)
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - adult-diploma
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: 28B.50.535
+    section_end_before: 28B.50.551
+  why_relevant: >-
+    A community or technical college may issue a high school diploma (28B.50.535), and the State Board for Community and Technical
+    Colleges adopts rules on who may take the high school equivalency test (16 and over) and on issuing the certificate jointly
+    with the superintendent of public instruction (28B.50.536). The authority behind WAC chapter 131-48.
+- id: wa-rcw-28b-50-815
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.815
+  title: 'RCW 28B.50.815: Associate degree education for incarcerated adults.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - corrections
+  recheck: monthly
+  slice:
+    section_start: 28B.50.815
+    section_end_before: 28B.50.820
+  why_relevant: >-
+    The college board may authorize colleges to offer associate degree education and training to incarcerated adults in partnership
+    with the Department of Corrections. Held as education of adults in custody (owner ruling G2); its subject is postsecondary
+    degree education.
+- id: wa-rcw-28b-50-912
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.912
+  title: >-
+    RCW 28B.50.912: Transfer of powers from superintendent of public instruction and state board of education to state board
+    for community and technical colleges.
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 28B.50.912
+    section_end_before: 28B.50.913
+  why_relevant: >-
+    Transfers the powers, duties and functions of the superintendent of public instruction and the State Board of Education
+    over projects of adult education, including the federal adult education programs, to the State Board for Community and
+    Technical Colleges: why a college system runs Title II here. Cited as its authority by WAC 131-48-010.
+- id: wa-rcw-28a-305-190
+  sha256: "4e4444e859babf377c98b4e5d1a48b763c97549bca7155bfa783c10f0c9484f2"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.305&full=true
+  format: html
+  citation: RCW 28A.305.190
+  title: 'RCW 28A.305.190: Eligibility to take test to earn a high school equivalency certificate.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: 28A.305.190
+    section_end_before: 28A.305.215
+  why_relevant: >-
+    The State Board of Education adopts rules on when a child sixteen and under nineteen may take the high school equivalency
+    test (a substantial and warranted reason for leaving high school, home schooling, or a dropout reengagement program).
+    HSE rules for 16-17 year olds are in by subject (owner ruling G1).
+- id: wa-rcw-28a-175-100
+  sha256: "77d7f8c00146c13d0eb74b8a0c139106642f643d9d28b28898c1178737e02ebe"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.175&full=true
+  format: html
+  citation: RCW 28A.175.100 to 28A.175.115
+  title: 'RCW 28A.175.100 to 28A.175.115: Statewide dropout reengagement program. (and 3 more sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - youth-16-17
+  - hse
+  recheck: monthly
+  slice:
+    section_start: 28A.175.100
+    section_end_before: 28A.175.120
+  why_relevant: >-
+    The statewide dropout reengagement program for 16 to 21 year olds, whose instruction includes preparation for the high
+    school equivalency test, its definitions, model agreement and rules. HSE for under-age learners is in by subject (owner
+    ruling G1).
+- id: wa-rcw-28c-18-010
+  sha256: "6c0746d69249740dcdf0c4014cd91b547617d9a926db19afaaf0cdac11d1145b"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28C.18&full=true
+  format: html
+  citation: RCW 28C.18.010
+  title: 'RCW 28C.18.010: Definitions.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  slice:
+    section_start: 28C.18.010
+    section_end_before: 28C.18.020
+  why_relevant: >-
+    The definitions of the workforce training and education chapter, including 'adult basic education' (instruction in reading,
+    writing, oral communication and computation) and the training system. Held whole.
+- id: wa-rcw-72-09-460
+  sha256: "db4baa34dcdd723467265540e4151c0690630774ff9eb32479abea0d9eaf8d58"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=72.09&full=true
+  format: html
+  citation: RCW 72.09.460 to 72.09.465
+  title: >-
+    RCW 72.09.460 to 72.09.465: Incarcerated individual participation in education and work programs—Postsecondary degree
+    education opportunities—Legislative intent—Priorities—Rules—Payment of costs. (72.09.465: Postsecondary degree education
+    programs.)
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - corrections
+  recheck: monthly
+  slice:
+    section_start: 72.09.460
+    section_end_before: 72.09.467
+  why_relevant: >-
+    The Department of Corrections prioritizes basic academic skills through a high school diploma or high school equivalency
+    certificate first among its education goals for incarcerated individuals and requires participation in education or work
+    programs (72.09.460), and may run postsecondary degree programs (72.09.465). Education of adults in custody is in by subject
+    (owner ruling G2).
+- id: wa-wac-131-48
+  sha256: "e45d5476d79936efc4671748dbbccf55b3c686ffcc0e6b2aa9cc66b6dcac8b9a"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=131-48&full=true
+  format: html
+  citation: WAC chapter 131-48
+  title: Chapter 131-48 WAC — HIGH SCHOOL EQUIVALENCY CERTIFICATE
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: >-
+    State Board for Community and Technical Colleges; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: >-
+    The State Board for Community and Technical Colleges' rules on the high school equivalency certificate: the test and its
+    minimum proficiency level, official testing centers, who may take it (16 and over, with rules for 16 to 18 year olds),
+    identification and the effect of the certificate. All 11 sections are in scope.
+- id: wa-wac-180-72
+  sha256: "4b7bf416fd478b02c4f33a2d192a2e7229bdde099a5cd5d98a5cea619721fbab"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=180-72&full=true
+  format: html
+  citation: WAC chapter 180-72
+  title: Chapter 180-72 WAC — ADULT EDUCATION
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: State Board of Education; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - adult-diploma
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The State Board of Education's rules on adult education: its definition, adult high school completion education by community
+    and technical colleges and common school districts, and federal programs for adult education.
+- id: wa-wac-180-96
+  sha256: "fd3bd41adc2ad2fc64e3a6e879f4539a07a86005eee7e6dda7a59fd6f9e64230"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=180-96&full=true
+  format: html
+  citation: WAC chapter 180-96
+  title: Chapter 180-96 WAC — GENERAL EDUCATIONAL DEVELOPMENT (GED) TEST
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: State Board of Education; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    The State Board of Education's rules on the General Educational Development test for a child sixteen to eighteen: a substantial
+    and warranted reason for leaving high school, home-based instruction, applications and appeal. HSE rules for 16-17 year
+    olds are in by subject (owner ruling G1).
+- id: wa-wac-180-51-053
+  sha256: "4195a4205bb8bba670c0090a015001ee2683fc6b35075eb71afe37d712a24d5c"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=180-51&full=true
+  format: html
+  citation: WAC 180-51-053
+  title: 'WAC 180-51-053: Community college high school diploma programs.'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: State Board of Education; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 180-51-053
+    section_end_before: 180-51-056
+  why_relevant: >-
+    The State Board of Education's rule on community college high school diploma programs: the requirements and procedures
+    for a diploma issued by or through a community or technical college, and the program for persons eighteen and over. One
+    section of a chapter on all high school graduation requirements.
+- id: wa-sbctc-policy-4-50
+  sha256: "c795334f753bbb190a823a4668f12af50e2edf27ae45b34ef1a9e1fc3dcccf38"
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx
+  format: html
+  citation: SBCTC Policy Manual 4.50 to 4.50.30
+  title: >-
+    SBCTC Policy Manual 4.50 to 4.50.30: 4.50 Basic Education for Adults; 4.50.10 Certificate of High School Equivalency (HSE);
+    4.50.20 High school completion; 4.50.30 College issued high school diploma
+  doc_type: policy
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - hse
+  - adult-diploma
+  - governance
+  recheck: quarterly
+  slice:
+    section_start: 4.50 Basic Education for Adults
+    section_end_before: 4.60 High School College Dual Registration and Transition Programs
+  why_relevant: >-
+    The State Board's policies on basic education for adults: the HSE certificate, high school completion and the college-issued
+    high school diploma.
+- id: wa-beda-handbook
+  sha256: "3107d21e1a8b459b0bc6a29be6cbace16cb8b99f5aedf5a70a3111f93504f627"
+  url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/default.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, BEdA Handbook & Program Requirements (web page)
+  title: BEdA Handbook & Program Requirements
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The front page of the Basic Education for Adults Handbook: its purpose and the list of its sections. The handbook is the
+    State Board's operations and oversight guide for the providers it funds.
+- id: wa-beda-handbook-aefla-activities
+  sha256: "51a0b9e83b89469f256f6e42bc3c2a029a651e5ab26bdd6b0e10120172249361"
+  url: >-
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/aefla-activities.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, Adult Education and Family Literacy Act (AEFLA) Activities (web page)
+  title: Adult Education and Family Literacy Act (AEFLA) Activities
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: >-
+    The AEFLA activities the State Board funds in Washington (adult education, English language acquisition, IELCE, integrated
+    education and training, high school completion and equivalency), with the statutes and rules that govern them.
+- id: wa-beda-handbook-program-requirements
+  sha256: "7a1ebba80d56e5519eaa59edec573373778343796f2a76c4ba2708d50d3cbb08"
+  url: >-
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/program-requirements.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, Program Requirements for Approved BEdA Providers (web page)
+  title: Program Requirements for Approved BEdA Providers
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - providers
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: >-
+    What an approved provider must follow: the 2024-2027 state plan, the state assessment policy, the minimum components,
+    the college and career readiness standards and the English language proficiency standards.
+- id: wa-beda-handbook-eligible-students
+  sha256: "39c5e193398557ae53f1246972899e285b485a4781082a1b9a17e4d7ae7d6f8a"
+  url: >-
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/eligible-students.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, Eligible BEdA Students (web page)
+  title: Eligible BEdA Students
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - learner-eligibility
+  - youth-16-17
+  - adult-diploma
+  - hse
+  recheck: quarterly
+  why_relevant: >-
+    Who may enroll in Basic Education for Adults: age 16 and over, not required to be in secondary school, with the paperwork
+    for learners under 19, no residency or citizenship requirement, and the visa rules.
+- id: wa-beda-handbook-funding
+  sha256: "787c17602b188318bbe71328220cf3ddfbcc5cc69e5fc2b049d7ab8706bc7c27"
+  url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/funding.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, BEdA Funding (web page)
+  title: BEdA Funding
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: How federal and state funds for basic education for adults are allocated among providers.
+- id: wa-beda-handbook-grants
+  sha256: "1adca2323fa109fd994a203e13a96436f054dcd1162dbc2f5fd2935fd63fa208"
+  url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/grants.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, BEdA Grants and Application Processes (web page)
+  title: BEdA Grants and Application Processes
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The BEdA Basic Grant and the Integrated English Literacy and Civics Education grant and how providers apply. The page
+    links the state plan and no request for applications.
+- id: wa-beda-handbook-reporting-compliance
+  sha256: "16a18b06d607d94952ccb0c81648437f3192c7deb5c030bf24eff62690ddde6a"
+  url: >-
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/reporting-compliance.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, BEdA Reporting and Compliance (web page)
+  title: BEdA Reporting and Compliance
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: What providers agree to comply with when they accept funds, and the reports they owe.
+- id: wa-beda-handbook-instructional-support
+  sha256: "f6c5fceeb6ae11a7e9b49fe12453c47d0451c75d176c07cce8acef60b2582573"
+  url: >-
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/instructional-support.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, BEdA Instructional Support and Strategies (web page)
+  title: BEdA Instructional Support and Strategies
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - standards-instruction
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: >-
+    The State Board's instructional support and strategies for providers, including its position on instructional materials
+    and the standards it links.
+- id: wa-beda-handbook-training
+  sha256: "cd0ed2b6eb517915beea62881abc92b0b606c41b55ec00766f75ce15f232c297"
+  url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/training.aspx
+  format: html
+  citation: SBCTC BEdA Handbook, BEdA Training and Technical Assistance (web page)
+  title: BEdA Training and Technical Assistance
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The trainings the BEdA office provides, which required annual trainings providers must take, and the technical assistance
+    it offers.
+- id: wa-beda-program-monitoring
+  sha256: "587ff1b2f8de39937d91bc9312816f3fc2ef254233907282b5b08e072c1033f7"
+  url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/monitoring.aspx
+  format: html
+  citation: SBCTC Basic Education for Adults, Program Monitoring (web page)
+  title: Basic Education for Adults Program Monitoring
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: >-
+    How the BEdA office monitors providers: on-site program review and technical assistance visits, the evidence providers
+    show and what follows.
+- id: wa-assessment-policy-2026-27
+  sha256: "0ff1f19024434519431807d0b750e01eae9b5d5ba358f515b588fb529a2e368c"
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/wa-assessment-policy-2026-27.docx
+  format: docx
+  citation: Washington State BEdA Assessment Policy 2026-27
+  title: Washington State Basic Education for Adults Assessment Policy, July 1, 2026, to June 30, 2027
+  identity_text: Basic Education for Adults Assessment Policy
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - accountability
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: >-
+    The state's assessment policy for Basic Education for Adults, revised 8/2026: which assessments providers must use, when
+    students are tested and how progress is measured for the National Reporting System.
+- id: wa-assessment-policy-user-guide-2026-27
+  sha256: "52c0fb2b58d90d9e408d51195fc7a1c8acaee66f227ccf118dfbaadbfc6da3ff"
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/user-guide-for-2026-27-assessment-policy.docx
+  format: docx
+  citation: User Guide PY2026-27, Washington State BEdA Assessment Policy
+  title: 'User Guide PY2026-27: Washington State Basic Education for Adults (BEdA) Assessment Policy'
+  identity_text: Washington State Basic Education for Adults (BEdA) Assessment Policy
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: >-
+    The highlights of the assessment policy for program year 2026-27, which the guide says to use together with the BEdA Handbook.
+- id: wa-adult-education-state-plan-2024-27
+  sha256: "d4a01e2f116862802023baeadfdfe3c97212d132c92883e665bab099f0c86d4e"
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/2024-27-state-plan-final.docx
+  format: docx
+  citation: Washington State Adult Education 4-year Plan 2024-2027
+  title: Washington State Adult Education 4-year Plan – 2024-2027
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  tags:
+  - governance
+  - providers
+  - accountability
+  - funding
+  recheck: quarterly
+  why_relevant: >-
+    The State Board's own four-year plan for adult education (effective July 1, 2024 through June 30, 2027), which the handbook
+    names as shaping Washington's adult basic education. It is a separate file from the plan nodes on the DOL portal and covers
+    the same Title II ground.
+- id: wa-ccr-standards-adult-education
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/ccr-standards-adult-ed.pdf
+  format: pdf
+  citation: College and Career Readiness Standards for Adult Education (2013, repost)
+  title: >-
+    College and Career Readiness Standards for Adult Education (U.S. Department of Education, 2013), as posted by SBCTC
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  stub: true
+  stub_reason: >-
+    A repost on the State Board's site of a federal publication (prepared for the U.S. Department of Education, Office of
+    Vocational and Adult Education, 2013; 150 pages). It is the federal original's text, not a Washington instrument; federal
+    text belongs to federal-reference. Lift: the owner decides to hold reposted federal files (labelled as reposts, owner
+    decision 7), or federal-reference holds the publication.
+  tags:
+  - standards-instruction
+  - repost
+  why_relevant: >-
+    The standards the state adopted in 2014 for adult basic education; linked from the handbook as a program requirement.
+    Kept as a stub so the corpus lists it.
+- id: wa-elp-standards-adult-education
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/elp-standards-adult-ed.pdf
+  format: pdf
+  citation: English Language Proficiency Standards for Adult Education (2016, repost)
+  title: >-
+    English Language Proficiency Standards for Adult Education (U.S. Department of Education, October 2016), as posted by
+    SBCTC
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  stub: true
+  stub_reason: >-
+    A repost on the State Board's site of a federal publication (October 2016; 96 pages), not a Washington instrument; federal
+    text belongs to federal-reference. Lift: the owner decides to hold reposted federal files (labelled as reposts, owner
+    decision 7), or federal-reference holds the publication.
+  tags:
+  - english-language
+  - repost
+  why_relevant: >-
+    The English language proficiency standards the handbook lists as a program requirement. Kept as a stub so the corpus lists
+    it.
+- id: wa-minimum-components
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/master_wa_state_minimum_components.pdf
+  format: pdf
+  citation: Washington State Minimum Components of Adult Basic Education Services, Activities, and Programming
+  title: Washington State Minimum Components of Adult Basic Education Services, Activities, and Programming
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  stub: true
+  stub_reason: >-
+    A one-page diagram: its text layer holds 170 words in boxes around a circle, and the layout reader prints them in no reading
+    order (the six components interleave line by line). Mirroring it would print the words in the wrong order. Lift: a reader
+    for diagram pages (a reader gap, to be ticketed on corpus 1 if the owner wants the page held), or the State Board posts
+    the components as text.
+  tags:
+  - providers
+  - accountability
+  why_relevant: >-
+    The minimum components of adult basic education services that the handbook lists as a program requirement. Kept as a stub
+    so the corpus lists it.
+- id: wa-form-approval-to-test
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/ged-form-approval-to-test.pdf
+  format: pdf
+  citation: Request for Approval to Test for High School Equivalency or Enroll in Adult Education Program (form)
+  title: Request for Approval to Test for High School Equivalency or Enroll in Adult Education Program (form)
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  stub: true
+  stub_reason: >-
+    Named on the Eligible BEdA Students page as a form for a student under 19 who last attended a public, private or tribal
+    school (the file was not fetched); the spec holds no blank forms or templates as documents. Lift: the owner decides to
+    hold blank forms.
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
+- id: wa-form-notarized-statement-home-school
+  url: >-
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/ged-form-notarized-statement-for-home-schoolers.pdf
+  format: pdf
+  citation: Notarized Statement/Letter for Home School Students Taking the Test for High School Equivalency (form)
+  title: Notarized Statement/Letter for Home School Students Taking the Test for High School Equivalency (form)
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Basic Education for Adults
+  stub: true
+  stub_reason: >-
+    Named on the Eligible BEdA Students page as a form for a home-schooled student under 19 (the file was not fetched); the
+    spec holds no blank forms or templates as documents. Lift: the owner decides to hold blank forms.
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
+- id: watch-wa-plan-page
+  url: https://wioaplans.dol.gov/node/585436
+  format: html
+  citation: Washington 2026 plan page on the DOL State Plan Portal
+  title: Washington PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: >-
+    Washington State Board for Community and Technical Colleges (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags: &id001
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
+    II nodes (15) held as 11 documents.
+- id: watch-wa-sbctc-beda
+  url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/default.aspx
+  format: html
+  citation: SBCTC Basic Education for Adults page
+  title: Basic Education for Adults (SBCTC)
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-sbctc-policy-manual
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/default.aspx
+  format: html
+  citation: SBCTC Policy Manual table of contents
+  title: SBCTC Policy Manual table of contents
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-rcw-title-28a
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28A
+  format: html
+  citation: RCW Title 28A
+  title: RCW Title 28A
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-rcw-title-28b
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28B
+  format: html
+  citation: RCW Title 28B
+  title: RCW Title 28B
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-rcw-title-28c
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28C
+  format: html
+  citation: RCW Title 28C
+  title: RCW Title 28C
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-rcw-title-72
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=72
+  format: html
+  citation: RCW Title 72
+  title: RCW Title 72
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-wac-title-131
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=131
+  format: html
+  citation: WAC Title 131
+  title: WAC Title 131
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: >-
+    State Board for Community and Technical Colleges; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-wac-title-180
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=180
+  format: html
+  citation: WAC Title 180
+  title: WAC Title 180
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: State Board of Education; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-wac-title-392
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=392
+  format: html
+  citation: WAC Title 392
+  title: WAC Title 392
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+- id: watch-wa-wac-title-137
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=137
+  format: html
+  citation: WAC Title 137
+  title: WAC Title 137
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  watch_only: true
+  recheck: monthly
+  tags: *id001
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
+left_out:
+- text: >-
+    The Code Reviser's title lists for RCW Titles 28A, 28B, 28C and 72 and WAC Titles 131, 180, 137 and 392 were fetched on
+    2026-12-15 and reconciled row by row by chapter title. Chapters read in full and seeded by section: RCW 28A.175, 28A.305,
+    28B.50, 28C.18, 72.09 and WAC 131-48, 180-51, 180-72 and 180-96 (each seed entry names its sections). The chapters below
+    were judged by title and not fetched, because no seeded instrument or page read names a section of them.
+- text: >-
+    RCW Title 28A chapters judged by title and not fetched: 28A.155 (special education), 28A.160 (transportation), 28A.165
+    (learning assistance), 28A.180 (transitional bilingual instruction, a K-12 program), 28A.190 (residential education),
+    28A.193 and 28A.194 (education programs for juveniles, not adults), 28A.205 (education centers), 28A.225 (compulsory attendance),
+    28A.230 (compulsory coursework; graduation requirements, general K-12), 28A.245 (skill centers), 28A.600 (students), 28A.620
+    (community education programs: read in full, prints no adult education term), 28A.700 (secondary career and technical
+    education, corpus 1). RCW 28A.225.010, cited by the Eligible BEdA Students page (compulsory attendance ages), is general
+    K-12 law and is not seeded.
+- text: >-
+    RCW 28A.175 sections other than 28A.175.100 to 28A.175.115 (read in full; no seeded term): the Building Bridges grants
+    and the PASS program (28A.175.025 to 28A.175.075, 28A.175.130 to 28A.175.160) are K-12 dropout prevention, and 28A.175.155
+    (the PASS program's high school completion account) is an account of that K-12 program. RCW 28A.305 other than 28A.305.190:
+    28A.305.130 (the State Board of Education's general powers) applies to all programs; 28A.305.902 is a transfer note.
+- text: >-
+    RCW chapter 28B.50 sections read and not seeded: 28B.50.090 (the college board's powers and duties: a general grant of
+    authority over every program that mentions adult education funds among many items), 28B.50.093 and .094 (military programs),
+    28B.50.278 (opportunity employment and education center, which mentions adult basic education among its services), 28B.50.282
+    (Evergreen jobs training account), 28B.50.306 (Seattle Vocational Institute), 28B.50.532 and .533 (contracts with school
+    districts and skill centers for high school students: K-12 career and technical education, corpus 1) and 28B.50.925 (guided
+    pathways). The remaining chapter 28B.50 sections print none of the domain terms. RCW 28B.15.520, the fee waiver that 28B.50.091
+    points to, is in chapter 28B.15 (college and university fees), which was not fetched; 28B.15 and the other Title 28B chapters
+    (financial aid 28B.76, 28B.77, 28B.92; apprenticeship 28B.124; the rest) were judged by title and not fetched. Lift: the
+    owner names a section.
+- text: >-
+    RCW chapter 28C.18 sections other than 28C.18.010 (read in full): 28C.18.050 (board designation for federal purposes),
+    28C.18.060 (the board's duties, including the biennial assessment of adult basic education and literacy needs) and 28C.18.090
+    (program evaluation of adult basic skills education) apply to the whole workforce training system and print the adult
+    terms in passing; they go to the workforce corpus, not seeded. RCW chapters 28C.04 (vocational education), 28C.10 (private
+    vocational schools) and 28C.30 (career connected learning) are career and technical education (corpus 1) or private schools.
+- text: >-
+    RCW chapter 72.09 sections read and not seeded: 72.09.010 (legislative intent for the whole department), 72.09.015 (definitions),
+    72.09.100 (inmate work programs), 72.09.130 (incentive system for participation in education and work programs), 72.09.270
+    (individual reentry plans), 72.09.280, 72.09.410 and the other sections that print education in passing; 72.09.467 and
+    72.09.469 (reports and a study of postsecondary degree education programs). RCW 72.62 (vocational education programs of
+    the corrections department) is career and technical education, corpus 1. The other Title 72 chapters (institutions, mental
+    health, juvenile institutions) were judged by title and not fetched.
+- text: >-
+    WAC Title 131 (State Board for Community and Technical Colleges): 131-48 is seeded whole. The other chapters were judged
+    by title and not fetched: 131-12 (students), 131-16 (faculty and staff; its sections on career and technical teaching
+    qualifications are corpus 1's), 131-24, 131-28 (tuition and fee charges), 131-32 (educational services), 131-36, 131-40,
+    131-46 (running start, a program for high school students) and 131-276 (public records). WAC chapter 131-28 and 131-32
+    may hold adult basic education provisions that this pass did not read. Lift: the owner names a section.
+- text: >-
+    WAC Title 180 (State Board of Education): 180-72 and 180-96 are seeded whole and 180-51-053 by section. WAC chapter 180-51
+    was read in full: its other sections are the graduation requirements for every high school student, including 180-51-050
+    (the definition of high school credit, which prints the community college high school completion credit equivalence in
+    one subsection) and 180-51-040 (copies of graduation requirements; the page the handbook links); they apply to all programs
+    and go to the K-12 corpus. The other Title 180 chapters (180-16, 180-17, 180-18, 180-19, 180-38, 180-52, 180-55, 180-90,
+    180-105, 180-111) were judged by title and not fetched.
+- text: >-
+    WAC Title 392 (Superintendent of Public Instruction): all chapters are K-12 finance, transportation, students and personnel,
+    judged by title and not fetched; 392-160 (transitional bilingual), 392-169 (running start) and 392-410 (courses of study
+    and equivalencies) are K-12 programs. WAC Title 137 (Department of Corrections): no chapter is about education (137-20
+    and 137-80 concern vocational education students and correctional industries, corpus 1; 137-96 is prerelease programs,
+    not fetched). The Department of Corrections' own policy directives on education were not located on any page read and
+    are not seeded. Lift: the owner or the agency names where they are posted.
+- text: >-
+    The SBCTC Policy Manual: chapters 1, 3, 4 and 5 were fetched and read; chapters 2, 6 and 7 (personnel, capital, public
+    records) were not. Seeded: policy 4.50 to 4.50.30 (Basic Education for Adults). Read and not seeded: 1.20.40 (general
+    duties of the State Board, whose subsection B on adult education says the board administers all federal adult education
+    programs under RCW 28B.50.250; the section covers every board duty), 5.20.17 (state-funded class conditions; its item
+    E on high school completion classes is one of many items), 5.20.18 (ungraded courses: Basic Education for Adults, English
+    language acquisition and high school completion rates; one section of a chapter on enrollment reporting and fees, so it
+    is reported here and the chapter is not seeded; lift: the owner asks for it), 5.30.40 (students reportable for enrollment)
+    and 5.90.40 (mandatory fee waivers, which list adult basic education, English as a second language and GED preparation
+    as one bullet among the waivers). Chapter 3 prints no adult education term.
+- text: >-
+    The Basic Education for Adults handbook and its pages: the handbook's front page and eight sections are seeded, with the
+    program monitoring page. Not seeded: the page 'BEdA Areas of Responsibility and Contact Information' and the CASAS cadre
+    roles and responsibilities file (staff contact lists and role descriptions, not instruments; neither was fetched); the
+    'Provider List' and the page of providers (a provider list, out by the domain pack); the research page; the Adult Education
+    Advisory Council, Council for Basic Skills and Ability to Benefit pages (council and resource pages, not fetched); the
+    sample monitoring tool and student interview questionnaire linked from the monitoring page (sample forms, 2021-22; not
+    fetched).
+- text: >-
+    SBCTC program pages for students and the public, fetched on 2026-12-15 to judge them and not seeded because each is an
+    overview of a program and sets no requirement: English Literacy and Civics Education (IELCE), High School Equivalency
+    (HSE/GED), High School+, Integrated Basic Education and Skills Training (I-BEST), Integrated Digital English Acceleration
+    (I-DEA) and Corrections Education / the College in Prisons Program. Their linked files were not fetched: the IELCE guidance
+    brief and IELCE FAQs (January 2026; guidance, left out by default under G3), the I-BEST coding Q and A and fact sheets,
+    the I-DEA fact sheet, the High School+ program brief and outcomes report, and the 2026-27 corrections course catalog (a
+    course catalog).
+- text: >-
+    Other files linked from the BEdA pages and not seeded: the Student Aid Funding Guide for navigators and advisors (FY25,
+    41 pages, fetched once to judge it: guidance on financial aid for adult learners, not an agency policy), and the one-page
+    'Basic Education for Adults Vision, Mission, Values and Goals' (2020, fetched once to judge it: a statement of aims, not
+    an instrument).
+- text: >-
+    Class (e), the Title II grant competition: no request for applications, notice of funding or scoring rubric is published
+    on the SBCTC pages read (the BEdA Grants and Application Processes page names the grants and links the state plan only).
+    The plan's item b says the last competition was held in 2022 and the next is slated for 2027. Nothing is seeded and no
+    instrument is stubbed. Owner decision (G8): whom to ask at SBCTC for the 2022 competition documents, and whether to wait
+    for the 2027 competition. Lift: SBCTC names where the competition documents are posted.
+- text: >-
+    Out by the domain pack and not fetched: the GED Testing Service pages (the vendor named on the handbook pages), the HSE
+    test content and the student information pages on the SBCTC site ('I need basic education GED'), calendars and provider
+    lists. The SBCTC pages carry GED and GED Testing Service trademark notices that the pages print and the mirror keeps as
+    published.
+- text: >-
+    Executive orders: none about adult education was looked for beyond the Governor's list that corpus 1 searched on 2026-11-19;
+    none is held. The Washington State Legislature's 2026 session changes to the seeded sections are not watched here; the
+    sections are as the Code Reviser's pages printed them on 2026-12-15.
+- text: |-
+    Addresses fetched through the Fetcher on 2026-12-15 while the index pages above were read and reconciled, and not seeded
+    (added after the review of 2026-12-15, which found them described above by title but not recorded by address). None is
+    held and none is watched; the merge approves them only as fetched and read. Lift: the owner names an address to
+    hold or watch.
+    https://app.leg.wa.gov/RCW/default.aspx?cite=28A.620&full=true (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/beda-handbook/eligible-students (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/hse-ged.aspx (200)
+    https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-3.aspx (200)
+    https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-5.aspx (200)
+    https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-1.aspx (200)
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/funding-guide-8.26.25-revised-website.pdf (200)
+    https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/1.14.20-beda-v-m-v-g.pdf (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/english-civics.aspx (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/high-school-plus/default.aspx (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/i-best/default.aspx (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/i-dea/default.aspx (200)
+    https://www.sbctc.edu/colleges-staff/programs-services/prisons/default.aspx (200)
