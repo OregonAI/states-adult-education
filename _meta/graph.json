@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 181,
+ "n_nodes": 180,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -297,12 +297,6 @@
    "title": "DWD Policy 2019-01, Change 8: High School Equivalency Testing",
    "doc_type": "policy",
    "path": "policies/indiana/in-dwd-policy-2019-01-change-8.md"
-  },
-  {
-   "id": "ma-acls-policy-memo-01-2020",
-   "title": "ACLS Policy Memo #01-2020: Recent Policy Changes",
-   "doc_type": "policy",
-   "path": "policies/massachusetts/ma-acls-policy-memo-01-2020.md"
   },
   {
    "id": "ma-acls-policy-memo-01-2021",
