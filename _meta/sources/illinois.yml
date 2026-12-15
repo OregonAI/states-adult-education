@@ -1,0 +1,548 @@
+# Illinois seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page and Illinois's plan page, then three addresses corpus 1's seed list holds (a4bc969): the Public Community College Act on ilga.gov (refused: TLS),
+# the Board's rules manual on iccb.org (404) and, from the plan's own text, excellenceinadulted.org; then every page and file those pages and the Board's news page link for
+# adult education, were fetched through the Fetcher (src/ingest.py make_fetcher) on 2026-12-15 and reconciled row by row (left_out below).
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order) and no_text_pages (shared PDF reader).
+# Every url, title and citation was copied from bytes the Fetcher returned (or, for the two statute stubs, from the page that printed the address). Illinois's newest plan in the portal is PYs 2024-2027; it is a Unified plan. No drift run was made.
+sources:
+- id: il-title-ii-plan-b5b-i
+  sha256: "bc9f1c941b303e2ac9769883c8e80dbfd6e7ee871e589ba2558d5092b1aaf1b3"
+  url: https://wioaplans.dol.gov/node/468781
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). Illinois's is a Unified State Plan; the
+    plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-b5b-ii
+  sha256: "04addb1a0a3ee3a8be99e4c767e9bb9db296995bb3774bc2e74dfcb0f6772911"
+  url: https://wioaplans.dol.gov/node/469066
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers.
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    Illinois's is a Unified State Plan; the plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling
+    G9).
+- id: il-title-ii-plan-a
+  sha256: "15f62c0d8cc8913760cb3bc48fdaf84e15454a47e260124cf3217cfefb4b48f5"
+  url: https://wioaplans.dol.gov/node/490156
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Illinois's is a Unified State Plan; the plan is the 2024-2027
+    plan, the newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-b
+  sha256: "4b1e92585d8cfd93fd1139aa137ccdfc0b7c5315eebed7d23a4a41d444292be6"
+  url: https://wioaplans.dol.gov/node/490441
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Illinois's
+    is a Unified State Plan; the plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-c
+  sha256: "60f26f737432c2c266249f7547ae9aaa2218fcc52ee8972e6fdc7b17cf3f88b9"
+  url: https://wioaplans.dol.gov/node/490726
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). Illinois's is a Unified State Plan; the plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling
+    G9).
+- id: il-title-ii-plan-d
+  sha256: "934f81192cfbf7179d885c5e06ab0637f3eda7a60cd13303a7edbd25cbb5c99b"
+  url: https://wioaplans.dol.gov/node/491011
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Illinois's is a Unified State Plan; the plan is the 2024-2027 plan, the
+    newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-e1
+  sha256: "31a407e227a6ae54fbe1f1a220a24ab9b320f5f575e41c7083d7b62db24ae1dd"
+  url: https://wioaplans.dol.gov/node/491296
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Illinois's is a Unified State Plan; the plan
+    is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-e2
+  sha256: "44793297f90eb2d33b143a28a02999c07c660cb9939fa954ec6df5fb4224acf5"
+  url: https://wioaplans.dol.gov/node/491581
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Illinois's is a Unified State Plan; the
+    plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-f
+  sha256: "1234b4e494b5ba63cee425522f01bf9cce5915a7f35ebaaaea34b982ce923b39"
+  url: https://wioaplans.dol.gov/node/491866
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Illinois's is a Unified State Plan; the plan is
+    the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: il-title-ii-plan-indicators
+  sha256: "4c35581755713045250480cf640680e42debf34dbd89948572f090a87e54558d"
+  url: https://wioaplans.dol.gov/node/493291
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2024 and 2025, a table.
+- id: il-title-ii-plan-forms
+  sha256: "101d07982cf27b85a361666c60a79ef98599397a6e454c3ecfb51e755d73ccb4"
+  url: https://wioaplans.dol.gov/node/492151
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492436
+  - https://wioaplans.dol.gov/node/492721
+  - https://wioaplans.dol.gov/node/493006
+  - https://wioaplans.dol.gov/node/578611
+  - https://wioaplans.dol.gov/node/578896
+  - https://wioaplans.dol.gov/node/579181
+  format: html
+  citation: Illinois WIOA Unified State Plan PYs 2024-2027, Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provisions Act Section 427 questions
+  identity_text: Illinois PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the four General Education Provisions Act Section
+    427 questions. The seven portal nodes are 492151, 492436, 492721, 493006, 578611, 578896 and 579181.'
+- id: il-iccb-provider-manual-fy27
+  sha256: "a8366ff8fa255ce327291d7d67cc91f90a750e40c1e045e3b80e5eb2f5c937c3"
+  url: https://www.iccb.org/wp-content/pdfs/adulted/provider_manual/FY27%20AEFLA%20and%20IELCE%20Provider%20Manual_Revised%20Oct.2026.pdf
+  format: pdf
+  citation: Illinois Community College Board, FY2027 Adult Education & Literacy Provider Manual (revised October 2026)
+  title: FY2027 Adult Education and Literacy Provider Manual
+  identity_text: PROVIDER MANUAL
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  - iet-career-pathways
+  - english-language
+  recheck: quarterly
+  why_relevant: 'The Board''s manual for the providers it funds under AEFLA and IELCE: the FY2027 performance targets, program
+    and fiscal requirements, the competitions, data and reporting, standards and assessment. The newest edition the Board''s Adult
+    Education and Literacy page links (FY2026 and FY2025 are earlier editions: left_out).'
+- id: il-rule-23-1506
+  sha256: "2c601bcca26d577a8c8900c4525ea647989ebde887e0dec6ee7ad5c32668541b"
+  url: https://www.iccb.org/wp-content/pdfs/manuals/Community_College_Administrative_Rules_12.26.pdf
+  format: pdf
+  citation: 23 Ill. Adm. Code 1506
+  title: '23 Ill. Adm. Code 1506: High School Diploma for Adult Learners'
+  doc_type: rule
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - adult-diploma
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: PART 1506 HIGH SCHOOL DIPLOMA FOR ADULT LEARNERS
+    section_end_before: 'TITLE 23: EDUCATION AND CULTURAL RESOURCES'
+  why_relevant: 'The rules for applying to the Board for approval to award a high school diploma to adult learners (the alternative
+    route of 105 ILCS 5/3-15.12a): purpose, definitions, applicants, application and program requirements. Cut from the Board''s
+    compilation of December 2026.'
+- id: il-rule-23-1507
+  sha256: "2c601bcca26d577a8c8900c4525ea647989ebde887e0dec6ee7ad5c32668541b"
+  url: https://www.iccb.org/wp-content/pdfs/manuals/Community_College_Administrative_Rules_12.26.pdf
+  format: pdf
+  citation: 23 Ill. Adm. Code 1507
+  title: '23 Ill. Adm. Code 1507: High School Equivalency Testing Program'
+  doc_type: rule
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  - corrections
+  recheck: monthly
+  slice:
+    section_start: PART 1507 HIGH SCHOOL EQUIVALENCY TESTING PROGRAM
+    section_end_before: 'TITLE 2: GOVERNMENTAL ORGANIZATION'
+  why_relevant: 'The Board''s rules for the high school equivalency testing program: who may take the tests (residents, ages),
+    the approved tests and vendors, testing centers, fees, records and the State of Illinois High School Diploma. Cut from the
+    Board''s compilation of December 2026.'
+- id: il-iccb-state-high-school-diploma
+  sha256: "585c47f9ba57cb228daf2c82a35bd9393f93dd0b2a738ee35dd85e6d6793062e"
+  url: https://www.iccb.org/illinois-hse/
+  format: html
+  citation: Illinois Community College Board, State of Illinois High School Diploma
+  title: State of Illinois High School Diploma
+  identity_text: State of Illinois High School Diploma
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Board''s page on the State of Illinois High School Diploma: the ways to earn it, the Regional Offices of
+    Education and Cook County records offices, education verification and the information for administrators.'
+- id: il-iccb-hse-students-and-test-takers
+  sha256: "bb5fdaf0c4975e2b643205dd07ce2cae2213e0dadd6efc77d41592bf69067788"
+  url: https://www.iccb.org/illinois-hse/students-and-test-takers/
+  format: html
+  citation: 'Illinois Community College Board, High School Equivalency: Students and Test-Takers'
+  title: Students and Test-Takers
+  identity_text: Students and Test-Takers
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Board''s page for people who want to earn the State of Illinois High School Diploma by a high school equivalency
+    test (GED, HiSET) or by an alternative method: the routes, the requirements and age rules, the Illinois constitution requirement
+    and records.'
+- id: il-iccb-hse-constitution-requirement
+  sha256: "70653bfc71bd3e94771ba6df22191482bdda86fc3d93ee0455fbc3f7623819df"
+  url: https://www.iccb.org/hse-illinois-state-constitution-requirement/
+  format: html
+  citation: Illinois Community College Board, The Illinois State Constitution Requirement
+  title: The Illinois State Constitution Requirement
+  identity_text: The Illinois State Constitution Requirement
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Illinois Constitution Module a candidate completes in addition to a high school equivalency exam, and who
+    is exempt.
+- id: il-iccb-hsdalp-page
+  sha256: "f50e5ecc470155f6bb77d6851f8a01f6847f03e45001b02ab17a7885fd2dc6eb"
+  url: https://www.iccb.org/earn-your-diploma/high-school-diploma-for-adult-learners-program/
+  format: html
+  citation: Illinois Community College Board, High School Diploma for Adult Learners Program
+  title: High School Diploma for Adult Learners Program
+  identity_text: High School Diploma for Adult Learners Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - adult-diploma
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: The Board's page that solicits applications from eligible institutions to run a High School Diploma for Adult
+    Learners Program under 105 ILCS 5/3-15.12a, a program separate from the adult education route to a high school equivalency
+    test.
+- id: il-iccb-hsdalp-process
+  sha256: "7ae7c27ac1c7b677007477d9417a30295f8e900fde929f09576d7a670288608c"
+  url: https://www.iccb.org/wp-content/uploads/2023/11/HSDALP_Process_2023.pdf
+  format: pdf
+  citation: 'Illinois Community College Board, High School Diploma for Adult Learners Program: application memorandum (May 20,
+    2019)'
+  title: 'High School Diploma for Adult Learners Program: application requirements'
+  identity_text: High School Diploma for Adult Learners Program
+  doc_type: grant_competition
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - adult-diploma
+  - providers
+  - funding
+  recheck: quarterly
+  why_relevant: The Board's memorandum to eligible applicants that states the requirements for applying to develop and run a High
+    School Diploma for Adult Learners Program (dated May 20, 2019 and posted in 2023).
+- id: il-ael-content-standards-language-arts
+  sha256: "5ced54526cfe42ddb512633f837c4f7681a43f2b4c0d417e7bd4f5707ae7202a"
+  url: https://excellenceinadulted.org/file/66
+  format: pdf
+  citation: Illinois Community College Board, Illinois ABE/ASE Language Arts Content Standards (revised May 2014)
+  title: Illinois ABE/ASE Language Arts Content Standards
+  identity_text: Illinois ABE/ASE
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (posted on the Illinois Adult Education Professional Development Network's site,
+    excellenceinadulted.org)
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  no_text_pages:
+  - 4
+  why_relevant: The Board's reading, writing, speaking and listening standards for adult basic and secondary education, by NRS
+    level; the foundation of adult education instruction in Illinois. The reader refuses page 4 as having no text layer; the seed
+    names that page (no_text_pages) after it was rendered and found blank.
+- id: il-ael-content-standards-mathematics
+  sha256: "163b4d63aa2edab928265d4d550bfd56f2a7b51f70e38eaa506bf1d619bc92e4"
+  url: https://excellenceinadulted.org/file/70
+  format: pdf
+  citation: Illinois Community College Board, Illinois ABE/ASE Mathematics Content Standards (revised February 2021)
+  title: Illinois ABE/ASE Mathematics Content Standards
+  identity_text: Mathematics
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (posted on the Illinois Adult Education Professional Development Network's site,
+    excellenceinadulted.org)
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The Board's mathematics content standards and standards for mathematical practice for adult basic and secondary
+    education, by NRS level.
+- id: il-ael-content-standards-english-language-acquisition
+  sha256: "046b4274286457d2fe13a21c9e953a5c1aaed79aac0a31a4bdf2a28d5b2c3ca9"
+  url: https://excellenceinadulted.org/file/745
+  format: pdf
+  citation: Illinois Community College Board, Illinois Content Standards for English Language Acquisition (updated 2024)
+  title: Illinois Content Standards for English Language Acquisition
+  identity_text: Content Standards
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board (posted on the Illinois Adult Education Professional Development Network's site,
+    excellenceinadulted.org)
+  tags:
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: The Board's English language acquisition standards and the English language proficiency anchor standards for adult
+    English learners.
+- id: il-ilcs-105-5-3-15-12
+  url: https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K3-15.12
+  format: html
+  citation: 105 ILCS 5/3-15.12
+  title: 105 ILCS 5/3-15.12
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Refused: ilga.gov''s server omits its intermediate TLS certificate, and the Fetcher refused the first request
+    to the host on 2026-12-15 (the Public Community College Act address) with ''TLS chain incomplete''. This address was not requested
+    after that. Corpus 1 reached the host by a reviewed certificate supplement (its _meta/tls-chain, PR #90); this repo has none.
+    Lift: the owner approves a supplement for ilga.gov after a review of the chain, as corpus 1 did.'
+  why_relevant: The School Code section the Board's students and test-takers page cites for the State of Illinois High School
+    Diploma and high school equivalency certificates; not read.
+- id: il-pcca
+  url: https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1150&ChapterID=18&Chapter=HIGHER%20EDUCATION&MajorTopic=EDUCATION
+  format: html
+  citation: 110 ILCS 805
+  title: Illinois Public Community College Act
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Refused: the one request to this address on 2026-12-15 was refused by the Fetcher, ''TLS chain incomplete (server
+    omits its intermediate)''. Lift: the owner approves a certificate supplement for ilga.gov after a review of the chain, as
+    corpus 1 did (PR #90); the act is a table of contents, so the owner would also name the sections (corpus 1''s stub reason).'
+  why_relevant: The act under which the Board approves programs and administers adult education grants; the address is the one
+    corpus 1's seed list holds (its stub il-pcca). Which of the act's sections concern adult education was not read.
+- id: watch-il-plan-page
+  url: https://wioaplans.dol.gov/node/451961
+  format: html
+  citation: Illinois PYs 2024-2027 Unified Plan on the DOL State Plan Portal
+  title: Illinois PYs 2024-2027 Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
+    plan''s Title II nodes (17) held as 11 documents.'
+- id: watch-il-iccb-adult-education
+  url: https://www.iccb.org/divisions/adult-education-literacy-workforce-education/
+  format: html
+  citation: Adult Education and Literacy (Illinois Community College Board)
+  title: Adult Education and Literacy (Illinois Community College Board)
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
+    provider manual, the forms, the competitions'' pages and the high school equivalency pages.'
+- id: watch-il-iccb-grants
+  url: https://www.iccb.org/grants/
+  format: html
+  citation: Grants (Illinois Community College Board)
+  title: Grants (Illinois Community College Board)
+  doc_type: grant_competition
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  watch_only: true
+  recheck: monthly
+  tags:
+  - funding
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. The page prints
+    no adult education link.'
+- id: watch-il-pdn-content-standards
+  url: https://excellenceinadulted.org/resources/content-standards
+  format: html
+  citation: Content Standards (Illinois Adult Education Professional Development Network)
+  title: Content Standards (Illinois Adult Education Professional Development Network)
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  watch_only: true
+  recheck: monthly
+  tags:
+  - standards-instruction
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
+    three standards documents held.'
+left_out:
+- text: 'The WIOA State Plan Portal home page, https://wioaplans.dol.gov/ (200), was fetched once for the five states of this
+    wave; Illinois''s plan is node 451961 (watched). The plan page lists 17 Title II nodes, all seeded: 11 documents, the forms
+    merged from 7 nodes.'
+- text: |-
+    Addresses of corpus 1's seed list for Illinois, tried once each on 2026-12-15 and not held:
+    https://www.iccb.org/iccb/wp-content/pdfs/manuals/ICCB_SystemRules_Manual.pdf (404): the Board's rules manual at the address corpus 1 holds; the Board's site now links the compilation held as il-rule-23-1506 and il-rule-23-1507 (the same title, a different address, found on the Board's own news page). A 404 is not a withdrawal.
+    The Public Community College Act address (ilga.gov) was refused (TLS chain): it is the stub il-pcca. The other ilga.gov addresses of corpus 1 (Public Acts, School Code sections, the Administrative Code pages of 23 Ill. Adm. Code 1.737 and 1.738) are career and technical education law and were not requested.
+- text: |-
+    Addresses printed by the Illinois Adult Education Professional Development Network's site (excellenceinadulted.org, run by the Board's professional development contractor, not by the Board), fetched on 2026-12-15 and not held:
+    https://excellenceinadulted.org/ (200): its home page, the address the plan prints.
+    https://excellenceinadulted.org/for-administrators (200): news items, recorded webinars and slides for administrators.
+    https://excellenceinadulted.org/resources/assessment-hub (200): states the Assessment Hub has moved to another site.
+    https://excellenceinadulted.org/resources/ged-go-tos (200): professional development links on the GED test for teachers.
+    https://excellenceinadulted.org/resources/general-resources (200): a list of links and downloads (its Content Standards entries are the three held; the rest are other organizations' resources).
+    https://excellenceinadulted.org/resources/ielce-resources (200): the Board's IELCE resources (sample work plans, a toolkit, competency checklists): training materials, and the toolkit is not required by the Board (ruling G3).
+    https://excellenceinadulted.org/professional-development/assessment (200): the PD network's summary of the Board's FY27 assessment requirements (approved tests and proctor training); the Board's own statement is the Provider Manual, held.
+    https://excellenceinadulted.org/sitemap (200): the site's page list; it names no policy page.
+- text: |-
+    Addresses printed by the Board's site, fetched on 2026-12-15 and not held (page, status, reason):
+    http://www.iccb.org/iccb/news-information/ (200, final address https://www.iccb.org/news-information/): the Board's news page, fetched for the addresses it prints; it holds news items.
+    https://www.iccb.org/divisions/adult-education/plan-modules/ (200): links to PowerPoint and video training modules on the plan (media files).
+    https://www2.iccb.org/adult_ed/?page_id=500 (404), https://www2.iccb.org/adult_ed/hse/students-test-takers/transcript-based-alternative-methods-of-credentialing (404) and https://www2.iccb.org/adult_ed/?page_id=493 (404): the old site's pages for the GED test, the transcript-based alternative methods and ordering transcripts, printed on the students and test-takers page. Dead printed links, recorded and not retried with variants. The students and test-takers page's other www2.iccb.org links and its old www.iccb.org/adult_ed addresses were not requested.
+- text: 'The Board''s Adult Education and Literacy page (watched) prints these addresses, which were not fetched, judged by link
+    text: the FY2026 Provider Manual (printed as http://www.iccb.org\wp-content\pdfs\grants\FY26%20AEFLA and IELCE Provider Manual
+    Final .pdf, with backslashes, an address that cannot be copied) and the FY2025 Provider Manual (earlier editions of the held
+    manual); the Ability to Benefit documents (the alternative state plan, approval letters, guidebook, flowchart and test list:
+    eligibility for federal student aid, corpus 5); the fiscal year 2028 APC plan, change form, sites and services, one-stop coverage
+    form and two PowerPoint decks (plan forms, a spreadsheet and slide decks); the student intake, update, separation and consent
+    forms, the course submission, modification and addendum forms, the TOPSpro confidentiality agreement and the extension request
+    form (blank forms); the transfer-code and CIP-code documents and the funded provider directory (lists); the competency checklists
+    of the IELCE (blank checklists); the guidance on reopening HSE testing centers (2020) and 50 Adult Education Advisory Council
+    directories and minutes from 2010 to 2022 (meeting records); the WIOA dashboard (a data dashboard); vendor and curriculum
+    pages (ProLiteracy, Aztec, English Discoveries, i-Pathways) and the Board''s staff directory, privacy, language access, complaints
+    and FOIA pages.'
+- text: 'The Board''s State of Illinois High School Diploma page (held) prints these addresses, which were not fetched, judged
+    by link text: the Regional Office of Education directory (2021), the Cook County records office page, the requests to administer
+    the GED and HiSET tests and for access to the GED Manager and PSI client portal (blank forms), the transcript and blank diploma
+    order forms, the HSE data reports for 2016 to 2025 (annual data reports), and the residency documents list (2021).'
+- text: The Board's high school diploma for adult learners page (held) prints the HSDALP memorandum (held) and a link to the Adult
+    Education page (watched); the memorandum prints ilga.gov addresses (the Administrative Code page of Part 1506, the School
+    Code 3-15.12a, 10-22.20 and Public Act 91-830) that were not requested after the host's TLS refusal.
+- text: The Board's grants page (https://www.iccb.org/grants/, 200, watched) prints no link for adult education. The Provider
+    Manual (held), Section 4, says the next AEFLA competition is in the spring of state fiscal year 2028 and the next IELCE competition
+    likewise; no request for applications is posted on the pages read, so class (e) is held only as the high school diploma program's
+    memorandum.
+- text: 'The Board''s Community College Administrative Rules compilation (December 2026, 181 pages) is held as two cut documents
+    (Parts 1506 and 1507). The compilation''s other parts (Part 1501 on the administration of the Public Community College Act,
+    including its adult basic and adult secondary course rules, and Parts 5175, 5176, 1050 and 305) are the community college
+    system''s rules, not adult education by subject, and were not cut. Lift: the owner names other sections to hold.'

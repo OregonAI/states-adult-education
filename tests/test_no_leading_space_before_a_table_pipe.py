@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FOLDERS = ("statutes", "rules", "policies", "procedures", "title-ii-plans", "grant-competitions")
 INDENTED = re.compile(r"^ +\|", re.M)
 
-# Not a stale row; each is named so a new one cannot hide here. None yet. A new entry names the document and says why.
-KEPT: set = set()
+# Not a stale row; each is named so a new one cannot hide here. A new entry names the document and says why.
+# il-ael-content-standards-mathematics: a line of a PDF's text that begins with the vector norm `||cv||` (page 150 of the Board's PDF), not a table.
+KEPT: set = {"il-ael-content-standards-mathematics"}
 
 
 def stale(paths, kept=frozenset(KEPT)):
