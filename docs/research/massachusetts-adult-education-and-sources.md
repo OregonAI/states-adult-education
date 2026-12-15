@@ -25,9 +25,9 @@ Word and PDF sources use the shared readers.
 
 ## 2. Counts
 
-71 seed entries: 61 documents, 0 stubs, 10 watched index pages; 9 `left_out` items. Documents by type: statute 1, rule 1, policy 14 (the 11
+71 seed entries: 60 documents, 1 stub, 10 watched index pages; 9 `left_out` items. Documents by type: statute 1, rule 1, policy 13 (10 of the 11
 ACLS policy memos of the Policy Memos index and 3 memos on the Assessment page), procedure 25, title_ii_plan 11, grant_competition 9.
-Every source the seed list names was read; no entry is a stub.
+Every source the seed list names was read. One entry is a stub: ACLS Policy Memo #01-2020 (`ma-acls-policy-memo-01-2020`), whose page sets text directly inside a list, which the copied `html_reader` drops (about 150 words); its `stub_reason` names the defect and the lift (a corpus 1 `html_reader` fix).
 
 Hosts and requests (all HTTP 200, no refusal, no challenge, no retry): `www.doe.mass.edu` 71, `wioaplans.dol.gov` 18 (the plan page and its 17
 Title II nodes), `malegislature.gov` 1.
@@ -38,7 +38,7 @@ Title II nodes), `malegislature.gov` 1.
   merged from 7 nodes (G4). The plan page is watched.
 - (b) Statutes: G.L. c. 69, s. 1H, held. The rest of the General Laws is reconciled in `left_out`.
 - (c) Rules: 603 CMR 47.00 held whole; the other chapters of 603 CMR are reconciled by title in `left_out`.
-- (d) Policy, manuals and sub-statutory documents: 14 policy memos, 25 procedures (the policy manuals of each program, the assessment
+- (d) Policy, manuals and sub-statutory documents: 13 policy memos, 25 procedures (the policy manuals of each program, the assessment
   policies and four test administration procedures, the professional standards, the HSE program pages and the ACLS pages).
 - (e) Grant competitions: held, 9 FY27 competition pages (the RFPs, each of which says it is the governing document), including the Title II
   continuation (AEFLA services and corrections). The original FY2024 competition is not on the RFP index (`left_out`).
@@ -70,4 +70,8 @@ None. Every file the seed list names was read by the shared readers. The ESOL te
 
 1. Whether to hold the competition pages of earlier years (FY2026, FY2025) the RFP index lists, or only the newest (G8 as read here).
 2. Whether the training and data-entry Word files (LACES instructions) and the program overview pages are in scope (left out here).
-3. Whether to hold the ACLS policy memos that restate or correct an earlier memo (01-2021 corrects an ROI policy); all are held.
+3. Whether to hold the ACLS policy memos that restate or correct an earlier memo (01-2021 corrects an ROI policy); all are held, except 01-2020, a stub for the reader defect above.
+
+## Dates
+
+`retrieved:` in a document is the date the toolkit records for the snapshot, 2026-12-14. The notes, the seed lists and the tests say 2026-12-15, the date of the fetch in UTC (the fetch log's first request is 2026-12-15T01:14Z, evening of 2026-12-14 on the machine's local clock). It is one fetch pass; the two dates are the two clocks.

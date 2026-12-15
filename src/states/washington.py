@@ -339,7 +339,9 @@ def notes(src, fmt, text):
                  "source version)." if not sl else "")
         if src["doc_type"] == "rule":
             extra = (" A single rule's effective date is the `effective` date of the newest filing in its history note; a range "
-                     "of rules or a chapter has none." if sl else extra + " A chapter has no one effective date.")
+                     "of rules or a chapter has none." if sl else extra + " A chapter has no one effective date. The first line "
+                     "joins the page's two headings, the chapter number and the chapter title, with ' \u2014 ': the page "
+                     "prints no dash, the reader writes it.")
         if sl and src["doc_type"] == "rule":
             extra += (" A part heading in capitals that a rule chapter prints between sections is kept above the section it "
                       "precedes; the one printed before the first section of this document is not part of it.")
@@ -365,5 +367,18 @@ def snapshot(src, fetcher, dest, refetch):
     return t2.snapshot(src, fetcher, dest, refetch, MARKER)
 
 
+
+DOCX_ALT_TEXT = frozenset({
+    "wa-assessment-policy-2026-27",
+    "wa-assessment-policy-user-guide-2026-27",
+})
+
+# Word files whose tables carry alt text that the toolkit's reader prints (tests/test_docx_table_alt_text_note.py derives this
+# set from the snapshots). The note below goes in each one's conversion notes.
+DOCX_ALT_TEXT_NOTE = (" A table's alt text (the caption and the description Word stores with it, which Word does not show on "
+                      "the page) is read as the file's own text: the toolkit's reader prints the two run together with no "
+                      "space (for example 'Correlation' followed at once by 'This table shows'), in the table's place.")
+
+
 def extra_notes(src, fmt, text, eff, version):
-    return t2.bundle_note(src)
+    return t2.bundle_note(src) + (DOCX_ALT_TEXT_NOTE if fmt == "docx" and src["id"] in DOCX_ALT_TEXT else "")

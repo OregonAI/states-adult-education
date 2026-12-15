@@ -1,6 +1,6 @@
 """The Title II (AEFLA) items of a state's WIOA plan on the DOL State Plan Portal (wioaplans.dol.gov), shared by the state modules
 that hold them (Washington, Massachusetts, Indiana). Written for this corpus; Oregon's module holds its own earlier copy of
-the same functions (src/states/oregon.py, unchanged: docs/research/washington-massachusetts-indiana-pilot.md says why).
+the same functions (src/states/oregon.py, unchanged: the brief for the three-state pilot kept every Oregon document and snapshot byte-identical, so the move of Oregon onto this module is left to the owner; the three state notes in docs/research/<state>-adult-education-and-sources.md name the shared module).
 
 A state module calls these from its hooks (src/states/__init__.py): `to_text`, `check_identity`, `source_version`, `notes`,
 `snapshot`, `extra_notes`. A document is one portal node, or (the forms group, docs/spec.md Open table G4) a merge of several

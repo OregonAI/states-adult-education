@@ -983,3 +983,19 @@ left_out:
     than PY24 for the program is published on the page (the page prints a 2025 continuation notice only). Lift: DWD names
     the competition that governs the next period.
 - text: 'Executive orders: none about adult education was looked for beyond the pages read; none is held.'
+- text: |-
+    Addresses fetched through the Fetcher on 2026-12-15 while the index pages above were read and reconciled, and not seeded
+    (added after the review of 2026-12-15, which found them described above by title but not recorded by address). None is
+    held and none is watched; the merge approves them only as fetched and read.
+    The grants-and-forms address below was a guess made while looking for the Grants & Forms page and answered 404; the
+    page's real address is the watched seed entry. Lift: the owner names an address to
+    hold or watch.
+    https://www.in.gov/dwd/files/2019-01-PC8_HSE_Testing%20Update.pdf?language_id=1 (200)
+    https://www.in.gov/dwd/files/2013-07-PC1_AE_Program_Standards.pdf (200)
+    https://www.in.gov/dA/ccbedeac0e/2017-13-PC6_Educational_Functioning_Level_Assessment_Policy.pdf?language_id=1 (200)
+    https://www.in.gov/dA/8d1543d94a/2021-11-P-Data_Collection_EISE_Adult_Education_Providers.pdf?language_id=1 (200)
+    https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/program-management/grants-and-forms (404)
+    https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/accountability-inters (200)
+    https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/assessments-tabe (200)
+    https://www.in.gov/dwd/compliance-policy/policy/archived (200)
+    https://www.in.gov/dA/fa9d7fdecb/2025-02-M_Rescission_of_Various_DWD_Guidance.pdf?language_id=1 (200)

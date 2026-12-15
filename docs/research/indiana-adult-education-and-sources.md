@@ -79,3 +79,7 @@ the answer apart from its prompt and the mirror holds every answer whole.
 1. Which Indiana Code sections beyond the six chapters and sections held are in scope (the passing mentions are in `left_out`).
 2. Whether the blank DWD forms and the 2016-02 Attachment A monitoring template are held (stubs and left out here under G8).
 3. Whether the Title II reader (`src/title_ii_plan.py`) replaces Oregon's own module (Oregon's files were not touched).
+
+## Dates
+
+`retrieved:` in a document is the date the toolkit records for the snapshot, 2026-12-14. The notes, the seed lists and the tests say 2026-12-15, the date of the fetch in UTC (the fetch log's first request is 2026-12-15T01:14Z, evening of 2026-12-14 on the machine's local clock). It is one fetch pass; the two dates are the two clocks.

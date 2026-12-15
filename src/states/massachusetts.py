@@ -177,8 +177,29 @@ def snapshot(src, fetcher, dest, refetch):
     return t2.snapshot(src, fetcher, dest, refetch, MARKER)
 
 
+
+DOCX_ALT_TEXT = frozenset({
+    "ma-abe-teacher-professional-standards",
+    "ma-acls-assessment-best-plus-fy27",
+    "ma-acls-assessment-clas-e-fy27",
+    "ma-acls-assessment-mapt-ccr-fy27",
+    "ma-acls-assessment-policies-fy27",
+    "ma-acls-assessment-tabe-fy27",
+    "ma-acls-policies-calc-aeci",
+    "ma-acls-policies-massstep",
+    "ma-acls-policies-piv",
+    "ma-fair-share-esol-policies",
+})
+
+# Word files whose tables carry alt text that the toolkit's reader prints (tests/test_docx_table_alt_text_note.py derives this
+# set from the snapshots). The note below goes in each one's conversion notes.
+DOCX_ALT_TEXT_NOTE = (" A table's alt text (the caption and the description Word stores with it, which Word does not show on "
+                      "the page) is read as the file's own text: the toolkit's reader prints the two run together with no "
+                      "space (for example 'Correlation' followed at once by 'This table shows'), in the table's place.")
+
+
 def extra_notes(src, fmt, text, eff, version):
-    return t2.bundle_note(src)
+    return t2.bundle_note(src) + (DOCX_ALT_TEXT_NOTE if fmt == "docx" and src["id"] in DOCX_ALT_TEXT else "")
 
 
 def notes(src, fmt, text):

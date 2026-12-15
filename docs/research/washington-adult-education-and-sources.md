@@ -87,3 +87,7 @@ forms group's `Yes` answers repeat the federal wording of each assurance, as the
 3. Whether reposts of federal publications (the standards) are held, as reposts.
 4. RCW 28B.15.520 (the fee waiver 28B.50.091 points to), WAC 131-28 and 131-32, and SBCTC policies 5.20.18 and 5.90.40 may hold adult education
    provisions and were reconciled by title or section only (`left_out`); the owner names which to read.
+
+## Dates
+
+`retrieved:` in a document is the date the toolkit records for the snapshot, 2026-12-14. The notes, the seed lists and the tests say 2026-12-15, the date of the fetch in UTC (the fetch log's first request is 2026-12-15T01:14Z, evening of 2026-12-14 on the machine's local clock). It is one fetch pass; the two dates are the two clocks.
