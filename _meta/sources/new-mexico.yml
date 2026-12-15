@@ -1,0 +1,245 @@
+# New Mexico seed list: the Title II items of the state's WIOA plan and the record of what was not looked for (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page (its settings JSON maps each state's plans to nodes) and New Mexico's plan page were fetched through the Fetcher
+# (src/ingest.py make_fetcher) on 2026-12-15, then the plan page's Title II nodes. Every plan address below is copied from those pages. New Mexico's newest plan
+# in the portal is PYs 2024-2027 (no 2026 entry); the plan is Combined, so its documents carry the combined-plan tag. No state host was fetched:
+# no page fetched prints an address for a New Mexico statute, rule, policy or agency page (left_out). No drift run was made.
+sources:
+- id: nm-title-ii-plan-b5b-i
+  sha256: "989b525a9abf0deda33bd777836bbb3bec9c643e210b1d2eef63bdc7e3c32804"
+  url: https://wioaplans.dol.gov/node/468871
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The plan is the 2024-2027 plan, the newest
+    the portal shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-b5b-ii
+  sha256: "69911e4b85c92b1a685f714014980e3c062a67d5df4f7b33a6c5bc87fca902d1"
+  url: https://wioaplans.dol.gov/node/469156
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers.
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-a
+  sha256: "6495bf86de85c94b85715b85bb7cef78a25706bfe7dca0c5b846b0b72cfc6bdd"
+  url: https://wioaplans.dol.gov/node/490246
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). The plan is the 2024-2027 plan, the newest the portal
+    shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-b
+  sha256: "c31aefcfcc8bc6d7fd5850b3fc7f2240d62f16f9d873def789fe61288b0258ff"
+  url: https://wioaplans.dol.gov/node/490531
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is
+    the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-c
+  sha256: "ff8e915cb56956b607a6c7762398026c841f7a2fec9d139333dec67f95e94c1c"
+  url: https://wioaplans.dol.gov/node/490816
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). The plan is the 2024-2027 plan, the newest the portal shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-d
+  sha256: "7ce92ce0dc46cf728ec75f2c2ad6ae61c263a3a3899d85583482cad2c6bcca41"
+  url: https://wioaplans.dol.gov/node/491101
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). The plan is the 2024-2027 plan, the newest the portal shows for the state
+    (owner ruling G9).
+- id: nm-title-ii-plan-e1
+  sha256: "7b887ce9963cae7580fe9dec0a960ea4aaf386b886959b66b29934a6e17f2888"
+  url: https://wioaplans.dol.gov/node/491386
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is the 2024-2027 plan, the newest
+    the portal shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-e2
+  sha256: "8f093b3fe1259951204d99115ae1205e6050ad5704f06821bf2713ec218a6f57"
+  url: https://wioaplans.dol.gov/node/491671
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is the 2024-2027 plan, the newest
+    the portal shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-f
+  sha256: "001f6a2a1c9e7e5d1b164e61eee595f95b157a1d98cebafb06244a0f455fd3dc"
+  url: https://wioaplans.dol.gov/node/491956
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is the 2024-2027 plan, the newest the portal
+    shows for the state (owner ruling G9).
+- id: nm-title-ii-plan-indicators
+  sha256: "3606212f0ba7ef9172fd2c0801d3bafe430c3cad5c74991995cf49319737707f"
+  url: https://wioaplans.dol.gov/node/493381
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2024 and 2025, a table.
+- id: nm-title-ii-plan-forms
+  sha256: "f0dd7b0e6fed77e5230bd3774d54c5ac16a1312a507083941a5569feed08c61a"
+  url: https://wioaplans.dol.gov/node/492241
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492526
+  - https://wioaplans.dol.gov/node/492811
+  - https://wioaplans.dol.gov/node/493096
+  - https://wioaplans.dol.gov/node/578701
+  - https://wioaplans.dol.gov/node/578986
+  - https://wioaplans.dol.gov/node/579271
+  format: html
+  citation: New Mexico WIOA Combined State Plan PYs 2024-2027, Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provisions Act Section 427 questions
+  identity_text: New Mexico PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the four General Education Provisions Act Section
+    427 questions. The seven portal nodes are 492241, 492526, 492811, 493096, 578701, 578986 and 579271.'
+- id: watch-nm-plan-page
+  url: https://wioaplans.dol.gov/node/452051
+  format: html
+  citation: New Mexico PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  title: New Mexico PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: new-mexico
+  issuing_body: New Mexico Higher Education Department (the eligible agency); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
+    plan''s Title II nodes (17) held as 11 documents.'
+left_out:
+- text: 'The WIOA State Plan Portal home page, https://wioaplans.dol.gov/ (200), was fetched once for the five states of this
+    wave. Its settings JSON maps each of the 57 jurisdictions and each plan year to a plan node; New Mexico''s newest is PYs 2024-2027,
+    node 452051 (watched, above). The plan page lists 17 Title II nodes (the two funding items, the seven narrative items, the
+    three AEFLA form nodes, the four Section 427 question nodes and the performance indicators); all 17 are seeded: 11 documents,
+    the forms merged from 7 nodes.'
+- text: 'The plan page''s other nodes (Title I, Wagner-Peyser, vocational rehabilitation, the shared strategy and operating sections)
+    were not fetched: out by the spec (Title I and shared sections that only mention Title II, docs/spec.md Scope).'
+- text: 'New Mexico''s statutes (the Higher Education Department Act and any adult education provision of the Public School Code,
+    as codified in NMSA 1978), the New Mexico Administrative Code, Higher Education Department policy and program manuals, grant
+    competition documents (class (e)), and the Department''s adult education pages were NOT looked for and not fetched. Reason:
+    no page fetched in this wave prints an address for any of them, the research notes name none, and the only New Mexico address
+    corpus 1''s seed list holds (a4bc969) is the Public Education Department''s Perkins V plan file, which is Perkins-only (out
+    of this corpus) and whose host timed out twice there. An address built from a host name or a pattern would be a guess (wave
+    brief, rule 2). Lift: the owner names the official address of the Department''s adult education page, of the Compilation Commission''s
+    statute source and of the Administrative Code source; each is then read, reconciled row by row and seeded.'
+- text: 'Done-check classes for New Mexico: (a) Title II plan items: held (11 documents). (b) adult education and HSE statutes,
+    (c) rules, (d) agency policy and manuals, (e) the Title II grant competition: none held, for the reason in the previous item;
+    each needs the owner''s address. Executive orders: none looked for.'
