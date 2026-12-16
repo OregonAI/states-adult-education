@@ -1,0 +1,667 @@
+# Oklahoma seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 9, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Oklahoma (PYs 2026-2027 (Mod), plan node 585366, a Combined Plan); the plan page printed the Title II node addresses. The Department's adult education page and its leads were fetched through the fetcher; each address printed on a fetched page was requested at most once. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order). A rule slice's section_end_before of END OF FILE means the cut runs to the last line of the file.
+sources:
+- id: ok-title-ii-plan-b5b-i
+  sha256: "fa657472c00c0baf6ada40356c5f8699221bf28ce157dbca55c9f313fe741736"
+  url: https://wioaplans.dol.gov/node/600186
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Oklahoma's is a Combined State Plan.
+- id: ok-title-ii-plan-b5b-ii
+  sha256: "a69f78f674eebab88fff4ab84e277782b6066aa37d960fd7eea3cbb9564c5749"
+  url: https://wioaplans.dol.gov/node/600471
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Oklahoma's
+    is a Combined State Plan.
+- id: ok-title-ii-plan-a
+  sha256: "379a7074c742e098e1b115507a1ef21cfcd6d55f88f1c0f385787954d77fa1ee"
+  url: https://wioaplans.dol.gov/node/614721
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Oklahoma's is a Combined State Plan.
+- id: ok-title-ii-plan-b
+  sha256: "65b481f9304c6856e6fd3133bded210302804238ff05e45bc6687d5d6f2edf7c"
+  url: https://wioaplans.dol.gov/node/615006
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Oklahoma's is a Combined State
+    Plan.
+- id: ok-title-ii-plan-c
+  sha256: "910b5112677b490826c80778bc4d02fb42baa6cb9f099d1bf940e769c63a248d"
+  url: https://wioaplans.dol.gov/node/615291
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Oklahoma's is
+    a Combined State Plan.
+- id: ok-title-ii-plan-d
+  sha256: "7bc1b8f24ab3cfc400f89de9b2766c89ca9b0548f9b89f20c9fa3056625cea3f"
+  url: https://wioaplans.dol.gov/node/615576
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Oklahoma's is a Combined State Plan.
+- id: ok-title-ii-plan-e1
+  sha256: "5f3e56e766db2391b50ec77aff62cd5470127a3559c5ca376ed6c4511d27ef21"
+  url: https://wioaplans.dol.gov/node/615861
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Oklahoma's is a Combined State Plan.
+- id: ok-title-ii-plan-e2
+  sha256: "7b7b3291eb245721253000f561bc00993891e28f35a70c41359669c33cec6e92"
+  url: https://wioaplans.dol.gov/node/616146
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Oklahoma's is a Combined State Plan.
+- id: ok-title-ii-plan-f
+  sha256: "5af1a9298ac2afc5bdfe40fabca7355d45d00ab843f205918e891b39e0b67865"
+  url: https://wioaplans.dol.gov/node/616431
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Oklahoma's is a Combined State Plan.
+- id: ok-title-ii-plan-forms
+  sha256: "dc9470447db9937df33d0350adc1cbfc5effdd0cc3cd67416cf26f0c6dddcfb6"
+  url: https://wioaplans.dol.gov/node/616716
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617001
+  - https://wioaplans.dol.gov/node/617286
+  - https://wioaplans.dol.gov/node/617571
+  - https://wioaplans.dol.gov/node/617856
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616716, 617001,
+    617286, 617571 and 617856. Oklahoma''s is a Combined State Plan.'
+- id: ok-title-ii-plan-indicators
+  sha256: "eae632e53d88871f49247083320054fe71e67c3667f77c643357a9ca5f8320b9"
+  url: https://wioaplans.dol.gov/node/618141
+  format: html
+  citation: Oklahoma WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Oklahoma PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Oklahoma's is a Combined State Plan.
+- id: ok-aefl-home
+  sha256: "3ff42ccc51863b182a6a141fb11e49a3a1fd73ace9a261a6a301c9425d35f0b1"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education and Family
+    Literacy (home page)'
+  title: Adult Education and Family Literacy (home page)
+  identity_text: Are you a local Adult Education & Family Literacy provider?
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - governance
+  - learner-eligibility
+  - hse
+  recheck: quarterly
+  why_relevant: 'The program''s landing page: what the Division offers students and local providers, with the pointers to the high school equivalency
+    records, classes and the providers'' resources.'
+- id: ok-aefl-about
+  sha256: "33f05b6ebf8594a1941ff819d2be805e057847181dd9e82bf57b397d3c60808c"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/about.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: About Us'
+  title: About Us
+  identity_text: acts as the pass-through agency
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - governance
+  - funding
+  recheck: quarterly
+  why_relevant: The Division's mission, history, purpose as the pass-through agency for the Title II grants, and its state-funded allocations.
+- id: ok-aefl-resources-for-providers
+  sha256: "deb8f5136fab0a8b8155f15e62aead261a4eb9e4a72feeda784c4586d2bd4808"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/resources-for-providers.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Resources for Providers'
+  title: Resources for Providers
+  identity_text: For more information, please visit
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: 'The index of what the Division gives local providers: CTIMS, LACES, financial resources, forms, policies and procedures, trainings.'
+- id: ok-aefl-policies-and-procedures
+  sha256: "ae0b20ef332321847ccafd8711d3609f667eb85970f59545aefe1e3fadc94be9"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/resources-for-providers/policies-and-procedures.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Policies & Procedures'
+  title: Policies & Procedures
+  identity_text: AEFL polices and procedures
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The page that lists the Division''s policies and procedures for local providers: the grant handbook, the assessment policy, the
+    distance learning policy and the alternative assessment scale.'
+- id: ok-aefl-teacher-resources
+  sha256: "99b8375239814d9435f1676b5b9a459ef5f72f476ff347f7d781ec1baf6fe389"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/teacher-resources.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Resources for AEFL Teachers'
+  title: Resources for AEFL Teachers
+  identity_text: Resources for AEFL Teachers
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The page of resources for adult education teachers, which links the career readiness diploma documents, the supportive services
+    policy and the youth dual enrollment process.
+- id: ok-aefl-hse-testing
+  sha256: "9c59eb122cd79a2b60f70bd7b5b4c2b851f56d7f8db6d5da6c56543915163299"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/student-resources/testing.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: High School Equivalency (HSE)
+    Testing'
+  title: High School Equivalency (HSE) Testing
+  identity_text: Oklahoma is currently offering the use of two high school equivalency tests
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: How Oklahoma offers high school equivalency testing (GED and HiSET) and the rules for minors.
+- id: ok-aefl-career-readiness-diploma-page
+  sha256: "8e8e0c18a9dbe0e23b54124c7438a31f5cc306ea37c567bf62f00b9285fabc93"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/oklahoma-career-readiness-diploma.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Oklahoma Career Readiness Diploma'
+  title: Oklahoma Career Readiness Diploma
+  identity_text: Oklahoma Career Readiness Diploma
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - adult-diploma
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: The page of the state's career readiness diploma for adults, which links its rules, overview, FAQ and ordering steps.
+- id: ok-aefl-grant-competitions
+  sha256: "16c21e24544ddc8a6bf9aa33c024a1a966dd70143ef19cd9f1b6b00c616dd30d"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/grant-competitions.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Grant Competitions'
+  title: Grant Competitions
+  identity_text: The next grant cycle application will open
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The page of the Division''s grant competitions: it says when the next cycle opens.'
+- id: ok-aefl-grant-competition-page
+  sha256: "8bfd9e8d376c404303591edceb7c56b173ee8352b3541b43c81e05b4e21b2c83"
+  url: https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/grant-competitions/adult-education-family-literacy.html
+  format: html
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education & Family Literacy
+    (grant competition)'
+  title: Adult Education & Family Literacy (grant competition)
+  identity_text: federal program
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The Title II competition page: the 2022-2026 request for proposals, its directions, scoring rubric and questions and answers.'
+- id: ok-aefl-grant-management-handbook
+  sha256: "b9cab689ae0aec1e149e4c0f45027fac66cd0b022e4e166dac3e89058ace89ef"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/local-providers/policies-and-procedures/grant-mgmt-handbook.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education and Family
+    Literacy Grant Management Handbook'
+  title: Adult Education and Family Literacy Grant Management Handbook
+  identity_text: Grant Management
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  - accountability
+  - governance
+  recheck: quarterly
+  why_relevant: 'The handbook that governs a local provider''s AEFL grant: finance, reporting, assessment and distance learning.'
+- id: ok-aefl-assessment-policy
+  sha256: "28db2dec614e4f43bb58e64a5ce1c2a57e2143433e2b1673f493a81c0a494831"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/local-providers/policies-and-procedures/ok-assessment-policy.docx
+  format: docx
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: 2026-2027 Assessment Policy'
+  title: 2026-2027 Assessment Policy
+  identity_text: Need for the State Assessment Policy
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state assessment policy for AEFL programs, aligned with the National Reporting System.
+- id: ok-aefl-distance-learning-policy
+  sha256: "e759afc74dafbb22a9d43cfbdd7fd6386b0e771fcc6a6327ad5536d9dcf26a6b"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/local-providers/policies-and-procedures/distance-learning-policy.docx
+  format: docx
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Oklahoma Adult Education and
+    Literacy Distance Learning Policy'
+  title: Oklahoma Adult Education and Literacy Distance Learning Policy
+  identity_text: Distance learning is typically viewed
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The state's distance learning policy for adult education providers (updated 3/18/2020, as the file prints).
+- id: ok-aefl-alternative-assessment-scale
+  sha256: "9e2c792026ecdad9f49640565c52d8e93c7e4682d7283793538894bfd6bd8e07"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/local-providers/policies-and-procedures/alternative-assessment-scale.docx
+  format: docx
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Alternative Assessment Scale'
+  title: Alternative Assessment Scale
+  identity_text: NRS Level Equivalent
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The table that converts an alternative assessment's scores to National Reporting System levels.
+- id: ok-aefl-supportive-services-policy
+  sha256: "e24e0ae3556490779cd919fcc29a344804c25cfbf59a6732c4eb1814eb4c18d3"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/aefl-support-services-policy.docx
+  format: docx
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: AEFL Support Services Policy'
+  title: AEFL Support Services Policy
+  identity_text: AEFL Support Services Policy
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: How supportive services are provided to adult education students and who is selected to receive them.
+- id: ok-aefl-career-readiness-rules-procedures
+  sha256: "1a7702197b7f3a09491d325cd82226675308554f97ff6919126ab46fb9af0967"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/career-readiness-rules-and-procedures.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Oklahoma Career Readiness Diploma
+    (OCRD) Rules & Procedures'
+  title: Oklahoma Career Readiness Diploma (OCRD) Rules & Procedures
+  identity_text: Oklahoma Career Readiness Diploma (OCRD)
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The rules and procedures of the adult career readiness diploma.
+- id: ok-aefl-career-readiness-overview
+  sha256: "7af835178d98062d7215d24f01384c0a73a05fc75819dacfcc71772fcfee167f"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/career-readiness-diploma-overview.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Oklahoma Career Readiness Diploma
+    Overview'
+  title: Oklahoma Career Readiness Diploma Overview
+  identity_text: OKLAHOMA CAREER READINESS DIPLOMA
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - adult-diploma
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: A one-page overview of the adult career readiness diploma.
+- id: ok-aefl-career-readiness-faq
+  sha256: "96d1afd95877ca95cc884dc3e7a8e262a55c0351c58adaa59734d21b892322ba"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/career-readiness-faqs.docx
+  format: docx
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Oklahoma Career Readiness Diploma
+    FAQ'
+  title: Oklahoma Career Readiness Diploma FAQ
+  identity_text: Who is eligible for this program?
+  doc_type: policy
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Questions and answers on who may earn the adult career readiness diploma.
+- id: ok-aefl-career-readiness-order-steps
+  sha256: "e93c4c2223c9496455acd512367e9233cac52ffc605a1ff3cf61e86b6e9a6e1b"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/steps-to-order-career-readiness-diploma.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Steps to Order Your Career
+    Readiness Diploma/Transcript'
+  title: Steps to Order Your Career Readiness Diploma/Transcript
+  identity_text: Steps to Order Your Career Readiness Diploma
+  doc_type: procedure
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - adult-diploma
+  recheck: quarterly
+  why_relevant: How a graduate orders the diploma or transcript.
+- id: ok-aefl-rfp-directions-2022-26
+  sha256: "4e94424e964af7038daef1b7e60c625e7b93437ff774b088c3981cee48f4ec63"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/grant-competitions/aefl-rfp-directions.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education & Family Literacy
+    2022-2026 RFP Directions'
+  title: Adult Education & Family Literacy 2022-2026 RFP Directions
+  identity_text: RFP Directions
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The directions for the 2022-2026 Title II request for proposals; the Division's competition page links it with the 2022-2026 competition.
+- id: ok-aefl-rfp-scoring-rubric-2022-26
+  sha256: "7d8798a1169d705ca906d3690319b41298eb23659a8fc49791e9ff50d880323b"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/grant-competitions/aefl-scoring-rubric.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education & Family Literacy
+    scoring rubric'
+  title: Adult Education & Family Literacy scoring rubric
+  identity_text: Application Narrative Required Information
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The rubric by which the Title II applications were scored.
+- id: ok-aefl-rfp-qa-2022-26
+  sha256: "f1738fc84f416fad27d5bb91eca6969adc5aa524bed193f27b457334b43ba8ab"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/grant-competitions/q-and-a-grant-competition.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Grant Competition Q&A, Request
+    for Proposal 2022-2026'
+  title: Grant Competition Q&A, Request for Proposal 2022-2026
+  identity_text: Grant Competition Q&A
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The questions and answers of the 2022-2026 Title II competition; the Division's competition page links it with the 2022-2026 competition.
+- id: ok-aefl-rfp-demonstrated-effectiveness
+  sha256: "a226f1f069d1d00d6f7e2ebb566db7aa1d72fad75af59fcfbc28d5522ce0eac6"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/grant-competitions/demonstrated-effectiveness-for-consortiums.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Demonstrated Effectiveness
+    for Consortiums, Request for Proposal 2022-2026'
+  title: Demonstrated Effectiveness for Consortiums, Request for Proposal 2022-2026
+  identity_text: Demonstrated Effectiveness of Eligible Providers for Consortiums
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - funding
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: What a consortium must show to demonstrate effectiveness under 34 CFR 463.24.
+- id: ok-oac-780-35
+  sha256: "f78e211b98dd6db71252e70dcb5ed9f742f444eaa7c9f6b6340328357669e109"
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/about/rules/fy26/2026-rules.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Oklahoma Administrative Code
+    Title 780, chapter 35, Adult Education and Family Literacy (effective July 11, 2026)'
+  title: Oklahoma Administrative Code Title 780, chapter 35, Adult Education and Family Literacy (effective July 11, 2026)
+  identity_text: CHAPTER 35. ADULT EDUCATION AND FAMILY LITERACY
+  doc_type: rule
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  tags:
+  - governance
+  - funding
+  - providers
+  recheck: quarterly
+  slice:
+    section_start: CHAPTER 35. ADULT EDUCATION AND FAMILY LITERACY
+    section_end_before: END OF FILE
+  why_relevant: The Department's rules for adult education and family literacy, cut from the PDF of the whole of Title 780 (the 2026 edition,
+    effective July 11, 2026).
+- id: ok-aefl-youth-dual-enrollment
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/abe-wioa-youth-dual-enrollment-process.pdf
+  format: pdf
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: ABE/WIOA Youth Dual Enrollment
+    Process'
+  title: ABE/WIOA Youth Dual Enrollment Process
+  doc_type: procedure
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  stub: true
+  stub_reason: 'Requested once (HTTP 200, a 2.5 MB PDF). The reader refused it: pages 1 to 8 have no text layer (a scan), and there is no OCR.
+    Lift: the Division posts a text version, or OCR is added to the shared reader.'
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The process by which a youth is enrolled in adult basic education and WIOA youth services at once (the page links it from the
+    teacher resources).
+- id: ok-aefl-rfp-application-2026-30
+  url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/grant-competitions/aefl-rfp-application.docx
+  format: docx
+  citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education & Family Literacy
+    2026-2030 Request for Proposal Funding Application'
+  title: Adult Education & Family Literacy 2026-2030 Request for Proposal Funding Application
+  doc_type: grant_competition
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division
+  stub: true
+  stub_reason: 'Requested once (HTTP 200, a Word file of about 7,800 words). It is a blank grant application, which the domain pack puts out of
+    scope (grant applications); the Division''s competition page says the next cycle opens in fall 2029. Lift: the owner rules that blank applications
+    are held.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The application form of the 2026-2030 competition, a lead of the starting list (no fetched page links it).
+- id: watch-ok-plan-page
+  url: https://wioaplans.dol.gov/node/585366
+  format: html
+  citation: Oklahoma 2026 plan page on the DOL State Plan Portal
+  title: Oklahoma PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  tags:
+  - governance
+  - combined-plan
+  recheck: monthly
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Oklahoma is PYs 2026-2027 (Mod), a Combined Plan (plan node 585366; every plan document
+    carries the combined-plan tag) and the cycle each document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed
+    their addresses; none was computed) are held as 11 documents: 600186, 600471, 614721, 615006, 615291, 615576, 615861, 616146, 616431 and 618141
+    one document each, and the five nodes of the forms (616716 certifications, 617001 assurances, 617286 authorizing or certifying representative,
+    617571 and 617856 the Section 427 assurance and its pointer) merged into ok-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/
+    was requested once for the five states of wave 9 and the plan page https://wioaplans.dol.gov/node/585366 once. The plan page prints, after
+    the Title II nodes, the Vocational Rehabilitation and Combined Plan nodes of other programs; they are not Title II and were not requested.'
+- text: 'NOTICE read before holding anything from oklahoma.gov (the first page''s footer prints Policies, Accessibility and "Copyright © State
+    of Oklahoma"): the Department''s "Policies & Disclaimers" page (https://oklahoma.gov/careertech/policies.html), the State''s policy disclaimers
+    page (https://oklahoma.gov/about/policy-disclaimers.html), the Department''s Linking Policy (https://oklahoma.gov/careertech/policies/linking.html)
+    and the page the disclaimers list as "Copyright Act and Protection Acts" (https://oklahoma.gov/about/copyright-and-protection-acts.html) were
+    each requested once (HTTP 200, not held). The Linking Policy is a disclaimer of warranties about linked sites and says how to request a link;
+    the copyright page is a Digital Millennium Copyright Act notice naming the site''s operator as the agent for infringement claims. None asks
+    that the text not be copied, none asks for bulk download, and none sets a licence. The ordinary copyright footer is not such a notice.'
+- text: 'Hosts and requests (Oklahoma): wioaplans.dol.gov 16 (plan page and 15 nodes; the home page is counted once for the wave, in the Nevada
+    seed), oklahoma.gov 29 (the program''s home page, 8 more pages of it, 4 policy and notice pages, 15 PDF and Word files of the program (13 held, 2 stubs) and the rules PDF). No host refused a request.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes); the plan page is watched.'
+- text: 'Class (b), statutes: none held. The leads found Oklahoma Statutes 70 O.S. 14-130, 14-131, 3-110.1 and 5-132 only on republishers (justia,
+    law.cornell.edu); the official publisher''s address (oscn.net) was not returned, and no fetched page prints one. No address was composed.'
+- text: 'Class (c), rules: held, chapter 35 of Title 780 (OAC 780:35), cut from the Department''s PDF of the whole of Title 780 effective July
+    11, 2026 (69 pages; the chapter begins on page 67). The 2024 edition of chapter 35 as its own PDF (https://www.oklahoma.gov/content/dam/ok/en/careertech/about/rules/fy24/administrative-rules-chapter-35.pdf)
+    is an old edition and no fetched page links it; it was not requested.'
+- text: 'Class (d), policy and manuals: held: the grant management handbook, the assessment policy (2026-2027), the distance learning policy,
+    the alternative assessment scale, the supportive services policy, the career readiness diploma rules, overview, FAQ and ordering steps, and
+    the program''s 8 pages. Stub: the youth dual enrollment process (a scan). Left out, not requested: the earlier address of the handbook (https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/local-providers/19195%20AEFL%20Grant%20Management%20Handbook.pdf;
+    the page links the handbook at its current address), the State Department of Education''s FY 2013-14 adult learning handbook (https://sde.ok.gov/sites/default/files/documents/files/adult_learning_handbook_fy_13-14_revised_aug1.pdf,
+    an old edition on a former host), the leads https://www.oklahoma.gov/careertech/educators/adult-education-and-family-literacy/local-providers/forms.html
+    and https://www.oklahoma.gov/careertech/educators/adult-education-and-family-literacy/students/resources.html and https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/students
+    (forms and student resources, replaced by the pages the program''s landing page links), and the printed links https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/resources-for-providers/ctims-resources.html,
+    https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/resources-for-providers/laces.html (data systems), https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/resources-for-providers/financial-program-forms.html
+    (blank forms), https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/student-resources/classes.html (a provider locator),
+    https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/upcoming-training-events.html and https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/professional-development-videos-docs.html
+    (calendars and training videos) and https://oklahoma.gov/careertech/educators/adult-education-and-family-literacy/contact.html. Blank forms
+    and evaluation forms that the teacher resources and testing pages link were not requested: the career readiness application, employment verification
+    form, academic requirements checklist, corrective action plan, the teacher and secretary evaluation forms and the release form for minors
+    (all under https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/).'
+- text: 'Class (e), grant competitions: held: the competition pages, the 2022-2026 RFP directions, scoring rubric, questions and answers and the
+    consortium demonstrated-effectiveness guidance (the Division''s page links them with the 2022-2026 competition, and says the next cycle opens in
+    fall 2029). Stub: the 2026-2030 application (a blank grant application, out of scope).'
+- text: 'G6, the pasted-prompt scan (8-word runs shared by a node''s answer and the prompt the portal prints apart from it): item a (614721) 38;
+    item b (615006) 35, 47, 9, 8 and 133; item c (615291) 8, 15 and 15; item d (615576) 9, 21, 8, 26, 12 and 37; the Section 427 question (617571)
+    8 and its pointer (617856) 14, 8, 14, 8 and 14. No other node shares a run of 8 words; nodes 600186, 600471, 615861, 616146, 616431 and 618141
+    share none. Every answer is mirrored whole.'
+- text: 'Reader defects for corpus 1: none found. Word files carry the table alt text defect (corpus-toolkit #266), and every Word file''s note
+    says so.'
