@@ -1,0 +1,544 @@
+# Rhode Island seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 7, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Rhode Island (PYs 2024-2027, plan node 452106; the portal maps no 2026 plan for Rhode Island); the plan page printed the
+# Title II node addresses. The brief's starting addresses were leads: the Department of Elementary and Secondary Education's host answered a Cloudflare managed challenge to the one request made to it, so its page is a stub
+# at the lead's address; the General Assembly's chapter index was a lead and every section address was printed by it. Every fetched address is recorded here, as an entry, a stub, a watch entry or inside a left_out item.
+# No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ri-title-ii-plan-b5b-i
+  sha256: "a64b4643f55f5a63f1fcf685224893bbf9f6646e8d8920dec360f9c612cf2078"
+  url: https://wioaplans.dol.gov/node/468926
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition.
+- id: ri-title-ii-plan-b5b-ii
+  sha256: "2ba338d9914939e457ba1072895b9dfa7e957e8e6d6a4964650f3d2827ae0e00"
+  url: https://wioaplans.dol.gov/node/469211
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: ri-title-ii-plan-a
+  sha256: "24d215c326961bba9ad15b3ed6a1cf60cc7a46c14b298c196701474c2a999286"
+  url: https://wioaplans.dol.gov/node/490301
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: ri-title-ii-plan-b
+  sha256: "cf8224cdede02a3486e4d69924240a605389e968e4fc2887b2dee37f4b5e1ca7"
+  url: https://wioaplans.dol.gov/node/490586
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: ri-title-ii-plan-c
+  sha256: "69cfd186389927d91983d722d97ae5fd19c997276b6ae0ecf425913f54dfb25f"
+  url: https://wioaplans.dol.gov/node/490871
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: ri-title-ii-plan-d
+  sha256: "fac544c3afc460fce9da2e9c432baf9dcf08910cf4b5ec3429c79295ca89de91"
+  url: https://wioaplans.dol.gov/node/491156
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: ri-title-ii-plan-e1
+  sha256: "dc896b39ccbdadad65b2516a90eeb87a4ec7a29569db772cd8e5448d6b8753a6"
+  url: https://wioaplans.dol.gov/node/491441
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: ri-title-ii-plan-e2
+  sha256: "2466948674ba97c11aea179ad1c4c4a8f9a982740c9c91203c67eff26bc41e71"
+  url: https://wioaplans.dol.gov/node/491726
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: ri-title-ii-plan-f
+  sha256: "008a69f3cdf0fed32113465af49c4546672508a8cbe751e2928e80e74d4421d6"
+  url: https://wioaplans.dol.gov/node/492011
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: ri-title-ii-plan-forms
+  sha256: "e4554674f5da046943ff4a10419c00d1f07998f61c11e14bfb7e6a5c3eb5ce5d"
+  url: https://wioaplans.dol.gov/node/492296
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492581
+  - https://wioaplans.dol.gov/node/492866
+  - https://wioaplans.dol.gov/node/493151
+  - https://wioaplans.dol.gov/node/578756
+  - https://wioaplans.dol.gov/node/579041
+  - https://wioaplans.dol.gov/node/579326
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492296, 492581,
+    492866, 493151, 578756, 579041, 579326.'
+- id: ri-title-ii-plan-indicators
+  sha256: "283984bf2730096a05831dd7c4b02fe3156af5d0f0d1ff366f367a5e39269357"
+  url: https://wioaplans.dol.gov/node/493436
+  format: html
+  citation: Rhode Island WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Rhode Island PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: ri-gl-16-63-1
+  sha256: "19df26be6c0bfc22e8bbd52dcb5f3d385b71cf81520fd0c5396ad18da5a60df9"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-1.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-1
+  title: R.I. Gen. Laws § 16-63-1, Short title
+  identity_text: § 16-63-1. Short title.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 1 of the Adult Education Act (chapter 63 of Title 16), Short title.
+- id: ri-gl-16-63-2
+  sha256: "91f6590ce21d206f592901a5fa9f4a704a85199ab48c11a5c98b227a841b28d3"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-2.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-2
+  title: R.I. Gen. Laws § 16-63-2, Legislative findings and policy
+  identity_text: § 16-63-2. Legislative findings and policy.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 2 of the Adult Education Act (chapter 63 of Title 16), Legislative findings and policy.
+- id: ri-gl-16-63-3
+  sha256: "b786e8cbc949cfffdbdca9c7226dedb7426186bc9bc7a6ee42d864f3370d72a9"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-3.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-3
+  title: R.I. Gen. Laws § 16-63-3, Definitions
+  identity_text: § 16-63-3. Definitions.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 3 of the Adult Education Act (chapter 63 of Title 16), Definitions.
+- id: ri-gl-16-63-4
+  sha256: "a42212a4e42ce1bf08caf893ef940a9cf90bd1c854eb6fdc940196a684f064b2"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-4.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-4
+  title: R.I. Gen. Laws § 16-63-4, Rights of adults
+  identity_text: § 16-63-4. Rights of adults.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 4 of the Adult Education Act (chapter 63 of Title 16), Rights of adults.
+- id: ri-gl-16-63-5
+  sha256: "6143ffe2f3a5ae8a431dbb614be69a410f33d7b02acbbd8e63efed2b62c2f8ce"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-5.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-5
+  title: R.I. Gen. Laws § 16-63-5, Categories of adult education programs and service
+  identity_text: § 16-63-5. Categories of adult education programs and service.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - providers
+  recheck: monthly
+  why_relevant: Section 5 of the Adult Education Act (chapter 63 of Title 16), Categories of adult education programs and service.
+- id: ri-gl-16-63-6
+  sha256: "6fa1b75500ad6c0e96994b662251fb4104f33a54950720b336dfcb69911c3e75"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-6.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-6
+  title: R.I. Gen. Laws § 16-63-6, Office of adult education — Coordinator
+  identity_text: § 16-63-6. Office of adult education — Coordinator.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 6 of the Adult Education Act (chapter 63 of Title 16), Office of adult education — Coordinator.
+- id: ri-gl-16-63-7
+  sha256: "22366a060c72891cb7746f63497a74e1b11def72991b3572d58a2f7cdf60cd07"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-7.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-7
+  title: R.I. Gen. Laws § 16-63-7, Functions of office
+  identity_text: § 16-63-7. Functions of office.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 7 of the Adult Education Act (chapter 63 of Title 16), Functions of office.
+- id: ri-gl-16-63-8
+  sha256: "06da541c4b81ac36f090dd1fa18a0e06c88d617bc46aba4641a9711038ae52c0"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-8.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-8
+  title: R.I. Gen. Laws § 16-63-8, State plan for adult education
+  identity_text: § 16-63-8. State plan for adult education.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  - accountability
+  recheck: monthly
+  why_relevant: Section 8 of the Adult Education Act (chapter 63 of Title 16), State plan for adult education.
+- id: ri-gl-16-63-9
+  sha256: "ba113f7bcf622712a6fd945cd557db0eed90f5256d5af0d6e7db2a14dfec77ff"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-9.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-9
+  title: R.I. Gen. Laws § 16-63-9, Delivery system
+  identity_text: § 16-63-9. Delivery system.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - providers
+  recheck: monthly
+  why_relevant: Section 9 of the Adult Education Act (chapter 63 of Title 16), Delivery system.
+- id: ri-gl-16-63-10
+  sha256: "9526da5f3c7fb4e6e49c9716461d6991fded052c28d9e84a6d7a4f17204b46e0"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-10.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-10
+  title: R.I. Gen. Laws § 16-63-10, Community education
+  identity_text: § 16-63-10. Community education.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - providers
+  recheck: monthly
+  why_relevant: Section 10 of the Adult Education Act (chapter 63 of Title 16), Community education.
+- id: ri-gl-16-63-11
+  sha256: "fe9bda4b7a8316d08e3c0cf977e47d31366a245a3bc904e71cdfb72c6bafb814"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-11.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-11
+  title: R.I. Gen. Laws § 16-63-11, Cooperative agreements
+  identity_text: § 16-63-11. Cooperative agreements.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 11 of the Adult Education Act (chapter 63 of Title 16), Cooperative agreements.
+- id: ri-gl-16-63-12
+  sha256: "5ace4c85a90cce7d75c457dbfdd3baec5e52e7ff1bf8639b7f321c589f20e9eb"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-12.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-12
+  title: R.I. Gen. Laws § 16-63-12, Study of adult basic education entitlement
+  identity_text: § 16-63-12. Study of adult basic education entitlement.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 12 of the Adult Education Act (chapter 63 of Title 16), Study of adult basic education entitlement.
+- id: ri-gl-16-63-13
+  sha256: "36bec8362e5c93efa7be8635ef2ea0cba4b263bedaa2bd553a91d8963624525d"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-13.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-13
+  title: R.I. Gen. Laws § 16-63-13, Adult education financing
+  identity_text: § 16-63-13. Adult education financing.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: Section 13 of the Adult Education Act (chapter 63 of Title 16), Adult education financing.
+- id: ri-gl-16-63-14
+  sha256: "48dd81faa2ba7731668a7b7a5082789a84423e2d1caad40eb9d18d2345349c35"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-14.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-14
+  title: R.I. Gen. Laws § 16-63-14, Appropriations of state funds
+  identity_text: § 16-63-14. Appropriations of state funds.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: Section 14 of the Adult Education Act (chapter 63 of Title 16), Appropriations of state funds.
+- id: ri-gl-16-63-15
+  sha256: "ad7bc0f414089539ca310c292814ae3e051358e3a550fd66ed33dbb25593bdbc"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-15.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-15
+  title: R.I. Gen. Laws § 16-63-15, Local support
+  identity_text: § 16-63-15. Local support.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: Section 15 of the Adult Education Act (chapter 63 of Title 16), Local support.
+- id: ri-gl-16-63-16
+  sha256: "5a35d71eded0d31d8eddf338ed13a0d33e21372635286ba5dfdb0de2472ac2d5"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-16.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-16
+  title: R.I. Gen. Laws § 16-63-16, Severability
+  identity_text: § 16-63-16. Severability.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 16 of the Adult Education Act (chapter 63 of Title 16), Severability.
+- id: ri-gl-16-63-17
+  sha256: "ff269eefa2d63ea4f1c398376cfd59735f91523e621a227bf771d30804ecd46e"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-17.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-17
+  title: R.I. Gen. Laws § 16-63-17, Liberal construction of chapter required
+  identity_text: § 16-63-17. Liberal construction of chapter required.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: Section 17 of the Adult Education Act (chapter 63 of Title 16), Liberal construction of chapter required.
+- id: ri-gl-16-63-18
+  sha256: "c8ec4fb6f6e7d6c1dec6941870ffbcd5ec5007f1cc0d4b330be53379b5273319"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/16-63-18.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-63-18
+  title: R.I. Gen. Laws § 16-63-18, High school equivalency testing
+  identity_text: § 16-63-18. High school equivalency testing.
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: Section 18 of the Adult Education Act (chapter 63 of Title 16), High school equivalency testing. The section on the state's selection
+    of the high school equivalency tests and the waiver of their fees.
+- id: ri-ride-adult-education-ged
+  url: https://ride.ri.gov/GED
+  format: html
+  citation: 'Rhode Island Department of Elementary and Secondary Education, web page: Adult Education and GED'
+  title: Adult Education and GED
+  doc_type: policy
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education
+  tags:
+  - hse
+  - accountability
+  - learner-eligibility
+  stub: true
+  stub_reason: 'The host ride.ri.gov answered this corpus''s fetcher with a Cloudflare managed challenge (HTTP 403): the one request this build
+    made to it (https://ride.ri.gov/GED, a lead) was challenged on the Python client and again on the curl transport the fetcher falls back to,
+    on 2026-12-15 UTC; corpus 1 recorded the same challenge from www.ride.ri.gov. Nothing else was done to get past it. Lift: the Department confirms
+    how it wants an automated reader to reach its pages, or the owner rules that the host may be fetched another way.'
+  why_relevant: The Department's Adult Education and GED page (title as the search lead gave it; the lead says it lists the assessment, enrollment
+    and goal-setting policies).
+- id: watch-ri-plan-page
+  url: https://wioaplans.dol.gov/node/452106
+  format: html
+  citation: Rhode Island 2024 plan page on the DOL State Plan Portal
+  title: Rhode Island PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (17) held as 11 documents.'
+- id: watch-ri-gl-16-63-index
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/INDEX.htm
+  format: html
+  citation: Rhode Island General Laws, Title 16 chapter 63 (Adult Education), index of sections
+  title: Chapter 63 Adult Education, Index of Sections
+  doc_type: procedure
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (General Laws, Title 16 chapter 63)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The General Assembly''s index of the sections of the Adult Education Act: a new, amended or repealed section shows here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Rhode Island is PYs 2024-2027, a Combined Plan (plan node 452106, badge "Combined");
+    the portal''s home page maps 2016, 2018, 2022 and 2024 for Rhode Island and no 2020 or 2026 plan, so this is the newest the portal shows and
+    the cycle each document records is "PYs 2024-2027". Its 17 Title II nodes (the plan page printed their addresses; none was computed) are held
+    as 11 documents: 468926, 469211, 490301, 490586, 490871, 491156, 491441, 491726, 492011 and 493436 one document each, and the seven nodes
+    of the forms (492296 certifications, 492581 assurances, 492866 authorizing or certifying representative, and 493151, 578756, 579041 and 579326
+    the four questions of the Section 427 statement) merged into ri-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/ was
+    requested once for the five states of wave 7 (it is recorded in the Maine seed; its bytes are not held) and the plan page https://wioaplans.dol.gov/node/452106
+    once.'
+- text: 'Hosts and requests (Rhode Island): wioaplans.dol.gov 18 (the plan page and 17 nodes; the home page is counted in the Maine seed), webserver.rilegislature.gov
+    19 (the chapter index and its 18 sections), ride.ri.gov 1. Every request to the portal and to the General Assembly was made once and answered
+    HTTP 200; the General Assembly''s pages print no footer and no notice against copying. The one request to the Department of Elementary and
+    Secondary Education (the Adult Education and GED page, a lead; the stub ri-ride-adult-education-ged), was answered with a Cloudflare managed
+    challenge, HTTP 403: the fetcher''s curl transport (the toolkit''s ADR-0018 route for a challenged host) was used as shipped and was challenged
+    too, so the fetcher raised "Challenge". Corpus 1 recorded a Cloudflare managed challenge from www.ride.ri.gov and a plain 403 from gwb.ri.gov
+    (the Governor''s Workforce Board, which is not on any list here), and the supervisor''s note for this wave allows one request to such a host,
+    so nothing more was requested from ride.ri.gov or www.ride.ri.gov. The body of the 403 is not held.'
+- text: 'Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged; Section 427 is four question nodes in this plan); the
+    plan page is watched.'
+- text: 'Class (b), statutes: held, all 18 sections of chapter 63 of Title 16 of the General Laws, the Adult Education Act (16-63-1 to 16-63-18,
+    one document per section because the General Assembly publishes one page a section and no page for the chapter), from the addresses the chapter''s
+    index printed; 16-63-18 is high school equivalency testing. The index''s note points to Title 16 chapter 97 (the Board of Education Act),
+    which is not adult education by subject and was not requested. No statute on the education of adults in custody has an address a fetched page
+    prints.'
+- text: 'Class (c), rules: none held. The leads found no rule of the Department or the Secretary of State on adult education or equivalency, and
+    no fetched page prints an address for one (16-63-18(b) directs the board to adopt a fee waiver rule; no address is known). Lift: the Department
+    or the Secretary of State prints an address for the rule.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: one stub, the Department''s Adult Education and GED page (the lead says
+    it lists the assessment, enrollment and goal-setting policies); its own links to those policies are not known, so none is stubbed. Not requested
+    (a lead only): the ALP fiscal reimbursement guidance FAQs of March 2022 on the same host (an old edition, an FAQ, a class the owner''s G3
+    default leaves out; its address has spaces in it as the lead gave it). Lift: the owner rules that the Department''s host may be fetched or
+    the Department confirms how it wants an automated reader to reach its pages.'
+- text: 'Class (e), the Title II grant competition: none found at an address a fetched page prints; the lead found a press release about funded
+    providers, which is not the competition page. Lift: as for class (d).'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints
+    apart from it): item c (node 490871) shares one run of 46 words with its prompt, item f (492011) one of 9 and the indicators (493436) one
+    of 8; the other nodes that print a prompt share no run of 8 words, and the four nodes that print no prompt apart from the heading (468926,
+    469211, 491441, 491726) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The General Assembly''s pages are LexisNexis exports whose head holds the XML namespace declarations; they
+    are read from the body by the shared HTML reader.'
