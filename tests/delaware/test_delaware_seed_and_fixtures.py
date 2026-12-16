@@ -53,7 +53,13 @@ def test_the_prison_education_chapter_and_the_request_for_proposals_are_the_held
 
 def test_the_departments_pages_that_refused_are_stubs_that_name_the_challenge_and_what_would_lift_it():
     stubs = [e for e in seed()["sources"] if e["url"].split("/")[2] == "education.delaware.gov"]
-    assert len(stubs) == 2 and all(e["stub"] and e["issuing_body"] and "Cloudflare managed challenge" in e["stub_reason"] and "Lift:" in e["stub_reason"] for e in stubs)
+    assert sorted(e["id"] for e in stubs) == ["de-doe-adult-basic-education-ged", "de-doe-groves-adult-high-school", "de-doe-prison-education"]
+    assert all(e["stub"] and e["issuing_body"] and "Cloudflare managed challenge" in e["stub_reason"] and "Lift:" in e["stub_reason"] for e in stubs)
+
+
+def test_the_left_out_notes_do_not_say_the_one_requested_page_was_not_requested_or_cite_a_brief():
+    text = " ".join(x["text"] for x in seed()["left_out"])
+    assert "Adult Education landing and" not in text and "supervisor" not in text
 
 
 def test_the_rule_whose_only_address_is_the_archives_is_a_stub_and_nothing_is_held_from_the_archive():

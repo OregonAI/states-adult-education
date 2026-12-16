@@ -267,7 +267,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: The Department's page on high school equivalency testing (title as the search lead gave it).
@@ -285,7 +285,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: The Department's page on equivalency testing for students 16 and 17 (title as the search lead gave it); in scope by ruling G1.
@@ -302,7 +302,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: The Bureau's assessment and data collection policy appendix (the search lead names it as 2023 and says to check for a newer edition).
@@ -320,7 +320,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: A Title II grant competition document of the Bureau of Adult Education (RFP BAE-2023-002, adult diploma, as the search lead named
@@ -339,7 +339,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: A Title II grant competition document of the Bureau of Adult Education (RFP BAE-2023-003, integrated education and training and
@@ -359,7 +359,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: A Title II grant competition document of the Bureau of Adult Education (RFP BAE-2023-001, addendum 2, as the search lead named
@@ -378,7 +378,7 @@ sources:
   stub: true
   stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
     landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
-    The supervisor''s note for this wave allows one request to such a host, so this address (a search lead, whose title is the lead''s and was
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
     not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
     automated reader to reach its documents.'
   why_relevant: A Title II grant competition document of the Bureau of Adult Education (Adult education expanded access, federal funds, as the
@@ -441,7 +441,7 @@ left_out:
     and to the General Court was made once and answered HTTP 200 and none printed a notice against copying (the General Court''s pages print no
     footer at all). The one request to the Department of Education, https://www.education.nh.gov/adulted (the Bureau of Adult Education landing
     page, a lead), answered HTTP 403 ("Refused"; the fetcher raised the refusal and its curl transport was not used, since no challenge was reported);
-    corpus 1 recorded a plain 403 from the same host on 2026-12-04 and the supervisor''s note for this wave allows one request to such a host,
+    corpus 1 recorded a plain 403 from the same host on 2026-12-04 and this build''s rule is one request to a host that refuses or challenges it,
     so nothing more was requested from education.nh.gov or from the same Department under its other host name (https://education.nh.gov/...):
     the leads for its pages, the Bureau''s appendix and the grant competition documents are stubs at the leads'' own addresses, which were not
     requested and whose titles are the leads'', not read. The body of the 403 is not held.'

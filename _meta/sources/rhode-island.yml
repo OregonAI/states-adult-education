@@ -517,7 +517,7 @@ left_out:
     Secondary Education (the Adult Education and GED page, a lead; the stub ri-ride-adult-education-ged), was answered with a Cloudflare managed
     challenge, HTTP 403: the fetcher''s curl transport (the toolkit''s ADR-0018 route for a challenged host) was used as shipped and was challenged
     too, so the fetcher raised "Challenge". Corpus 1 recorded a Cloudflare managed challenge from www.ride.ri.gov and a plain 403 from gwb.ri.gov
-    (the Governor''s Workforce Board, which is not on any list here), and the supervisor''s note for this wave allows one request to such a host,
+    (the Governor''s Workforce Board, which is not on any list here), and this build''s rule is one request to a host that refuses or challenges it,
     so nothing more was requested from ride.ri.gov or www.ride.ri.gov. The body of the 403 is not held.'
 - text: 'Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged; Section 427 is four question nodes in this plan); the
     plan page is watched.'

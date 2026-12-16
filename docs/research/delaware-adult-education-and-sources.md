@@ -8,7 +8,7 @@ Dated 2026-12-15 (UTC). Every fetch was made through `src/ingest.py` `make_fetch
 
 ## 2. Counts, hosts and the reconciliation
 
-21 seed entries: 13 documents (title_ii_plan 11, statute 1, grant_competition 1), 6 stubs (policy 2, rule 1, grant_competition 3), 2 watched pages; the `left_out` list records every fetched address.
+22 seed entries: 13 documents (title_ii_plan 11, statute 1, grant_competition 1), 7 stubs (policy 3, rule 1, grant_competition 3), 2 watched pages; the `left_out` list records every fetched address.
 
 | Host | Requests | Statuses |
 |---|---|---|
@@ -28,7 +28,7 @@ The portal's home page maps Delaware plans for 2016 to 2026; the newest is **PYs
 - (a) Title II plan items: held, 11 documents from 15 nodes.
 - (b) Statutes: 14 Del. C. chapter 24 (Prison Educational Unit). Chapter 1 subchapter III (the state's assessment and diploma sections) was fetched and left out as general K-12 (G13).
 - (c) Rules: none held as in force; rule 915 (James H. Groves High School) is a stub because its only address is the archive's.
-- (d) Policy and manuals: two stubs on the Department's challenged host.
+- (d) Policy and manuals: three stubs on the Department's challenged host (ABE and GED, Groves, prison education).
 - (e) Grant competition: the request for proposals DOE26008-ABE held (contract term July 1, 2026 to June 30, 2030); three blank appendices stubbed by type.
 
 ## 5. G6, the pasted-prompt scan
@@ -43,5 +43,5 @@ Item d (615421) shares runs of 10, 8 and 8 words with its prompt, the Section 42
 ## 7. Owner decisions this state raised
 
 1. Whether the Department's host (Cloudflare managed challenge on every request, as in corpus 1) may be fetched another way, or the Department asked how it wants an automated reader to reach its adult education pages.
-2. Whether rule 915 may be held from the archive copy (the supervisor's rule forbids it as current) or the live address of the rule be supplied.
+2. Whether rule 915 may be held from the archive copy (this build holds nothing from the archive as current) or the live address of the rule be supplied.
 3. Whether the three blank subgrant appendices should be held (stubbed by type under G8).

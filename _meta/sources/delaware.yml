@@ -306,6 +306,23 @@ sources:
     and this address (a search lead, whose title is the lead''s and was not read) was not requested. Lift: the Department confirms how it wants
     an automated reader to reach its pages, or the owner rules that the host may be fetched another way.'
   why_relevant: The Department's page on the adult high school diploma at the James H. Groves High School (title as the search lead gave it).
+- id: de-doe-prison-education
+  url: https://education.delaware.gov/families/college-career-life/prison-education
+  format: html
+  citation: 'Delaware Department of Education, web page: Prison Education'
+  title: Prison Education
+  doc_type: policy
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - corrections
+  stub: true
+  stub_reason: 'The host education.delaware.gov answered this corpus''s fetcher with a Cloudflare managed challenge (HTTP 403): the one request
+    this build made to it (the Adult Education landing page, a lead) was challenged on the Python client and again on the curl transport the fetcher
+    falls back to, on 2026-12-15 UTC; corpus 1 recorded the same challenge on every request to the host. Nothing else was done to get past it,
+    and this address (a search lead, whose title is the lead''s and was not read) was not requested. Lift: the Department confirms how it wants
+    an automated reader to reach its pages, or the owner rules that the host may be fetched another way.'
+  why_relevant: The Department's page on the education of adults in custody (in scope by ruling G2; title as the search lead gave it).
 - id: de-doe-rule-915
   url: https://archive.regulations.delaware.gov/AdminCode/title14/900/915.shtml
   format: html
@@ -320,8 +337,7 @@ sources:
   - learner-eligibility
   stub: true
   stub_reason: 'The only address the leads give for this rule is on archive.regulations.delaware.gov, an archive of the Administrative Code whose
-    banner (as the lead records it) says the live rules system started on 2025-05-19; the supervisor''s note for this wave forbids holding anything
-    from the archive as current, and no fetched page prints the rule''s address on the live site (the lead''s archive address was not requested).
+    banner (as the lead records it) says the live rules system started on 2025-05-19; this build holds nothing from the archive as current, and no fetched page prints the rule''s address on the live site (the lead''s archive address was not requested).
     Lift: an official page prints the live address of rule 915, or the owner rules that the archive copy may be held.'
   why_relevant: The Department's rule on the James H. Groves High School, the state's adult high school (title as the search lead gave it).
 - id: watch-de-plan-page
@@ -367,7 +383,7 @@ left_out:
     of links and the PDF prints no notice against copying. The one request to the Department of Education, https://education.delaware.gov/families/college-career-life/adult-education/
     (the Adult Education landing page, a lead), was answered with a Cloudflare managed challenge, HTTP 403: the fetcher''s curl transport (the
     toolkit''s ADR-0018 route for a challenged host) was used as shipped and was challenged too, so the fetcher raised "Challenge". Corpus 1 recorded
-    the same challenge on every request to this host, and the supervisor''s note for this wave allows one request to such a host, so nothing more
+    the same challenge on every request to this host, and this build''s rule is one request to a host that refuses or challenges it, so nothing more
     was requested from education.delaware.gov: the leads for its pages are stubs at the leads'' own addresses, which were not requested and whose
     titles are the leads'', not read. The body of the 403 is not held.'
 - text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
@@ -380,14 +396,14 @@ left_out:
     adult basic education program or the equivalency certificate by title.'
 - text: 'Class (c), rules: none held as in force. 14 DE Admin. Code 915 (James H. Groves High School, the state''s adult high school) is a stub:
     the only addresses the leads give for it are on archive.regulations.delaware.gov, an archive whose banner (as the lead records it) says the
-    live rules system started on 2025-05-19, and the supervisor''s note for this wave forbids holding anything from the archive as current; no
+    live rules system started on 2025-05-19, and this build holds nothing from the archive as current (the archive is a superseded copy of the Code); no
     fetched page prints its address on the live site (the Code''s pages and the Department''s host, which refused, are the pages that could).
     14 DE Admin. Code 505 (graduation requirements and diplomas, archive, an old edition) is general K-12 diploma rule, left out under G13 and
     not requested. The leads'' archive copy of the 2023 final order on 915 (the Register) was not requested. Lift: an official page prints the
     live address of rule 915.'
 - text: 'Class (d), policy, manuals and other sub-statutory documents: stubs only, all at the leads'' addresses on the Department''s host that
-    refused: the Adult Basic Education and GED page and the page on the James H. Groves adult high school diploma. Not requested (a lead only,
-    same host): the Department''s Adult Education landing and prison education pages and the FY23 Adult Education Annual Report PDF (a report,
+    refused: the Adult Basic Education and GED page, the page on the James H. Groves adult high school diploma and the prison education page. Not requested (a lead only,
+    same host): the prison education page is a stub (de-doe-prison-education), and the FY23 Adult Education Annual Report PDF (a report,
     not an instrument). Lift: the owner rules that the Department''s host may be fetched another way, or the Department confirms how it wants
     an automated reader to reach its pages.'
 - text: 'Class (e), the Title II grant competition: held, the request for proposals DOE26008-ABE (Adult Education Services, 78 pages, issued by

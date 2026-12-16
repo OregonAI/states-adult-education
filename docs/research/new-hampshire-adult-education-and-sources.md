@@ -16,7 +16,7 @@ Dated 2026-12-15 (UTC). Every fetch was made through `src/ingest.py` `make_fetch
 | `gc.nh.gov`, `www.gc.nh.gov` | 5 (rule chapter, two statute sections, two tables of contents) | 200 each |
 | `www.education.nh.gov` | 1 (the Bureau of Adult Education landing page, a lead) | **403, refused** |
 
-**Reconciliation: fetched 22, recorded 22.** The 403 is the only refusal; corpus 1 recorded the same refusal on 2026-12-04, so, as the supervisor's note allows one request to such a host, nothing more was requested from the Department.
+**Reconciliation: fetched 22, recorded 22.** The 403 is the only refusal; corpus 1 recorded the same refusal on 2026-12-04, so, as this build's rule is one request to a host that refuses or challenges it, nothing more was requested from the Department.
 
 ## 3. The plan held
 
