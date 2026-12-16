@@ -3,10 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-e1
-title: 'Iowa''s adult education and literacy team is committed to the required state leadership activities
-  and has identified a number of areas in which services are being provided through technical assistance
-  or through targeted training. Funds under section 222(a)(2) will not exceed more than 12.5 percent of
-  the AEFLA funds. Activities that support the required leadership activities include:'
+title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities
+  under section 223 of WIOA
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
 authority_level: ''
@@ -42,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Iowa's adult education and literacy team is committed to the required state leadership activities and has identified a number of areas in which services are being provided through technical assistance or through targeted training. Funds under section 222(a)(2) will not exceed more than 12.5 percent of the AEFLA funds. Activities that support the required leadership activities include: (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1)
+# e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1)
 
 ## At a glance
 

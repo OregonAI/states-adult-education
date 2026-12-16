@@ -3,13 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-f
-title: 'PDE Division of Adult Education will establish agency performance outcome measures and targets
-  for monitoring, assessment, and evaluation of local programs. The agency performance measures will encompass
-  those outcomes on which adult education and literacy activities have the greatest and most direct impact:
-  measurable skill gains, including educational functioning level gain, attainment of a high school equivalency
-  credential, and transition to postsecondary education or training. In addition, the division will establish
-  targets for employment in the second quarter after exit and median earnings in the second quarter after
-  exit.'
+title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
 authority_level: ''
@@ -46,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# PDE Division of Adult Education will establish agency performance outcome measures and targets for monitoring, assessment, and evaluation of local programs. The agency performance measures will encompass those outcomes on which adult education and literacy activities have the greatest and most direct impact: measurable skill gains, including educational functioning level gain, attainment of a high school equivalency credential, and transition to postsecondary education or training. In addition, the division will establish targets for employment in the second quarter after exit and median earnings in the second quarter after exit. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f)
+# f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V)) (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f)
 
 ## At a glance
 

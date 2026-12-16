@@ -3,19 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-e2
-title: 'AEI will work with grantees to evaluate professional learning needs at the start of the grant
-  cycle. Depending on grantee needs, professional learning may include: the use of instructional technology;
-  developing content and models for integrated education and training and career pathways; developing
-  and implementing programs that meet the State adjusted levels of performance; the development and implementation
-  of a system to assist in the transition from adult education to postsecondary education, including linkages
-  with postsecondary educational institutions or institutions of higher education; integration of literacy
-  and English language instruction with occupational skill training; activities to promote workplace adult
-  education and literacy activities.; incorporating standards into lesson planning; the content of occupational
-  and industry skill standards widely used by business and industry in Colorado; developing and piloting
-  of strategies for improving teacher quality and retention; developing and implementing programs and
-  services to meet the needs of adult learners with learning disabilities or English language learners.
-  . AEI will use State Leadership funds to deliver online professional learning through the Colorado WIOA
-  Moodle.'
+title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities
+  under section 223 of WIOA, if applicable
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
 authority_level: ''
@@ -52,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# AEI will work with grantees to evaluate professional learning needs at the start of the grant cycle. Depending on grantee needs, professional learning may include: the use of instructional technology; developing content and models for integrated education and training and career pathways; developing and implementing programs that meet the State adjusted levels of performance; the development and implementation of a system to assist in the transition from adult education to postsecondary education, including linkages with postsecondary educational institutions or institutions of higher education; integration of literacy and English language instruction with occupational skill training; activities to promote workplace adult education and literacy activities.; incorporating standards into lesson planning; the content of occupational and industry skill standards widely used by business and industry in Colorado; developing and piloting of strategies for improving teacher quality and retention; developing and implementing programs and services to meet the needs of adult learners with learning disabilities or English language learners. . AEI will use State Leadership funds to deliver online professional learning through the Colorado WIOA Moodle. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.2)
+# e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.2)
 
 ## At a glance
 

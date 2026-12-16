@@ -3,11 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-c
-title: The North Carolina Community College System Office’s College and Career Readiness Department (CCR)
-  releases Requests for Proposals (RFP) for Section 225 Corrections and Other Institutionalized Individuals
-  using the same timeline and guidelines as Section 231 and Section 243. The current awards were competed
-  in the 2021-2025 grant cycle. The next competition for all sections will be released in Spring 2025
-  for the 2025-2029 grant cycle.
+title: c. Corrections Education and other Education of Institutionalized Individuals
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item c
 authority_level: ''
@@ -43,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The North Carolina Community College System Office’s College and Career Readiness Department (CCR) releases Requests for Proposals (RFP) for Section 225 Corrections and Other Institutionalized Individuals using the same timeline and guidelines as Section 231 and Section 243. The current awards were competed in the 2021-2025 grant cycle. The next competition for all sections will be released in Spring 2025 for the 2025-2029 grant cycle. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item c)
+# c. Corrections Education and other Education of Institutionalized Individuals (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item c)
 
 ## At a glance
 

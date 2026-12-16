@@ -53,3 +53,10 @@ def test_the_sources_with_no_printed_address_are_named_in_left_out_and_there_is_
     flat = " ".join(" ".join(item["text"] for item in seed()["left_out"]).split())
     for needle in ("Notice of Funding Opportunity", "Iowa Assessment Policy", "Employment and Training Hub", "Class (a)", "Class (b)", "Class (c)", "Class (d)", "Class (e)", "G6", "Reader defects"):
         assert needle in flat
+
+
+def test_iowa_code_84a_19_is_requested_at_the_briefs_dated_address_and_the_lapse_is_recorded():
+    entry = next(e for e in seed()["sources"] if e["id"] == "ia-code-84a-19")
+    assert entry["url"] == "https://www.legis.iowa.gov/docs/code/2026/84A.19.pdf"
+    text = SEED.read_text(encoding="utf-8")
+    assert "composed by the builder" in text and "/docs/code/84A.19.pdf" in text

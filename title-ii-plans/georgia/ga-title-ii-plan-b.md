@@ -3,7 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: georgia
 id: ga-title-ii-plan-b
-title: Local Activities
+title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
 doc_type: title_ii_plan
 citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
 authority_level: ''
@@ -43,7 +43,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Local Activities (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b)
+# b. Adult Education and Literacy Activities (Section 203 of WIOA) (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b)
 
 ## At a glance
 

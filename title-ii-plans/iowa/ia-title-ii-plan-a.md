@@ -3,10 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-a
-title: Iowa adopted and implemented standards-based instruction to promote the quality of and improve
-  adult education and literacy outcomes and to support learner success in adult education, postsecondary
-  education or training, and employment. Providers facilitate participant progress by aligning curriculum
-  and instruction with standards and by participating in relevant professional development.
+title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
 authority_level: ''
@@ -42,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Iowa adopted and implemented standards-based instruction to promote the quality of and improve adult education and literacy outcomes and to support learner success in adult education, postsecondary education or training, and employment. Providers facilitate participant progress by aligning curriculum and instruction with standards and by participating in relevant professional development. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a)
+# a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I)) (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a)
 
 ## At a glance
 

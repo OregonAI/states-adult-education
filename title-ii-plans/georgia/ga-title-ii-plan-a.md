@@ -3,7 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: georgia
 id: ga-title-ii-plan-a
-title: Aligning of Content Standards
+title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
 doc_type: title_ii_plan
 citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
 authority_level: ''
@@ -40,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Aligning of Content Standards (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a)
+# a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I)) (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a)
 
 ## At a glance
 

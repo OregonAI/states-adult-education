@@ -3,23 +3,10 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-b5b-ii
-title: IWD will use internal processes to ensure that there is direct and equitable access to the grant
-  funds. All currently funded providers and all other identified eligible agencies receive a grant or
-  contract application notification by email. This includes all known community-based organizations, community
-  colleges, libraries, literacy councils, public housing authorities, and any other provider that is eligible
-  pursuant to Section 203(5). An announcement is posted on the Iowa Grants website at http://www.iowagrants.gov/
-  and a press release will be issued to further reach potential interested parties. In addition, IWD provides
-  application information at conferences, workshops, and other activities attended by potential providers.
-  IWD requires all eligible providers for Sections 225, 231 and 243 to use the same application process.
-  This ensures that all applications are evaluated using the same rubric and scoring criteria. Statewide
-  leadership activities are provided through contracted service providers in compliance with state contracting
-  requirements. IWD ensures that all eligible providers have direct and equitable access to apply for
-  grants or contracts. It also ensures that the same grant or contract announcement, application, and
-  proposal process is used for all eligible providers through the grant management system. During the
-  initial period of the grant submission process, any eligible agency that contacts IWD with an interest
-  in participating will be provided the information needed. IWD believes that these approaches meet the
-  requirements specified in AEFLA and is satisfied that every effort is made to ensure direct and equitable
-  access.
+title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all
+  eligible providers to apply and compete for funds and how the eligible agency will ensure that it is
+  using the same grant or contract announcement and application procedure for all eligible providers [(WIOA
+  Title II Section 231(c)(1)-(2)].
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
 authority_level: ''
@@ -56,7 +43,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# IWD will use internal processes to ensure that there is direct and equitable access to the grant funds. All currently funded providers and all other identified eligible agencies receive a grant or contract application notification by email. This includes all known community-based organizations, community colleges, libraries, literacy councils, public housing authorities, and any other provider that is eligible pursuant to Section 203(5). An announcement is posted on the Iowa Grants website at http://www.iowagrants.gov/ and a press release will be issued to further reach potential interested parties. In addition, IWD provides application information at conferences, workshops, and other activities attended by potential providers. IWD requires all eligible providers for Sections 225, 231 and 243 to use the same application process. This ensures that all applications are evaluated using the same rubric and scoring criteria. Statewide leadership activities are provided through contracted service providers in compliance with state contracting requirements. IWD ensures that all eligible providers have direct and equitable access to apply for grants or contracts. It also ensures that the same grant or contract announcement, application, and proposal process is used for all eligible providers through the grant management system. During the initial period of the grant submission process, any eligible agency that contacts IWD with an interest in participating will be provided the information needed. IWD believes that these approaches meet the requirements specified in AEFLA and is satisfied that every effort is made to ensure direct and equitable access. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii)
+# III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)]. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii)
 
 ## At a glance
 

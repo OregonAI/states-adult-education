@@ -3,15 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-f
-title: 'The Colorado Department of Education Office of Adult Education Initiatives (AEI) will assess the
-  quality of sub-grant recipients through ongoing grantee monitoring and oversight. AEI will conduct risk
-  assessment, data validation and desk, virtual and on-site monitoring as needed and in accordance with
-  materials approved by the Office of Career, Technical and Adult Education. Quality will be evaluated
-  through program visits, performance reports, and on-site program monitoring. Additionally, the grantees’
-  ability to meet the federally negotiated performance targets will be reviewed. Grantees must provide
-  data from all enrolled adult learners, progress measures attained by all learners that have attended
-  at least 12 hours of instruction. Documented progress of student performance measures must include at
-  a minimum:'
+title: f. Assessing Quality
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item f
 authority_level: ''
@@ -48,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The Colorado Department of Education Office of Adult Education Initiatives (AEI) will assess the quality of sub-grant recipients through ongoing grantee monitoring and oversight. AEI will conduct risk assessment, data validation and desk, virtual and on-site monitoring as needed and in accordance with materials approved by the Office of Career, Technical and Adult Education. Quality will be evaluated through program visits, performance reports, and on-site program monitoring. Additionally, the grantees’ ability to meet the federally negotiated performance targets will be reviewed. Grantees must provide data from all enrolled adult learners, progress measures attained by all learners that have attended at least 12 hours of instruction. Documented progress of student performance measures must include at a minimum: (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item f)
+# f. Assessing Quality (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item f)
 
 ## At a glance
 

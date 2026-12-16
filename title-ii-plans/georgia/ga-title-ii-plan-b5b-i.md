@@ -3,7 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: georgia
 id: ga-title-ii-plan-b5b-i
-title: Distribution
+title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title
+  II funds.
 doc_type: title_ii_plan
 citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
 authority_level: ''
@@ -41,7 +42,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Distribution (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i)
+# III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds. (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i)
 
 ## At a glance
 

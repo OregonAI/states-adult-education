@@ -3,10 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-c
-title: Each eligible agency using funds provided under Programs for Corrections Education and Other Institutionalized
-  Individuals to carry out a program for criminal offenders within a correctional institution must give
-  priority to serving individuals who are likely to leave the correctional institution within 5 years
-  of participation in the program.
+title: c. Corrections Education and other Education of Institutionalized Individuals
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item c
 authority_level: ''
@@ -43,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Each eligible agency using funds provided under Programs for Corrections Education and Other Institutionalized Individuals to carry out a program for criminal offenders within a correctional institution must give priority to serving individuals who are likely to leave the correctional institution within 5 years of participation in the program. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item c)
+# c. Corrections Education and other Education of Institutionalized Individuals (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item c)
 
 ## At a glance
 

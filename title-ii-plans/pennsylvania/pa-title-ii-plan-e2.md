@@ -3,12 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-e2
-title: As described in the prior section, the overarching goal of PDE’s investment of State leadership
-  funds is to support a system of professional development and technical assistance to ensure a high-quality
-  adult education system that aligns with the goals of the State, Regional, and Local Plans to meet the
-  needs of workers and employers in the Commonwealth. The system emphasizes program improvement based
-  on data and high-quality research-based technical assistance and professional development opportunities
-  that promote such program improvement.
+title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities
+  under section 223 of WIOA, if applicable
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
 authority_level: ''
@@ -45,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# As described in the prior section, the overarching goal of PDE’s investment of State leadership funds is to support a system of professional development and technical assistance to ensure a high-quality adult education system that aligns with the goals of the State, Regional, and Local Plans to meet the needs of workers and employers in the Commonwealth. The system emphasizes program improvement based on data and high-quality research-based technical assistance and professional development opportunities that promote such program improvement. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2)
+# e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2)
 
 ## At a glance
 

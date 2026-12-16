@@ -3,9 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-e1
-title: 'The North Carolina Community College’s College and Career Readiness program (CCR) will use state
-  leadership funds to carry out the following required state leadership activities under section 223 of
-  WIOA:'
+title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities
+  under section 223 of WIOA
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.1
 authority_level: ''
@@ -41,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The North Carolina Community College’s College and Career Readiness program (CCR) will use state leadership funds to carry out the following required state leadership activities under section 223 of WIOA: (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.1)
+# e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.1)
 
 ## At a glance
 

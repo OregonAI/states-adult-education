@@ -153,3 +153,16 @@ def test_the_forms_cite_only_when_every_node_is_in_them(tmp_path):
     states.check_identity(FORMS_SRC, portal(raw), "html")
     with pytest.raises(ValueError, match="not the cited"):
         states.check_identity(FORMS_SRC, portal(CERTS), "html")
+
+
+# ---- effective dates ---------------------------------------------------------------------------------------------------------------
+
+def test_a_policy_section_prints_its_effective_date_and_the_hook_reads_only_that_line():
+    section = states.to_text(H400, "pdf", "policy", jurisdiction=J, host="www.pa.gov")
+    assert states.effective_date(section, "policy", J) == "2023-06-09"
+
+
+def test_effective_immediately_is_no_date_and_an_issued_date_is_not_an_effective_date():
+    assert states.effective_date("Policy H.100\nIssued: October 12, 2016\nEffective:    Immediately\n", "policy", J) is None
+    assert states.effective_date("Replaces the section issued October 12, 2016\nEffective July 1, 2026, TABE will end.\n", "policy", J) is None
+    assert states.effective_date("Effective:   July 1, 2026\n", "policy", J) == "2026-07-01"

@@ -3,21 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-b5b-i
-title: 'The NC Community College System (NCCCS), College and Career Readiness (CCR) office will allocate
-  AEFLA funds for multiyear awards for four years with a re-application process for continued funding
-  in year two, three, and four for grantees. The NCCCS, CCR office will compete for funds separately for
-  sections 231, 225, and 243. NCCCS office has a formal Request for Proposal (RFP) process that ensures
-  all eligible providers have direct and equitable access to apply for grant and contract (section 231(c)(1)
-  of WIOA 34 CFR. All three applications will use the same review process. The RFP process includes screening
-  for program’s demonstrated effectiveness and past effectiveness. Additionally, the RFP includes a process
-  for Local Workforce Development Boards to determine whether programs are consistent with the approved
-  local workforce development plan (section 107(d)(11)(B)(i)(I) of WIOA and 34 CFR. An eligible provider
-  must demonstrate past effectiveness by providing performance data on its record in improving the skills
-  of eligible individuals who are basic skills deficient in the content domains of reading, mathematics,
-  and English language acquisition. An eligible provider must also provide information regarding its outcomes
-  for participants related to employment, attainment of secondary school diploma or its recognized equivalent,
-  and transition to postsecondary education and training, per federal regulations 34 CFR 463.24. An eligible
-  provider must demonstrate past effectiveness in two ways:'
+title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title
+  II funds.
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i
 authority_level: ''
@@ -54,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The NC Community College System (NCCCS), College and Career Readiness (CCR) office will allocate AEFLA funds for multiyear awards for four years with a re-application process for continued funding in year two, three, and four for grantees. The NCCCS, CCR office will compete for funds separately for sections 231, 225, and 243. NCCCS office has a formal Request for Proposal (RFP) process that ensures all eligible providers have direct and equitable access to apply for grant and contract (section 231(c)(1) of WIOA 34 CFR. All three applications will use the same review process. The RFP process includes screening for program’s demonstrated effectiveness and past effectiveness. Additionally, the RFP includes a process for Local Workforce Development Boards to determine whether programs are consistent with the approved local workforce development plan (section 107(d)(11)(B)(i)(I) of WIOA and 34 CFR. An eligible provider must demonstrate past effectiveness by providing performance data on its record in improving the skills of eligible individuals who are basic skills deficient in the content domains of reading, mathematics, and English language acquisition. An eligible provider must also provide information regarding its outcomes for participants related to employment, attainment of secondary school diploma or its recognized equivalent, and transition to postsecondary education and training, per federal regulations 34 CFR 463.24. An eligible provider must demonstrate past effectiveness in two ways: (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i)
+# III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i)
 
 ## At a glance
 

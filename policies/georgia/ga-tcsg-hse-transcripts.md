@@ -22,7 +22,11 @@ conversion_notes: Text taken from the main content of the Technical College Syst
   per paragraph or list item, a table row on one line with its cells separated by a vertical bar). The
   site's header, search form, footer and sidebar are not read, and an image prints as its alternative
   text. Links are read as their text; the address a link goes to is not in the text. Text the page folds
-  under an "Expand" heading is in the page's bytes and is read in order with the rest.
+  under an "Expand" heading is in the page's bytes and is read in order with the rest; the screen-reader-only
+  label "Expand" the page sets inside each such heading is not read. A row of tab labels the page sets
+  as separate inline elements (for example "HOPE HSE Grant Information", "Eligibility Requirements", "Completing
+  an Application") is read as one line with the labels run together and no space between them, as the
+  reader joins adjoining inline elements.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -59,7 +63,7 @@ DiplomaSender.com
 Find a College
 High-Demand Careers
 GAfutures
-STEP-BY-STEP TRANSCRIPT & DIPLOMA ORDERING INFORMATIONExpand
+STEP-BY-STEP TRANSCRIPT & DIPLOMA ORDERING INFORMATION
 Moving forward all transcript and diploma requests should be sent to DiplomaSender.
 1. Visit DiplomaSender.com
 2. Select “Register”
@@ -72,7 +76,7 @@ OR
 - NO
   - Select Third Party or State Government or Corrections
   - Follow the prompts
-MORE INFORMATION ABOUT DIPLOMASENDERExpand
+MORE INFORMATION ABOUT DIPLOMASENDER
 Self-Service Available
 - Use the online portal to request transcripts and diplomas
 - Delivery Method – Email, US Postal Service (1st Class/Priority)
@@ -97,4 +101,4 @@ GED® and the GED Testing Service® are registered trademarks of the American Co
 
 ## Curator notes
 
-Text taken from the main content of the Technical College System of Georgia's page (the page's own menu of sibling pages where it prints one, its heading and the blocks under it, one line per paragraph or list item, a table row on one line with its cells separated by a vertical bar). The site's header, search form, footer and sidebar are not read, and an image prints as its alternative text. Links are read as their text; the address a link goes to is not in the text. Text the page folds under an "Expand" heading is in the page's bytes and is read in order with the rest.
+Text taken from the main content of the Technical College System of Georgia's page (the page's own menu of sibling pages where it prints one, its heading and the blocks under it, one line per paragraph or list item, a table row on one line with its cells separated by a vertical bar). The site's header, search form, footer and sidebar are not read, and an image prints as its alternative text. Links are read as their text; the address a link goes to is not in the text. Text the page folds under an "Expand" heading is in the page's bytes and is read in order with the rest; the screen-reader-only label "Expand" the page sets inside each such heading is not read. A row of tab labels the page sets as separate inline elements (for example "HOPE HSE Grant Information", "Eligibility Requirements", "Completing an Application") is read as one line with the labels run together and no space between them, as the reader joins adjoining inline elements.

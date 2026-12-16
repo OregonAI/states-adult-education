@@ -3,15 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-b
-title: PDE Division of Adult Education held a full and open competition in spring 2022 for Section 231
-  Adult Basic Education Direct Service grants for a five-year grant cycle from July 1, 2022, to June 30,
-  2027. The division will conduct another full and open competition for a five-year grant cycle for Title
-  II Section 231 funds in early 2027 for grants to be awarded July 1, 2027. The division will ensure that
-  the competition is held in accordance with 34 CFR 463 subpart C. The content of the section 231 grant
-  applications will address the thirteen considerations in 34 CFR 463.20(d) and seven requirements in
-  34 CFR 463.22, as well as additional priorities determined by PDE. Eligible providers will be required
-  to demonstrate clear alignment of proposed activities and services to the strategies and goals of the
-  Local Plans for the areas to be served.
+title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
 authority_level: ''
@@ -51,7 +43,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# PDE Division of Adult Education held a full and open competition in spring 2022 for Section 231 Adult Basic Education Direct Service grants for a five-year grant cycle from July 1, 2022, to June 30, 2027. The division will conduct another full and open competition for a five-year grant cycle for Title II Section 231 funds in early 2027 for grants to be awarded July 1, 2027. The division will ensure that the competition is held in accordance with 34 CFR 463 subpart C. The content of the section 231 grant applications will address the thirteen considerations in 34 CFR 463.20(d) and seven requirements in 34 CFR 463.22, as well as additional priorities determined by PDE. Eligible providers will be required to demonstrate clear alignment of proposed activities and services to the strategies and goals of the Local Plans for the areas to be served. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b)
+# b. Adult Education and Literacy Activities (Section 203 of WIOA) (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b)
 
 ## At a glance
 

@@ -3,10 +3,9 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-b5b-ii
-title: The Colorado Department of Education (CDE) Office of Adult Education Initiatives (AEI) will ensure
-  direct and equitable access to grants and contracts and will use the same grant or contract process
-  for all eligible providers in the state. All applicants follow a detailed request for applications (RFA),
-  and each application is evaluated by a team of trained reviewers and AEI staff.
+title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all
+  eligible providers to apply and compete for funds and how the eligible agency will ensure that it is
+  using the same grant or contract announcement and application procedure for all eligible providers.
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
 authority_level: ''
@@ -44,7 +43,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The Colorado Department of Education (CDE) Office of Adult Education Initiatives (AEI) will ensure direct and equitable access to grants and contracts and will use the same grant or contract process for all eligible providers in the state. All applicants follow a detailed request for applications (RFA), and each application is evaluated by a team of trained reviewers and AEI staff. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii)
+# III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii)
 
 ## At a glance
 

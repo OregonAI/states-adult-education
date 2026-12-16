@@ -3,7 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-f
-title: North Carolina will use the following strategies to assess the quality of providers and programs.
+title: f. Assessing Quality
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item f
 authority_level: ''
@@ -39,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# North Carolina will use the following strategies to assess the quality of providers and programs. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item f)
+# f. Assessing Quality (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item f)
 
 ## At a glance
 

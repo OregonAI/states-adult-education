@@ -3,15 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-a
-title: In 2014, Colorado began a standards-based instruction initiative to promote the quality of adult
-  education and family literacy outcomes to prepare learners for success in adult education, postsecondary
-  education, employment, and the educational advancement of their children. The AEI office officially
-  adopted the College and Career Readiness Standards (CCRS) and the English Language Proficiency (ELP)
-  standards as frameworks to prepare Adult Education and Family Literacy Act (AEFLA)-funded programs for
-  the new demands of high school equivalency exams. This adoption also aligns with the Colorado Academic
-  Standards. Statewide adoption of the CCRS promotes the explicit goal to equip students with the skills
-  and knowledge needed for success in postsecondary education, employment, and beyond. AEI provides technical
-  assistance on an as-needed basis to grantees for standards implementation.
+title: a. Aligning of Content Standards
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item a
 authority_level: ''
@@ -48,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# In 2014, Colorado began a standards-based instruction initiative to promote the quality of adult education and family literacy outcomes to prepare learners for success in adult education, postsecondary education, employment, and the educational advancement of their children. The AEI office officially adopted the College and Career Readiness Standards (CCRS) and the English Language Proficiency (ELP) standards as frameworks to prepare Adult Education and Family Literacy Act (AEFLA)-funded programs for the new demands of high school equivalency exams. This adoption also aligns with the Colorado Academic Standards. Statewide adoption of the CCRS promotes the explicit goal to equip students with the skills and knowledge needed for success in postsecondary education, employment, and beyond. AEI provides technical assistance on an as-needed basis to grantees for standards implementation. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item a)
+# a. Aligning of Content Standards (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item a)
 
 ## At a glance
 

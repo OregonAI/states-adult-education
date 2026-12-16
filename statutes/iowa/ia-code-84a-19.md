@@ -8,7 +8,7 @@ doc_type: statute
 citation: Iowa Code 84A.19
 authority_level: ''
 issuing_body: Iowa General Assembly (Iowa Code)
-source_url: https://www.legis.iowa.gov/docs/code/84A.19.pdf
+source_url: https://www.legis.iowa.gov/docs/code/2026/84A.19.pdf
 source_format: pdf
 retrieved: '2026-12-15'
 source_sha256: 3bb6c9385746083f5838abd36d7b1f79cdedea11ceb5d13eca2376df705c0b50

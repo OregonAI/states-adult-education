@@ -5,21 +5,11 @@
 # Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order); slice (two rules cut from the one PDF of the whole Code).
 sources:
 - id: nc-title-ii-plan-b5b-i
+  sha256: "23c4b16f74869e1c76b697fddec8196469c06ed6ff7668696f4c3ee1aabd9f22"
   url: https://wioaplans.dol.gov/node/468881
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i
-  title: 'The NC Community College System (NCCCS), College and Career Readiness (CCR) office will allocate AEFLA funds for multiyear
-    awards for four years with a re-application process for continued funding in year two, three, and four for grantees. The NCCCS,
-    CCR office will compete for funds separately for sections 231, 225, and 243. NCCCS office has a formal Request for Proposal (RFP)
-    process that ensures all eligible providers have direct and equitable access to apply for grant and contract (section 231(c)(1)
-    of WIOA 34 CFR. All three applications will use the same review process. The RFP process includes screening for program’s demonstrated
-    effectiveness and past effectiveness. Additionally, the RFP includes a process for Local Workforce Development Boards to determine
-    whether programs are consistent with the approved local workforce development plan (section 107(d)(11)(B)(i)(I) of WIOA and 34 CFR.
-    An eligible provider must demonstrate past effectiveness by providing performance data on its record in improving the skills of
-    eligible individuals who are basic skills deficient in the content domains of reading, mathematics, and English language acquisition.
-    An eligible provider must also provide information regarding its outcomes for participants related to employment, attainment of
-    secondary school diploma or its recognized equivalent, and transition to postsecondary education and training, per federal regulations
-    34 CFR 463.24. An eligible provider must demonstrate past effectiveness in two ways:'
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -32,13 +22,13 @@ sources:
   why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
     section 231 competition. North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-b5b-ii
+  sha256: "a1c5e4445e784039aaa1594a9069efd54985ad89e70de2b1beb38112941c361c"
   url: https://wioaplans.dol.gov/node/469166
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
-  title: 'The NCCCS will require all eligible providers’ use the same application process for sections 231, 225, and 243. All three
-    programs will use the same grant application and process. The RFP process standardizes the announcement of requests for proposal
-    (RFP), application and review process so that the same process is used for all eligible providers. Funds will be allocated through
-    a competitive Request for Proposal (RFP) to eligible providers who may be the following but not limited to:'
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -51,16 +41,11 @@ sources:
   why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
     North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-a
+  sha256: "8c64dfe238cef7afb6c0de60509fbabd8fadf7307b8c9b6f3f47440f2df20f06"
   url: https://wioaplans.dol.gov/node/490256
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item a
-  title: The state of North Carolina adopted the North Carolina Community College System College and Career Readiness Adult Education
-    Standards in 2010. In April 2013, when the Office of Career, Technical, and Adult Education (OCTAE) introduced the College and Career
-    Readiness Standards for Adult Education, the NCCCS College and Career Readiness Adult Education Standards were reviewed and aligned
-    to reflect the new OCTAE standards. At that time, the standards were renamed, “The NCCC Adult Education Content Standards” (NCCCAECS).
-    NC requires that all adult education instruction be aligned to the NCCC Adult Education Content Standards. NC requires that English
-    language instruction be aligned to the OCTAE English Language Proficiency Standards for Adult Education (ELPS). The ELPS outline
-    language demands across academic areas that must be developed for success in postsecondary and occupational training.
+  title: a. Aligning of Content Standards
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -71,14 +56,11 @@ sources:
   recheck: quarterly
   why_relevant: The state's alignment of its content standards (item a). North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-b
+  sha256: "0aac08684eb2e99859b3b55c976524040d4fe503e3d75265de47f1ca89a76b38"
   url: https://wioaplans.dol.gov/node/490541
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item b
-  title: 'The North Carolina Community College System Office''s College and Career Readiness Department will run all competitions (231,
-    225, and 243), in accordance with 34 CFR 463 subpart C. Requests for Proposals (RFP) for the following sections will be released
-    on a 4-year grant cycle: Adult Education and Family Literacy (231), Integrated English Literacy and Civics Education (243), and
-    Corrections and Other Institutionalized Individuals (225). The current awards were competed in the 2021-2025 release. The next competition
-    for funds will be released in Spring 2025 for the 2025-2029 grant cycle.'
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -93,13 +75,11 @@ sources:
   why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). North Carolina's
     is a Unified State Plan.
 - id: nc-title-ii-plan-c
+  sha256: "6c2d1ba1a5a2167917fe35c2e4835343ba510e37a20f42a49628f6e85288c1c7"
   url: https://wioaplans.dol.gov/node/490826
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item c
-  title: The North Carolina Community College System Office’s College and Career Readiness Department (CCR) releases Requests for Proposals
-    (RFP) for Section 225 Corrections and Other Institutionalized Individuals using the same timeline and guidelines as Section 231
-    and Section 243. The current awards were competed in the 2021-2025 grant cycle. The next competition for all sections will be released
-    in Spring 2025 for the 2025-2029 grant cycle.
+  title: c. Corrections Education and other Education of Institutionalized Individuals
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -111,13 +91,11 @@ sources:
   why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). North
     Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-d
+  sha256: "903dbb1de32daaedc2918faa3626ec26f0ebca6163d038de8eb74f8ef143304e"
   url: https://wioaplans.dol.gov/node/491111
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item d
-  title: Describe how the eligible agency will, using the considerations specified in section 231(e) of WIOA and in accordance with
-    34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated English Literacy and Civics Education (IELCE) programs
-    under section 243 of WIOA. Describe how adult English language learners, including professionals with degrees and credentials in
-    their native countries, are served in IELCE programs.
+  title: d. Integrated English Literacy and Civics Education Program
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -128,11 +106,11 @@ sources:
   recheck: quarterly
   why_relevant: The state's IELCE program item (item d). North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-e1
+  sha256: "574dbeac603aa376f223685faa9fd0537487b3cf30f84a83cbc7984c02a510aa"
   url: https://wioaplans.dol.gov/node/491396
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.1
-  title: 'The North Carolina Community College’s College and Career Readiness program (CCR) will use state leadership funds to carry
-    out the following required state leadership activities under section 223 of WIOA:'
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -143,12 +121,11 @@ sources:
   recheck: quarterly
   why_relevant: Required state leadership activities under section 223 (item e.1). North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-e2
+  sha256: "b4758e21ce27f6d7c2f24960e1004b747798bfc409a306523380375aa3ffba51"
   url: https://wioaplans.dol.gov/node/491681
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.2
-  title: College and Career Readiness (CCR) will use funds to carry out permissible state leaderships activities to support statewide
-    initiatives to promote the purpose of this title to include the development and implementation of technology applications, translation
-    technology, and distance education, including professional development to support the use of instructional technology.
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -159,10 +136,11 @@ sources:
   recheck: quarterly
   why_relevant: Permissible state leadership activities under section 223 (item e.2). North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-f
+  sha256: "c10c8556fbed16ad0ff13823e1746163347f2bea8b4ce80bf1cc4f1fe9021292"
   url: https://wioaplans.dol.gov/node/491966
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item f
-  title: North Carolina will use the following strategies to assess the quality of providers and programs.
+  title: f. Assessing Quality
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -173,6 +151,7 @@ sources:
   recheck: quarterly
   why_relevant: How the state assesses the quality of its providers (item f). North Carolina's is a Unified State Plan.
 - id: nc-title-ii-plan-forms
+  sha256: "14a7d204624ca37df3b47d62a4844cef5fdd6fc8ecfd1fd6e4907949967a1ae7"
   url: https://wioaplans.dol.gov/node/492251
   bundle_urls:
   - https://wioaplans.dol.gov/node/492536
@@ -197,10 +176,11 @@ sources:
     the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
     nodes are 492251, 492536, 492821, 493106, 578711, 578996 and 579281. North Carolina''s is a Unified State Plan.'
 - id: nc-title-ii-plan-indicators
+  sha256: "de7745cb9fdcc2804c86a24f1449987b1ff64b3159e24cdea05d2cc227275fc1"
   url: https://wioaplans.dol.gov/node/493391
   format: html
   citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, performance indicators
-  title: Performance indicators table
+  title: Adult Education and Literacy Program Performance Indicators
   identity_text: North Carolina PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: north-carolina
@@ -212,6 +192,7 @@ sources:
   why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. North Carolina's is a Unified
     State Plan.
 - id: nc-sbccc-1d-200
+  sha256: "4be980770fe55ed91f30be023cd383827d81640e1d865604728ff070170e3a5c"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/ENTIRE-CODE-01NOV26-2.pdf
   format: pdf
   citation: State Board of Community Colleges Code, 1D SBCCC subchapter 200 (Basic Skills)
@@ -235,6 +216,7 @@ sources:
     enrolment and eligibility, program classification, faculty, the basic skills plan, education services for minors, assessment, program
     monitoring, basic skills plus and the driver''s eligibility certificate.'
 - id: nc-sbccc-1e-500
+  sha256: "4be980770fe55ed91f30be023cd383827d81640e1d865604728ff070170e3a5c"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/ENTIRE-CODE-01NOV26-2.pdf
   format: pdf
   citation: State Board of Community Colleges Code, 1E SBCCC subchapter 500 (Adult High School Equivalency Test Fees)
@@ -254,6 +236,7 @@ sources:
   why_relevant: The State Board's rule on the uniform fee a student pays for an adult high school equivalency test given at a community
     college, and how colleges deposit it.
 - id: nc-aefla-providers-guide
+  sha256: "24f61baabeba52158820d9cfc61dfba960c1b724f3b883f51e19f958db5d75a7"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/10/2026-27-North-Carolina-AEFLA-Providers-Guide.docx
   format: docx
   citation: North Carolina Community College System (System Office), 2026-2027 Adult Education Providers' Guide (October 2026)
@@ -273,6 +256,7 @@ sources:
   why_relevant: 'The System Office''s guide to running a funded adult education program for 2026-27: WIOA overview, the program''s structure,
     funding, the instructional programs, data and reporting, monitoring and the policies providers follow.'
 - id: nc-assessment-manual
+  sha256: "79f38e82fbbd18e0ae474f59942e343c4930ec3950750ade31ff97bb62d54dbe"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/08/2026-2027-Adult-Education-Assessment-Manual.pdf
   format: pdf
   citation: North Carolina Community College System (System Office), North Carolina Adult Education Assessment Manual 2026-2027
@@ -291,6 +275,7 @@ sources:
   why_relevant: 'The state''s assessment policy for adult education: which NRS-approved assessments are used, pre-testing and post-testing,
     placement and the reporting the federal measures rest on.'
 - id: nc-guidance-release-memo
+  sha256: "04348a804c795ccbdb52d2aef0ce3d8aa6780b886336cb39cef4b15bd687c816"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/10/2026-27-AEFLA-Guidance-Documents-Release-Memo.pdf
   format: pdf
   citation: North Carolina Community College System (System Office), memorandum of October 15, 2026, Updated Adult Education Guidance
@@ -306,6 +291,7 @@ sources:
   recheck: quarterly
   why_relevant: The System Office's memorandum that releases the revised 2026-27 guidance documents and the date they take effect.
 - id: nc-ahs-implementation-guide
+  sha256: "f230c748471db164a570379e7bd1af6168a1bcf865e09d4f981aae8709acee17"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/06/2024-AHS-Implementation-Guide.pdf
   format: pdf
   citation: North Carolina Community College System (System Office), Adult High School Implementation Guide 2024
@@ -323,6 +309,7 @@ sources:
   why_relevant: The policies and procedures that govern an Adult High School program, the diploma issued with a local public school
     unit.
 - id: nc-mphse-operating-guidelines
+  sha256: "ef77f25abba35f89d6555c6fe824838594451231e9a34d660a209933e21402e5"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/12/MPHSE-Diploma-Program-Operating-Guidelines_corrected-11.18.2026.docx
   format: docx
   citation: North Carolina Community College System (System Office), Multiple Pathways to High School Equivalency (MPHSE) Diploma Program
@@ -341,6 +328,7 @@ sources:
   why_relevant: 'The operating guidelines for the alternative route to a high school equivalency diploma the State Board approved: eligible
     students, content areas, credit determination and management documents.'
 - id: nc-transition-to-success-manual
+  sha256: "f13508c9e6d2c2ffab56d3826987c5f0c089b77f776edb5d487356fa987aec19"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/06/Transition_Manual_Updated_2025.pdf
   format: pdf
   citation: North Carolina Community College System (System Office), Transition to Success Implementation Manual (updated 2025)
@@ -357,6 +345,7 @@ sources:
   why_relevant: The manual for the Transition English and Math courses colleges offer through College and Career Readiness to prepare
     students for curriculum and continuing education programs.
 - id: nc-federal-programs-monitoring-guide
+  sha256: "666aadd3a9912b1044f836db44269582e01c7b518047724c265921faf5f883d7"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/Federal_Monitoring_Guide_2026_27_Numbered_Evidence-3.docx
   format: docx
   citation: North Carolina Community College System (System Office), Federal Programs Monitoring and Compliance Guide, Program Year

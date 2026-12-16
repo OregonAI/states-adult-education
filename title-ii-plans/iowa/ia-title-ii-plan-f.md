@@ -3,11 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-f
-title: 'Iowa Workforce Development (IWD) assesses the quality of Adult Education and Family Literacy Act
-  (AEFLA) funded providers on an annual and ongoing basis, including: professional development evaluations
-  and reports; on site and desktop monitoring; program status updates; monthly performance reviews; and
-  quarterly financial reviews. The results of these assessments provide the basis for program improvement
-  actions and plans.'
+title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
 authority_level: ''
@@ -43,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Iowa Workforce Development (IWD) assesses the quality of Adult Education and Family Literacy Act (AEFLA) funded providers on an annual and ongoing basis, including: professional development evaluations and reports; on site and desktop monitoring; program status updates; monthly performance reviews; and quarterly financial reviews. The results of these assessments provide the basis for program improvement actions and plans. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f)
+# f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V)) (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f)
 
 ## At a glance
 

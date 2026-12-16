@@ -53,5 +53,13 @@ def notes(src, fmt, text):
     return None
 
 
+DOCX_ALT_TEXT = frozenset({"co-state-assessment-policy"})
+
+# Word files whose tables carry alt text that the toolkit's reader prints (the test beside the state's tests derives this set from the snapshot).
+DOCX_ALT_TEXT_NOTE = (" A table's alt text (the caption and the description Word stores with it, which Word does not show on "
+                      "the page) is read as the file's own text: the toolkit's reader prints the two run together with no "
+                      "space, in the table's place (corpus-toolkit #266).")
+
+
 def extra_notes(src, fmt, text, eff, version):
-    return t2.bundle_note(src)
+    return t2.bundle_note(src) + (DOCX_ALT_TEXT_NOTE if fmt == "docx" and src["id"] in DOCX_ALT_TEXT else "")

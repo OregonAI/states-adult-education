@@ -3,16 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-a
-title: Pennsylvania’s content standards for adult education are in full alignment with State-adopted challenging
-  academic contents standards. The Pennsylvania State Board of Education adopted the Pennsylvania Core
-  Standards in November 2013. The standards went into effect March 1, 2014. PDE, Division of Adult Education
-  began formal Statewide implementation of the College and Career Readiness Standards for Adult Education
-  (CCRS) during PY 2014-15. Prior to implementation of the CCRS, Division of Adult Education staff completed
-  a crosswalk of the CCRS to the Pennsylvania Core Standards. All items included in the CCRS are also
-  in the Pennsylvania Core Standards; in many cases, the wording of the standards is identical. In PY
-  2016-17, PDE Division of Adult Education began implementation of the English Language Proficiency Standards
-  (ELPS) as a means to make the CCRS accessible to English language learners. The ELPS are integrated
-  with and support the use of the CCRS.
+title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
 authority_level: ''
@@ -49,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Pennsylvania’s content standards for adult education are in full alignment with State-adopted challenging academic contents standards. The Pennsylvania State Board of Education adopted the Pennsylvania Core Standards in November 2013. The standards went into effect March 1, 2014. PDE, Division of Adult Education began formal Statewide implementation of the College and Career Readiness Standards for Adult Education (CCRS) during PY 2014-15. Prior to implementation of the CCRS, Division of Adult Education staff completed a crosswalk of the CCRS to the Pennsylvania Core Standards. All items included in the CCRS are also in the Pennsylvania Core Standards; in many cases, the wording of the standards is identical. In PY 2016-17, PDE Division of Adult Education began implementation of the English Language Proficiency Standards (ELPS) as a means to make the CCRS accessible to English language learners. The ELPS are integrated with and support the use of the CCRS. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a)
+# a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I)) (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a)
 
 ## At a glance
 

@@ -3,6 +3,9 @@
 General Assembly on palegis.us) read whole by the shared reader. The Pennsylvania Code host (pacodeandbulletin.gov) prints a notice against reproduction for profit, so no document is held from it."""
 from __future__ import annotations
 
+import datetime
+import re
+
 from src import html_reader as hr
 from src import title_ii_plan as t2
 
@@ -50,8 +53,16 @@ def check_identity(src, text, what_is):
     return False
 
 
+_EFFECTIVE = re.compile(r"^Effective:\s+([A-Z][a-z]+ \d{1,2}, \d{4})\s*$", re.M)
+
+
 def effective_date(text, doc_type):
-    """A plan item and a page print none; a PDF prints its revision date in the page's own form ("rev. 7/1/26" is on the Division's index, not in the file), so none is recorded."""
+    """A plan item and a page print none. A policy manual section prints its own line `Effective:  <Month D, YYYY>`, or `Effective:  Immediately` (no date: None). Only that line is read: the
+    shared label reader would take, on a section that replaces an earlier one, the earlier section's "issued" date."""
+    if doc_type == "title_ii_plan":
+        return None
+    if m := _EFFECTIVE.search(text):
+        return datetime.datetime.strptime(m.group(1), "%B %d, %Y").date().isoformat()
     return None
 
 

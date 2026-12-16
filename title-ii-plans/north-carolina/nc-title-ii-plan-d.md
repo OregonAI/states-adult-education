@@ -3,11 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-d
-title: Describe how the eligible agency will, using the considerations specified in section 231(e) of
-  WIOA and in accordance with 34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated
-  English Literacy and Civics Education (IELCE) programs under section 243 of WIOA. Describe how adult
-  English language learners, including professionals with degrees and credentials in their native countries,
-  are served in IELCE programs.
+title: d. Integrated English Literacy and Civics Education Program
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item d
 authority_level: ''
@@ -43,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Describe how the eligible agency will, using the considerations specified in section 231(e) of WIOA and in accordance with 34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated English Literacy and Civics Education (IELCE) programs under section 243 of WIOA. Describe how adult English language learners, including professionals with degrees and credentials in their native countries, are served in IELCE programs. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item d)
+# d. Integrated English Literacy and Civics Education Program (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item d)
 
 ## At a glance
 

@@ -13,7 +13,7 @@ source_url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/
 source_format: pdf
 retrieved: '2026-12-15'
 source_sha256: b8aa71528cd4fefbfd168017bf2e8fe9d46d916b7de02ee0ad5417f32946121e
-effective_date: null
+effective_date: '2026-07-01'
 source_version: ''
 status: current
 content_mode: verbatim

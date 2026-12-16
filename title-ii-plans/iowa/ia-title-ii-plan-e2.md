@@ -3,12 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-e2
-title: Iowa's adult education and literacy team uses funds made available under section 222 (a)(2) to
-  provide activities such as the operation of professional development programs; the provision of technology
-  assistance; program improvement and support; alignment studies with standards and competencies, incorporating
-  21st century skills; and promoting workplace adult education and literacy activities. Additional supported
-  activities include coordination with other agencies to increase enrollment and successful completion
-  in adult education programs and linkages with post-secondary institutions.
+title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities
+  under section 223 of WIOA, if applicable
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
 authority_level: ''
@@ -44,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Iowa's adult education and literacy team uses funds made available under section 222 (a)(2) to provide activities such as the operation of professional development programs; the provision of technology assistance; program improvement and support; alignment studies with standards and competencies, incorporating 21st century skills; and promoting workplace adult education and literacy activities. Additional supported activities include coordination with other agencies to increase enrollment and successful completion in adult education programs and linkages with post-secondary institutions. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2)
+# e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2)
 
 ## At a glance
 

@@ -3,7 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-indicators
-title: Performance indicators table
+title: Adult Education and Literacy Program Performance Indicators
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
 authority_level: ''
@@ -39,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Performance indicators table (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators)
+# Adult Education and Literacy Program Performance Indicators (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators)
 
 ## At a glance
 

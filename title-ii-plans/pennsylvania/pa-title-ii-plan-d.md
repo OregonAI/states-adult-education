@@ -3,14 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-d
-title: PDE holds a separate competition for funds to establish and operate Integrated English Literacy
-  and Civics Education (IELCE) programs under Section 243 of WIOA. PDE Division of Adult Education held
-  its third full and open competition for Section 243 IELCE grants in early 2023 and awarded grants for
-  July 1, 2023, to June 30, 2026. The division will conduct the next full and open competition in early
-  2026 for a three-year grant cycle beginning July 1, 2026. PDE will establish grant amount ranges with
-  corresponding contracted enrollment ranges. Applicants will propose the amounts and contracted enrollment
-  within those ranges that they deem appropriate to address the need they have identified and provide
-  the proposed services.
+title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
 authority_level: ''
@@ -47,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# PDE holds a separate competition for funds to establish and operate Integrated English Literacy and Civics Education (IELCE) programs under Section 243 of WIOA. PDE Division of Adult Education held its third full and open competition for Section 243 IELCE grants in early 2023 and awarded grants for July 1, 2023, to June 30, 2026. The division will conduct the next full and open competition in early 2026 for a three-year grant cycle beginning July 1, 2026. PDE will establish grant amount ranges with corresponding contracted enrollment ranges. Applicants will propose the amounts and contracted enrollment within those ranges that they deem appropriate to address the need they have identified and provide the proposed services. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d)
+# d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc)) (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d)
 
 ## At a glance
 

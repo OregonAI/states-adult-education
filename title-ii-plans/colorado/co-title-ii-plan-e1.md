@@ -3,12 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-e1
-title: State Leadership will focus on effective grant management practices, data-driven decision making
-  and promoting effective instructional practices and retention practices of both instructors and learners.
-  AEI will designate State Leadership funds to effectively and efficiently provide support and service
-  to the field. In accordance with section 223 of WIOA, funds for State Leadership will continue to support
-  local programs in their integration of services with core partners, development of career pathways,
-  and ultimately, to benefit all Coloradans and targeted populations.
+title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities
+  under section 223 of WIOA
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
 authority_level: ''
@@ -45,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# State Leadership will focus on effective grant management practices, data-driven decision making and promoting effective instructional practices and retention practices of both instructors and learners. AEI will designate State Leadership funds to effectively and efficiently provide support and service to the field. In accordance with section 223 of WIOA, funds for State Leadership will continue to support local programs in their integration of services with core partners, development of career pathways, and ultimately, to benefit all Coloradans and targeted populations. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.1)
+# e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.1)
 
 ## At a glance
 

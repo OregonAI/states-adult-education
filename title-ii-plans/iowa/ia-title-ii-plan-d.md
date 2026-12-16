@@ -3,15 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-d
-title: Entities must provide narrative details to demonstrate how they will meet each consideration along
-  with alignment of English language acquisition with the CCRS. In addition, each program will demonstrate
-  their connection to a career pathway and whether access to career advising is embedded in the activity.
-  The review of proposals will include rating responses to each of the 13 considerations. To determine
-  if an applicant is an entity of demonstrated effectiveness, all applicants will be required to provide
-  data demonstrating their ability to improve English language acquisition and civics education concurrently
-  and contextually with workplace skills, along with access to work-based learning through an integrated
-  education and training model of instruction. Each application will be reviewed to determine whether
-  it meets the standard of demonstrated effectiveness.
+title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
 authority_level: ''
@@ -47,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Entities must provide narrative details to demonstrate how they will meet each consideration along with alignment of English language acquisition with the CCRS. In addition, each program will demonstrate their connection to a career pathway and whether access to career advising is embedded in the activity. The review of proposals will include rating responses to each of the 13 considerations. To determine if an applicant is an entity of demonstrated effectiveness, all applicants will be required to provide data demonstrating their ability to improve English language acquisition and civics education concurrently and contextually with workplace skills, along with access to work-based learning through an integrated education and training model of instruction. Each application will be reviewed to determine whether it meets the standard of demonstrated effectiveness. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d)
+# d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc)) (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d)
 
 ## At a glance
 

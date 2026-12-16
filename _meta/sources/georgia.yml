@@ -10,7 +10,7 @@ sources:
   url: https://wioaplans.dol.gov/node/600046
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
-  title: Distribution
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -28,7 +28,9 @@ sources:
   url: https://wioaplans.dol.gov/node/600331
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
-  title: Direct and Equitable Access
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -45,7 +47,7 @@ sources:
   url: https://wioaplans.dol.gov/node/614581
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
-  title: Aligning of Content Standards
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -61,7 +63,7 @@ sources:
   url: https://wioaplans.dol.gov/node/614866
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
-  title: Local Activities
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -80,7 +82,7 @@ sources:
   url: https://wioaplans.dol.gov/node/615151
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
-  title: Corrections Education and Other Education of Institutionalized Individuals
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -96,7 +98,7 @@ sources:
   url: https://wioaplans.dol.gov/node/615436
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
-  title: Integrated English Literacy and Civics Education Program
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -112,7 +114,7 @@ sources:
   url: https://wioaplans.dol.gov/node/615721
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
-  title: State Leadership
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -128,7 +130,7 @@ sources:
   url: https://wioaplans.dol.gov/node/616006
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
-  title: 'OAE also utilizes state leadership funds to carry out the following permissible activities in WIOA Section 233:'
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -144,7 +146,7 @@ sources:
   url: https://wioaplans.dol.gov/node/616291
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
-  title: Assessing Quality
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia
@@ -184,7 +186,7 @@ sources:
   url: https://wioaplans.dol.gov/node/618001
   format: html
   citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
-  title: Performance indicators table
+  title: Adult Education and Literacy Program Performance Indicators
   identity_text: Georgia PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: georgia

@@ -3,11 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-b5b-i
-title: All organizations who meet the definition of “Eligible Provider” as provided in WIOA Title II—
-  AEFLA Federal Requirements and described below are invited to submit bids. The Department will review
-  all proposals to determine eligibility as defined by the requirements below. Applicants determined to
-  be ineligible because they did not meet the eligible provider requirements will not be considered for
-  funding. Applicants will be notified in writing that they are ineligible.
+title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title
+  II funds.
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
 authority_level: ''
@@ -44,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# All organizations who meet the definition of “Eligible Provider” as provided in WIOA Title II— AEFLA Federal Requirements and described below are invited to submit bids. The Department will review all proposals to determine eligibility as defined by the requirements below. Applicants determined to be ineligible because they did not meet the eligible provider requirements will not be considered for funding. Applicants will be notified in writing that they are ineligible. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i)
+# III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i)
 
 ## At a glance
 

@@ -9,15 +9,7 @@ sources:
   url: https://wioaplans.dol.gov/node/468736
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
-  title: The Colorado Department of Education (CDE) AEI office is the State’s Eligible Agency for oversight of funding provided through
-    the Adult Education and Family Literacy Act grant. AEI is responsible for administering funds to eligible providers and monitoring
-    grantee use of those funds. For 2024-2027, AEI will provide funding to eligible providers at the local level for the provision of
-    adult education and family literacy services as a component of the Colorado talent development system through a competitive request
-    for application (RFA) process. The competitive grant process for local adult education and family literacy providers will follow
-    the requirements outlined in 34 CFR 463 subpart C. The request for applications opened in February of 2024 and will conclude before
-    July of 2024. Funds from this competition will be available for a four-year grant cycle. After the initial year of this multi-year
-    adult education grant award (PY2024), the AEI Office requires sub-recipients to apply for the renewal of funding through a non-competitive
-    grant continuation for the following program year.
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -35,9 +27,9 @@ sources:
   url: https://wioaplans.dol.gov/node/469021
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
-  title: The Colorado Department of Education (CDE) Office of Adult Education Initiatives (AEI) will ensure direct and equitable access
-    to grants and contracts and will use the same grant or contract process for all eligible providers in the state. All applicants
-    follow a detailed request for applications (RFA), and each application is evaluated by a team of trained reviewers and AEI staff.
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -54,13 +46,7 @@ sources:
   url: https://wioaplans.dol.gov/node/490111
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item a
-  title: In 2014, Colorado began a standards-based instruction initiative to promote the quality of adult education and family literacy
-    outcomes to prepare learners for success in adult education, postsecondary education, employment, and the educational advancement
-    of their children. The AEI office officially adopted the College and Career Readiness Standards (CCRS) and the English Language
-    Proficiency (ELP) standards as frameworks to prepare Adult Education and Family Literacy Act (AEFLA)-funded programs for the new
-    demands of high school equivalency exams. This adoption also aligns with the Colorado Academic Standards. Statewide adoption of
-    the CCRS promotes the explicit goal to equip students with the skills and knowledge needed for success in postsecondary education,
-    employment, and beyond. AEI provides technical assistance on an as-needed basis to grantees for standards implementation.
+  title: a. Aligning of Content Standards
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -76,15 +62,7 @@ sources:
   url: https://wioaplans.dol.gov/node/490396
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item b
-  title: The Colorado Department of Education (CDE) AEI office is the State’s Eligible Agency for oversight of funding provided through
-    the Adult Education and Family Literacy Act grant. AEI is responsible for administering funds to eligible providers and monitoring
-    grantee use of those funds. For 2024-2027, AEI will provide funding to eligible providers at the local level for the provision of
-    adult education and family literacy services as a component of the Colorado talent development system through a competitive request
-    for application (RFA) process. The competitive grant process for local adult education and family literacy providers will follow
-    the requirements outlined in 34 CFR 463 subpart C. The request for applications opened in February of 2024 and will conclude before
-    July of 2024. Funds from this competition will be available for a four-year grant cycle. After the initial year of this multi-year
-    adult education grant award (PY2024), the AEI Office requires sub-recipients to apply for the renewal of funding through a non-competitive
-    grant continuation for the following program year.
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -103,9 +81,7 @@ sources:
   url: https://wioaplans.dol.gov/node/490681
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item c
-  title: Each eligible agency using funds provided under Programs for Corrections Education and Other Institutionalized Individuals
-    to carry out a program for criminal offenders within a correctional institution must give priority to serving individuals who are
-    likely to leave the correctional institution within 5 years of participation in the program.
+  title: c. Corrections Education and other Education of Institutionalized Individuals
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -121,10 +97,7 @@ sources:
   url: https://wioaplans.dol.gov/node/490966
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item d
-  title: Describe how the eligible agency will, using the considerations specified in section 231(e) of WIOA and in accordance with
-    34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated English Literacy and Civics Education (IELCE) programs
-    under section 243 of WIOA. Describe how adult English language learners, including professionals with degrees and credentials in
-    their native countries, are served in IELCE programs.
+  title: d. Integrated English Literacy and Civics Education Program
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -140,11 +113,7 @@ sources:
   url: https://wioaplans.dol.gov/node/491251
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
-  title: State Leadership will focus on effective grant management practices, data-driven decision making and promoting effective instructional
-    practices and retention practices of both instructors and learners. AEI will designate State Leadership funds to effectively and
-    efficiently provide support and service to the field. In accordance with section 223 of WIOA, funds for State Leadership will continue
-    to support local programs in their integration of services with core partners, development of career pathways, and ultimately, to
-    benefit all Coloradans and targeted populations.
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -160,16 +129,7 @@ sources:
   url: https://wioaplans.dol.gov/node/491536
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
-  title: 'AEI will work with grantees to evaluate professional learning needs at the start of the grant cycle. Depending on grantee
-    needs, professional learning may include: the use of instructional technology; developing content and models for integrated education
-    and training and career pathways; developing and implementing programs that meet the State adjusted levels of performance; the development
-    and implementation of a system to assist in the transition from adult education to postsecondary education, including linkages with
-    postsecondary educational institutions or institutions of higher education; integration of literacy and English language instruction
-    with occupational skill training; activities to promote workplace adult education and literacy activities.; incorporating standards
-    into lesson planning; the content of occupational and industry skill standards widely used by business and industry in Colorado;
-    developing and piloting of strategies for improving teacher quality and retention; developing and implementing programs and services
-    to meet the needs of adult learners with learning disabilities or English language learners. . AEI will use State Leadership funds
-    to deliver online professional learning through the Colorado WIOA Moodle.'
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -185,13 +145,7 @@ sources:
   url: https://wioaplans.dol.gov/node/491821
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item f
-  title: 'The Colorado Department of Education Office of Adult Education Initiatives (AEI) will assess the quality of sub-grant recipients
-    through ongoing grantee monitoring and oversight. AEI will conduct risk assessment, data validation and desk, virtual and on-site
-    monitoring as needed and in accordance with materials approved by the Office of Career, Technical and Adult Education. Quality will
-    be evaluated through program visits, performance reports, and on-site program monitoring. Additionally, the grantees’ ability to
-    meet the federally negotiated performance targets will be reviewed. Grantees must provide data from all enrolled adult learners,
-    progress measures attained by all learners that have attended at least 12 hours of instruction. Documented progress of student performance
-    measures must include at a minimum:'
+  title: f. Assessing Quality
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado
@@ -233,7 +187,7 @@ sources:
   url: https://wioaplans.dol.gov/node/493246
   format: html
   citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
-  title: Performance indicators table
+  title: Adult Education and Literacy Program Performance Indicators
   identity_text: Colorado PYs 2024-2027
   doc_type: title_ii_plan
   jurisdiction: colorado

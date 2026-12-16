@@ -3,29 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-c
-title: PDE Division of Adult Education will compete funds for services under Section 225 as part of the
-  overall application for Section 231 funds. Eligible providers submitting applications under Section
-  231 will have the option to include corrections education under Section 225 as part of the services
-  to be provided. Thus, Section 225 funds will be included in the multi–year Adult Basic Education Direct
-  Service grants where there is a local need. All aspects of the grant competition as described above
-  in the Title II Local Activities section of the State Plan apply to Section 225 funds; therefore, the
-  competition for Section 225 will be conducted in accordance with 34 CFR 463 subpart C. The competition
-  will be open to all eligible providers as defined in 34 CFR 463.23. PDE has policies, procedures, and
-  guidelines in place to ensure that all eligible providers have direct and equal access to apply and
-  compete for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin,
-  the commonwealth’s official gazette for information and rulemaking. Once the notice is published, the
-  Request for Grant Applications Guidelines and all other grant information is posted to the PDE website
-  on the Division of Adult Education Grant Competitions webpage, which is accessible to the public. The
-  division creates a grant competition information video with accompanying transcript, which is available
-  to the public on YouTube. Policies established by PDE’s Communications Office ensure the accessibility
-  of all grant-related documents that are posted to the website. PDE will conduct the grant competition
-  through its eGrants system. Through this system all eligible providers have access to the same grant
-  application for funds, including Section 225 funds. The applications in which Section 225 funds are
-  included will address the seven requirements in 34 CFR 463.22 and thirteen considerations in 34CFR 463.20(d).
-  All applications will be reviewed by teams of at least three using the same rubric and scoring criteria.
-  The rubric will include guidance to reviewers that applicants must prioritize corrections education
-  services to individuals who are likely to leave the correctional institution within five years of participation
-  in the program.
+title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
 authority_level: ''
@@ -62,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# PDE Division of Adult Education will compete funds for services under Section 225 as part of the overall application for Section 231 funds. Eligible providers submitting applications under Section 231 will have the option to include corrections education under Section 225 as part of the services to be provided. Thus, Section 225 funds will be included in the multi–year Adult Basic Education Direct Service grants where there is a local need. All aspects of the grant competition as described above in the Title II Local Activities section of the State Plan apply to Section 225 funds; therefore, the competition for Section 225 will be conducted in accordance with 34 CFR 463 subpart C. The competition will be open to all eligible providers as defined in 34 CFR 463.23. PDE has policies, procedures, and guidelines in place to ensure that all eligible providers have direct and equal access to apply and compete for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin, the commonwealth’s official gazette for information and rulemaking. Once the notice is published, the Request for Grant Applications Guidelines and all other grant information is posted to the PDE website on the Division of Adult Education Grant Competitions webpage, which is accessible to the public. The division creates a grant competition information video with accompanying transcript, which is available to the public on YouTube. Policies established by PDE’s Communications Office ensure the accessibility of all grant-related documents that are posted to the website. PDE will conduct the grant competition through its eGrants system. Through this system all eligible providers have access to the same grant application for funds, including Section 225 funds. The applications in which Section 225 funds are included will address the seven requirements in 34 CFR 463.22 and thirteen considerations in 34CFR 463.20(d). All applications will be reviewed by teams of at least three using the same rubric and scoring criteria. The rubric will include guidance to reviewers that applicants must prioritize corrections education services to individuals who are likely to leave the correctional institution within five years of participation in the program. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c)
+# c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb)) (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c)
 
 ## At a glance
 

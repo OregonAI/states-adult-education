@@ -3,18 +3,10 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: pennsylvania
 id: pa-title-ii-plan-b5b-ii
-title: PDE has policies, procedures, and guidelines in place to ensure that all eligible providers have
-  direct and equal access to apply and compete for funds. The notice of availability of funds is first
-  published through the Pennsylvania Bulletin, the Commonwealth’s official gazette for information and
-  rulemaking. Once the notice is published, all grant information is posted to the PDE website on the
-  Division of Adult Education Grant Competitions webpage, which is accessible to the public. The division
-  creates a grant competition information video with closed captions, which is available to the public
-  on YouTube. Policies established by PDE’s Communications Office ensure the accessibility of all grant-related
-  documents that are posted to the website. The Division of Adult Education conducts its grant competitions
-  through its eGrants system. Through this system all eligible providers have access to the same grant
-  application for each project being competed. A PDF of the content of the grant, including the content
-  of Help Buttons, is posted on the Division of Adult Education Grant Competitions webpage, so that all
-  interested parties can review it prior to accessing eGrants.
+title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all
+  eligible providers to apply and compete for funds and how the eligible agency will ensure that it is
+  using the same grant or contract announcement and application procedure for all eligible providers [(WIOA
+  Title II Section 231(c)(1)-(2)].
 doc_type: title_ii_plan
 citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
 authority_level: ''
@@ -52,7 +44,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# PDE has policies, procedures, and guidelines in place to ensure that all eligible providers have direct and equal access to apply and compete for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin, the Commonwealth’s official gazette for information and rulemaking. Once the notice is published, all grant information is posted to the PDE website on the Division of Adult Education Grant Competitions webpage, which is accessible to the public. The division creates a grant competition information video with closed captions, which is available to the public on YouTube. Policies established by PDE’s Communications Office ensure the accessibility of all grant-related documents that are posted to the website. The Division of Adult Education conducts its grant competitions through its eGrants system. Through this system all eligible providers have access to the same grant application for each project being competed. A PDF of the content of the grant, including the content of Help Buttons, is posted on the Division of Adult Education Grant Competitions webpage, so that all interested parties can review it prior to accessing eGrants. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii)
+# III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)]. (Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii)
 
 ## At a glance
 

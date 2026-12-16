@@ -3,12 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-b
-title: Effective July 1, 2023, Iowa Workforce Development (IWD) serves as the State’s Eligible Agency
-  for the Adult Education and Family Literacy Act (AEFLA) funds. IWD administers grants and provides program
-  and performance oversight to ensure accountability and continuous improvement of adult education services
-  statewide. A new two-year competitive grant cycle began July 1, 2025. Funding is based on demonstrated
-  effectiveness and fulfillment of grant expectations verified through annual status updates, financial
-  and performance reports, and risk-based monitoring.
+title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
 authority_level: ''
@@ -47,7 +42,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Effective July 1, 2023, Iowa Workforce Development (IWD) serves as the State’s Eligible Agency for the Adult Education and Family Literacy Act (AEFLA) funds. IWD administers grants and provides program and performance oversight to ensure accountability and continuous improvement of adult education services statewide. A new two-year competitive grant cycle began July 1, 2025. Funding is based on demonstrated effectiveness and fulfillment of grant expectations verified through annual status updates, financial and performance reports, and risk-based monitoring. (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b)
+# b. Adult Education and Literacy Activities (Section 203 of WIOA) (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b)
 
 ## At a glance
 

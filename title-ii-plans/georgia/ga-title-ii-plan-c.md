@@ -3,7 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: georgia
 id: ga-title-ii-plan-c
-title: Corrections Education and Other Education of Institutionalized Individuals
+title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
 doc_type: title_ii_plan
 citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
 authority_level: ''
@@ -40,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Corrections Education and Other Education of Institutionalized Individuals (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c)
+# c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb)) (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c)
 
 ## At a glance
 

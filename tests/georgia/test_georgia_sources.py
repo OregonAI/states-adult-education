@@ -145,3 +145,20 @@ def test_the_authorizing_representatives_name_is_kept_as_the_state_published_it_
     states.check_identity(FORMS_SRC, text, "html")
     with pytest.raises(ValueError, match="not the cited"):
         states.check_identity(FORMS_SRC, portal(CERTS), "html")
+
+
+def test_the_screen_reader_only_expand_label_is_not_glued_to_the_accordion_headings():
+    text = page()
+    assert "Who is eligible to take the GED test?" in text.splitlines()
+    assert "ExpandWho" not in text and "Expand" not in " ".join(l.split()[0] for l in text.splitlines() if l.strip())
+    assert not any(l.endswith("Expand") for l in text.splitlines())
+
+
+def test_script_style_and_noscript_inside_main_are_not_read():
+    raw = b"<html><body><main><h1>Title</h1><script>var x = 1;</script><style>p {color: red}</style><noscript>enable scripts</noscript><p>Body text</p></main></body></html>"
+    assert page(raw).splitlines() == ["Title", "Body text"]
+
+
+def test_the_notes_say_the_expand_label_is_not_read_and_that_tab_labels_run_together():
+    note = " ".join(states.hook("georgia", "notes")(PAGE_SRC, "html", page()).split())
+    assert "screen-reader-only label \"Expand\"" in note and "tab labels" in note and "no space" in note

@@ -3,17 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: colorado
 id: co-title-ii-plan-b5b-i
-title: The Colorado Department of Education (CDE) AEI office is the State’s Eligible Agency for oversight
-  of funding provided through the Adult Education and Family Literacy Act grant. AEI is responsible for
-  administering funds to eligible providers and monitoring grantee use of those funds. For 2024-2027,
-  AEI will provide funding to eligible providers at the local level for the provision of adult education
-  and family literacy services as a component of the Colorado talent development system through a competitive
-  request for application (RFA) process. The competitive grant process for local adult education and family
-  literacy providers will follow the requirements outlined in 34 CFR 463 subpart C. The request for applications
-  opened in February of 2024 and will conclude before July of 2024. Funds from this competition will be
-  available for a four-year grant cycle. After the initial year of this multi-year adult education grant
-  award (PY2024), the AEI Office requires sub-recipients to apply for the renewal of funding through a
-  non-competitive grant continuation for the following program year.
+title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title
+  II funds.
 doc_type: title_ii_plan
 citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
 authority_level: ''
@@ -51,7 +42,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The Colorado Department of Education (CDE) AEI office is the State’s Eligible Agency for oversight of funding provided through the Adult Education and Family Literacy Act grant. AEI is responsible for administering funds to eligible providers and monitoring grantee use of those funds. For 2024-2027, AEI will provide funding to eligible providers at the local level for the provision of adult education and family literacy services as a component of the Colorado talent development system through a competitive request for application (RFA) process. The competitive grant process for local adult education and family literacy providers will follow the requirements outlined in 34 CFR 463 subpart C. The request for applications opened in February of 2024 and will conclude before July of 2024. Funds from this competition will be available for a four-year grant cycle. After the initial year of this multi-year adult education grant award (PY2024), the AEI Office requires sub-recipients to apply for the renewal of funding through a non-competitive grant continuation for the following program year. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i)
+# III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds. (Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i)
 
 ## At a glance
 

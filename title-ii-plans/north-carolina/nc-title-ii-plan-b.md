@@ -3,12 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-b
-title: 'The North Carolina Community College System Office''s College and Career Readiness Department
-  will run all competitions (231, 225, and 243), in accordance with 34 CFR 463 subpart C. Requests for
-  Proposals (RFP) for the following sections will be released on a 4-year grant cycle: Adult Education
-  and Family Literacy (231), Integrated English Literacy and Civics Education (243), and Corrections and
-  Other Institutionalized Individuals (225). The current awards were competed in the 2021-2025 release.
-  The next competition for funds will be released in Spring 2025 for the 2025-2029 grant cycle.'
+title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item b
 authority_level: ''
@@ -47,7 +42,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The North Carolina Community College System Office's College and Career Readiness Department will run all competitions (231, 225, and 243), in accordance with 34 CFR 463 subpart C. Requests for Proposals (RFP) for the following sections will be released on a 4-year grant cycle: Adult Education and Family Literacy (231), Integrated English Literacy and Civics Education (243), and Corrections and Other Institutionalized Individuals (225). The current awards were competed in the 2021-2025 release. The next competition for funds will be released in Spring 2025 for the 2025-2029 grant cycle. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item b)
+# b. Adult Education and Literacy Activities (Section 203 of WIOA) (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item b)
 
 ## At a glance
 

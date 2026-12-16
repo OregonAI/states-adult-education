@@ -3,15 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-a
-title: The state of North Carolina adopted the North Carolina Community College System College and Career
-  Readiness Adult Education Standards in 2010. In April 2013, when the Office of Career, Technical, and
-  Adult Education (OCTAE) introduced the College and Career Readiness Standards for Adult Education, the
-  NCCCS College and Career Readiness Adult Education Standards were reviewed and aligned to reflect the
-  new OCTAE standards. At that time, the standards were renamed, “The NCCC Adult Education Content Standards”
-  (NCCCAECS). NC requires that all adult education instruction be aligned to the NCCC Adult Education
-  Content Standards. NC requires that English language instruction be aligned to the OCTAE English Language
-  Proficiency Standards for Adult Education (ELPS). The ELPS outline language demands across academic
-  areas that must be developed for success in postsecondary and occupational training.
+title: a. Aligning of Content Standards
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item a
 authority_level: ''
@@ -47,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The state of North Carolina adopted the North Carolina Community College System College and Career Readiness Adult Education Standards in 2010. In April 2013, when the Office of Career, Technical, and Adult Education (OCTAE) introduced the College and Career Readiness Standards for Adult Education, the NCCCS College and Career Readiness Adult Education Standards were reviewed and aligned to reflect the new OCTAE standards. At that time, the standards were renamed, “The NCCC Adult Education Content Standards” (NCCCAECS). NC requires that all adult education instruction be aligned to the NCCC Adult Education Content Standards. NC requires that English language instruction be aligned to the OCTAE English Language Proficiency Standards for Adult Education (ELPS). The ELPS outline language demands across academic areas that must be developed for success in postsecondary and occupational training. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item a)
+# a. Aligning of Content Standards (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item a)
 
 ## At a glance
 

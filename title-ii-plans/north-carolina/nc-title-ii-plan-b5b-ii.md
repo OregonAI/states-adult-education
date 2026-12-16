@@ -3,11 +3,9 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-b5b-ii
-title: 'The NCCCS will require all eligible providers’ use the same application process for sections 231,
-  225, and 243. All three programs will use the same grant application and process. The RFP process standardizes
-  the announcement of requests for proposal (RFP), application and review process so that the same process
-  is used for all eligible providers. Funds will be allocated through a competitive Request for Proposal
-  (RFP) to eligible providers who may be the following but not limited to:'
+title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all
+  eligible providers to apply and compete for funds and how the eligible agency will ensure that it is
+  using the same grant or contract announcement and application procedure for all eligible providers.
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
 authority_level: ''
@@ -44,7 +42,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The NCCCS will require all eligible providers’ use the same application process for sections 231, 225, and 243. All three programs will use the same grant application and process. The RFP process standardizes the announcement of requests for proposal (RFP), application and review process so that the same process is used for all eligible providers. Funds will be allocated through a competitive Request for Proposal (RFP) to eligible providers who may be the following but not limited to: (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii)
+# III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii)
 
 ## At a glance
 

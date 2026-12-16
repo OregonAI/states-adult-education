@@ -3,7 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: georgia
 id: ga-title-ii-plan-d
-title: Integrated English Literacy and Civics Education Program
+title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
 doc_type: title_ii_plan
 citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
 authority_level: ''
@@ -40,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Integrated English Literacy and Civics Education Program (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d)
+# d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc)) (Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d)
 
 ## At a glance
 

@@ -3,10 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: north-carolina
 id: nc-title-ii-plan-e2
-title: College and Career Readiness (CCR) will use funds to carry out permissible state leaderships activities
-  to support statewide initiatives to promote the purpose of this title to include the development and
-  implementation of technology applications, translation technology, and distance education, including
-  professional development to support the use of instructional technology.
+title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities
+  under section 223 of WIOA, if applicable
 doc_type: title_ii_plan
 citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.2
 authority_level: ''
@@ -42,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# College and Career Readiness (CCR) will use funds to carry out permissible state leaderships activities to support statewide initiatives to promote the purpose of this title to include the development and implementation of technology applications, translation technology, and distance education, including professional development to support the use of instructional technology. (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.2)
+# e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable (North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.2)
 
 ## At a glance
 

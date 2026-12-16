@@ -22,7 +22,11 @@ conversion_notes: Text taken from the main content of the Technical College Syst
   per paragraph or list item, a table row on one line with its cells separated by a vertical bar). The
   site's header, search form, footer and sidebar are not read, and an image prints as its alternative
   text. Links are read as their text; the address a link goes to is not in the text. Text the page folds
-  under an "Expand" heading is in the page's bytes and is read in order with the rest.
+  under an "Expand" heading is in the page's bytes and is read in order with the rest; the screen-reader-only
+  label "Expand" the page sets inside each such heading is not read. A row of tab labels the page sets
+  as separate inline elements (for example "HOPE HSE Grant Information", "Eligibility Requirements", "Completing
+  an Application") is read as one line with the labels run together and no space between them, as the
+  reader joins adjoining inline elements.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -176,4 +180,4 @@ Email: lbernstein@tcsg.edu
 
 ## Curator notes
 
-Text taken from the main content of the Technical College System of Georgia's page (the page's own menu of sibling pages where it prints one, its heading and the blocks under it, one line per paragraph or list item, a table row on one line with its cells separated by a vertical bar). The site's header, search form, footer and sidebar are not read, and an image prints as its alternative text. Links are read as their text; the address a link goes to is not in the text. Text the page folds under an "Expand" heading is in the page's bytes and is read in order with the rest.
+Text taken from the main content of the Technical College System of Georgia's page (the page's own menu of sibling pages where it prints one, its heading and the blocks under it, one line per paragraph or list item, a table row on one line with its cells separated by a vertical bar). The site's header, search form, footer and sidebar are not read, and an image prints as its alternative text. Links are read as their text; the address a link goes to is not in the text. Text the page folds under an "Expand" heading is in the page's bytes and is read in order with the rest; the screen-reader-only label "Expand" the page sets inside each such heading is not read. A row of tab labels the page sets as separate inline elements (for example "HOPE HSE Grant Information", "Eligibility Requirements", "Completing an Application") is read as one line with the labels run together and no space between them, as the reader joins adjoining inline elements.

@@ -3,13 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: iowa
 id: ia-title-ii-plan-c
-title: Eligible providers may allocate up to 20% of their awarded 231 funds to provide corrections education
-  and education for other institutionalized individuals when such facilities are located within their
-  service area. Priority shall be given to eligible individuals who are likely to leave the correctional
-  institution within 5 years of participation in the program (WIOA§225). IWD will ensure that only up
-  to twenty percent of the 82.5 percent of the local grants and contracts under Section 231 of WIOA is
-  used for corrections education and the education of other institutionalized individuals, per federal
-  regulations 34 CFR 463.61(a).
+title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
 doc_type: title_ii_plan
 citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
 authority_level: ''
@@ -45,7 +39,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Eligible providers may allocate up to 20% of their awarded 231 funds to provide corrections education and education for other institutionalized individuals when such facilities are located within their service area. Priority shall be given to eligible individuals who are likely to leave the correctional institution within 5 years of participation in the program (WIOA§225). IWD will ensure that only up to twenty percent of the 82.5 percent of the local grants and contracts under Section 231 of WIOA is used for corrections education and the education of other institutionalized individuals, per federal regulations 34 CFR 463.61(a). (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c)
+# c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb)) (Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c)
 
 ## At a glance
 
