@@ -12,7 +12,7 @@ issuing_body: Technical College System of Georgia, Office of Adult Education
 source_url: https://www.tcsg.edu/adult-education/hsetest/transcripts/
 source_format: html
 retrieved: '2026-12-15'
-source_sha256: 73dfb50214c963becafebaa65c264c1fd65ee6bdf19e5b9ed5e70962e272248e
+source_sha256: a4dec18faa6cecbf5dddf8ae5fab890dc1b52d7bccdc785c395aa064df7c4ece
 effective_date: null
 source_version: ''
 status: current

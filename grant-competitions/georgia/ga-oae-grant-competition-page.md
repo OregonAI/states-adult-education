@@ -12,7 +12,7 @@ issuing_body: Technical College System of Georgia, Office of Adult Education
 source_url: https://www.tcsg.edu/adult-education/grant-opportunities/
 source_format: html
 retrieved: '2026-12-15'
-source_sha256: 377c616f71dbce97ad32c1a72999fd86d51c0f98eb11467cf86bd540ffe914d3
+source_sha256: 78a05f073a72e7fa3233b51f984d765ddf1ce4c0fa380ed61ff24fe153c330f0
 effective_date: null
 source_version: ''
 status: current

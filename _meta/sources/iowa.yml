@@ -421,7 +421,7 @@ left_out:
 - text: 'Hosts for the rules and the Code (www.legis.iowa.gov, 7 requests, all HTTP 200): 877.32 (08-23-2023), 281.32, 281.32 (02-18-2026),
     Code 84A.19, Code chapter 259A and 871.76 (05-14-2025). Lapse: the first request for 84A.19 went to https://www.legis.iowa.gov/docs/code/84A.19.pdf,
     an address composed by the builder (no fetched page prints it; the brief prints /docs/code/2026/84A.19.pdf), HTTP 200, 36,762 bytes. In the fix pass the brief''s address
-    https://www.legis.iowa.gov/docs/code/2026/84A.19.pdf was requested once (HTTP 200, 36,762 bytes) and is byte for byte the same file (sha256 55dc4ecf...7dec7), so the
+    (path /docs/code/2026/84A.19.pdf on the same host) was requested once (HTTP 200, 36,762 bytes) and is byte for byte the same file (sha256 55dc4ecf...7dec7), so the
     held snapshot stands and the entry''s url is the brief''s address. That makes 7 requests to www.legis.iowa.gov.'
 - text: 'Class (d), policy, manuals and other sub-statutory documents: held: the Department of Workforce Development''s three pages
     (adult education and literacy programs, program information, HSED program), the Department of Education''s HSED page and its Implementation

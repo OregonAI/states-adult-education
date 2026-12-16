@@ -11,7 +11,7 @@ issuing_body: Technical College System of Georgia, Office of Adult Education
 source_url: https://www.tcsg.edu/adult-education/hsetest/hiset/
 source_format: html
 retrieved: '2026-12-15'
-source_sha256: 3557568128cb3f76d65eda01250057306ec3444f9bed48e6550938767c9c9564
+source_sha256: f2fbe31d3ac12dafe11ec771600cba86b8f73d142b31f7f43837c21a5beaa8a5
 effective_date: null
 source_version: ''
 status: current

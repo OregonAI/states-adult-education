@@ -11,7 +11,7 @@ issuing_body: Technical College System of Georgia, Office of Adult Education
 source_url: https://www.tcsg.edu/adult-education/hsetest/ged/
 source_format: html
 retrieved: '2026-12-15'
-source_sha256: 141d8629915c3420501494d184a57e02649d7b428711ba894d10a82dd377a363
+source_sha256: 159f0af890c32bae8b46fdf569e8cc6dec767a647b13900897b5765076daa16c
 effective_date: null
 source_version: ''
 status: current
