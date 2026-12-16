@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 1150,
+ "n_nodes": 1266,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -581,6 +581,24 @@
    "path": "statutes/nebraska/ne-rs-79-733.md"
   },
   {
+   "id": "nv-nrs-389-160",
+   "title": "NRS 389.160 Credit toward graduation from high school for courses taken at community college, state college or university",
+   "doc_type": "statute",
+   "path": "statutes/nevada/nv-nrs-389-160.md"
+  },
+  {
+   "id": "nv-nrs-390-055",
+   "title": "NRS 390.055 Selection of assessment by State Board; eligibility to take assessment",
+   "doc_type": "statute",
+   "path": "statutes/nevada/nv-nrs-390-055.md"
+  },
+  {
+   "id": "nv-nrs-390-065",
+   "title": "NRS 390.065 Disclosure of questions and answers prohibited; exceptions",
+   "doc_type": "statute",
+   "path": "statutes/nevada/nv-nrs-390-065.md"
+  },
+  {
    "id": "nh-rsa-186-61",
    "title": "RSA 186:61, Establishment of Adult High School Education Program",
    "doc_type": "statute",
@@ -917,6 +935,18 @@
    "path": "statutes/washington/wa-rcw-72-09-460.md"
   },
   {
+   "id": "hi-har-8-12",
+   "title": "Hawaii Administrative Rules chapter 8-12, Compulsory Attendance Exceptions",
+   "doc_type": "rule",
+   "path": "rules/hawaii/hi-har-8-12.md"
+  },
+  {
+   "id": "hi-har-8-33",
+   "title": "Hawaii Administrative Rules chapter 8-33, Adult Education Fees",
+   "doc_type": "rule",
+   "path": "rules/hawaii/hi-har-8-33.md"
+  },
+  {
    "id": "il-rule-23-1506",
    "title": "23 Ill. Adm. Code 1506: High School Diploma for Adult Learners",
    "doc_type": "rule",
@@ -1055,6 +1085,54 @@
    "path": "rules/missouri/mo-5-csr-20-500-320.md"
   },
   {
+   "id": "nv-nac-387-190",
+   "title": "NAC 387.190 Adult high school program",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-387-190.md"
+  },
+  {
+   "id": "nv-nac-387-330",
+   "title": "NAC 387.330 Adult high school program: Standards; enrollment and attendance; allocation of money by Department",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-387-330.md"
+  },
+  {
+   "id": "nv-nac-388h",
+   "title": "NAC chapter 388H, Programs of Education for Incarcerated Persons",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-388h.md"
+  },
+  {
+   "id": "nv-nac-389-674",
+   "title": "NAC 389.674 Credit for equivalent experience outside campus or program",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-389-674.md"
+  },
+  {
+   "id": "nv-nac-389-680",
+   "title": "NAC 389.680 Credit for correspondence courses",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-389-680.md"
+  },
+  {
+   "id": "nv-nac-390-018",
+   "title": "NAC 390.018 Adult standard diploma defined",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-390-018.md"
+  },
+  {
+   "id": "nv-nac-390-adult-diploma",
+   "title": "NAC 390.470 to 390.500, Adult standard diploma",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-390-adult-diploma.md"
+  },
+  {
+   "id": "nv-nac-390-hse",
+   "title": "NAC 390.105 to 390.155, High School Equivalency Assessments",
+   "doc_type": "rule",
+   "path": "rules/nevada/nv-nac-390-hse.md"
+  },
+  {
    "id": "nh-ed-700",
    "title": "Chapter Ed 700, Adult High School, Basic Education Program and High School Equivalency Program",
    "doc_type": "rule",
@@ -1089,6 +1167,12 @@
    "title": "Ohio certificate of high school equivalence.",
    "doc_type": "rule",
    "path": "rules/ohio/oh-oac-3301-41-01.md"
+  },
+  {
+   "id": "ok-oac-780-35",
+   "title": "Oklahoma Administrative Code Title 780, chapter 35, Adult Education and Family Literacy (effective July 11, 2026)",
+   "doc_type": "rule",
+   "path": "rules/oklahoma/ok-oac-780-35.md"
   },
   {
    "id": "or-oar-291-113-0005",
@@ -1331,6 +1415,12 @@
    "path": "policies/arkansas/ar-oae-hse-steps-2025.md"
   },
   {
+   "id": "ca-cwdb-title-ii-2026-modification",
+   "title": "Program-Specific Requirements for Title II, 2024-2027 (2026 modification)",
+   "doc_type": "policy",
+   "path": "policies/california/ca-cwdb-title-ii-2026-modification.md"
+  },
+  {
    "id": "co-state-assessment-policy",
    "title": "2024-25 State Assessment Policy",
    "doc_type": "policy",
@@ -1407,6 +1497,36 @@
    "title": "Training on the GO and Workplace Literacy",
    "doc_type": "policy",
    "path": "policies/georgia/ga-tcsg-iet-workplace-literacy.md"
+  },
+  {
+   "id": "hi-doe-adult-education",
+   "title": "Adult Education",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-doe-adult-education.md"
+  },
+  {
+   "id": "hi-doe-aefla-grants",
+   "title": "Adult Education Family Literacy Act (AEFLA)",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-doe-aefla-grants.md"
+  },
+  {
+   "id": "hi-doe-aefla-overview",
+   "title": "Adult Education and Family Literacy Act Grant Program (overview, English)",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-doe-aefla-overview.md"
+  },
+  {
+   "id": "hi-doe-elp-standards-adult-ed",
+   "title": "English Language Proficiency Standards for Adult Education",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-doe-elp-standards-adult-ed.md"
+  },
+  {
+   "id": "hi-doe-hscsa-announcement",
+   "title": "HIDOE launches unified Hawaii State Community School for Adults, expanding access to education and workforce training",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-doe-hscsa-announcement.md"
   },
   {
    "id": "in-dwd-policy-2013-07-change-1",
@@ -1691,6 +1811,96 @@
    "path": "policies/nebraska/ne-nde-ged-retake-policy.md"
   },
   {
+   "id": "nv-doe-abe-accountability",
+   "title": "Adult Basic Education Accountability",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-abe-accountability.md"
+  },
+  {
+   "id": "nv-doe-abe-grant-administration",
+   "title": "Grant Administration",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-abe-grant-administration.md"
+  },
+  {
+   "id": "nv-doe-abe-performance-reports",
+   "title": "Performance Reports",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-abe-performance-reports.md"
+  },
+  {
+   "id": "nv-doe-abe-program-evaluation",
+   "title": "Program Evaluation",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-abe-program-evaluation.md"
+  },
+  {
+   "id": "nv-doe-abe-regulations",
+   "title": "Regulations",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-abe-regulations.md"
+  },
+  {
+   "id": "nv-doe-abe",
+   "title": "Adult Basic Education",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-abe.md"
+  },
+  {
+   "id": "nv-doe-adult-education",
+   "title": "Nevada Adult Education",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-adult-education.md"
+  },
+  {
+   "id": "nv-doe-ahsd-program-application",
+   "title": "Program Application",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-ahsd-program-application.md"
+  },
+  {
+   "id": "nv-doe-ahsd-regulations",
+   "title": "Regulations",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-ahsd-regulations.md"
+  },
+  {
+   "id": "nv-doe-ahsd",
+   "title": "Adult High School Diploma Program",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-ahsd.md"
+  },
+  {
+   "id": "nv-doe-hse-administration",
+   "title": "Administration and Regulations",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-hse-administration.md"
+  },
+  {
+   "id": "nv-doe-hse-certificate-policy",
+   "title": "Nevada High School Equivalency (HSE) Certificate Policies",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-hse-certificate-policy.md"
+  },
+  {
+   "id": "nv-doe-hse-faq",
+   "title": "High School Equivalency Testing FAQ",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-hse-faq.md"
+  },
+  {
+   "id": "nv-doe-hse-test-site-policy",
+   "title": "Nevada High School Equivalency (HSE) Test Site Policies",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-hse-test-site-policy.md"
+  },
+  {
+   "id": "nv-doe-hse",
+   "title": "High School Equivalency",
+   "doc_type": "policy",
+   "path": "policies/nevada/nv-doe-hse.md"
+  },
+  {
    "id": "nj-njdol-assessment-policy-fy27",
    "title": "New Jersey Assessment Policy",
    "doc_type": "policy",
@@ -1773,6 +1983,96 @@
    "title": "Use of Adult Education and Family Literacy Act Funds for Participants Child and Dependent Care",
    "doc_type": "policy",
    "path": "policies/ohio/oh-aspire-transportation-childcare-memo.md"
+  },
+  {
+   "id": "ok-aefl-about",
+   "title": "About Us",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-about.md"
+  },
+  {
+   "id": "ok-aefl-alternative-assessment-scale",
+   "title": "Alternative Assessment Scale",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-alternative-assessment-scale.md"
+  },
+  {
+   "id": "ok-aefl-assessment-policy",
+   "title": "2026-2027 Assessment Policy",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-assessment-policy.md"
+  },
+  {
+   "id": "ok-aefl-career-readiness-diploma-page",
+   "title": "Oklahoma Career Readiness Diploma",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-career-readiness-diploma-page.md"
+  },
+  {
+   "id": "ok-aefl-career-readiness-faq",
+   "title": "Oklahoma Career Readiness Diploma FAQ",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-career-readiness-faq.md"
+  },
+  {
+   "id": "ok-aefl-career-readiness-overview",
+   "title": "Oklahoma Career Readiness Diploma Overview",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-career-readiness-overview.md"
+  },
+  {
+   "id": "ok-aefl-career-readiness-rules-procedures",
+   "title": "Oklahoma Career Readiness Diploma (OCRD) Rules & Procedures",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-career-readiness-rules-procedures.md"
+  },
+  {
+   "id": "ok-aefl-distance-learning-policy",
+   "title": "Oklahoma Adult Education and Literacy Distance Learning Policy",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-distance-learning-policy.md"
+  },
+  {
+   "id": "ok-aefl-grant-management-handbook",
+   "title": "Adult Education and Family Literacy Grant Management Handbook",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-grant-management-handbook.md"
+  },
+  {
+   "id": "ok-aefl-home",
+   "title": "Adult Education and Family Literacy (home page)",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-home.md"
+  },
+  {
+   "id": "ok-aefl-hse-testing",
+   "title": "High School Equivalency (HSE) Testing",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-hse-testing.md"
+  },
+  {
+   "id": "ok-aefl-policies-and-procedures",
+   "title": "Policies & Procedures",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-policies-and-procedures.md"
+  },
+  {
+   "id": "ok-aefl-resources-for-providers",
+   "title": "Resources for Providers",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-resources-for-providers.md"
+  },
+  {
+   "id": "ok-aefl-supportive-services-policy",
+   "title": "AEFL Support Services Policy",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-supportive-services-policy.md"
+  },
+  {
+   "id": "ok-aefl-teacher-resources",
+   "title": "Resources for AEFL Teachers",
+   "doc_type": "policy",
+   "path": "policies/oklahoma/ok-aefl-teacher-resources.md"
   },
   {
    "id": "pa-pde-adult-education-programs-and-services",
@@ -2987,6 +3287,12 @@
    "path": "procedures/nebraska/ne-nde-youve-passed-all-the-tests.md"
   },
   {
+   "id": "nv-doe-ahs-handbook",
+   "title": "Adult High School Program Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/nevada/nv-doe-ahs-handbook.md"
+  },
+  {
    "id": "nj-njdoe-30-college-credit-program",
    "title": "Thirty College Credit Program",
    "doc_type": "procedure",
@@ -3285,6 +3591,12 @@
    "title": "Order Official HSE (High School Equivalence) Transcripts and Duplicate Diplomas",
    "doc_type": "procedure",
    "path": "procedures/ohio/oh-ode-hse-transcripts.md"
+  },
+  {
+   "id": "ok-aefl-career-readiness-order-steps",
+   "title": "Steps to Order Your Career Readiness Diploma/Transcript",
+   "doc_type": "procedure",
+   "path": "procedures/oklahoma/ok-aefl-career-readiness-order-steps.md"
   },
   {
    "id": "or-abs-pd-plan-2022-2027",
@@ -3761,6 +4073,72 @@
    "path": "title-ii-plans/alabama/al-title-ii-plan-indicators.md"
   },
   {
+   "id": "ak-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-a.md"
+  },
+  {
+   "id": "ak-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-b.md"
+  },
+  {
+   "id": "ak-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ak-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ak-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-c.md"
+  },
+  {
+   "id": "ak-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-d.md"
+  },
+  {
+   "id": "ak-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ak-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ak-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-f.md"
+  },
+  {
+   "id": "ak-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ak-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alaska/ak-title-ii-plan-indicators.md"
+  },
+  {
    "id": "az-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -3891,6 +4269,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/arkansas/ar-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ca-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-a.md"
+  },
+  {
+   "id": "ca-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-b.md"
+  },
+  {
+   "id": "ca-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ca-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ca-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-c.md"
+  },
+  {
+   "id": "ca-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-d.md"
+  },
+  {
+   "id": "ca-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ca-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ca-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-f.md"
+  },
+  {
+   "id": "ca-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ca-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/california/ca-title-ii-plan-indicators.md"
   },
   {
    "id": "co-title-ii-plan-a",
@@ -4221,6 +4665,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/georgia/ga-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "hi-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-a.md"
+  },
+  {
+   "id": "hi-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-b.md"
+  },
+  {
+   "id": "hi-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "hi-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "hi-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-c.md"
+  },
+  {
+   "id": "hi-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-d.md"
+  },
+  {
+   "id": "hi-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-e1.md"
+  },
+  {
+   "id": "hi-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-e2.md"
+  },
+  {
+   "id": "hi-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-f.md"
+  },
+  {
+   "id": "hi-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-forms.md"
+  },
+  {
+   "id": "hi-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/hawaii/hi-title-ii-plan-indicators.md"
   },
   {
    "id": "id-title-ii-plan-a",
@@ -5213,6 +5723,72 @@
    "path": "title-ii-plans/nebraska/ne-title-ii-plan-indicators.md"
   },
   {
+   "id": "nv-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-a.md"
+  },
+  {
+   "id": "nv-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-b.md"
+  },
+  {
+   "id": "nv-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "nv-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "nv-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-c.md"
+  },
+  {
+   "id": "nv-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-d.md"
+  },
+  {
+   "id": "nv-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-e1.md"
+  },
+  {
+   "id": "nv-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-e2.md"
+  },
+  {
+   "id": "nv-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-f.md"
+  },
+  {
+   "id": "nv-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-forms.md"
+  },
+  {
+   "id": "nv-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/nevada/nv-title-ii-plan-indicators.md"
+  },
+  {
    "id": "nh-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -5673,6 +6249,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/ohio/oh-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ok-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-a.md"
+  },
+  {
+   "id": "ok-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-b.md"
+  },
+  {
+   "id": "ok-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ok-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ok-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-c.md"
+  },
+  {
+   "id": "ok-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-d.md"
+  },
+  {
+   "id": "ok-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ok-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ok-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-f.md"
+  },
+  {
+   "id": "ok-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ok-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/oklahoma/ok-title-ii-plan-indicators.md"
   },
   {
    "id": "or-title-ii-plan-a",
@@ -6671,6 +7313,24 @@
    "path": "grant-competitions/montana/mt-dli-title-ii-nofo-rerelease-2026.md"
   },
   {
+   "id": "nv-doe-rfp-fy26-basic-instruction",
+   "title": "FY26 Nevada AEFLA Basic Instruction Notice of Funding Opportunity",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/nevada/nv-doe-rfp-fy26-basic-instruction.md"
+  },
+  {
+   "id": "nv-doe-rfp-fy26-faq",
+   "title": "Adult Education and Family Literacy Act, Request for Proposals, Frequently Asked Questions",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/nevada/nv-doe-rfp-fy26-faq.md"
+  },
+  {
+   "id": "nv-doe-rfp-fy26-ielce",
+   "title": "FY26 Nevada AEFLA IELCE Notice of Funding Opportunity",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/nevada/nv-doe-rfp-fy26-ielce.md"
+  },
+  {
    "id": "nj-njdol-ngo-fy26-questions-answers",
    "title": "State Fiscal Year 2026 NJ Department of Labor WIOA Title II Notice of Grant Opportunity: Questions and Answers for Public Dissemination",
    "doc_type": "grant_competition",
@@ -6735,6 +7395,42 @@
    "title": "Grants and Financial Management",
    "doc_type": "grant_competition",
    "path": "grant-competitions/ohio/oh-aspire-grants-page.md"
+  },
+  {
+   "id": "ok-aefl-grant-competition-page",
+   "title": "Adult Education & Family Literacy (grant competition)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oklahoma/ok-aefl-grant-competition-page.md"
+  },
+  {
+   "id": "ok-aefl-grant-competitions",
+   "title": "Grant Competitions",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oklahoma/ok-aefl-grant-competitions.md"
+  },
+  {
+   "id": "ok-aefl-rfp-demonstrated-effectiveness",
+   "title": "Demonstrated Effectiveness for Consortiums, Request for Proposal 2022-2026",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oklahoma/ok-aefl-rfp-demonstrated-effectiveness.md"
+  },
+  {
+   "id": "ok-aefl-rfp-directions-2022-26",
+   "title": "Adult Education & Family Literacy 2022-2026 RFP Directions",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oklahoma/ok-aefl-rfp-directions-2022-26.md"
+  },
+  {
+   "id": "ok-aefl-rfp-qa-2022-26",
+   "title": "Grant Competition Q&A, Request for Proposal 2022-2026",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oklahoma/ok-aefl-rfp-qa-2022-26.md"
+  },
+  {
+   "id": "ok-aefl-rfp-scoring-rubric-2022-26",
+   "title": "Adult Education & Family Literacy scoring rubric",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/oklahoma/ok-aefl-rfp-scoring-rubric-2022-26.md"
   },
   {
    "id": "or-rfa-26-011-title-ii-comprehensive",

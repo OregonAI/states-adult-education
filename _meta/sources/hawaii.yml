@@ -1,0 +1,407 @@
+# Hawaii seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 9, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Hawaii (PYs 2026-2027 (Mod), plan node 585236); the plan page printed the Title II node addresses. The Department's adult education page and its AEFLA grants page were the starting leads; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order) and no_text_pages (shared PDF reader).
+sources:
+- id: hi-title-ii-plan-b5b-i
+  sha256: "51b4a452e15bd2348053d11d999e9a83eaea72b226f00f33d902bbed09a468ec"
+  url: https://wioaplans.dol.gov/node/600056
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Hawaii's is a Unified State Plan.
+- id: hi-title-ii-plan-b5b-ii
+  sha256: "683220b6bd5617c254fa8025eb34000fef44509f8169b456f4b283cb276da0f1"
+  url: https://wioaplans.dol.gov/node/600341
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Hawaii's
+    is a Unified State Plan.
+- id: hi-title-ii-plan-a
+  sha256: "a19180d6a1905494c3d4435fe82350333acc266a68769fb83b9d39ba02163ef5"
+  url: https://wioaplans.dol.gov/node/614591
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Hawaii's is a Unified State Plan.
+- id: hi-title-ii-plan-b
+  sha256: "cfcf0b94437b99b08b7586c7e634501010b78f8526655c4269f70cb4f7ed89d1"
+  url: https://wioaplans.dol.gov/node/614876
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Hawaii's is a Unified State
+    Plan.
+- id: hi-title-ii-plan-c
+  sha256: "27b972b15e40f2aaaacba4dfd61066dc03034c1d9c2aeb0c232f65ed2b09e284"
+  url: https://wioaplans.dol.gov/node/615161
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Hawaii's is
+    a Unified State Plan.
+- id: hi-title-ii-plan-d
+  sha256: "0a2287f5dda6fd66196ab41046bb2699f8387c6f308adb340304b692806b64b8"
+  url: https://wioaplans.dol.gov/node/615446
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Hawaii's is a Unified State Plan.
+- id: hi-title-ii-plan-e1
+  sha256: "c755ac61ee8555b47f43431018cde19bbe6457c95d7a3261ee3885c324a4aac7"
+  url: https://wioaplans.dol.gov/node/615731
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Hawaii's is a Unified State Plan.
+- id: hi-title-ii-plan-e2
+  sha256: "f90540fe5517f4bc53545969bbee8d8d24089ec9f63ec17b333fdb121be22648"
+  url: https://wioaplans.dol.gov/node/616016
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Hawaii's is a Unified State Plan.
+- id: hi-title-ii-plan-f
+  sha256: "c603f320dace0441d26313ebfa349ae190a68729a5341b33fb8368dad3b41bff"
+  url: https://wioaplans.dol.gov/node/616301
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Hawaii's is a Unified State Plan.
+- id: hi-title-ii-plan-forms
+  sha256: "29800c18543d952744995ac8b386b186a100bfa6aa2bd74d43d1af8db1f8b017"
+  url: https://wioaplans.dol.gov/node/616586
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616871
+  - https://wioaplans.dol.gov/node/617156
+  - https://wioaplans.dol.gov/node/617441
+  - https://wioaplans.dol.gov/node/617726
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616586, 616871,
+    617156, 617441 and 617726. Hawaii''s is a Unified State Plan.'
+- id: hi-title-ii-plan-indicators
+  sha256: "5f9c088f97eaad14776fd55a3295db6f1e9d3517eb08a827345c1dd6a0a18f63"
+  url: https://wioaplans.dol.gov/node/618011
+  format: html
+  citation: Hawaii WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Hawaii PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Hawaii's is a Unified State Plan.
+- id: hi-doe-adult-education
+  sha256: "19b7442bd150867d8af3e66a1abffe3442ef6f06260ca7d9412f3c5981c1a421"
+  url: https://hawaiipublicschools.org/academics/adult-education/
+  format: html
+  citation: 'Hawaii State Department of Education, web page: Adult Education'
+  title: Adult Education
+  identity_text: The Adult Education Program provides a wide range of courses
+  doc_type: policy
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education
+  tags:
+  - governance
+  - learner-eligibility
+  - hse
+  - adult-diploma
+  - youth-16-17
+  - corrections
+  recheck: quarterly
+  why_relevant: 'The Department''s adult education page: the programs, the Hawaii Adult Community School Diploma through the GED or HiSET, the
+    Workforce Development Certificate (eligibility from 16), and the text of HRS 302A-432 and 302A-434 as the page quotes them.'
+- id: hi-doe-hscsa-announcement
+  sha256: "e7bc68683bd08ced91ae4c822e90fffb55d6203315045703491fb50f3bb3a391"
+  url: https://hawaiipublicschools.org/2026-hidoe-hawaii-state-community-school-for-adults/
+  format: html
+  citation: 'Hawaii State Department of Education, web page: HIDOE launches unified Hawaii State Community School for Adults, expanding access
+    to education and workforce training'
+  title: HIDOE launches unified Hawaii State Community School for Adults, expanding access to education and workforce training
+  identity_text: HIDOE launches unified
+  doc_type: policy
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's July 2026 announcement that the two community schools for adults became one statewide school with 10 campuses.
+- id: hi-doe-aefla-grants
+  sha256: "511445bce83d4fe538466f78ef1f1ff53808f66dd80f1c42e674bfee1c26f616"
+  url: https://hawaiipublicschools.org/about/federal-grants/adult-education-family-literacy-act-aefla/
+  format: html
+  citation: 'Hawaii State Department of Education, web page: Adult Education Family Literacy Act (AEFLA)'
+  title: Adult Education Family Literacy Act (AEFLA)
+  identity_text: Adult Education Family Literacy Act (AEFLA)
+  doc_type: policy
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education
+  tags:
+  - funding
+  - governance
+  - corrections
+  recheck: quarterly
+  why_relevant: 'The Department''s page on its Title II grant: the office that is the grant recipient, the program areas, the corrections provision,
+    and the 2024-28 statewide eligible service providers.'
+- id: hi-har-8-33
+  sha256: "8da313baf1cd13b695b29911d70c6eff8e2f23c5bf0ed22a4655ab36ae8d72d8"
+  url: https://boe.hawaii.gov/wp-content/uploads/2024/07/33-Adult-Education-Fees.pdf
+  format: pdf
+  citation: HAR chapter 8-33
+  title: Hawaii Administrative Rules chapter 8-33, Adult Education Fees
+  identity_text: ADULT EDUCATION FEES
+  doc_type: rule
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Board of Education (Hawaii Administrative Rules, Title 8, as posted at boe.hawaii.gov)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  why_relevant: The Board's rule on how the adult education program is financed and what fees it may charge. Listed on the Board's Administrative
+    Rules page.
+- id: hi-har-8-12
+  sha256: "39a6a5791fee3240d2c12e7d3353aa6d42f2ad3d892ca40c749b22bf64a894e3"
+  url: https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf
+  format: pdf
+  citation: HAR chapter 8-12
+  title: Hawaii Administrative Rules chapter 8-12, Compulsory Attendance Exceptions
+  identity_text: COMPULSORY ATTENDANCE EXCEPTIONS
+  doc_type: rule
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Board of Education (Hawaii Administrative Rules, Title 8, as posted at boe.hawaii.gov)
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The Board's rule on exceptions to compulsory attendance, which bear on who under 18 may leave school for an adult education or
+    equivalency program. Listed on the Board's Administrative Rules page.
+- id: hi-doe-elp-standards-adult-ed
+  sha256: "50afdeedef358d93adeb1de02fea0bafb9bec98ba0df432885e9dd35d8a2efbc"
+  url: https://hawaiipublicschools.org/wp-content/uploads/elp-standards-adult-ed.pdf
+  format: pdf
+  citation: English Language Proficiency Standards for Adult Education (October 2016), as posted by the Hawaii State Department of Education
+  title: English Language Proficiency Standards for Adult Education
+  identity_text: English Language Proficiency Standards for Adult Education
+  doc_type: policy
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education
+  tags:
+  - standards-instruction
+  - english-language
+  - repost
+  recheck: quarterly
+  why_relevant: The English language proficiency standards for adult education that the Department's adult education page links. A repost on the
+    Department's site of a federal publication (October 2016).
+  no_text_pages:
+  - 96
+- id: hi-doe-aefla-overview
+  sha256: "27f4e33f3d1add630517a2bd2a305471642ab6ff6ee116ff7643fb1e6f603cc4"
+  url: https://hawaiipublicschools.org/wp-content/uploads/AdultEducationBasicGrantProgram-Overview-ENG.pdf
+  format: pdf
+  citation: Adult Education and Family Literacy Act Grant Program overview (English), as posted by the Hawaii State Department of Education
+  title: Adult Education and Family Literacy Act Grant Program (overview, English)
+  identity_text: ADULT EDUCATION AND FAMILY LITERACY ACT GRANT PROGRAM
+  doc_type: policy
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education
+  tags:
+  - funding
+  - repost
+  recheck: quarterly
+  why_relevant: The one-page program overview (purpose, program areas, appropriations) that the Department's AEFLA page links in English and in
+    other languages. A repost on the Department's site of a federal summary.
+- id: hi-hrs-302a-432
+  url: http://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-0432.htm
+  format: html
+  citation: HRS 302A-432
+  title: Adult and community education authorized
+  doc_type: statute
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Legislature (Hawaii Revised Statutes, chapter 302A)
+  stub: true
+  stub_reason: 'capitol.hawaii.gov, which publishes the Hawaii Revised Statutes, answered HTTP 403 (Refused) to the one request made to it on
+    2026-12-15 UTC, this section''s address as the Department''s Adult Education page prints it (corpus 1 recorded the same host refusing on 2026-12-03).
+    Nothing was done to get past the refusal; data.capitol.hawaii.gov, the same legislature under another host name, was not requested (listed
+    under the owner''s decisions). The section''s text is quoted, as the Department publishes it, in the Department''s page held as hi-doe-adult-education.
+    Lift: the host admits the corpus''s fetcher, or the owner rules on the data host.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The section that has the Department establish and regulate a program of adult and community education.
+- id: hi-hrs-302a-434
+  url: http://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-0434.htm
+  format: html
+  citation: HRS 302A-434
+  title: Advisory council for adult and community education
+  doc_type: statute
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Legislature (Hawaii Revised Statutes, chapter 302A)
+  stub: true
+  stub_reason: 'capitol.hawaii.gov, which publishes the Hawaii Revised Statutes, answered HTTP 403 (Refused) to the one request made to it on
+    2026-12-15 UTC, this section''s address as the Department''s Adult Education page prints it (corpus 1 recorded the same host refusing on 2026-12-03).
+    Nothing was done to get past the refusal; data.capitol.hawaii.gov, the same legislature under another host name, was not requested (listed
+    under the owner''s decisions). The section''s text is quoted, as the Department publishes it, in the Department''s page held as hi-doe-adult-education.
+    Lift: the host admits the corpus''s fetcher, or the owner rules on the data host. This address was not requested (one request to a host that
+    refuses, then stop).'
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: The section that has the Board appoint an advisory council for adult and community education.
+- id: watch-hi-plan-page
+  url: https://wioaplans.dol.gov/node/585236
+  format: html
+  citation: Hawaii 2026 plan page on the DOL State Plan Portal
+  title: Hawaii PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+- id: watch-hi-boe-admin-rules
+  url: https://boe.hawaii.gov/administrative-rules/
+  format: html
+  citation: Hawaii State Board of Education, Administrative Rules page
+  title: Administrative Rules
+  doc_type: rule
+  jurisdiction: hawaii
+  issuing_body: Hawaii State Board of Education (Hawaii Administrative Rules, Title 8, as posted at boe.hawaii.gov)
+  watch_only: true
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Board''s index of its Title 8 rules, chapter by chapter: a new or changed chapter on adult education, compulsory attendance
+    or equivalency appears here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Hawaii is PYs 2026-2027 (Mod), a Unified Plan (plan node 585236); the portal''s home
+    page maps 2016, 2018, 2022, 2024 and 2026 for Hawaii (no 2020 plan), so this is the newest the portal shows and the cycle each document records
+    is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 600056,
+    600341, 614591, 614876, 615161, 615446, 615731, 616016, 616301 and 618011 one document each, and the five nodes of the forms (616586 certifications,
+    616871 assurances, 617156 authorizing or certifying representative, 617441 and 617726 the Section 427 assurance and its pointer) merged into
+    hi-title-ii-plan-forms. The plan page also prints nodes 641951, 642236, 642521 and 642806 after the Vocational Rehabilitation performance
+    indicators; they are Vocational Rehabilitation (Title IV) forms, not Title II, and were not requested. The portal''s home page https://wioaplans.dol.gov/
+    was requested once for the five states of wave 9 and the plan page https://wioaplans.dol.gov/node/585236 once.'
+- text: 'Hosts and requests (Hawaii): wioaplans.dol.gov 16 (plan page and 15 nodes; the home page is counted once for the wave, in the Nevada
+    seed), hawaiipublicschools.org 5 (the adult education page, the announcement page, the AEFLA grants page, the ELP standards PDF, the overview
+    PDF; the site challenged the Python client and the fetcher used its curl transport, as the toolkit does, then it answered HTTP 200), boe.hawaii.gov
+    3 (the Administrative Rules page and two rule PDFs, HTTP 200), capitol.hawaii.gov 1 (HTTP 403 Refused: see the stubs). The footers print an
+    ordinary copyright line and links to Privacy Policy and Terms pages; the Terms page was not requested and no notice against copying was printed
+    on any fetched page.'
+- text: 'The statutes (class b): the Hawaii Revised Statutes are published by capitol.hawaii.gov, which refused corpus 1 (twice) and this corpus
+    (once). HRS 302A-432 (adult and community education authorized) and 302A-434 (advisory council) are stubs at the addresses the Department''s
+    page prints. The leads named other statutes on data.capitol.hawaii.gov (HRS chapter 302A, HRS 302A-433, the 2017 chapter PDF, the 2026 bills
+    HB2297 CD1 and GM1183): the brief forbids fetching that host as a way round the refusal, so none was requested and none is a stub, because
+    no address printed by a fetched page names them (OWNER DECISION: whether data.capitol.hawaii.gov may be requested). A bill that is not enacted
+    is out of scope in any case.'
+- text: 'Class (c), rules: HAR chapters 8-33 (adult education fees) and 8-12 (compulsory attendance exceptions) held whole from the Board''s Administrative
+    Rules page. HAR 8-54 (teacher licensing) is corpus 1''s. Not held: the other chapters on that page (about 50; none is about adult education
+    or equivalency: 8-32 fees and charges, 8-34 student records, 8-101 licensing of private trade schools, and so on, not requested). The lead
+    for 8-33 named only a republisher; the Board''s own address was printed on its page.'
+- text: 'Class (d), policy: the Department''s adult education page, the 2026 announcement of the unified Hawaii State Community School for Adults,
+    the AEFLA grants page, the English language proficiency standards (a repost, 96 pages, page 96 is a logo-only back cover listed in no_text_pages)
+    and the English overview of the grant program (a repost). No assessment policy or distance learning policy was found on the Department''s
+    site (the lead said none was). Not held: the overview in thirteen other languages (translations of the same page, https://hawaiipublicschools.org/wp-content/uploads/AdultEducationBasicGrantProgram-Overview-HAW.pdf
+    and the like), the Department''s academic and financial plan PDFs for the community schools (school budgets), the annual workforce development
+    report (lead https://hawaiipublicschools.org/wp-content/uploads/DOE_REPORT2025_Annual-Workforce-Development.pdf, not requested: a report of
+    results), and the sites of individual schools (https://www.hscsa.com/, http://wcsahawaii.org, http://mcsahawaii.org: instruments of individual
+    schools, out of scope).'
+- text: 'Class (e), grant competitions: none found. The AEFLA grants page records the 2024-28 awards to the two community schools; it prints no
+    request for proposals and no competition page. The state-administration, state-leadership and program-area budget PDFs it links for FY2019
+    to FY2025 are allocation tables, out by scope (budget documents), and were not requested.'
+- text: 'Leads not requested: https://hawaiipublicschools.org/academics/adult-ed/ (a short path to the adult education page already held), https://boe.hawaii.gov/administrative-rules/
+    is watched, and https://lincs.ed.gov/professional-development/resource-collections/profile-521 (federal).'
+- text: 'G6, the pasted-prompt scan (8-word runs shared by a node''s answer and the prompt the portal prints apart from it): item b (614876) 9
+    and 8; item c (615161) 8, 12 and 21; item d (615446) 19, 11, 18, 19, 9, 24 and 13; the Section 427 node (617441) 8. No other node shares a
+    run of 8 words; nodes 600056, 600341, 615731 and 616016 print no prompt apart from the heading. Every answer is mirrored whole.'
+- text: 'Reader defects for corpus 1: none found. The Word-table alt text defect (corpus-toolkit #266) does not apply: Hawaii holds no Word file.
+    The Department''s page keeps the zero-width spaces its editor typed (for example inside "Requests"), as published.'
