@@ -1,0 +1,13 @@
+Adult Basic Education Accountability
+Overview
+Adult Basic Education (ABE) programs operating in Nevada under the Adult Education and Family Literacy Act are required to use the LiteracyPro Systems LACES™ student data management system software.
+LACES™ tracks data associated with the ABE programs, including students, classes, and staff. It collects all National Reporting System (NRS) related data and generates required and optional tables. LACES™ also tracks outcome measures such as educational gains, goal achievement, cohort outcomes, demographic information, and attendance hours so local education agencies can monitor how their program is performing over time.
+- LiteracyPro Systems LACES™(external link)
+Nevada Adult Basic Education Policy and Guidelines Regarding Accountability and Reporting
+- Section 3: Accountability: Data Collection and Reporting for Adult Basic Education Program (external link)
+- Assessment Policy for Nevada ABE Programs (external link)
+- Distance Education Policy for Nevada Adult Basic Education Programs (external link)
+- Data Dictionary (external link)
+National Reporting System for Adult Education
+- National Reporting System Website (external link)
+- Nation Reporting System Guidelines
