@@ -18,7 +18,7 @@ def wccc_page_to_text(raw: bytes) -> str:
     main = hr.find(hr.parse(raw), lambda n: n.tag == "div" and n.attrs.get("id") == "main-content")
     if main is None:
         raise ValueError("WCCC page has no content (<div id=\"main-content\">): the page layout changed or it is not a page of the site")
-    return "\n".join(hr.render(main, skip=lambda n: n.tag in ("script", "style", "noscript", "nav"))) + "\n"
+    return "\n".join(hr.render(main, skip=lambda n: n.tag in ("script", "style", "noscript"))) + "\n"
 
 
 def to_text(raw, fmt, doc_type, slice_, host):

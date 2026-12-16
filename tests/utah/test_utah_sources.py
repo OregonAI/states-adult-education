@@ -141,3 +141,9 @@ def test_the_representative_node_names_the_organization_and_the_forms_cite_only_
     states.check_identity(FORMS_SRC, text, "html")
     with pytest.raises(ValueError, match="not the cited"):
         states.check_identity(FORMS_SRC, portal(CERTS), "html")
+
+
+def test_the_overview_pages_in_page_navigation_sidebar_is_not_part_of_the_text():
+    text = board((FIX / "board-overview-page.html").read_bytes())
+    assert "Adult Education" in text
+    assert "Navigate this section:" not in text
