@@ -1,0 +1,3 @@
+type: Added
+
+North Carolina: the seed list (`_meta/sources/north-carolina.yml`: 28 entries, 20 documents, 7 stubs, 1 watched page, and a `left_out` list that records every fetched address), the 11 Title II items of the 2024-2027 unified plan (17 nodes, the forms merged), two subchapters of the State Board of Community Colleges Code (1D SBCCC 200 Basic Skills and 1E SBCCC 500 test fees, cut by section range from the one PDF of the Code), and seven guides and manuals of the System Office. Six pages of the System's site and the IET Playbook are stubs with their reasons. `src/states/north-carolina.py` is new (`docs/research/north-carolina-adult-education-and-sources.md`).

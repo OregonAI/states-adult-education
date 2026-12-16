@@ -1,0 +1,337 @@
+# Colorado seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 4, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Colorado (PYs 2024-2027, plan node 451916); the plan page printed the Title II node addresses. The Department of Education's two
+# pages and the Secretary of State's host were the brief's starting addresses; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: co-title-ii-plan-b5b-i
+  sha256: "7364aaae6199dfea4321fd9a3f9b6d11402c6d27af2e88b2390ee7d45c43696e"
+  url: https://wioaplans.dol.gov/node/468736
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: co-title-ii-plan-b5b-ii
+  sha256: "447d66059a65c4add28a4c0fa5378328ddea6338f7d066759afc20dec8e2fa58"
+  url: https://wioaplans.dol.gov/node/469021
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: co-title-ii-plan-a
+  sha256: "73d421c196a7ab49afa05d0a58b8f6534d4c50bd083087951c34d4c550886b91"
+  url: https://wioaplans.dol.gov/node/490111
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: co-title-ii-plan-b
+  sha256: "4657672c1c341b23eaaf69dd2e094e76c84dfb722bca438b541db39726d9a58a"
+  url: https://wioaplans.dol.gov/node/490396
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: co-title-ii-plan-c
+  sha256: "1fd2d9bf4c14b25410ed94b5c0102ae951071cd11580aab58d228764ba3a2fea"
+  url: https://wioaplans.dol.gov/node/490681
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: co-title-ii-plan-d
+  sha256: "9d208873e836bf20fb23b5b55853825d345053a2cf71a2ed1b7efc9238055aa3"
+  url: https://wioaplans.dol.gov/node/490966
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: co-title-ii-plan-e1
+  sha256: "8989f7e184309d7406e98e766a5b60e6d65a53a78119a853017ce93953273ed1"
+  url: https://wioaplans.dol.gov/node/491251
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: co-title-ii-plan-e2
+  sha256: "8e43a6269fe166737a8c3927b9e7735ea58265f2c1f3d0ec6d4e0db4caf56640"
+  url: https://wioaplans.dol.gov/node/491536
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: co-title-ii-plan-f
+  sha256: "228345fc04884eaf8b0a5b76ac3b8f14e3876c6bddcd7eabd54302006580c694"
+  url: https://wioaplans.dol.gov/node/491821
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: co-title-ii-plan-forms
+  sha256: "19724ffc6c5869c3bbc69c2a608d33bf0bdae7642cb984fe6d779a6773685110"
+  url: https://wioaplans.dol.gov/node/492106
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492391
+  - https://wioaplans.dol.gov/node/492676
+  - https://wioaplans.dol.gov/node/492961
+  - https://wioaplans.dol.gov/node/578566
+  - https://wioaplans.dol.gov/node/578851
+  - https://wioaplans.dol.gov/node/579136
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492106, 492391, 492676, 492961, 578566, 578851 and 579136.'
+- id: co-title-ii-plan-indicators
+  sha256: "119d7f79ae64d2dbf38762f8831bff0152971b58ed83545a2230f93107ea2762"
+  url: https://wioaplans.dol.gov/node/493246
+  format: html
+  citation: Colorado WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Colorado PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: co-state-assessment-policy
+  sha256: "a07ed980c364380cc09b9f8f641aa0bc70bcf2d893e9274e2b0680c40a8cf520"
+  url: https://www.cde.state.co.us/cdeadult/aei-2024-25-state-assessment-policy
+  format: docx
+  citation: Colorado Department of Education, Office of Adult Education Initiatives, 2024-25 State Assessment Policy (effective July
+    1, 2024)
+  title: 2024-25 State Assessment Policy
+  identity_text: 2024-25 State Assessment Policy
+  doc_type: policy
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The state''s assessment policy submitted to OCTAE: approved assessments, pre- and post-test requirements, placement,
+    educational functioning levels, instructional hours, testing procedures and data entry. The address the Department''s page printed
+    for it serves the Word file itself.'
+- id: co-ccr-301-2
+  url: https://coloradosos.gov/CCR/DisplayRule.do?action=ruleinfo&ruleId=2024&deptID=4&agencyID=109&deptName=Department of Education&agencyName=Colorado
+    State Board of Education&seriesNum=1 CCR 301-2
+  format: pdf
+  citation: 1 CCR 301-2, Rules for the Administration of the High School Equivalency (HSE) Examination Program
+  title: Rules for the Administration of the High School Equivalency (HSE) Examination Program (1 CCR 301-2)
+  doc_type: rule
+  jurisdiction: colorado
+  issuing_body: Colorado State Board of Education
+  stub: true
+  stub_reason: 'The Secretary of State''s page for the rule answered HTTP 200 and lists the rule''s current version, but the link to
+    the PDF (the version that ''constitutes the official version of the rule'') is a script: the page''s link is javascript:void(0)
+    with an onclick that calls OpenRuleWindow, and no address for the file is printed on the page. An address built from the script''s
+    text would be a composed address and was not fetched. Lift: the Secretary of State prints an address for the rule PDF, or the owner
+    supplies one. Current version on the page: effective 01/30/2016, a permanent rule adopted 12/09/2015.'
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The State Board's rules for the high school equivalency examination program.
+- id: co-ccr-301-98
+  url: https://coloradosos.gov/CCR/DisplayRule.do?action=ruleinfo&ruleId=3215&deptID=4&agencyID=109&deptName=Department of Education&agencyName=Colorado
+    State Board of Education&seriesNum=1 CCR 301-98
+  format: pdf
+  citation: 1 CCR 301-98, Rules for the Administration of the Adult Education and Literacy Grant Program
+  title: Rules for the Administration of the Adult Education and Literacy Grant Program (1 CCR 301-98)
+  doc_type: rule
+  jurisdiction: colorado
+  issuing_body: Colorado State Board of Education
+  stub: true
+  stub_reason: 'The Secretary of State''s page for the rule answered HTTP 200 and lists the rule''s current version, but the link to
+    the PDF (the version that ''constitutes the official version of the rule'') is a script: the page''s link is javascript:void(0)
+    with an onclick that calls OpenRuleWindow, and no address for the file is printed on the page. An address built from the script''s
+    text would be a composed address and was not fetched. Lift: the Secretary of State prints an address for the rule PDF, or the owner
+    supplies one. Current version on the page: effective 12/30/2023, a permanent rule adopted 11/09/2023.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The State Board's rules for the state's adult education and literacy grant program.
+- id: co-cde-current-grantees-page
+  url: https://ed.cde.state.co.us/cdeadult/grantees/grantees-current-grantees
+  format: html
+  citation: Colorado Department of Education, Office of Adult Education Initiatives, Current Grantees
+  title: Current Grantees
+  doc_type: grant_competition
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives
+  stub: true
+  stub_reason: 'The page answered HTTP 403, a Cloudflare managed challenge: the Fetcher''s Python client was challenged, the curl transport
+    was used (as it does by design) and the challenge was returned. It was not retried or varied. Lift: the Department lifts the challenge
+    for this client (a host to ask), or the owner supplies the page. The handbook, policies and grant competition the brief says it
+    links could not be reached.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's page of current adult education grantees, the way into its handbook, policies and grant competition.
+- id: watch-co-plan-page
+  url: https://wioaplans.dol.gov/node/451916
+  format: html
+  citation: Colorado 2024 plan page on the DOL State Plan Portal
+  title: Colorado PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Department of Education, Office of Adult Education Initiatives (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (17) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Colorado is PYs 2024-2027, a Combined Plan (plan node 451916; the portal maps
+    2016, 2018, 2020, 2022 and 2024 for Colorado), so the cycle each document records is "PYs 2024-2027" and each carries the combined-plan
+    tag. The plan page printed 17 Title II nodes (none was computed): b5b-i (468736) and b5b-ii (469021), items a, b, c, d, e1, e2,
+    f (490111, 490396, 490681, 490966, 491251, 491536, 491821) and the performance indicators (493246) one document each, and the seven
+    nodes of the forms (492106 certifications, 492391 assurances, 492676 authorizing or certifying representative, and the four questions
+    of the Section 427 statement 492961, 578566, 578851, 579136) merged into co-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/
+    (HTTP 200) was requested once for the five states of wave 4 (the Georgia seed records it) and the plan page https://wioaplans.dol.gov/node/451916
+    once.'
+- text: 'Hosts and requests (Colorado), 27 in all: wioaplans.dol.gov 18 (the plan page and 17 nodes), www.cde.state.co.us 1 (HTTP 200,
+    the 2024-25 State Assessment Policy, served as a Word file), ed.cde.state.co.us 1 (HTTP 403, Cloudflare managed challenge on the
+    Current Grantees page, not retried), coloradosos.gov 7: https://coloradosos.gov/CCR (HTTP 200, a page that only redirects by meta
+    refresh to /CCR/Welcome.do), https://coloradosos.gov/CCR/Welcome.do (200), https://coloradosos.gov/CCR/NumericalDeptList.do (200,
+    the numerical department list), the State Board of Education''s rule list (200, https://coloradosos.gov/CCR/NumericalCCRDocList.do?deptID=4&deptName=300
+    Department of Education&agencyID=109&agencyName=301 Colorado State Board of Education, printed on the department list), the two
+    rule pages (the ruleinfo pages of 1 CCR 301-2 and 301-98, both 200, entries of this seed), and one request to the truncated address
+    https://coloradosos.gov/CCR/NumericalCCRDocList.do?deptID (HTTP 500), sent in error by my fetch helper, which split the printed
+    address at its first equals sign; it is not an address any page printed, it was not repeated, and the correct printed address was
+    then fetched once. The Department''s page and the Secretary of State''s pages print no notice against copying (the Secretary of
+    State''s footer links its terms and conditions page, not requested).'
+- text: 'Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: none held. The Secretary of State''s page links the Colorado Revised Statutes (http://www.lexisnexis.com/hottopics/colorado/,
+    a LexisNexis script page of the kind Georgia''s seed records), not requested: no fetched page prints an address for a chapter on
+    an official host, and a vendor page is not one. Not held and not named by address: C.R.S. 22-10 and 22-33 (adult education, High
+    School Equivalency), which no fetched page cites.'
+- text: 'Class (c), rules: 1 CCR 301-2 (High School Equivalency examination program) and 1 CCR 301-98 (Adult Education and Literacy
+    Grant Program) are stubs: the Secretary of State''s pages list them and their current versions, but the PDF is opened by a script
+    and no address is printed (see the entries). Files under /CCR/Upload are rulemaking drafts, not the rule, and none was requested.
+    The other rules of the State Board of Education that the department list prints (1 CCR 301-1, 301-3 and the rest) are not adult
+    education by title and were not requested.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, the 2024-25 State Assessment Policy (effective July 1,
+    2024). It is the edition the brief''s address serves; whether the Department has since published a newer edition could not be determined,
+    because the Department''s other pages are behind a Cloudflare challenge (HTTP 403) and the Word file prints no address. The state''s
+    handbook and other policies were not reachable.'
+- text: 'Class (e), the Title II grant competition: not held. The Department''s Current Grantees page is behind the challenge (stub),
+    and no fetched page prints a request for proposals by address. Lift: as for the stub.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item b (490396) shares one run of 11 words with its prompt, item c (490681) one of 49 words, item d (490966)
+    runs of 65, 32, 35, 44 and 37 words and the performance indicators (493246) one of 8 words. Items a (490111) and f (491821), the
+    forms nodes and the nodes that print no prompt apart from the heading (468736, 469021, 491251, 491536) share no run of 8 words.
+    Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects met: none in the shared readers. The Word policy is read whole; Word files print table alt text run together
+    (corpus-toolkit #266), which the document''s conversion notes say. The shared label reader does not read "Effective July 1st, 2024"
+    (an ordinal day), so the Colorado module reads that title-page line itself.'
