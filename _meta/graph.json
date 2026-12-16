@@ -1,9 +1,21 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 181,
+ "n_nodes": 295,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
+  {
+   "id": "id-idc-33-123",
+   "title": "33-123: Education for inmates under jurisdiction of department of correction",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-123.md"
+  },
+  {
+   "id": "id-idc-33-2202",
+   "title": "33-2202: State board for career technical education — powers and duties",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-2202.md"
+  },
   {
    "id": "in-ic-11-10-5",
    "title": "IC 11-10-5: Chapter 5. Academic and Vocational Education",
@@ -47,10 +59,142 @@
    "path": "statutes/indiana/in-ic-22-4-1-20.md"
   },
   {
+   "id": "ks-ksa-74-32-143",
+   "title": "K.S.A. 74-32,143. Adult education programs; supervision and administration; state plan preserved; powers, duties and functions of governing boards preserved",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-143.md"
+  },
+  {
+   "id": "ks-ksa-74-32-253",
+   "title": "K.S.A. 74-32,253. Definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-253.md"
+  },
+  {
+   "id": "ks-ksa-74-32-254",
+   "title": "K.S.A. 74-32,254. Acceptance of benefits of federal law; administration and supervision by state board; state plan; agreements with federal agencies authorized",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-254.md"
+  },
+  {
+   "id": "ks-ksa-74-32-255",
+   "title": "K.S.A. 74-32,255. State and federal funds; allocation and distribution; where deposited; payments; rules and regulations",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-255.md"
+  },
+  {
+   "id": "ks-ksa-74-32-256",
+   "title": "K.S.A. 74-32,256. Basic education programs; establishment and operation by local boards; standards and criteria; cooperative agreements",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-256.md"
+  },
+  {
+   "id": "ks-ksa-74-32-257",
+   "title": "K.S.A. 74-32,257. Establishment and operation agreements with state board; approval of applications and programs",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-257.md"
+  },
+  {
+   "id": "ks-ksa-74-32-258",
+   "title": "K.S.A. 74-32,258. Determination of entitlements; learning needs survey",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-258.md"
+  },
+  {
+   "id": "ks-ksa-74-32-259",
+   "title": "K.S.A. 74-32,259. Tax levy authorized; limitations; disposition of proceeds; adult education fund; protest petition",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-259.md"
+  },
+  {
+   "id": "ks-ksa-74-32-260",
+   "title": "K.S.A. 74-32,260. Rules and regulations; records; reports",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-260.md"
+  },
+  {
+   "id": "ks-ksa-74-32-261",
+   "title": "K.S.A. 74-32,261. Supplementary education programs; establishment, maintenance; tuition, fees; fund, establishment and sources; expenses",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-261.md"
+  },
+  {
+   "id": "ks-ksa-74-32-262",
+   "title": "K.S.A. 74-32,262. Teacher qualifications; certificate of accomplishment; regulations; participation by nonresidents; authority of teachers and administrators",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-262.md"
+  },
+  {
+   "id": "ks-ksa-74-32-263",
+   "title": "K.S.A. 74-32,263. General educational development credentials; verification of credentials; fees, amount and disposition; fees fund, establishment, expenditures",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-263.md"
+  },
+  {
+   "id": "ks-ksa-74-32-267",
+   "title": "K.S.A. 74-32,267. Establishment of program; definitions; requirements; rules and regulations",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-267.md"
+  },
+  {
    "id": "ma-mgl-c69-s1h",
    "title": "Section 1H: Adult basic education and literacy services system; grants; objectives",
    "doc_type": "statute",
    "path": "statutes/massachusetts/ma-mgl-c69-s1h.md"
+  },
+  {
+   "id": "mn-stat-124d-51",
+   "title": "124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-51.md"
+  },
+  {
+   "id": "mn-stat-124d-518",
+   "title": "124D.518 ADULT BASIC EDUCATION AID DEFINITIONS.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-518.md"
+  },
+  {
+   "id": "mn-stat-124d-52",
+   "title": "124D.52 ADULT BASIC EDUCATION.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-52.md"
+  },
+  {
+   "id": "mn-stat-124d-521",
+   "title": "124D.521 CONSORTIUM REQUIREMENTS.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-521.md"
+  },
+  {
+   "id": "mn-stat-124d-522",
+   "title": "124D.522 ADULT BASIC EDUCATION SUPPLEMENTAL SERVICE GRANTS.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-522.md"
+  },
+  {
+   "id": "mn-stat-124d-531",
+   "title": "124D.531 ADULT BASIC EDUCATION AID.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-531.md"
+  },
+  {
+   "id": "mn-stat-124d-549",
+   "title": "124D.549 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-549.md"
+  },
+  {
+   "id": "mn-stat-124d-55",
+   "title": "124D.55 COMMISSIONER-SELECTED HIGH SCHOOL EQUIVALENCY TEST FEES.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-55.md"
+  },
+  {
+   "id": "mn-stat-124d-96",
+   "title": "124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS.",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-96.md"
   },
   {
    "id": "or-ors-336-145",
@@ -171,6 +315,54 @@
    "title": "RCW 72.09.460 to 72.09.465: Incarcerated individual participation in education and work programs—Postsecondary degree education opportunities—Legislative intent—Priorities—Rules—Payment of costs. (72.09.465: Postsecondary degree education programs.)",
    "doc_type": "statute",
    "path": "statutes/washington/wa-rcw-72-09-460.md"
+  },
+  {
+   "id": "il-rule-23-1506",
+   "title": "23 Ill. Adm. Code 1506: High School Diploma for Adult Learners",
+   "doc_type": "rule",
+   "path": "rules/illinois/il-rule-23-1506.md"
+  },
+  {
+   "id": "il-rule-23-1507",
+   "title": "23 Ill. Adm. Code 1507: High School Equivalency Testing Program",
+   "doc_type": "rule",
+   "path": "rules/illinois/il-rule-23-1507.md"
+  },
+  {
+   "id": "ks-kar-88-24",
+   "title": "K.A.R. 88-24-1 and 88-24-2. GED rules and regulations",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-24.md"
+  },
+  {
+   "id": "ks-kar-88-25-1",
+   "title": "K.A.R. 88-25-1. Program title",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-25-1.md"
+  },
+  {
+   "id": "ks-kar-88-25-2",
+   "title": "K.A.R. 88-25-2. AO-K career pathways; industry-recognized credentials",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-25-2.md"
+  },
+  {
+   "id": "ks-kar-88-25-3",
+   "title": "K.A.R. 88-25-3. Career readiness certificate",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-25-3.md"
+  },
+  {
+   "id": "ks-kar-88-25-4",
+   "title": "K.A.R. 88-25-4. High school equivalency requirements",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-25-4.md"
+  },
+  {
+   "id": "ks-kar-88-25-5",
+   "title": "K.A.R. 88-25-5. Fee",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-25-5.md"
   },
   {
    "id": "ma-603-cmr-47",
@@ -389,6 +581,72 @@
    "path": "policies/washington/wa-sbctc-policy-4-50.md"
   },
   {
+   "id": "id-ae-barriers-guidance",
+   "title": "Updated Guidance on Barriers to Employment Data Collection and Reporting",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-ae-barriers-guidance.md"
+  },
+  {
+   "id": "id-ae-supplemental-data-policy",
+   "title": "Collection of Supplemental Employment and Earnings Data",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-ae-supplemental-data-policy.md"
+  },
+  {
+   "id": "id-cte-ged",
+   "title": "Earn Your High School Equivalency/GED",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-cte-ged.md"
+  },
+  {
+   "id": "il-ael-content-standards-english-language-acquisition",
+   "title": "Illinois Content Standards for English Language Acquisition",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-ael-content-standards-english-language-acquisition.md"
+  },
+  {
+   "id": "il-ael-content-standards-language-arts",
+   "title": "Illinois ABE/ASE Language Arts Content Standards",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-ael-content-standards-language-arts.md"
+  },
+  {
+   "id": "il-ael-content-standards-mathematics",
+   "title": "Illinois ABE/ASE Mathematics Content Standards",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-ael-content-standards-mathematics.md"
+  },
+  {
+   "id": "il-iccb-hsdalp-page",
+   "title": "High School Diploma for Adult Learners Program",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-iccb-hsdalp-page.md"
+  },
+  {
+   "id": "il-iccb-hse-constitution-requirement",
+   "title": "The Illinois State Constitution Requirement",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-iccb-hse-constitution-requirement.md"
+  },
+  {
+   "id": "il-iccb-hse-students-and-test-takers",
+   "title": "Students and Test-Takers",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-iccb-hse-students-and-test-takers.md"
+  },
+  {
+   "id": "il-iccb-provider-manual-fy27",
+   "title": "FY2027 Adult Education and Literacy Provider Manual",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-iccb-provider-manual-fy27.md"
+  },
+  {
+   "id": "il-iccb-state-high-school-diploma",
+   "title": "State of Illinois High School Diploma",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-iccb-state-high-school-diploma.md"
+  },
+  {
    "id": "in-ae-financial-definitions",
    "title": "Financial Definitions for ABE",
    "doc_type": "procedure",
@@ -447,6 +705,54 @@
    "title": "Indiana High School Equivalency Testing Requirements (IC 22-4.1-18-1)",
    "doc_type": "procedure",
    "path": "procedures/indiana/in-hse-testing-requirements-memo.md"
+  },
+  {
+   "id": "ks-ao-k-handbook",
+   "title": "AO-K Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-ao-k-handbook.md"
+  },
+  {
+   "id": "ks-kbor-ged-information",
+   "title": "Kansas GED Information",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-kbor-ged-information.md"
+  },
+  {
+   "id": "ks-kbor-hse-options",
+   "title": "Kansas Pathway to Career High School Equivalency",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-kbor-hse-options.md"
+  },
+  {
+   "id": "ks-kbor-obtaining-ged-records",
+   "title": "Obtaining Official GED Records",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-kbor-obtaining-ged-records.md"
+  },
+  {
+   "id": "ks-kbor-pathway-to-career-hse",
+   "title": "Kansas Pathway to Career High School Equivalency",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-kbor-pathway-to-career-hse.md"
+  },
+  {
+   "id": "ks-title-ii-assessment-policy-2026-27",
+   "title": "Kansas WIOA Title II Assessment Policy",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-title-ii-assessment-policy-2026-27.md"
+  },
+  {
+   "id": "ks-title-ii-policy-manual",
+   "title": "Kansas WIOA Title II Policy Manual",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-title-ii-policy-manual.md"
+  },
+  {
+   "id": "ks-title-ii-practitioner-roles",
+   "title": "Kansas WIOA Title II Practitioner Roles Descriptions",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-title-ii-practitioner-roles.md"
   },
   {
    "id": "ma-abe-teacher-professional-standards",
@@ -599,6 +905,24 @@
    "path": "procedures/massachusetts/ma-hse-under-18.md"
   },
   {
+   "id": "nm-hed-high-school-equivalency",
+   "title": "High School Equivalency (HSE)",
+   "doc_type": "procedure",
+   "path": "procedures/new-mexico/nm-hed-high-school-equivalency.md"
+  },
+  {
+   "id": "nm-hed-iet-career-pathways",
+   "title": "Workforce Preparation & Career Pathways",
+   "doc_type": "procedure",
+   "path": "procedures/new-mexico/nm-hed-iet-career-pathways.md"
+  },
+  {
+   "id": "nm-hed-iet-policy-2024",
+   "title": "Integrated Education and Training (IET) Policy",
+   "doc_type": "procedure",
+   "path": "procedures/new-mexico/nm-hed-iet-policy-2024.md"
+  },
+  {
    "id": "or-abs-pd-plan-2022-2027",
    "title": "Oregon Adult Basic Skills Professional Development Plan and Framework 2022-2027",
    "doc_type": "procedure",
@@ -743,6 +1067,138 @@
    "path": "procedures/washington/wa-beda-program-monitoring.md"
   },
   {
+   "id": "id-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-a.md"
+  },
+  {
+   "id": "id-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-b.md"
+  },
+  {
+   "id": "id-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "id-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "id-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-c.md"
+  },
+  {
+   "id": "id-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-d.md"
+  },
+  {
+   "id": "id-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-e1.md"
+  },
+  {
+   "id": "id-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-e2.md"
+  },
+  {
+   "id": "id-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-f.md"
+  },
+  {
+   "id": "id-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-forms.md"
+  },
+  {
+   "id": "id-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/idaho/id-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "il-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-a.md"
+  },
+  {
+   "id": "il-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-b.md"
+  },
+  {
+   "id": "il-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "il-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "il-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-c.md"
+  },
+  {
+   "id": "il-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-d.md"
+  },
+  {
+   "id": "il-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-e1.md"
+  },
+  {
+   "id": "il-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-e2.md"
+  },
+  {
+   "id": "il-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-f.md"
+  },
+  {
+   "id": "il-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provisions Act Section 427 questions",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-forms.md"
+  },
+  {
+   "id": "il-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/illinois/il-title-ii-plan-indicators.md"
+  },
+  {
    "id": "in-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -809,6 +1265,72 @@
    "path": "title-ii-plans/indiana/in-title-ii-plan-indicators.md"
   },
   {
+   "id": "ks-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-a.md"
+  },
+  {
+   "id": "ks-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-b.md"
+  },
+  {
+   "id": "ks-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ks-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ks-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-c.md"
+  },
+  {
+   "id": "ks-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-d.md"
+  },
+  {
+   "id": "ks-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ks-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ks-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-f.md"
+  },
+  {
+   "id": "ks-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ks-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kansas/ks-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ma-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -873,6 +1395,138 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/massachusetts/ma-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "mn-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-a.md"
+  },
+  {
+   "id": "mn-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-b.md"
+  },
+  {
+   "id": "mn-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "mn-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "mn-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-c.md"
+  },
+  {
+   "id": "mn-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-d.md"
+  },
+  {
+   "id": "mn-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-e1.md"
+  },
+  {
+   "id": "mn-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-e2.md"
+  },
+  {
+   "id": "mn-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-f.md"
+  },
+  {
+   "id": "mn-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-forms.md"
+  },
+  {
+   "id": "mn-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/minnesota/mn-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "nm-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-a.md"
+  },
+  {
+   "id": "nm-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-b.md"
+  },
+  {
+   "id": "nm-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "nm-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "nm-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-c.md"
+  },
+  {
+   "id": "nm-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-d.md"
+  },
+  {
+   "id": "nm-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-e1.md"
+  },
+  {
+   "id": "nm-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-e2.md"
+  },
+  {
+   "id": "nm-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-f.md"
+  },
+  {
+   "id": "nm-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provisions Act Section 427 questions",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-forms.md"
+  },
+  {
+   "id": "nm-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-mexico/nm-title-ii-plan-indicators.md"
   },
   {
    "id": "or-title-ii-plan-a",
@@ -1007,6 +1661,12 @@
    "path": "title-ii-plans/washington/wa-title-ii-plan-indicators.md"
   },
   {
+   "id": "il-iccb-hsdalp-process",
+   "title": "High School Diploma for Adult Learners Program: application requirements",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/illinois/il-iccb-hsdalp-process.md"
+  },
+  {
    "id": "in-py24-abe-rfa",
    "title": "Multi-Year Adult Education Competitive Grant Application (Request for Application)",
    "doc_type": "grant_competition",
@@ -1071,6 +1731,30 @@
    "title": "FY2027: High School Equivalency",
    "doc_type": "grant_competition",
    "path": "grant-competitions/massachusetts/ma-fy27-0850-hse.md"
+  },
+  {
+   "id": "nm-hed-ae-professional-development-rfp-fy27-30",
+   "title": "Request for Proposals: Adult Education Professional Development (RFP# 26-950-6819-00035)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-ae-professional-development-rfp-fy27-30.md"
+  },
+  {
+   "id": "nm-hed-aefla-rfa-2025-2029",
+   "title": "Adult Education and Family Literacy Request for Application, July 1, 2025 - June 30, 2029 (funding application packet)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-aefla-rfa-2025-2029.md"
+  },
+  {
+   "id": "nm-hed-literacy-rfa-2026-2028",
+   "title": "Adult Literacy Program Providers Request for Applications, July 1, 2026 - June 30, 2028",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-literacy-rfa-2026-2028.md"
+  },
+  {
+   "id": "nm-hed-literacy-rfa-santa-fe-2027-2028",
+   "title": "Adult Literacy Program Providers Request for Applications, Santa Fe County, February 1, 2027 - June 30, 2028",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/new-mexico/nm-hed-literacy-rfa-santa-fe-2027-2028.md"
   },
   {
    "id": "or-rfa-26-011-title-ii-comprehensive",

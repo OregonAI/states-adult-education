@@ -1,0 +1,3 @@
+type: Added
+
+Minnesota: the seed list (`_meta/sources/minnesota.yml`: 21 entries, 20 documents, 1 watched index page, and a `left_out` list that records that the Department of Education's site answered with a bot-protection page and what was not looked for) and the 20 documents it names: nine adult education sections of Minnesota Statutes chapter 124D (124D.51, .518, .52, .521, .522, .531, .549, .55, .96, each cut from the Revisor's page for the chapter) and 11 Title II items of the Combined State Plan for PYs 2026-2027 (the forms merged into one). `src/states/minnesota.py` is corpus 1's file adapted (`docs/research/minnesota-adult-education-and-sources.md`); `tests/minnesota/` holds its tests and real-byte fixtures.
