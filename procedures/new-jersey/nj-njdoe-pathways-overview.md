@@ -11,7 +11,7 @@ issuing_body: New Jersey Department of Education, Unit of Adult Education
 source_url: https://www.nj.gov/education/adulted/pathways
 source_format: html
 retrieved: '2026-12-15'
-source_sha256: 2791f6a699d7fbf86ad3e3fa73d2a5f128064e31446401c5a43a459d10f0f4d7
+source_sha256: 64772685bbcc9b8e75134a30d901ced14031d378a1542d60e4d40b86d0d50565
 effective_date: null
 source_version: ''
 status: current
