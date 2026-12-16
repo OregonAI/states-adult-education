@@ -1,0 +1,749 @@
+# District of Columbia seed list: every instrument this jurisdiction's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): the District's plan page and its 15 Title II nodes; the leads for this pass and the pages and files
+# the fetched pages print, each requested once (the Office of the State Superintendent of Education's pages on osse.dc.gov, the District's Terms and Conditions). The District's newest plan in the portal is
+# PYs 2026-2027 (Mod), a Unified plan, node 585216. One host prints a notice that stops this corpus requesting it (code.dccouncil.gov): it was not requested and its section is a stub (see the first left_out item).
+# No drift run was made.
+sources:
+- id: dc-title-ii-plan-b5b-i
+  sha256: "9eeaa654472b0e3a61e351187619b3862ac77f6d16d2c7184b2d21b7bae44760"
+  url: https://wioaplans.dol.gov/node/600036
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. District of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-b5b-ii
+  sha256: "ec66aa64716835066513ee67b5b70395f7f898b1d89040a5474c28084014f555"
+  url: https://wioaplans.dol.gov/node/600321
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). District
+    of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-a
+  sha256: "127ccc2e80f8eb79447b3110db5a39367ad85276a12e77d6acc0f555f4c94ef3"
+  url: https://wioaplans.dol.gov/node/614571
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). District of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-b
+  sha256: "631813a5266a5c4d07648f71ad16ec8e6ff811428edd2bea6655e75a77d8115c"
+  url: https://wioaplans.dol.gov/node/614856
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). District of Columbia's is a
+    Unified State Plan.
+- id: dc-title-ii-plan-c
+  sha256: "841a98493337e3fd00a762a0f85ecdda1813db9e18ea62a55dadf16619cffdcd"
+  url: https://wioaplans.dol.gov/node/615141
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). District of
+    Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-d
+  sha256: "1b3c54c4af0132b4ea4cc73f755d093bded66ca57796903c12fbf2cf69d0feec"
+  url: https://wioaplans.dol.gov/node/615426
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). District of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-e1
+  sha256: "f84a1018c1f6176bba01e629a858a2be557f1eb00fe9a30788872ec640855441"
+  url: https://wioaplans.dol.gov/node/615711
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). District of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-e2
+  sha256: "2dae580be00ff854af01a0fd454c035b3025ec53903d15b07e471db7bc6b6d6f"
+  url: https://wioaplans.dol.gov/node/615996
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). District of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-f
+  sha256: "812d1c58af20fd3b7c18d1a013e4556990e711c9fbbc7fe6c1ce629c56a90ed9"
+  url: https://wioaplans.dol.gov/node/616281
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). District of Columbia's is a Unified State Plan.
+- id: dc-title-ii-plan-forms
+  sha256: "f8f557ce7adddf60762c032740b7b61d780bad8c60237a562585bb38482d016a"
+  url: https://wioaplans.dol.gov/node/616566
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616851
+  - https://wioaplans.dol.gov/node/617136
+  - https://wioaplans.dol.gov/node/617421
+  - https://wioaplans.dol.gov/node/617706
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616566, 616851,
+    617136, 617421 and 617706. District of Columbia''s is a Unified State Plan.'
+- id: dc-title-ii-plan-indicators
+  sha256: "6d07e366584fed15a4b72cbfffebe01cb4e6d3cf273cb0d394b157cdc7777f99"
+  url: https://wioaplans.dol.gov/node/617991
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. District of Columbia's is a Unified State
+    Plan.
+- id: watch-dc-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585216
+  format: html
+  citation: District of Columbia WIOA Unified State Plan PYs 2026-2027 (Mod)
+  title: District of Columbia PYs 2026-2027 (Mod)
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for a newer plan
+    or modification.
+- id: watch-dc-osse-afe-providers-and-partners
+  url: https://osse.dc.gov/page/adult-education-providers-and-partners
+  format: html
+  citation: DC Office of the State Superintendent of Education, Adult Education Providers and Partners (web page)
+  title: Adult Education Providers and Partners
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - accountability
+  why_relevant: The unit's index of its policies and procedures, guidance letters, assessment resources, standards and grants. Watched for a new
+    edition of any of them.
+- id: watch-dc-osse-afe-grant-competitions
+  url: https://osse.dc.gov/node/388
+  format: html
+  citation: DC Office of the State Superintendent of Education, Adult Education and Family Literacy Act (AEFLA) Grant Competitions, Matching Funds,
+    and Re-Grants (web page)
+  title: Adult Education and Family Literacy Act (AEFLA) Grant Competitions, Matching Funds, and Re-Grants
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - funding
+  why_relevant: The page that lists the documents of the Title II grant competition (the request for applications, its workbooks and reference
+    guide). Watched for the next competition.
+- id: dc-dcmr-5a-84
+  sha256: "254b4956d9d8b5e151e2a3e33b4e1ce6c0c926c8686b968ba2778af190ea160b"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/Chapter%2084%20of%20Title5A.pdf
+  format: pdf
+  citation: 5-A DCMR ch. 84 (General Educational Development (GED®) Testing)
+  title: General Educational Development (GED®) Testing
+  identity_text: GENERAL EDUCATIONAL DEVELOPMENT (GED®) TESTING
+  doc_type: rule
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: annually
+  why_relevant: 'The District''s rule on GED testing: who administers it, the eligibility requirements for test takers (age, residency, readiness)
+    and the credential. The file is OSSE''s copy of its Notice of Final Rulemaking of 2016, which adds chapter 84; no fetched page prints the
+    Register''s address for the chapter, and a later amendment would not be in this file.'
+- id: dc-osse-ged-exceptions-guidance
+  sha256: "2a1d7a7fef7aee2e82297a5b93fe917663bcc1400e57f034c7207d7efc3edb6f"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/Final%20GED%20Policy%20Guidance.pdf
+  format: pdf
+  citation: DC OSSE, Guidance for Exceptions to 5-A DCMR § 8402.1(d), GED Testing Eligibility Requirements (issued Oct. 1, 2024)
+  title: Guidance for Exceptions to 5-A DCMR § 8402.1(d), General Education Development (GED) Testing Eligibility Requirements
+  identity_text: Guidance for Exceptions to 5-A DCMR
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: annually
+  why_relevant: 'The State Superintendent''s two approved exceptions to the GED eligibility requirements: 16- and 17-year-olds may test with consent
+    and documentation, and adults 18 and over need not meet the enrolment-gap criteria. Linked as an attachment of the age waiver page.'
+- id: dc-osse-ged-age-waiver-page
+  sha256: "cc8ee3604e52935044a2745d2b8ef9779f0cde691e9ff3495f65f589f11b60ec"
+  url: https://osse.dc.gov/node/1164794
+  format: html
+  citation: 'DC OSSE, GED Program Office: Updated GED Age Waiver Policy (web page)'
+  title: Updated GED Age Waiver Policy
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: annually
+  why_relevant: The web page that sets out the same two exceptions to the GED eligibility requirements, 16- and 17-year-olds and adults, with
+    their effective date; the guidance as a PDF is held beside it.
+- id: dc-osse-ged-tests
+  sha256: "7b8081d1d49fe8faa17cefe10d6b74278be11573ce6a26e03c5b487bcafb34a5"
+  url: https://osse.dc.gov/node/27362
+  format: html
+  citation: 'DC OSSE, GED Program Office: The GED Tests (web page)'
+  title: The GED Tests
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: annually
+  why_relevant: 'The GED Program Office''s page: its role as the single source in the District for administering the GED tests and awarding the
+    credential, how to register, testing hours, transcripts and the useful links.'
+- id: dc-osse-ged-registration-checklist
+  sha256: "003d8668ae200defb43bfe401fc6f4940b79150189f8ac70ddcb10de8545baf6"
+  url: https://osse.dc.gov/node/1218961
+  format: html
+  citation: 'DC OSSE, GED Program Office: GED Testing Registration Checklist (web page, last updated April 3, 2024)'
+  title: GED Testing Registration Checklist
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: annually
+  why_relevant: The identity, residency and readiness documents a candidate must show to register for the GED test, with the rule sections each
+    cites; the checklist as a PDF is linked from the page and not held (the page prints the same list).
+- id: dc-osse-ged-scoring-changes
+  sha256: "62294af42d2dbc2b8c86d06c1e931b9c98687f666f3f5a14373ca3127ff116a3"
+  url: https://osse.dc.gov/node/1157727
+  format: html
+  citation: 'DC OSSE, GED Program Office: GED Scoring Changes (web page)'
+  title: GED Scoring Changes
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  - adult-diploma
+  recheck: annually
+  why_relevant: OSSE's acceptance on April 8, 2016 of the GED Testing Service's scoring framework (a passing score of 145 on each subject test)
+    and the creation of the DC State High School Diploma for those who pass.
+- id: dc-osse-ged-online-proctored-memo
+  sha256: "cd059f3bc585f291d8858ec12d2ae5668f74921eceae64bbedb5cafaeb3c985d"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Online%20Proctored%20%28OP%29%20GED%20Testing%20Availability%20and%20Price%20MEMO_12_16_2021.pdf
+  format: pdf
+  citation: 'DC OSSE, State GED Administrator: Memorandum, Online Proctored (OP) GED Testing Availability and Price (Dec. 15, 2021)'
+  title: Online Proctored (OP) GED Testing Availability and Price
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  recheck: annually
+  why_relevant: The memorandum to adult education providers on the price of the GED test in the District (online proctored and in person) and
+    where it is offered; linked from the GED page. Its prices are those of December 2021.
+- id: dc-osse-afe-data-collection-policy
+  sha256: "47e998427328098863168fcf48e35ac4194262044db1858dc5dc56554651c81b"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/DC%20OSSE%20AFE%20Data%20Collection%20%26%20Reporting%20Policy%20-%20Aug.%202019%20%28v.%201.0%29.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: DC Data Collection and Reporting Policy for WIOA Title II Providers (Aug. 2019, v. 1.0)'
+  title: DC Data Collection and Reporting Policy for Workforce Innovation and Opportunity Act (WIOA), Title II Providers
+  identity_text: DC Data Collection and Reporting Policy
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - accountability
+  recheck: annually
+  why_relevant: 'The unit''s policy on what its Title II providers collect and report: the NRS measures, follow-up of core outcomes, data quality
+    and the LACES system.'
+- id: dc-osse-ogl-afe-1-20
+  sha256: "fc0093f32adfbb34055a6de7b3dc39546dddabb058c798096c0a21c51a95499e"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/OGL-AFE%201-20-%20CASAS%20Remote%20Testing%207.1.20.pdf
+  format: pdf
+  citation: 'DC OSSE, Guidance Letter OGL-AFE 1-20: CASAS Remote Testing (July 1, 2020)'
+  title: 'OGL-AFE 1-20 CASAS Remote Testing: Guidance for CASAS eTest Administration Remotely'
+  identity_text: CASAS Remote Testing
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: annually
+  why_relevant: The guidance letter that allows providers to give CASAS eTests remotely, an update to the assessment policy of that year; the
+    providers' page lists it among the unit's guidance letters.
+- id: dc-osse-digital-literacy-correlation-chart
+  sha256: "4401a67f056c49b9b07c6499768954de9465e71ffc7b81b4c79edd5f7b0c5c7e"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/DC%20Digital%20Literacy%20Skill%20Levels%20%26%20Correlation%20Chart%20for%20Rec.%20Instr.%20Hrs.%20for%20Academic%20Intervention_Printable_9.2.25%20%281%29.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: DC Digital Literacy Skill Levels and Correlation Chart for Recommended Instructional Hours for
+    Academic Intervention (Northstar, Sept. 2, 2025)'
+  title: DC Digital Literacy Skill Levels and Correlation Chart for Recommended Instructional Hours for Academic Intervention
+  identity_text: Recommended Number of Instructional Hours
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: annually
+  why_relevant: The unit's digital literacy skill levels for the Northstar assessments and the recommended hours of academic intervention for
+    each; listed with the guidance letters on the providers' page.
+- id: dc-osse-iet-core-areas
+  sha256: "27f76d98b4b49b02ef71923c2ffb9bc75132729749893e36f3feafdf578f9b45"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/Core%20Areas%20for%20Student%20Learning%20in%20IET%20Programs%202018.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: Core Areas of Student Learning in Integrated Education and Training (IET) Programs (2018)'
+  title: Core Areas of Student Learning in Integrated Education and Training (IET) Programs
+  identity_text: Core Areas of Student Learning
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - iet-career-pathways
+  - standards-instruction
+  - providers
+  recheck: annually
+  why_relevant: One of the unit's three 2018 standards documents for integrated education and training, which it lists on the providers' page
+    under its standards for IET.
+- id: dc-osse-iet-instructor-standards
+  sha256: "10a173adc5f1657ebb59bc54d8086debbc19dba57a56a3ff711720e0db7b8a85"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/Standards%20for%20Instructors%20in%20IET%20Programs%202018.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: Standards for Instructors in Integrated Education and Training (IET) Programs (2018)'
+  title: Standards for Instructors in Integrated Education and Training (IET) Programs
+  identity_text: Standards for Instructors in Integrated Education
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - iet-career-pathways
+  - standards-instruction
+  - providers
+  recheck: annually
+  why_relevant: One of the unit's three 2018 standards documents for integrated education and training, which it lists on the providers' page
+    under its standards for IET.
+- id: dc-osse-iet-provider-standards
+  sha256: "88df96ed7908d6be823db72955f9035916b48a260f7a17126146a85739b6ff6a"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/Standards%20for%20Integrated%20Education%20and%20Training%20%28IET%29%20Providers%202018.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: Standards for Integrated Education and Training (IET) Providers (2018)'
+  title: Standards for Integrated Education and Training (IET) Providers
+  identity_text: Standards for Integrated Education and Training (IET) Providers
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - iet-career-pathways
+  - standards-instruction
+  - providers
+  recheck: annually
+  why_relevant: One of the unit's three 2018 standards documents for integrated education and training, which it lists on the providers' page
+    under its standards for IET.
+- id: dc-osse-afe-fy26-rfa
+  sha256: "548ee9410361b5e65c90c9e7f9de142855f3569b321be787a548a800c1ff441f"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/1.%20FY26%20OSSE%20AFE%20Consolidated%20Competitive%20Grant%20-%20REQUEST%20FOR%20APPLICATIONS.3.31.25.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: FY26 Consolidated Competitive Grant, Request for Applications (released March 31, 2025)'
+  title: Adult and Family Education Consolidated Competitive Grant, Request for Applications
+  identity_text: REQUEST FOR APPLICATIONS
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  - iet-career-pathways
+  recheck: annually
+  why_relevant: 'The Title II competition for fiscal year 2025-2026 with continuation funding to 2029: eligibility, selection criteria, scoring,
+    the funding available and the integrated education and training model. The award period it governs runs from July 1, 2025 (G8).'
+- id: dc-osse-afe-grant-reference-guide-v2
+  sha256: "1fd5b96c812cfbe19abec24abea1e523e7422d76ec85ce454f91b8bb66eee73e"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/1OSSE%20AFE%20Grant%20Competition%20Reference%20Guide%20v.2.0.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: Grant Competition Reference Guide v. 2.0 (May 2, 2025)'
+  title: OSSE AFE Grant Competition Reference Guide v. 2.0
+  identity_text: Grant Competition Reference Guide
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: The unit's questions and answers for applicants to the fiscal year 2025-2026 competition (version 2.0, the newest on the grants
+    page; version 1.0 of April 4, 2025 is replaced by it).
+- id: dc-code-38-2608
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2608
+  format: html
+  citation: D.C. Official Code § 38-2608
+  title: Supervision of adult education (State Education Office Establishment Act)
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia
+  tags:
+  - governance
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: The District's statute giving OSSE the supervision of adult education, which the Office's pages cite for its grant authority.
+    Stubbed under the notices rule.
+  stub: true
+  stub_reason: 'Not held and not requested: code.dccouncil.gov prints "Please do not scrape. Instead, bulk download the HTML or XML." (recorded
+    in corpus 1''s notes and in the instructions for this pass, from an earlier fetch of the host; no page of the host was requested in this pass,
+    so none was read here). Under the notices rule: stop, hold nothing, stub. The address is the lead for the section (the section number is the
+    lead''s; the section''s text was not read). Lift: the owner''s ruling on using the Council''s bulk download of the Code (HTML or XML), or
+    the Council''s written permission to fetch its pages.'
+- id: dc-osse-afe-assessment-policy-v6
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/OSSE%20AFE%20DC%20Assessment%20Policy%20for%20WIOA%20Providers%20%26%20Core%20Partners%206.0.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: DC Assessment Policy for WIOA Providers and Core Partners v. 6.0 (effective July 1, 2025)'
+  title: DC Assessment Policy for Workforce Innovation and Opportunity Act (WIOA) Providers and Core Partners v. 6.0
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: annually
+  why_relevant: 'The unit''s assessment policy, approved by the U.S. Department of Education''s Office of Career, Technical, and Adult Education:
+    tests, placement, post-testing and educational functioning levels (49 pages). The newest edition the providers'' page lists.'
+  stub: true
+  stub_reason: 'Not held: the PDF was fetched and read by the shared reader, whose output drops letters of the document''s own words. The shared
+    reader writes `Educa on` for `Education` twice (''Superintendent of Educa on, Adult and Family Educa on'') and `Correla on` for `Correlation` once (a table heading), three places in all, a ligature
+    glyph with no mapped letters, which the ligature check of the copied reader does not catch (a glyph whose ToUnicode map is empty is not one
+    of the letters it tests). A document from it would hold words the policy does not print. Lift: a fix in corpus 1''s reader (issue text in
+    the build report), then a re-ingest.'
+- id: dc-osse-ogl-afe-1-2025
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/OGL-AFE%201-2025_Revised_Northstar%20Digital%20Literacy%20Assessment%20Implementation%20v.%202.0%20_Final_9.2.25%20%281%29.pdf
+  format: pdf
+  citation: 'DC OSSE, Guidance Letter OGL-AFE 1-2025: Northstar Digital Literacy Assessment Implementation, v. 2.0 (Sept. 2, 2025)'
+  title: 'OGL-AFE 1-2025 Northstar Digital Literacy Assessment Implementation: Guidance for Test Administration and Instruction v. 2.0'
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: annually
+  why_relevant: The guidance letter that requires four Northstar digital literacy assessments as pre- and post-tests for integrated education
+    and training students, an update to the assessment policy v. 6.0.
+  stub: true
+  stub_reason: 'Not held: the PDF was fetched and read by the shared reader, whose output drops letters of the document''s own words. The shared
+    reader writes `Educa on`, `Implementa on`, `instruc on`, `informa on` and similar for the words with `ti`, and `Le er` for `Letter` (over
+    80 places): a ligature glyph with no mapped letters, which the ligature check of the copied reader does not catch. Lift: a fix in corpus 1''s
+    reader (issue text in the build report), then a re-ingest.'
+- id: dc-osse-afe-distance-education-policy
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/_DC%20Distance%20Education%20Policy%20for%20WIOA%20Title%20II%20Providers%20and%20Partners%20-%20August%202019%20%28v.%201.1%29.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: DC Distance Education Policy for WIOA Title II Providers and Partners (Aug. 2019, v. 1.1)'
+  title: DC Distance Education Policy for WIOA Title II Providers and Partners
+  doc_type: policy
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - accountability
+  - providers
+  recheck: annually
+  why_relevant: The unit's policy on distance education for its Title II providers (18 pages), which the providers' page lists as current.
+  stub: true
+  stub_reason: 'Not held: the PDF was fetched and the shared reader refused it, as it must: "PDF font *Calibri-9841-Identity-H glyph code 0x0037
+    reads as ''l'' but is 1.40 times as wide as the font''s plain ''l'' and is drawn 37 uses (page 17 x37) (and 5 more glyphs): it may be a ligature
+    whose second letter the text would lack". Lift: a clearance of those glyphs by corpus 1 (its ligature clearances file, which this corpus does
+    not carry) or a fix in the reader, then a re-ingest.'
+- id: dc-osse-afe-fy26-application-form
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/3.%20FY26%20OSSE%20AFE%20Consolid.%20Comp%20Grant%20-%20SECTION%20X.%20BLANK%20PAPER-BASED%20APPLICATION.3.31.25.docx
+  format: docx
+  citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Consolidated Competitive Grant, Section X, Blank Paper-Based Application'
+  title: FY26 OSSE AFE Consolidated Competitive Grant, Section X, Blank Paper-Based Application
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: A form the applicant fills in for the fiscal year 2025-2026 competition, listed with the request for applications.
+  stub: true
+  stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
+    not requested. Lift: none.'
+- id: dc-osse-afe-fy26-evidence-tables
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/2.%20FY26%20OSSE%20AFE%20Consolid.%20Comp%20Grant%20-%20SECTION%20VI.%20EVIDENCE%20OF%20DEM%20EFFECTIVENESS%20TABLES.docx
+  format: docx
+  citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Consolidated Competitive Grant, Section VI, Evidence of Demonstrated Effectiveness
+    Tables'
+  title: FY26 OSSE AFE Consolidated Competitive Grant, Section VI, Evidence of Demonstrated Effectiveness Tables
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: A form the applicant fills in for the fiscal year 2025-2026 competition, listed with the request for applications.
+  stub: true
+  stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
+    not requested. Lift: none.'
+- id: dc-osse-afe-fy26-budget-workbook
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/4.%20REVISED_FY26%20OSSE%20AFE%20Grant%20Budget%20%26%20Finance%20Tracker%20Workbook%20%24510K_Rev%20Match%20Tab%2015A.5.14.25.xlsx
+  format: xlsx
+  citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Grant Budget & Finance Tracker Workbook (revised May 14, 2025)'
+  title: FY26 OSSE AFE Grant Budget & Finance Tracker Workbook
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: A form the applicant fills in for the fiscal year 2025-2026 competition, listed with the request for applications.
+  stub: true
+  stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
+    not requested. Lift: none.'
+- id: dc-osse-afe-fy26-key-personnel-workbook
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/5.%20FY26%20OSSE%20AFE%20Key%20Personnel%20Workbook.xlsx
+  format: xlsx
+  citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Key Personnel Workbook'
+  title: FY26 OSSE AFE Key Personnel Workbook
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: A form the applicant fills in for the fiscal year 2025-2026 competition, listed with the request for applications.
+  stub: true
+  stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
+    not requested. Lift: none.'
+- id: dc-osse-afe-fy26-program-offerings-workbook
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/6.%20FY26%20OSSE%20AFE%20Schedule%20of%20Program%20Offerings%20Workbook.xlsx
+  format: xlsx
+  citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Schedule of Program Offerings Workbook'
+  title: FY26 OSSE AFE Schedule of Program Offerings Workbook
+  doc_type: grant_competition
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: A form the applicant fills in for the fiscal year 2025-2026 competition, listed with the request for applications.
+  stub: true
+  stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
+    not requested. Lift: none.'
+- id: dc-osse-afe-learning-needs-screening-tool
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/Learning%20Needs%20Screening%20Tool.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: Learning Needs Screening Tool'
+  title: Learning Needs Screening Tool
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - providers
+  - standards-instruction
+  recheck: annually
+  why_relevant: The screening tool the unit offers its providers to screen adult learners for disabilities.
+  stub: true
+  stub_reason: 'A blank form or template: the tool is filled in for each learner (spec, Scope). The address is the one the providers'' page prints;
+    it was not requested. Lift: none.'
+- id: dc-osse-afe-ell-learning-questionnaire
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/Student%20Learning%20Information%20Questionnaire%20for%20ELL.pdf
+  format: pdf
+  citation: 'DC OSSE, Adult and Family Education: Student Learning Information Questionnaire for English Language Learners'
+  title: Student Learning Information Questionnaire for English Language Learners
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, Adult and Family Education
+  tags:
+  - english-language
+  - providers
+  recheck: annually
+  why_relevant: The questionnaire the unit offers its providers to learn about the learning history of an English language learner.
+  stub: true
+  stub_reason: 'A blank form or template: the questionnaire is filled in for each learner (spec, Scope). The address is the one the providers''
+    page prints; it was not requested. Lift: none.'
+- id: dc-osse-ged-letter-of-endorsement
+  url: https://osse.dc.gov/node/1165231
+  format: html
+  citation: 'DC OSSE, GED Program Office: Sample Template for Letter of Endorsement'
+  title: Sample Template for Letter of Endorsement
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: District of Columbia Office of the State Superintendent of Education, GED Program Office
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: annually
+  why_relevant: The template of the letter from a GED preparation program that a first-time tester submits (the checklist lists it as required).
+  stub: true
+  stub_reason: 'A blank form or template (spec, Scope). The address is the one the GED page prints; it was not requested. Lift: none.'
+left_out:
+- text: 'NOTICES. (1) code.dccouncil.gov (the Council''s site for the D.C. Official Code): it prints "Please do not scrape. Instead, bulk download
+    the HTML or XML." (recorded in corpus 1''s notes and in the instructions for this pass; this pass requested no page of the host and read none,
+    so the words are quoted from those records). Under the notices rule the Code section is a stub (above) and the host was not requested; the
+    Council offers a bulk download, which the owner has not ruled on using (owner decision). (2) osse.dc.gov and dc.gov: the Office''s pages print
+    only a footer with links (''Accessibility'', ''Privacy and Security'', ''Terms and Conditions''); the District''s Terms and Conditions of
+    Use (https://dc.gov/page/terms-and-conditions-use, fetched and read before any other page of the Office''s was requested beyond the first)
+    print: ''Except for third party content that is copyright protected or for content otherwise noted, content on this site is licensed under
+    a Creative Commons Attribution 3.0 License.'' An open licence that allows re-publication with attribution: the pages and files of the Office
+    are held, each citing its source address. (3) www.dcregs.dc.gov (the District''s Register and rules site): corpus 1 recorded that it serves
+    rule text only by a form postback; it was not requested, and the rule held is the Office''s own copy of the chapter.'
+- text: 'Requests this jurisdiction made, besides every address entered above (an entry, a stub or a watch entry), with HTTP status; every one
+    answered 200 and none was refused or challenged: https://wioaplans.dol.gov/ (the portal home page, fetched once for the two states of this
+    wave and recorded in west-virginia.yml: its settings JSON maps each jurisdiction and plan year to a plan node; the District''s newest is PYs
+    2026-2027 (Mod), node 585216, watched above); https://osse.dc.gov/service/adult-and-family-education (a lead; it redirected to https://osse.dc.gov/service/adult-education-and-training,
+    the unit''s landing page: an overview, the staff and links to the learners'', instructors'' and providers'' pages; the second lead for this
+    page, /service/adult-education-and-training, is the same address and was not requested again); https://dc.gov/page/terms-and-conditions-use
+    (the footer link of the Office''s pages, read for the notice); https://osse.dc.gov/service/adult-learners (a lead: the learners'' page, a
+    student-facing page with the nine funded providers and the GED and NEDP diploma options; provider lists are out by type and the pages are
+    not held; the National External Diploma Program is described only here, an owner decision whether to hold the page); https://osse.dc.gov/service/adult-and-family-education-professional-development
+    and https://osse.dc.gov/service/adult-and-family-education-technical-development (leads: two short pages that say the unit offers professional
+    development and technical assistance, with a telephone number; no instrument); https://osse.dc.gov/node/1471 (a lead; it redirected to https://osse.dc.gov/service/adult-and-family-education-reports-and-data:
+    the unit''s reports page, which links the annual performance reports of fiscal years 2020-21 to 2023-24 as PDFs; reports of outcomes are not
+    instruments; not held); https://osse.dc.gov/service/adult-education-instructors (printed on the landing page: the instructors'' page, which
+    lists professional development institutes with their slides and recordings; training slides are not instruments; not held); https://osse.dc.gov/node/1573101
+    (printed on the GED page: the page that wraps the memo of December 2021, which is held from its PDF).'
+- text: 'Instruments the fetched pages print that were not requested, none held: the FY26 competition''s Word copy of the request for applications
+    (the same document as the PDF held); the two sample workbooks (a sample FY25 Lesson Planning and Classroom Observation Workbook, a sample
+    FY25 Quarterly and Year-End Reporting Workbook: samples of forms); the pre-application conference slides (two PDFs) and the two webinar recordings
+    (training material, not instruments); OSSE AFE Grant Competition Reference Guide v. 1.0 of April 4, 2025 (a lead; replaced by version 2.0
+    held above, which the grants page lists beside it); the FY26 winners'' release (a lead; an announcement of awards, whose list of providers
+    is repeated on the grants page); the Notice of Intent and question forms (wufoo.com forms of a third-party host); https://osse.dc.gov/publication/dc-osse-afe-distance-education-policy-wioa-title-ii-providers-and-partners
+    (a lead: the page that wraps the distance education policy PDF, stubbed above); the Assessment Policy v. 4.0 effective July 1, 2022 (a lead,
+    an old edition replaced by version 6.0, stubbed above); the Program Guide (https://osse.dc.gov/node/1844836: a list of the funded providers
+    with their industries, addresses and contacts, a provider list, out by type); the DC Internal Control Policy for the Accurate Tracking and
+    Reporting of Grant Expenditures (https://osse.dc.gov/node/193: a policy for all of the Office''s grants, not adult education: row 5.3 of the
+    boundary register, which no pilot seed relies on, G13); the FY 2024-25 Annual Performance Report and the four earlier ones (reports of outcomes);
+    the 2018 OSSE AEFLA and WIC Career Pathways Partnership Guide (the GED page''s ''OSSE Guide to Adult Education Services'': a 2018 guide to
+    services and partners); ACCESS DC: A Guide to Navigating Programs and Services (2022, a guide to the partner agencies'' services); Programs,
+    Services, and Secondary Credential Options for Youth Ages 18-24 (a list of programs); the three Action Research Distance Learning Project
+    files (2020 project reports); Supporting Adult Learners with Special Needs (a slide deck); the Mayoral Proclamation for National GED Day (a
+    proclamation of 2024); the two press releases the leads name (https://osse.dc.gov/release/district-columbia-expands-opportunities-adult-students-receive-state-diplomas
+    and https://osse.dc.gov/release/osse-and-ged-testing-service-partner-expand-citywide-access-ged-test: announcements of the State Diploma and
+    of testing sites; the subject is held in the GED pages above); the GED Testing Registration Checklist as a PDF (the same list as the page
+    held); and the links to federal and third-party hosts (nrs.ed.gov, nrsweb.org, casas.org, ged.com, parchment.com, lincs.ed.gov, wakelet.com,
+    youtu.be, box.com and the providers'' own sites).'
+- text: 'Rule 5-E DCMR 2203 (Academic Requirements; https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/2203%20Academic%20Requirements.pdf,
+    a lead, fetched, 5 pages): the course-unit requirements for a high school diploma of a student who enrolled in ninth grade in 2007-2008 and
+    after, set for local education agencies. It is the K-12 graduation rule, not an adult education or HSE rule: its one occurrence of the word
+    ''equivalent'' is in a table of course units (''elementary Algebra or its equivalent''). Not held (row 5.3 of the boundary register, general
+    K-12 credit rules; G13).'
+- text: 'Instruments the research and the leads name that no fetched page prints an address for, so none was requested and none is seeded: the
+    District''s rules on adult education and the adult education grant authority beyond the Code section stubbed above (the Register''s and the
+    DCMR site''s addresses are not printed on any page fetched); the Adult Education assessment policy of earlier years (replaced).  The State
+    Board of Education''s site (sboe.dc.gov, a host corpus 1 recorded) was not requested: the only fetched page that prints its address is the
+    District''s Terms page, in the portal''s menu of agencies.'
+- text: 'Done-check classes for the District of Columbia: (a) Title II plan items: held, 11 documents from 15 Title II nodes of the Unified State
+    Plan for PYs 2026-2027 (Mod), node 585216, the newest the portal shows (G9); the forms are merged from 5 nodes (G4). (b) Statute: stubbed,
+    D.C. Official Code § 38-2608 (notice: do not scrape; the host was not requested). (c) Rules: held, 5-A DCMR chapter 84 (GED testing), the
+    Office''s copy of the 2016 notice of final rulemaking; 5-E DCMR 2203 left out. (d) Agency policy, manuals and other sub-statutory documents:
+    held, the data collection and reporting policy, guidance letter OGL-AFE 1-20, the digital literacy chart, the three IET standards, the GED
+    exceptions guidance and its page, the GED pages and the memo; stubbed, the assessment policy v. 6.0 and OGL-AFE 1-2025 (reader defect), the
+    distance education policy (reader refusal) and the blank forms. (e) Grant competition: held, the FY26 request for applications and the reference
+    guide v. 2.0; stubbed, its five blank forms.'

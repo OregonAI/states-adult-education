@@ -1,0 +1,3 @@
+type: Added
+
+West Virginia: the seed list (`_meta/sources/west-virginia.yml`: 17 entries, 12 documents, 4 stubs, 1 watched page, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (the forms merged into one) and W. Va. Code §18B-2B-2 (the definition of adult basic education). The Department of Education's Terms of Use limit its text to non-commercial use, so its four instruments are stubs with the printed words quoted. `src/states/west-virginia.py` reads a section page of the Legislature's code site; the plan nodes go through the shared `src/title_ii_plan.py` (`docs/research/west-virginia-adult-education-and-sources.md`).
