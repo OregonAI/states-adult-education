@@ -13,7 +13,7 @@ The PDF and Word documents go through the shared readers. Tests: `tests/new-jers
 
 ## 2. Counts, hosts and the reconciliation
 
-28 seed entries: 22 documents (title_ii_plan 11, policy 2, rule 1, grant_competition 2, procedure 6), 2 stubs (a form, a 2011 statute printout), 4 watched pages; 7 `left_out` items.
+28 seed entries: 22 documents (title_ii_plan 11, policy 2, rule 1, grant_competition 2, procedure 6), 2 stubs (a form, a 2011 statute printout), 4 watched pages; 8 `left_out` items.
 
 | Host | Requests | Statuses |
 |---|---|---|

@@ -15,7 +15,7 @@ in `tests/fixtures/tennessee/`).
 
 ## 2. Counts, hosts and the reconciliation
 
-28 seed entries: 21 documents (title_ii_plan 11, policy 6, procedure 4), 3 stubs (all blank forms), 4 watched pages; 9 `left_out` items.
+28 seed entries: 21 documents (title_ii_plan 11, policy 6, procedure 4), 3 stubs (all blank forms), 4 watched pages; 10 `left_out` items.
 
 | Host | Requests | Statuses |
 |---|---|---|
