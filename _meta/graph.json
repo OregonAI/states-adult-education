@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 554,
+ "n_nodes": 662,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -351,6 +351,12 @@
    "title": "KRS 197.290 Kentucky Community and Technical College System Prison Education Program -- Location -- Program availability to inmates -- Responsibilities of department and KCTCS -- Administrative regulations -- Program requirements.",
    "doc_type": "statute",
    "path": "statutes/kentucky/ky-krs-197-290.md"
+  },
+  {
+   "id": "la-rs-17-3217-1",
+   "title": "R.S. 17:3217.1 Louisiana Community and Technical College System",
+   "doc_type": "statute",
+   "path": "statutes/louisiana/la-rs-17-3217-1.md"
   },
   {
    "id": "ma-mgl-c69-s1h",
@@ -713,6 +719,12 @@
    "path": "rules/kentucky/ky-kar-13-3-060.md"
   },
   {
+   "id": "la-lac-28-cxvii-bulletin-120",
+   "title": "LAC 28:CXVII Bulletin 120, Adult Education Data Quality and Procedures",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-cxvii-bulletin-120.md"
+  },
+  {
    "id": "ma-603-cmr-47",
    "title": "603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval",
    "doc_type": "rule",
@@ -809,6 +821,120 @@
    "path": "rules/washington/wa-wac-180-96.md"
   },
   {
+   "id": "al-accs-ae-ged",
+   "title": "Get Your GED",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-ged.md"
+  },
+  {
+   "id": "al-accs-ae-hsdo",
+   "title": "High School Diploma Option",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-hsdo.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-10",
+   "title": "Program Memorandum 26-10: Issuance of the Integrated Education and Training (IET) and Integrated English Literacy and Civics Education (IELCE) Policy and Procedures Manual",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-10.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-11",
+   "title": "Program Memorandum 26-11: Full-Time Program Director Requirement for Alabama Adult Education Programs",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-11.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-12",
+   "title": "Program Memorandum 26-12: Data Validation and Validation Policy",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-12.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-13",
+   "title": "Program Memorandum 26-13: Pause in A-RESET Services",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-13.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-14",
+   "title": "Program Memorandum 26-14: Designation and Funding of Local IET Career Plus Coordinators",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-14.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-2",
+   "title": "Program Memorandum 26-2: Daily Entry of Student Contact Hours into the Adult Education Data Management System",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-2.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-3",
+   "title": "Program Memorandum 26-3: Collection and use of Social Security Numbers (SSNs) by ACCS Adult Education Programs",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-3.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-4",
+   "title": "Program Memorandum 26-4: Co-enrollment and Service Coordination with the Alabama Department of Vocational Rehabilitation",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-4.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-5",
+   "title": "Program Memorandum 26-5: Issuance of the Adult Education Policy and Operations Manual",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-5.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-6",
+   "title": "Program Memorandum 26-6: Non-Degree Credentials of Value Policy for Alabama Adult Education Programs",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-6.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-7",
+   "title": "Program Memorandum 26-7: High School Equivalency Testing and Adult Education Enrollment Eligibility Guidelines for Students Aged 16 and 17",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-7.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-8",
+   "title": "Program Memorandum 26-8: Artificial Intelligence (AI) Work Product Quality Standards",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-8.md"
+  },
+  {
+   "id": "al-accs-ae-memo-26-9",
+   "title": "Program Memorandum 26-9: Updated Assessment Policy Guidelines and Tip Testing Form",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-ae-memo-26-9.md"
+  },
+  {
+   "id": "ar-dws-ged-accommodations",
+   "title": "GED: Accommodations",
+   "doc_type": "policy",
+   "path": "policies/arkansas/ar-dws-ged-accommodations.md"
+  },
+  {
+   "id": "ar-dws-ged-before-you-test",
+   "title": "GED: Before You Test",
+   "doc_type": "policy",
+   "path": "policies/arkansas/ar-dws-ged-before-you-test.md"
+  },
+  {
+   "id": "ar-dws-ged-what-you-need-to-know",
+   "title": "GED: What You Need to Know",
+   "doc_type": "policy",
+   "path": "policies/arkansas/ar-dws-ged-what-you-need-to-know.md"
+  },
+  {
+   "id": "ar-oae-hse-steps-2025",
+   "title": "Step by Step Process for Taking the GED Test in Arkansas",
+   "doc_type": "policy",
+   "path": "policies/arkansas/ar-oae-hse-steps-2025.md"
+  },
+  {
    "id": "ct-csde-ccs-assessment-policies-fy27",
    "title": "Connecticut Competency System (CCS) Adult Education Assessment Policies and Guidelines, Fiscal Year 2026-2027",
    "doc_type": "policy",
@@ -861,6 +987,48 @@
    "title": "DWD Policy 2019-01, Change 8: High School Equivalency Testing",
    "doc_type": "policy",
    "path": "policies/indiana/in-dwd-policy-2019-01-change-8.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-040",
+   "title": "Policy 1.040 Delivery of Programs and Services to Residents of Correctional Facilities",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-040.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-101",
+   "title": "Policy 1.101 WorkReady U - Legislative Authority and Accountability",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-101.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-102",
+   "title": "Policy 1.102 WorkReady U - Program Administration",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-102.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-103",
+   "title": "Policy 1.103 WorkReady U - Assessment",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-103.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-104",
+   "title": "Policy 1.104 WorkReady U - Data",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-104.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-105",
+   "title": "Policy 1.105 WorkReady U - High School Equivalency",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-105.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-106",
+   "title": "Policy 1.106 WorkReady U - Curriculum and Instruction",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-106.md"
   },
   {
    "id": "ma-acls-policy-memo-01-2020",
@@ -1041,6 +1209,132 @@
    "title": "SBCTC Policy Manual 4.50 to 4.50.30: 4.50 Basic Education for Adults; 4.50.10 Certificate of High School Equivalency (HSE); 4.50.20 High school completion; 4.50.30 College issued high school diploma",
    "doc_type": "policy",
    "path": "policies/washington/wa-sbctc-policy-4-50.md"
+  },
+  {
+   "id": "al-accs-ae-assessment-policy-py26-27",
+   "title": "ACCS Adult Education Assessment Policy Guidelines PY 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-ae-assessment-policy-py26-27.md"
+  },
+  {
+   "id": "al-accs-ae-iet-ielce-manual",
+   "title": "Integrated Education and Training (IET) and Integrated English Literacy and Civics Education (IELCE) Policy and Procedures Manual",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-ae-iet-ielce-manual.md"
+  },
+  {
+   "id": "al-accs-ae-policy-operations-manual",
+   "title": "Adult Education Policies and Operating Procedures Manual",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-ae-policy-operations-manual.md"
+  },
+  {
+   "id": "ar-oae-advisory-committee-guidelines",
+   "title": "Local Adult Education Advisory Committee Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-advisory-committee-guidelines.md"
+  },
+  {
+   "id": "ar-oae-assessment-policy-2026-27",
+   "title": "2026-2027 Arkansas Adult Education Assessment Policy and Distance Education Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-assessment-policy-2026-27.md"
+  },
+  {
+   "id": "ar-oae-ccr-standards",
+   "title": "CCR Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-ccr-standards.md"
+  },
+  {
+   "id": "ar-oae-civics-standards",
+   "title": "Arkansas Civics Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-civics-standards.md"
+  },
+  {
+   "id": "ar-oae-digital-literacy-standards",
+   "title": "Arkansas Digital Literacy Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-digital-literacy-standards.md"
+  },
+  {
+   "id": "ar-oae-ela-resource-tool",
+   "title": "ELA (CCRS) Official Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-ela-resource-tool.md"
+  },
+  {
+   "id": "ar-oae-elp-standards",
+   "title": "English Language Proficiency Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-elp-standards.md"
+  },
+  {
+   "id": "ar-oae-employability-standards",
+   "title": "Arkansas Employability Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-employability-standards.md"
+  },
+  {
+   "id": "ar-oae-esl-curriculum-guidelines",
+   "title": "ESL Curriculum Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-esl-curriculum-guidelines.md"
+  },
+  {
+   "id": "ar-oae-financial-literacy-standards",
+   "title": "Arkansas Financial Literacy Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-financial-literacy-standards.md"
+  },
+  {
+   "id": "ar-oae-funding-packet-instructions-2026-27",
+   "title": "Funding Packet General Instructions PY 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-funding-packet-instructions-2026-27.md"
+  },
+  {
+   "id": "ar-oae-health-literacy-standards",
+   "title": "Arkansas Health Literacy Standards",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-health-literacy-standards.md"
+  },
+  {
+   "id": "ar-oae-laces-user-roles",
+   "title": "LACES User Roles",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-laces-user-roles.md"
+  },
+  {
+   "id": "ar-oae-manual-outcome-directions",
+   "title": "Manual Outcome Directions",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-manual-outcome-directions.md"
+  },
+  {
+   "id": "ar-oae-program-policies-2018",
+   "title": "Arkansas Adult Education Program Policies",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-program-policies-2018.md"
+  },
+  {
+   "id": "ar-oae-teacher-competencies",
+   "title": "Arkansas Teacher Competencies",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-teacher-competencies.md"
+  },
+  {
+   "id": "ar-oae-wioa-barriers-definitions",
+   "title": "WIOA Barriers to Employment - Self Reported",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-wioa-barriers-definitions.md"
+  },
+  {
+   "id": "ar-oae-wioa-data-definitions",
+   "title": "WIOA Data Collection Definitions",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-oae-wioa-data-definitions.md"
   },
   {
    "id": "ct-csde-assessment-accountability-how-to",
@@ -1457,6 +1751,12 @@
    "path": "procedures/kansas/ks-title-ii-practitioner-roles.md"
   },
   {
+   "id": "la-lctcs-policy-1-105-hse-procedures",
+   "title": "Operational Procedures for High School Equivalency (HSE): Louisiana HSE Attainment Procedures",
+   "doc_type": "procedure",
+   "path": "procedures/louisiana/la-lctcs-policy-1-105-hse-procedures.md"
+  },
+  {
    "id": "ma-abe-teacher-professional-standards",
    "title": "Massachusetts Professional Standards for Teachers of Adult Education, May 2021",
    "doc_type": "procedure",
@@ -1605,6 +1905,12 @@
    "title": "Under-18 Special Requirements",
    "doc_type": "procedure",
    "path": "procedures/massachusetts/ma-hse-under-18.md"
+  },
+  {
+   "id": "ms-oae-program-guidelines-2026-27",
+   "title": "Office of Adult Education Program Guidelines, July 1, 2026 - June 30, 2027",
+   "doc_type": "procedure",
+   "path": "procedures/mississippi/ms-oae-program-guidelines-2026-27.md"
   },
   {
    "id": "nm-hed-high-school-equivalency",
@@ -1991,6 +2297,72 @@
    "path": "procedures/washington/wa-beda-program-monitoring.md"
   },
   {
+   "id": "al-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-a.md"
+  },
+  {
+   "id": "al-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-b.md"
+  },
+  {
+   "id": "al-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "al-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "al-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-c.md"
+  },
+  {
+   "id": "al-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-d.md"
+  },
+  {
+   "id": "al-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-e1.md"
+  },
+  {
+   "id": "al-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-e2.md"
+  },
+  {
+   "id": "al-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-f.md"
+  },
+  {
+   "id": "al-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-forms.md"
+  },
+  {
+   "id": "al-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/alabama/al-title-ii-plan-indicators.md"
+  },
+  {
    "id": "az-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -2055,6 +2427,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/arizona/az-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ar-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-a.md"
+  },
+  {
+   "id": "ar-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-b.md"
+  },
+  {
+   "id": "ar-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ar-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ar-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-c.md"
+  },
+  {
+   "id": "ar-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-d.md"
+  },
+  {
+   "id": "ar-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ar-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ar-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-f.md"
+  },
+  {
+   "id": "ar-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ar-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arkansas/ar-title-ii-plan-indicators.md"
   },
   {
    "id": "ct-title-ii-plan-a",
@@ -2519,6 +2957,72 @@
    "path": "title-ii-plans/kentucky/ky-title-ii-plan-indicators.md"
   },
   {
+   "id": "la-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-a.md"
+  },
+  {
+   "id": "la-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-b.md"
+  },
+  {
+   "id": "la-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "la-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "la-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-c.md"
+  },
+  {
+   "id": "la-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-d.md"
+  },
+  {
+   "id": "la-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-e1.md"
+  },
+  {
+   "id": "la-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-e2.md"
+  },
+  {
+   "id": "la-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-f.md"
+  },
+  {
+   "id": "la-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-forms.md"
+  },
+  {
+   "id": "la-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/louisiana/la-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ma-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -2715,6 +3219,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/minnesota/mn-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ms-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-a.md"
+  },
+  {
+   "id": "ms-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-b.md"
+  },
+  {
+   "id": "ms-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ms-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ms-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-c.md"
+  },
+  {
+   "id": "ms-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-d.md"
+  },
+  {
+   "id": "ms-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ms-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ms-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-f.md"
+  },
+  {
+   "id": "ms-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ms-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/mississippi/ms-title-ii-plan-indicators.md"
   },
   {
    "id": "mo-title-ii-plan-a",
@@ -3047,6 +3617,72 @@
    "path": "title-ii-plans/oregon/or-title-ii-plan-indicators.md"
   },
   {
+   "id": "sc-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-a.md"
+  },
+  {
+   "id": "sc-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-b.md"
+  },
+  {
+   "id": "sc-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "sc-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "sc-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-c.md"
+  },
+  {
+   "id": "sc-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-d.md"
+  },
+  {
+   "id": "sc-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-e1.md"
+  },
+  {
+   "id": "sc-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-e2.md"
+  },
+  {
+   "id": "sc-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-f.md"
+  },
+  {
+   "id": "sc-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-forms.md"
+  },
+  {
+   "id": "sc-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-carolina/sc-title-ii-plan-indicators.md"
+  },
+  {
    "id": "va-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -3177,6 +3813,18 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/washington/wa-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "al-accs-ae-rfp-guidelines-fy2024-28",
+   "title": "Guidelines and General Instructions for the Adult Education Request for Funding Proposal (RFP), FY 2024-FY 2028",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/alabama/al-accs-ae-rfp-guidelines-fy2024-28.md"
+  },
+  {
+   "id": "ar-oae-rfp-2024-2028",
+   "title": "2024-2027 Arkansas Adult Education Request for Proposal",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/arkansas/ar-oae-rfp-2024-2028.md"
   },
   {
    "id": "ct-csde-pep-eligibility",

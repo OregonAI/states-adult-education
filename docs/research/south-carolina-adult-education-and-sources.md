@@ -10,7 +10,7 @@ Word alt-text note. Tests: `tests/south-carolina/`, including the one that no do
 
 ## 2. Counts
 
-19 seed entries: 11 documents (all Title II plan items), 7 stubs, 1 watched page (and 5 `left_out` items). Stubs by cause: notice of the Department of Education 4 (three Office pages and the request for proposals), notice of the Legislative
+19 seed entries: 11 documents (all Title II plan items), 7 stubs, 1 watched page (and 6 `left_out` items). Stubs by cause: notice of the Department of Education 4 (three Office pages and the request for proposals), notice of the Legislative
 Services Agency 3 (the Code chapter and two regulations).
 
 Hosts and requests: `wioaplans.dol.gov` 16 (the plan page and 15 nodes; the home page is counted in Alabama's note), `adulted.ed.sc.gov` 6, `ed.sc.gov` 3 (the State Board's index, the Terms page and the request for proposals), `www.ed.sc.gov` 2 (the Office's page and the IELCE grant page), `www.scstatehouse.gov` 7. 34 requests, 34 distinct addresses, all recorded in the seed file (reconciled by a script against the file).

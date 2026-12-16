@@ -16,7 +16,7 @@ Tests: `tests/alabama/` (Title II fixtures from real portal nodes, real accs.edu
 
 ## 2. Counts
 
-39 seed entries: 30 documents, 3 stubs, 3 watched pages (and 5 `left_out` items). Documents by type: title_ii_plan 11, policy 15 (13 Program Memoranda and 2 web pages),
+36 seed entries: 30 documents, 3 stubs, 3 watched pages (and 1 `left_out` item). Documents by type: title_ii_plan 11, policy 15 (13 Program Memoranda and 2 web pages),
 procedure 3, grant_competition 1, statute 0, rule 0. Stubs by cause: 1 reader refusal (Program Memorandum 26-1), 1 self-assessment form (NRS Data Quality Checklist), 1 blank form
 (TIP Testing Request Form, not requested).
 

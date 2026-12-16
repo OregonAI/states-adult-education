@@ -14,7 +14,7 @@ of the four Word files prints alt text). Tests: `tests/arkansas/`.
 
 ## 2. Counts
 
-41 seed entries: 34 documents, 1 stub, 6 watched pages (and 6 `left_out` items). Documents by type: title_ii_plan 11, procedure 18, policy 4, grant_competition 1, statute 0, rule 0.
+41 seed entries: 34 documents, 1 stub, 6 watched pages (and 7 `left_out` items). Documents by type: title_ii_plan 11, procedure 18, policy 4, grant_competition 1, statute 0, rule 0.
 The stub is a blank form (the early post-test waiver).
 
 Hosts and requests: `dws.arkansas.gov` 35 (HTTP 200 for every request), `wioaplans.dol.gov` 16 (the plan page and 15 nodes; the home page is counted in Alabama's note),
