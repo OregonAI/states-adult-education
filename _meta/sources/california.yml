@@ -1,0 +1,512 @@
+# California seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 9, 2026-12-15 UTC): the plan is the newest the portal's home page maps for California (PYs 2024-2027, plan node 451911, a Unified Plan); the plan page printed the Title II node addresses. The Department of Education's adult education page and the Workforce Development Board's PDF were starting leads; the Department's host then answered a bot challenge, so the fetching stopped on it (see left_out). No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ca-title-ii-plan-b5b-i
+  sha256: "192dd604176e01c17954d4e421b0b63ef2ec55cb4948d3bba94058b498530495"
+  url: https://wioaplans.dol.gov/node/468731
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. California's is a Unified State Plan.
+- id: ca-title-ii-plan-b5b-ii
+  sha256: "d01eaa035e4ae8892cd41d784c036d34315b43d2f30ba4b437fadbd6791bba4c"
+  url: https://wioaplans.dol.gov/node/469016
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). California's
+    is a Unified State Plan.
+- id: ca-title-ii-plan-a
+  sha256: "1a20a25d646946671b8c3aabcd41cf08729dd8bff0f49744d24c8532f5c87e16"
+  url: https://wioaplans.dol.gov/node/490106
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). California's is a Unified State Plan.
+- id: ca-title-ii-plan-b
+  sha256: "bd3ced0062090469d656e855eafbc36c32c60c3ce723205d88ebb64779d55953"
+  url: https://wioaplans.dol.gov/node/490391
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). California's is a Unified State
+    Plan.
+- id: ca-title-ii-plan-c
+  sha256: "fcf2f511b3002c37241537b4b016c8aba7c4c539d8edf221784a76dd77f7e8a4"
+  url: https://wioaplans.dol.gov/node/490676
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). California's
+    is a Unified State Plan.
+- id: ca-title-ii-plan-d
+  sha256: "d1e5cc8aa74849f8291f406acc9b813484af25dc1da1fd93f48359be6b452410"
+  url: https://wioaplans.dol.gov/node/490961
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). California's is a Unified State Plan.
+- id: ca-title-ii-plan-e1
+  sha256: "d7988efaf13dbffe623881fc3f0a93413656d85f1da31918b528724af425acc1"
+  url: https://wioaplans.dol.gov/node/491246
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). California's is a Unified State Plan.
+- id: ca-title-ii-plan-e2
+  sha256: "978bb26de3d63d4e2f92a2d0a99f1cb8d788bd9d510041960db182a545ad2666"
+  url: https://wioaplans.dol.gov/node/491531
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). California's is a Unified State Plan.
+- id: ca-title-ii-plan-f
+  sha256: "9791c50869b4012518e7ecf72b43862c623171095dc63544d1b48e42c5e8fd06"
+  url: https://wioaplans.dol.gov/node/491816
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). California's is a Unified State Plan.
+- id: ca-title-ii-plan-forms
+  sha256: "4ba0e0111a3de140754da94e094d246d24ae1acb2b468604adf28dbed12ca72d"
+  url: https://wioaplans.dol.gov/node/492101
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492386
+  - https://wioaplans.dol.gov/node/492671
+  - https://wioaplans.dol.gov/node/492956
+  - https://wioaplans.dol.gov/node/578561
+  - https://wioaplans.dol.gov/node/578846
+  - https://wioaplans.dol.gov/node/579131
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492101, 492386,
+    492671, 492956, 578561, 578846 and 579131. California''s is a Unified State Plan.'
+- id: ca-title-ii-plan-indicators
+  sha256: "be0020aad7cf8cbb273abbbc1b45e80eff5af3461003f8897a77855ea754969b"
+  url: https://wioaplans.dol.gov/node/493241
+  format: html
+  citation: California WIOA Unified State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: California PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. California's is a Unified State Plan.
+- id: ca-cde-adult-education
+  url: https://www.cde.ca.gov/Sp/ae/
+  format: html
+  citation: 'California Department of Education, web page: Adult Education'
+  title: Adult Education
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The page was requested once and served (HTTP 200, 40,904 bytes, 2026-12-16 UTC), but its bytes carry the fetching machine''s public
+    IP address, base64-encoded inside a Radware bot-management token (the `__uzdbm_2` variable of a script in the page head). The snapshot is
+    the page as fetched and cannot be edited, because the ingest check re-derives each document from its snapshot; so the page is not held, and
+    neither the snapshot nor a document is committed. Lift: the owner rules that the address may be published, or the Department''s host serves
+    a body without the token; the page text is the `dynamiccontents` column, read by the `cde_page_to_text` hook, which is tested on a real
+    capture of the page with the script line removed.'
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Department''s adult education landing page: the seven sections (state funding, program overview, federal grants administration,
+    governance and accountability, instructional support, resources, directories) and what each covers.'
+- id: ca-cwdb-title-ii-2026-modification
+  sha256: "b71c5f6f8be6cdfbe9621c7ed04337a74fbfa36e82a391476f0caaea0feaf503"
+  url: https://cwdb.ca.gov/wp-content/uploads/sites/43/2025/12/2026-State-Plan-Mod-Title-II.pdf
+  format: pdf
+  citation: California Workforce Development Board, Unified Strategic Workforce Development Plan, Program-Specific Requirements for Title II,
+    2024-2027 (2026 modification; committee agenda attachment)
+  title: Program-Specific Requirements for Title II, 2024-2027 (2026 modification)
+  identity_text: Program-Specific Requirements for Title II
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Workforce Development Board (Unified Strategic Workforce Development Plan), with the California Department of Education,
+    Adult Education Office
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: The Title II part of California's 2024-2027 plan as modified in 2026, a PDF posted by the Workforce Development Board as an attachment
+    to a committee agenda item (its header reads "sscr-cctd-mar26itemXX Attachment 1"). The portal's own copy of the plan is the 2024-2027 plan
+    held as the eleven Title II items; this file is newer than the portal's plan and is held beside it, as published.
+- id: ca-cde-ae-state-funding
+  url: https://www.cde.ca.gov/sp/ae/sf/
+  format: html
+  citation: California Department of Education, State Funding
+  title: State Funding
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The Department''s host answered a bot challenge instead of the page: HTTP 200 with a Radware CAPTCHA page (the request was redirected
+    to validate.perfdrive.com) that says "your activity and behavior on this site made us think that you are a bot" and asks the visitor to "solve
+    this CAPTCHA to request unblock". The first request to the host (the adult education landing page, below) was served; the first section page
+    requested after it was already challenged (six section pages were requested in one batch before the first challenge was read, and all six
+    were challenged), so the fetching stopped on the host (a host that starts refusing gets no more requests). The challenge body is not committed and
+    nothing was done to get past it. Lift: the Department admits the corpus''s fetcher (an allow-listed address), or posts the document where
+    the fetcher is served. This address was requested once and the body was the challenge.'
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The Department's page on state funding for adult education (the California Adult Education Program).
+- id: ca-cde-ae-program-overview
+  url: https://www.cde.ca.gov/sp/ae/po/
+  format: html
+  citation: California Department of Education, Program Overview
+  title: Program Overview
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The Department''s host answered a bot challenge instead of the page: HTTP 200 with a Radware CAPTCHA page (the request was redirected
+    to validate.perfdrive.com) that says "your activity and behavior on this site made us think that you are a bot" and asks the visitor to "solve
+    this CAPTCHA to request unblock". The first request to the host (the adult education landing page, below) was served; the first section page
+    requested after it was already challenged (six section pages were requested in one batch before the first challenge was read, and all six
+    were challenged), so the fetching stopped on the host (a host that starts refusing gets no more requests). The challenge body is not committed and
+    nothing was done to get past it. Lift: the Department admits the corpus''s fetcher (an allow-listed address), or posts the document where
+    the fetcher is served. This address was requested once and the body was the challenge.'
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: A description of adult education in California.
+- id: ca-cde-ae-federal-grants
+  url: https://www.cde.ca.gov/sp/ae/fg/
+  format: html
+  citation: California Department of Education, Federal Grants Administration
+  title: Federal Grants Administration
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The Department''s host answered a bot challenge instead of the page: HTTP 200 with a Radware CAPTCHA page (the request was redirected
+    to validate.perfdrive.com) that says "your activity and behavior on this site made us think that you are a bot" and asks the visitor to "solve
+    this CAPTCHA to request unblock". The first request to the host (the adult education landing page, below) was served; the first section page
+    requested after it was already challenged (six section pages were requested in one batch before the first challenge was read, and all six
+    were challenged), so the fetching stopped on the host (a host that starts refusing gets no more requests). The challenge body is not committed and
+    nothing was done to get past it. Lift: the Department admits the corpus''s fetcher (an allow-listed address), or posts the document where
+    the fetcher is served. This address was requested once and the body was the challenge.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: Information for Title II grantees (sections 225, 231 and 243); the parent of the program and accountability pages for each year.
+- id: ca-cde-ae-governance-accountability
+  url: https://www.cde.ca.gov/sp/ae/ga/
+  format: html
+  citation: California Department of Education, Governance & Accountability
+  title: Governance & Accountability
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The Department''s host answered a bot challenge instead of the page: HTTP 200 with a Radware CAPTCHA page (the request was redirected
+    to validate.perfdrive.com) that says "your activity and behavior on this site made us think that you are a bot" and asks the visitor to "solve
+    this CAPTCHA to request unblock". The first request to the host (the adult education landing page, below) was served; the first section page
+    requested after it was already challenged (six section pages were requested in one batch before the first challenge was read, and all six
+    were challenged), so the fetching stopped on the host (a host that starts refusing gets no more requests). The challenge body is not committed and
+    nothing was done to get past it. Lift: the Department admits the corpus''s fetcher (an allow-listed address), or posts the document where
+    the fetcher is served. This address was requested once and the body was the challenge.'
+  tags:
+  - accountability
+  - governance
+  recheck: quarterly
+  why_relevant: Information and resources to help providers meet federal and state law.
+- id: ca-cde-ae-instructional-support
+  url: https://www.cde.ca.gov/sp/ae/st/
+  format: html
+  citation: California Department of Education, Instructional Support
+  title: Instructional Support
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The Department''s host answered a bot challenge instead of the page: HTTP 200 with a Radware CAPTCHA page (the request was redirected
+    to validate.perfdrive.com) that says "your activity and behavior on this site made us think that you are a bot" and asks the visitor to "solve
+    this CAPTCHA to request unblock". The first request to the host (the adult education landing page, below) was served; the first section page
+    requested after it was already challenged (six section pages were requested in one batch before the first challenge was read, and all six
+    were challenged), so the fetching stopped on the host (a host that starts refusing gets no more requests). The challenge body is not committed and
+    nothing was done to get past it. Lift: the Department admits the corpus''s fetcher (an allow-listed address), or posts the document where
+    the fetcher is served. This address was requested once and the body was the challenge.'
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Instructional support the Department offers providers.
+- id: ca-cde-ae-resources
+  url: https://www.cde.ca.gov/sp/ae/ir/
+  format: html
+  citation: California Department of Education, Resources
+  title: Resources
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'The Department''s host answered a bot challenge instead of the page: HTTP 200 with a Radware CAPTCHA page (the request was redirected
+    to validate.perfdrive.com) that says "your activity and behavior on this site made us think that you are a bot" and asks the visitor to "solve
+    this CAPTCHA to request unblock". The first request to the host (the adult education landing page, below) was served; the first section page
+    requested after it was already challenged (six section pages were requested in one batch before the first challenge was read, and all six
+    were challenged), so the fetching stopped on the host (a host that starts refusing gets no more requests). The challenge body is not committed and
+    nothing was done to get past it. Lift: the Department admits the corpus''s fetcher (an allow-listed address), or posts the document where
+    the fetcher is served. This address was requested once and the body was the challenge.'
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: Reports, news bulletins and resources for program development.
+- id: ca-cde-ae-wioa-2026-program-info
+  url: https://www.cde.ca.gov/sp/ae/fg/wioa26boyinfo.asp
+  format: html
+  citation: California Department of Education, WIOA Title II program and accountability information, 2026
+  title: WIOA Title II program and accountability information, 2026
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's 2026 page for Title II grantees on program and accountability requirements (a lead of the starting list).
+- id: ca-cde-ae-wioa-2027-31-info
+  url: https://www.cde.ca.gov/sp/ae/fg/wioa27.asp
+  format: html
+  citation: California Department of Education, WIOA Title II 2027-31 program and funding information
+  title: WIOA Title II 2027-31 program and funding information
+  doc_type: policy
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's page on the 2027-31 Title II program and funding (a lead of the starting list).
+- id: ca-cde-rfa-wioa-2027-31
+  url: https://www.cde.ca.gov/fg/fo/r8/wioa27rfa.asp
+  format: html
+  citation: California Department of Education, WIOA Title II 2027-31 request for applications (page)
+  title: WIOA Title II 2027-31 request for applications (page)
+  doc_type: grant_competition
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The page of the 2027-31 Title II competition (a lead of the starting list).
+- id: ca-cde-rfa-wioa-2027-31-doc
+  url: https://www.cde.ca.gov/fg/fo/r8/documents/wioa27rfa.docx
+  format: html
+  citation: California Department of Education, WIOA Title II 2027-31 request for applications (Word file)
+  title: WIOA Title II 2027-31 request for applications (Word file)
+  doc_type: grant_competition
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The 2027-31 request for applications as a Word file (a lead of the starting list).
+- id: ca-cde-rfa-wioa-2027-31-faq
+  url: https://www.cde.ca.gov/fg/fo/r8/documents/wioa27rfafaq.docx
+  format: html
+  citation: California Department of Education, WIOA Title II 2027-31 request for applications, frequently asked questions (September 2026)
+  title: WIOA Title II 2027-31 request for applications, frequently asked questions (September 2026)
+  doc_type: grant_competition
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The applicants' FAQ of the 2027-31 competition (a lead of the starting list).
+- id: ca-cde-rfa-wioa-2027-31-errata
+  url: https://www.cde.ca.gov/fg/fo/r8/wioa27rfaerr.asp
+  format: html
+  citation: California Department of Education, WIOA Title II 2027-31 request for applications, errata
+  title: WIOA Title II 2027-31 request for applications, errata
+  doc_type: grant_competition
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The errata page of the 2027-31 competition (a lead of the starting list).
+- id: ca-cde-funding-profile-wioa-title-ii
+  url: https://www.cde.ca.gov/fg/fo/profile.asp?id=5438
+  format: html
+  citation: California Department of Education, Workforce Innovation and Opportunity Act (WIOA), Title II (funding profile)
+  title: Workforce Innovation and Opportunity Act (WIOA), Title II (funding profile)
+  doc_type: grant_competition
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office
+  stub: true
+  stub_reason: 'This address was not requested: the Department''s host had begun to answer a bot challenge in place of pages (Radware CAPTCHA,
+    HTTP 200), so the fetching stopped on it. Lift: the Department admits the corpus''s fetcher, or posts the document where the fetcher is served.'
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: The Department's funding profile of Title II (a lead of the starting list).
+- id: watch-ca-plan-page
+  url: https://wioaplans.dol.gov/node/451911
+  format: html
+  citation: California 2024 plan page on the DOL State Plan Portal
+  title: California PYs 2024-2027 Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: california
+  issuing_body: California Department of Education, Adult Education Office (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  watch_only: true
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (17) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for California is PYs 2024-2027, a Unified Plan (plan node 451911); the portal''s home page
+    maps 2018, 2016, 2020, 2022 and 2024 for California (no 2026 plan), so this is the newest the portal shows and the cycle each document records
+    is "PYs 2024-2027". The plan carries no 2-year modification label. Its 17 Title II nodes (the plan page printed their addresses; none was
+    computed) are held as 11 documents: 468731, 469016, 490106, 490391, 490676, 490961, 491246, 491531, 491816 and 493241 one document each, and
+    the seven nodes of the forms (492101 certifications, 492386 assurances, 492671 authorizing or certifying representative, and the four General
+    Education Provision Act Section 427 questions 492956, 578561, 578846 and 579131) merged into ca-title-ii-plan-forms. The portal''s home page
+    https://wioaplans.dol.gov/ was requested once for the five states of wave 9 and the plan page https://wioaplans.dol.gov/node/451911 once.
+    The newer 2026 modification of the Title II part, a PDF of the Workforce Development Board, is held beside it as a policy document (see its
+    why_relevant).'
+- text: 'Hosts and requests (California): wioaplans.dol.gov 18 (plan page and 17 nodes; the home page is counted once for the wave, in the Nevada
+    seed), www.cde.ca.gov 7 (the landing page, HTTP 200 with the page; the next six requests, the section pages sf, po, fg, ga, st and ir, each
+    answered HTTP 200 with a Radware CAPTCHA page: see the stubs), cwdb.ca.gov 1 (the Workforce Development Board''s PDF; the host challenged
+    the Python client and the fetcher''s curl transport got HTTP 200). The six requests were made in one batch, 2 seconds apart, before the first
+    challenge was seen; no seventh request was made. No notice against copying was printed on the landing page (an ordinary footer).'
+- text: 'Statutes (class b) and rules (class c): none held. The Education Code and Title 5 are published at leginfo.legislature.ca.gov and govt.westlaw.com,
+    which answered corpus 1 with a Cloudflare managed challenge, and the leads gave no address of an adult education section (the starting list
+    found only republishers). The Department''s page https://www.cde.ca.gov/sp/ae/po/cefadulted.asp is printed on the landing page and is, by
+    its address, the Department''s list of the Education Code for adult education; it was not requested because the Department''s host was challenging
+    by then. No leginfo address was requested, because none was printed by a fetched page and none may be composed.'
+- text: 'Class (d), policy: the Workforce Development Board''s PDF is held; the landing page is a stub (served, but its bytes carry the fetching machine''s address in a bot-management token), the six section pages are stubs (challenged),
+    and the 2026 and 2027-31 program information pages are stubs (not requested). Left out, not requested: https://www.cde.ca.gov/sp/ae/ds/ (adult
+    school directories and student information: provider directories, out of scope), https://www.cde.ca.gov/sp/ae/fg/wioa25boyinfo.asp, https://www.cde.ca.gov/sp/ae/fg/wioa23boyinfo.asp,
+    https://www.cde.ca.gov/sp/ae/fg/wioa22boyinfo.asp and https://www.cde.ca.gov/sp/ae/fg/wioa21boyinfo.asp (earlier years of the same information
+    page; the 2026 page is the current one), and https://www.cde.ca.gov/Sp/ae/index.asp (a second address of the landing page, as the lead prints it).'
+- text: 'Class (e), grant competitions: the 2027-31 competition page, request for applications (Word file), FAQ, errata and the funding profile
+    are stubs (not requested after the challenge). Left out: https://www.cde.ca.gov/fg/fo/r8/wioa23rfa.asp (the 2023-27 competition, an old edition
+    that no fetched page links as current).'
+- text: 'G6, the pasted-prompt scan (8-word runs shared by a node''s answer and the prompt the portal prints apart from it): item b (490391) 9
+    and 12; item d (490961) 19, 12 and 14; the Section 427 question node 492956 8; the indicators node (493241) 8. No other node shares a run
+    of 8 words; nodes 468731, 469016, 491246 and 491531 print no prompt apart from the heading. Every answer is mirrored whole.'
+- text: 'Reader defects for corpus 1: none found. The Word-table alt text defect (corpus-toolkit #266) does not apply: California holds no Word
+    file (the request for applications is a stub).'

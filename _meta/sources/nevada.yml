@@ -1,0 +1,823 @@
+# Nevada seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 9, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Nevada (PYs 2026-2027 (Mod), plan node 585321); the plan page printed the Title II node addresses. The Department of Education's adult education landing page, the grants page, the Legislature's chapter pages and the Department's content-host files are the starting leads or addresses printed on fetched pages; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: nv-title-ii-plan-b5b-i
+  sha256: "5f4c563a1a2205db1a6ab0f961bc6787ce9bd470b25b5aeab3b574e61c496334"
+  url: https://wioaplans.dol.gov/node/600141
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Nevada's is a Unified State Plan.
+- id: nv-title-ii-plan-b5b-ii
+  sha256: "69551cc9fe3d4573c26395da3ab1cf37d4c8ed8ba79e59ad20762ada923dea1a"
+  url: https://wioaplans.dol.gov/node/600426
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Nevada's
+    is a Unified State Plan.
+- id: nv-title-ii-plan-a
+  sha256: "76115f41c4bd48d47daf37c339f0588c46a45519d3311fed0a4f3b1c1fc999b6"
+  url: https://wioaplans.dol.gov/node/614676
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Nevada's is a Unified State Plan.
+- id: nv-title-ii-plan-b
+  sha256: "9ba3fe0f8069e0f26143cd8512a671b0978c31e87b635fe18748406d6a5877d2"
+  url: https://wioaplans.dol.gov/node/614961
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Nevada's is a Unified State
+    Plan.
+- id: nv-title-ii-plan-c
+  sha256: "7d89c9eed9e0636179714aa97df30704e3d17bdc0e868fe4a12ede43335eedf9"
+  url: https://wioaplans.dol.gov/node/615246
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Nevada's is
+    a Unified State Plan.
+- id: nv-title-ii-plan-d
+  sha256: "21ed6833db12c43c983929fb2f2085a4f5e992db137352385cbb1feca344bd53"
+  url: https://wioaplans.dol.gov/node/615531
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Nevada's is a Unified State Plan.
+- id: nv-title-ii-plan-e1
+  sha256: "010ccd8ac0edfb5d1d1d0ba7e3f1f244fe9d51403a3ef773d2981b4590584576"
+  url: https://wioaplans.dol.gov/node/615816
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Nevada's is a Unified State Plan.
+- id: nv-title-ii-plan-e2
+  sha256: "efe4155bf8a236735c0f5d28929cd1f652273418558b4529d56ea1d17595236d"
+  url: https://wioaplans.dol.gov/node/616101
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Nevada's is a Unified State Plan.
+- id: nv-title-ii-plan-f
+  sha256: "7e8bb5c9cd9ad0336841715bfe0fae1c73510063f35660c0dec4e70c66965e8a"
+  url: https://wioaplans.dol.gov/node/616386
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Nevada's is a Unified State Plan.
+- id: nv-title-ii-plan-forms
+  sha256: "a0f26c308207d34384e1174da458a786f6a31d21520286b2f992481e6ab8cc95"
+  url: https://wioaplans.dol.gov/node/616671
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616956
+  - https://wioaplans.dol.gov/node/617241
+  - https://wioaplans.dol.gov/node/617526
+  - https://wioaplans.dol.gov/node/617811
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616671, 616956,
+    617241, 617526 and 617811. Nevada''s is a Unified State Plan.'
+- id: nv-title-ii-plan-indicators
+  sha256: "d4998323d32aca6a9177e8cc533dcfae206de4b2943e2880a27d9abb5c880460"
+  url: https://wioaplans.dol.gov/node/618096
+  format: html
+  citation: Nevada WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Nevada PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Nevada's is a Unified State Plan.
+- id: nv-doe-adult-education
+  sha256: "24df7ede75b6447220a2cf4d5e218a7e35386f217261329801d9b95ba2ea7151"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education
+  format: html
+  citation: 'Nevada Department of Education, web page: Nevada Adult Education'
+  title: Nevada Adult Education
+  identity_text: Nevada Adult Education
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - governance
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Department''s landing page for adult education: what the programs are for, who they serve, and that adult basic education,
+    adult high school and high school equivalency are the three programs.'
+- id: nv-doe-abe
+  sha256: "414f1c99b63ced3a0ebfb8dac10591d6b5960aed238496cea6d8c0b010f38364"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-basic-education
+  format: html
+  citation: 'Nevada Department of Education, web page: Adult Basic Education'
+  title: Adult Basic Education
+  identity_text: Adult Basic Education
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - learner-eligibility
+  - providers
+  recheck: quarterly
+  why_relevant: Who may take part in adult basic education in Nevada (18 or over, or 16 and not subject to compulsory attendance) and the services
+    programs provide.
+- id: nv-doe-abe-accountability
+  sha256: "a6d2dc87aba7be004c41ba75fbf1f88d8f1ac95e537425e9c74c51378bdd6ec4"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-basic-education/accountability
+  format: html
+  citation: 'Nevada Department of Education, web page: Adult Basic Education Accountability'
+  title: Adult Basic Education Accountability
+  identity_text: Adult Basic Education Accountability
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: That programs funded under the Adult Education and Family Literacy Act must use the LACES data system, and the Department's policy
+    sections on accountability, assessment and distance education (their text is on the host that refused the fetcher; see the stubs).
+- id: nv-doe-abe-performance-reports
+  sha256: "806fb312d960c46d133a5cb4a7495820b4fdaff3e9f69dce12535eb685ce97db"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-basic-education/performance-reports
+  format: html
+  citation: 'Nevada Department of Education, web page: Performance Reports'
+  title: Performance Reports
+  identity_text: Performance Reports
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state reports performance under the National Reporting System.
+- id: nv-doe-abe-grant-administration
+  sha256: "18a77ba100db107b4b59b458ed1391849bbb55ef284f4e2c6cc50ffddfe35e70"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-basic-education/grant-administration
+  format: html
+  citation: 'Nevada Department of Education, web page: Grant Administration'
+  title: Grant Administration
+  identity_text: Nevada ABE Administrators Handbook
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: The Department's page that points to the ABE Administrators Handbook, the Assessment Policy and the Distance Education Policy
+    (their text is on the host that refused the fetcher; see the stubs).
+- id: nv-doe-abe-program-evaluation
+  sha256: "cf42caa2cc9470564c165b3cb5e2abd4af7a74f87a9b2d56689566443676119f"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-basic-education/program-evaluation
+  format: html
+  citation: 'Nevada Department of Education, web page: Program Evaluation'
+  title: Program Evaluation
+  identity_text: Program Evaluation
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'How the Department evaluates each local program at least annually: the elements reviewed, including the twelve considerations
+    of sections 231 and 225.'
+- id: nv-doe-abe-regulations
+  sha256: "69be3b3a7af5d7e25f2a9a31caf4f81fb654f31b01982c1e44c7ac76e58145c4"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-basic-education/regulations
+  format: html
+  citation: 'Nevada Department of Education, web page: Regulations'
+  title: Regulations
+  identity_text: Federal Regulations and Guidelines
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: The federal rules and guidance the Department lists for adult basic education and the local workforce board plans.
+- id: nv-doe-ahsd
+  sha256: "532c06687e5c9d710d5af456a32770e5adee1cf0d6aabcf3aa25af4b095be928"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-high-school-diploma-program
+  format: html
+  citation: 'Nevada Department of Education, web page: Adult High School Diploma Program'
+  title: Adult High School Diploma Program
+  identity_text: Adult High School Diploma Program
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - adult-diploma
+  recheck: quarterly
+  why_relevant: 'The state''s adult high school diploma programs, run by the school districts: goals, locations and the Adult High School Reporting
+    System.'
+- id: nv-doe-ahsd-program-application
+  sha256: "15e299945564d89c9046271992f41635a9210ff1d46ddb0e925a00ea9fbefd3e"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-high-school-diploma-program/program-application
+  format: html
+  citation: 'Nevada Department of Education, web page: Program Application'
+  title: Program Application
+  identity_text: Program Application
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: That a district must apply to the Department for permission to operate an adult high school program, and who approves it.
+- id: nv-doe-ahsd-regulations
+  sha256: "df9c1d567f2fb3ba933e186144e6bc65f71492a8b24dee14d17b5ac22a650c5f"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/adult-high-school-diploma-program/regulations
+  format: html
+  citation: 'Nevada Department of Education, web page: Regulations'
+  title: Regulations
+  identity_text: Nevada Revised Statues regarding Adult High School Programs
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - adult-diploma
+  - corrections
+  recheck: quarterly
+  why_relevant: The Department's list of the statutes and administrative code sections that govern adult high school programs and education of
+    incarcerated persons.
+- id: nv-doe-hse
+  sha256: "032de3d1e9d7d620a27bad765df28f1d4f4d4beae66f5db2941ab09c03e7ecba"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/high-school-equivalency
+  format: html
+  citation: 'Nevada Department of Education, web page: High School Equivalency'
+  title: High School Equivalency
+  identity_text: High School Equivalency
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: 'The Nevada Certificate of High School Equivalency: the two approved tests, where to take them and how to get a transcript.'
+- id: nv-doe-hse-faq
+  sha256: "2d5ec70d8b95cf012ce94c2c4f9258b312cdddea288b7589e7cfa4ca26d83ba8"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/high-school-equivalency/high-school-equivalency-testing-faq
+  format: html
+  citation: 'Nevada Department of Education, web page: High School Equivalency Testing FAQ'
+  title: High School Equivalency Testing FAQ
+  identity_text: High School Equivalency Testing FAQ
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'Eligibility to take an HSE test: minimum age, the permission 16 and 17 year olds need, identification, residency, and related
+    questions.'
+- id: nv-doe-hse-administration
+  sha256: "215fb5c9d76b1ade6b2bc8695eebc5e541baaf582dc11070108fecdda1b0b554"
+  url: https://doe.nv.gov/offices/craleo/nevada-adult-education/high-school-equivalency/administration-and-regulations
+  format: html
+  citation: 'Nevada Department of Education, web page: Administration and Regulations'
+  title: Administration and Regulations
+  identity_text: Administration and Regulations
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: Who administers the HSE tests, the Department's certificate and test site policies, and the statutes and code sections on HSE
+    testing.
+- id: nv-doe-hse-certificate-policy
+  sha256: "ebdfc3e260d0ffea5fd8e7a4687cf2159bcfc9e1783f179ac66086dfa1ea9457"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/NV_HSE_Certificate_Policy_bdd349852f.pdf
+  format: pdf
+  citation: Nevada Department of Education, Nevada High School Equivalency (HSE) Certificate Policies
+  title: Nevada High School Equivalency (HSE) Certificate Policies
+  identity_text: Nevada High School Equivalency (HSE) Certificate Policies
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: Which tests lead to a Nevada Certificate of High School Equivalency and how the certificate and transcript are issued. Linked
+    from the Department's Administration and Regulations page.
+- id: nv-doe-hse-test-site-policy
+  sha256: "55aae317415f7388cbb7b804028be7333054275ce59899676f5ab2a29d20409a"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/NV_HSE_Testing_Center_Policy_44bbb5ceb8.pdf
+  format: pdf
+  citation: Nevada Department of Education, Nevada High School Equivalency (HSE) Test Site Policies
+  title: Nevada High School Equivalency (HSE) Test Site Policies
+  identity_text: Nevada High School Equivalency (HSE) Test Site Policies
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: What a test site must do to offer the HSE tests in Nevada. Linked from the Department's Administration and Regulations page.
+- id: nv-doe-ahs-handbook
+  sha256: "6393d631eee2431140c019f21683ca4a0da42a3293b43cedea74e3a15e1a2c2a"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/AHS_Handbook_ADA_c02f9230d7.pdf
+  format: pdf
+  citation: Nevada Department of Education, Adult High School Program Handbook
+  title: Adult High School Program Handbook
+  identity_text: Adult High School
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's handbook for school districts that run an adult high school program. Linked from the Adult High School Diploma
+    Program page.
+- id: nv-doe-rfp-fy26-basic-instruction
+  sha256: "2893d4c148f9c47830f91e88e541bb3066e3188d6fa7a61d220cc93669c73503"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/fy26_nevada_aefla_basic_instruction_rfp_2026_2fa5abb5c2.pdf
+  format: pdf
+  citation: Nevada Department of Education, FY26 Nevada AEFLA Basic Instruction Notice of Funding Opportunity
+  title: FY26 Nevada AEFLA Basic Instruction Notice of Funding Opportunity
+  identity_text: Educational Services to Adults
+  doc_type: grant_competition
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The 2026 Title II competition for adult basic education, adult secondary education, English language acquisition and corrections
+    education. Linked from the Department's Grant Information page.
+- id: nv-doe-rfp-fy26-ielce
+  sha256: "080fbed234aabc0da39c45d5dc0bf7e1b3527909c4dfb595d2a1ad624a3d6f91"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/fy26_nevada_aefla_ielce_rfp_2026_d0439933d1.pdf
+  format: pdf
+  citation: Nevada Department of Education, FY26 Nevada AEFLA IELCE Notice of Funding Opportunity
+  title: FY26 Nevada AEFLA IELCE Notice of Funding Opportunity
+  identity_text: Integrated English Literacy and
+  doc_type: grant_competition
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - funding
+  - english-language
+  recheck: quarterly
+  why_relevant: The 2026 Title II competition for Integrated English Literacy and Civics Education. Linked from the Department's Grant Information
+    page.
+- id: nv-doe-rfp-fy26-faq
+  sha256: "017595715227a7d6b6ec35832804966ead29988e9d517a5dc029060cb6a87187"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/frequently_asked_questions_198e8ac05e.pdf
+  format: pdf
+  citation: Nevada Department of Education, Adult Education and Family Literacy Act, Request for Proposals, Frequently Asked Questions
+  title: Adult Education and Family Literacy Act, Request for Proposals, Frequently Asked Questions
+  identity_text: Frequently Asked Questions
+  doc_type: grant_competition
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's answers to applicants' questions on the 2026 Title II request for proposals. Linked from the Department's Grant
+    Information page.
+- id: nv-nrs-389-160
+  sha256: "d715c3a2dbeadadd7b5eaf1f6285f58ba69a06d30f5f6619d57966d7fb2f1ec6"
+  url: http://leg.state.nv.us/NRS/NRS-389.html
+  format: html
+  citation: NRS 389.160
+  title: NRS 389.160 Credit toward graduation from high school for courses taken at community college, state college or university
+  identity_text: Credit toward graduation from high school for courses taken at community college
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 'NRS 389.160 '
+    section_end_before: 'NRS 389.165 '
+  why_relevant: Credit toward a high school diploma for college courses; listed by the Department on its adult high school regulations page.
+- id: nv-nrs-390-055
+  sha256: "04bd8275aefb8424eea3eb2cdcd1f14ae44853da894b5e4c551c6d799e815337"
+  url: https://www.leg.state.nv.us/nrs/NRS-390.html
+  format: html
+  citation: NRS 390.055
+  title: NRS 390.055 Selection of assessment by State Board; eligibility to take assessment
+  identity_text: Selection of assessment by State Board
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: 'NRS 390.055 '
+    section_end_before: 'NRS 390.065 '
+  why_relevant: The State Board's selection of the high school equivalency assessments and who may take them, including 16 and 17 year olds with
+    the permission of a board of trustees.
+- id: nv-nrs-390-065
+  sha256: "04bd8275aefb8424eea3eb2cdcd1f14ae44853da894b5e4c551c6d799e815337"
+  url: https://www.leg.state.nv.us/nrs/NRS-390.html
+  format: html
+  citation: NRS 390.065
+  title: NRS 390.065 Disclosure of questions and answers prohibited; exceptions
+  identity_text: Disclosure of questions and answers prohibited
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - hse
+  recheck: monthly
+  slice:
+    section_start: 'NRS 390.065 '
+    section_end_before: 'NRS 390.105 '
+  why_relevant: The prohibition on disclosing the questions and answers of the HSE assessments.
+- id: nv-nac-387-190
+  sha256: "53600d4a674c6a949a86d4188216f49049e913b84f89d63a07c6f2a1e8fb5944"
+  url: https://www.leg.state.nv.us/nac/NAC-387.html
+  format: html
+  citation: NAC 387.190
+  title: NAC 387.190 Adult high school program
+  identity_text: Adult high school program
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 'NAC 387.190 '
+    section_end_before: 'NAC 387.193 '
+  why_relevant: The rule on adult high school programs.
+- id: nv-nac-387-330
+  sha256: "53600d4a674c6a949a86d4188216f49049e913b84f89d63a07c6f2a1e8fb5944"
+  url: https://www.leg.state.nv.us/nac/NAC-387.html
+  format: html
+  citation: NAC 387.330
+  title: 'NAC 387.330 Adult high school program: Standards; enrollment and attendance; allocation of money by Department'
+  identity_text: 'Adult high school program: Standards'
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: 'NAC 387.330 '
+    section_end_before: 'NAC 387.345 '
+  why_relevant: Standards, enrollment and attendance, and the allocation of money for adult high school programs.
+- id: nv-nac-389-674
+  sha256: "21671b14aace7d7ff0bd7e927da5580e293b4689becd934c1865eedf98fbf40e"
+  url: https://www.leg.state.nv.us/nac/NAC-389.html
+  format: html
+  citation: NAC 389.674
+  title: NAC 389.674 Credit for equivalent experience outside campus or program
+  identity_text: Credit for equivalent experience outside campus or program
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 'NAC 389.674 '
+    section_end_before: 'NAC 389.676 '
+  why_relevant: Credit for equivalent experience; listed by the Department on its adult high school regulations page.
+- id: nv-nac-389-680
+  sha256: "21671b14aace7d7ff0bd7e927da5580e293b4689becd934c1865eedf98fbf40e"
+  url: https://www.leg.state.nv.us/nac/NAC-389.html
+  format: html
+  citation: NAC 389.680
+  title: NAC 389.680 Credit for correspondence courses
+  identity_text: Credit for correspondence courses
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 'NAC 389.680 '
+    section_end_before: 'NAC 389.684 '
+  why_relevant: Credit for correspondence courses; listed by the Department on its adult high school regulations page.
+- id: nv-nac-390-018
+  sha256: "b902934b5dd8f75bc2b5c777905da8bf667e3333d3d8bd9c754d99d5aea77765"
+  url: https://www.leg.state.nv.us/NAC/NAC-390.html
+  format: html
+  citation: NAC 390.018
+  title: NAC 390.018 Adult standard diploma defined
+  identity_text: Adult standard diploma
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 'NAC 390.018 '
+    section_end_before: 'NAC 390.021 '
+  why_relevant: The definition of the adult standard diploma.
+- id: nv-nac-390-hse
+  sha256: "b902934b5dd8f75bc2b5c777905da8bf667e3333d3d8bd9c754d99d5aea77765"
+  url: https://www.leg.state.nv.us/NAC/NAC-390.html
+  format: html
+  citation: NAC 390.105 - 390.155
+  title: NAC 390.105 to 390.155, High School Equivalency Assessments
+  identity_text: HIGH SCHOOL EQUIVALENCY ASSESSMENTS
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: HIGH SCHOOL EQUIVALENCY ASSESSMENTS
+    section_end_before: ADMINISTRATION OF END-OF-COURSE FINALS
+  why_relevant: 'The Board''s rules on the HSE assessments: purpose, eligibility, adult high school attendance for test preparation, identification,
+    passing scores, retesting and the certificate of educational equivalence. The whole division.'
+- id: nv-nac-390-adult-diploma
+  sha256: "b902934b5dd8f75bc2b5c777905da8bf667e3333d3d8bd9c754d99d5aea77765"
+  url: https://www.leg.state.nv.us/NAC/NAC-390.html
+  format: html
+  citation: NAC 390.470 - 390.500
+  title: NAC 390.470 to 390.500, Adult standard diploma
+  identity_text: Requirements for adult standard diploma
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - adult-diploma
+  recheck: monthly
+  slice:
+    section_start: 'NAC 390.470 '
+    section_end_before: 'NAC 390.520 '
+  why_relevant: Requirements for the adult standard diploma, credit through an adult high school program, other applicable credits and the waiver
+    of credits by HSE scores.
+- id: nv-nac-388h
+  sha256: "79bfcd3a77faa53cf79276010229de55876b4444d8c7a44a025609c3d3bd0b4a"
+  url: https://www.leg.state.nv.us/nac/NAC-388H.html
+  format: html
+  citation: NAC 388H
+  title: NAC chapter 388H, Programs of Education for Incarcerated Persons
+  identity_text: PROGRAMS OF EDUCATION FOR INCARCERATED PERSONS
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes and Nevada Administrative Code, as published at leg.state.nv.us)
+  tags:
+  - corrections
+  recheck: monthly
+  why_relevant: The Board's rules on the statewide program of education for incarcerated persons. The whole chapter.
+- id: nv-doe-abe-handbook
+  url: https://nevadaadulteducation.org/Administrators/Handbook
+  format: html
+  citation: Nevada Department of Education, Nevada Adult Education and Family Literacy Act Handbook (ABE Administrators Handbook)
+  title: Nevada Adult Education and Family Literacy Act Handbook (ABE Administrators Handbook)
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  stub: true
+  stub_reason: 'The Department''s adult education site nevadaadulteducation.org answered HTTP 403 (Refused) to the one request made to it, the
+    Handbook page, on 2026-12-15 UTC; no other request was made to that host and nothing was done to get past the refusal. The address is printed
+    on the Department''s Grant Administration page (and, as Section 3, Accountability: Data Collection and Reporting, on the Accountability page).
+    Lift: the host admits the corpus''s fetcher, or the Department posts the document on doe.nv.gov.'
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: The Department's handbook for adult basic education administrators, with Section 3 on data collection and reporting.
+- id: nv-doe-abe-assessment-policy
+  url: https://nevadaadulteducation.org/Administrators/Appendix-A
+  format: html
+  citation: Nevada Department of Education, Assessment Policy for Nevada Adult Basic Education Programs (Appendix A)
+  title: Assessment Policy for Nevada Adult Basic Education Programs (Appendix A)
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  stub: true
+  stub_reason: 'The Department''s adult education site nevadaadulteducation.org answered HTTP 403 (Refused) to the one request made to it, the
+    Handbook page, on 2026-12-15 UTC; no other request was made to that host and nothing was done to get past the refusal. The address is printed
+    on the Department''s Grant Administration and Accountability pages. Lift: the host admits the corpus''s fetcher, or the Department posts the
+    document on doe.nv.gov. This address was not requested (one request to a host that refuses, then stop).'
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's assessment policy for adult basic education programs.
+- id: nv-doe-abe-distance-education-policy
+  url: https://nevadaadulteducation.org/Administrators/Appendix-B
+  format: html
+  citation: Nevada Department of Education, Distance Education Policy for Nevada Adult Basic Education Programs (Appendix B)
+  title: Distance Education Policy for Nevada Adult Basic Education Programs (Appendix B)
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  stub: true
+  stub_reason: 'The Department''s adult education site nevadaadulteducation.org answered HTTP 403 (Refused) to the one request made to it, the
+    Handbook page, on 2026-12-15 UTC; no other request was made to that host and nothing was done to get past the refusal. The address is printed
+    on the Department''s Grant Administration and Accountability pages. Lift: the host admits the corpus''s fetcher, or the Department posts the
+    document on doe.nv.gov. This address was not requested (one request to a host that refuses, then stop).'
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The state's distance education policy for adult basic education programs.
+- id: nv-doe-abe-data-dictionary
+  url: https://nevadaadulteducation.org/Administrators/Appendix-D
+  format: html
+  citation: Nevada Department of Education, Data Dictionary (Appendix D)
+  title: Data Dictionary (Appendix D)
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  stub: true
+  stub_reason: 'The Department''s adult education site nevadaadulteducation.org answered HTTP 403 (Refused) to the one request made to it, the
+    Handbook page, on 2026-12-15 UTC; no other request was made to that host and nothing was done to get past the refusal. The address is printed
+    on the Department''s Accountability page. Lift: the host admits the corpus''s fetcher, or the Department posts the document on doe.nv.gov.
+    This address was not requested (one request to a host that refuses, then stop).'
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The data dictionary for adult basic education reporting.
+- id: watch-nv-plan-page
+  url: https://wioaplans.dol.gov/node/585321
+  format: html
+  citation: Nevada 2026 plan page on the DOL State Plan Portal
+  title: Nevada PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+- id: watch-nv-doe-grants
+  url: https://doe.nv.gov/grants
+  format: html
+  citation: Nevada Department of Education, Grant Information
+  title: Grant Information
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  watch_only: true
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: 'An index page the drift run watches: it lists the Department''s grant competitions, including the Title II (AEFLA) ones held
+    here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Nevada is PYs 2026-2027 (Mod), a Unified Plan (plan node 585321); the portal''s home
+    page maps 2016, 2018, 2020, 2022, 2024 and 2026 for Nevada, so this is the newest the portal shows and the cycle each document records is
+    "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 600141,
+    600426, 614676, 614961, 615246, 615531, 615816, 616101, 616386 and 618096 one document each, and the five nodes of the forms (616671 certifications,
+    616956 assurances, 617241 authorizing or certifying representative, 617526 and 617811 the Section 427 assurance and its pointer) merged into
+    nv-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/ (HTTP 200) was requested once for the five states of wave 9 and
+    the plan page https://wioaplans.dol.gov/node/585321 once.'
+- text: 'Reader and scope notes: the Department''s pages are read as their main-content block (its menus, sidebar contact block and footer are
+    not read). The Legislature''s chapter pages are cut to the section range each entry names. NAC 390.105 to 390.155 is the whole division headed
+    High School Equivalency Assessments; NAC 390.470 to 390.500 are the adult standard diploma sections; the chapter NAC 388H (programs of education
+    for incarcerated persons) is held whole because every section is in scope (education of adults in custody, ruling of 2026-12-14). NAC 390.117
+    (attendance at an adult high school program for test preparation) is inside the division; it carries the note "Substituted in revision for
+    NAC 389.695", which is why NAC 389.695 and NAC 389.699, which the Department''s regulations page lists, are not sections of the NAC 389 page
+    (both addresses are anchors of https://www.leg.state.nv.us/nac/NAC-389.html, fetched once and held only for 389.674 and 389.680).'
+- text: 'Hosts and requests (Nevada): doe.nv.gov 14 (the adult education landing page, its three program pages, nine sub-pages and the Grant Information
+    page), webapp-strapi-paas-prod-nde-001.azurewebsites.net 7 (the Department''s own content host, whose addresses the Department''s pages print),
+    www.leg.state.nv.us 5 and leg.state.nv.us 1 (the NRS 389 address as the Department prints it, which redirects to www.leg.state.nv.us), wioaplans.dol.gov
+    16 (plan page and 15 nodes; the home page is counted once for the wave), nevadaadulteducation.org 1 (HTTP 403 Refused: see the stubs). No
+    other host refused a request. The footers of doe.nv.gov and the Legislature''s pages print an ordinary copyright line (doe.nv.gov: "2023 State
+    of Nevada All Rights Reserved") and no notice against copying.'
+- text: 'Held from the Department''s own content host: only the files that a page of doe.nv.gov links by that exact address (the rule for that
+    host): the HSE certificate policy and test site policy (Administration and Regulations page), the Adult High School Program Handbook (Adult
+    High School Diploma Program page), and the 2026 Basic Instruction and IELCE requests for proposals and the applicants'' FAQ (Grant Information
+    page).'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes); the plan page is watched.'
+- text: 'Class (b), statutes: NRS 390.055 and 390.065 (HSE), NRS 389.160 (credit toward a diploma for college courses; the Department lists it).
+    Not held: NRS 388H (education of incarcerated persons; no official address was printed by a fetched page, and none was composed) and the NRS
+    sections the NAC sections cite.'
+- text: 'Class (c), rules: NAC 387.190 and 387.330 (adult high school), NAC 389.674 and 389.680 (credit; listed by the Department), NAC 390.018,
+    390.105 to 390.155, 390.470 to 390.500, and chapter 388H. Not held: NAC 391.392 (endorsement to teach alternative education; http://www.leg.state.nv.us/NAC/NAC-391.html
+    is printed on the Department''s regulations page, not requested: out of scope, a teacher endorsement) and NAC 389.695 and 389.699 (see the
+    reader notes above).'
+- text: 'Class (d), policy and manuals: the Department''s 13 pages, the two HSE policies and the Adult High School Program Handbook are held.
+    The ABE Administrators Handbook, the Assessment Policy, the Distance Education Policy and the Data Dictionary are stubs (host refused). Left
+    out by type: the HSE testing center locations list https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/High_School_Equivalency_Test_Centers_in_Nevada_de74030b7b.pdf
+    (fetched, HTTP 200, 404 words; a list of centers, which the domain pack puts out of scope: calendars and provider lists), the AHSD Annual
+    Report FY 21-22 https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/AHSD_Annual_Report_FY_21_22_ac540237d8.pdf (not requested:
+    a past report of results) and the ABE fact sheets https://nevadaadulteducation.org/Stakeholders (not requested: results, on the host that
+    refused).'
+- text: 'Class (e), grant competitions: the 2026 Basic Instruction and IELCE requests for proposals and the applicants'' FAQ are held. Not held:
+    the grant webinar slides https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/grant_webinar_slides_for_basic_instruction_35f29e17c0.pdf
+    and https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/grant_webinar_slides_for_ielce_874d7f89e1.pdf and the webinar transcripts
+    https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/grant_webinar_transcript_for_basic_instruction_62a2bdfadd.pdf and https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/grant_webinar_transcript_for_ielce_b3abc3bc15.pdf
+    (printed on the Grant Information page, not requested: slides and a spoken transcript of the briefing, not the competition''s terms), the
+    Department''s general state assurances (FY26 and FY27) and the other programs'' notices on that page (not adult education).'
+- text: 'Leads from the starting list that were not requested: https://doe.nv.gov/offices/craleo (the office page, a breadcrumb of the pages fetched),
+    https://www.leg.state.nv.us/Division/Legal/LawLibrary/NAC/NAC-390.html (a second path to the chapter the printed address already gave), https://www.leg.state.nv.us/nac/nac-390.html,
+    https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-390.html, https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/FY_23_Nevada_AEFLA_Basic_Instruction_RFP_88254a7e20.pdf
+    (the FY23 competition, an old edition that no fetched page links as current) and https://gowinn.nv.gov/wp-content/uploads/2025/05/6.18.25-Adult-Education-and-Family-Literacy-Act-Presentation.pdf
+    (a workforce board presentation, slides).'
+- text: 'Other addresses printed on the Department''s pages and not requested: the external sites (ged.com, hiset.ets.org, www.nrsweb.org, nrsweb.org,
+    www.literacypro.com, the DiplomaSender site, https://www.dol.gov/agencies/eta/wioa/, the eCFR link on the regulations page), the two local
+    workforce board plans (http://www.nevadaworks.com/wp-content/uploads/2016/10/Nevadaworks-Local-Workforce-Dev-Plan-2016-2020-FINAL-APPROVED-8.9.16.pdf
+    and http://nvworkforceconnections.org/wp-content/uploads/2016/11/WC-Four-Year-Local-Plan-Executed-and-Searchable-July-2016-June-2020.pdf:
+    Title I local plans of 2016 to 2020, out of scope) and https://nvworkforceconnections.org/wp-content/uploads/2025/04/2025-Local-Plan.pdf on
+    the Grant Information page (a Title I local plan).'
+- text: 'G6, the pasted-prompt scan (8-word runs shared by a node''s answer and the prompt the portal prints apart from it): item b (614961) 16,
+    24, 51, 28, 11 and 8; item c (615246) 8 and 49; item d (615531) 9 and 10; item f (616386) 12; the Section 427 node (617526) 8; no other node
+    shares a run of 8 words; nodes 600141, 600426, 615816 and 616101 print no prompt apart from the heading. Every answer is mirrored whole.'
+- text: 'Reader defects for corpus 1: none found. The Word-table alt text defect (corpus-toolkit #266) does not apply: Nevada holds no Word file.'

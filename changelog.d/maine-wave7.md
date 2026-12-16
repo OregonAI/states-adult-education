@@ -1,0 +1,3 @@
+type: Added
+
+Maine: the seed list (`_meta/sources/maine.yml`: 28 entries, 22 documents, 1 stub, 5 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2024-2027 unified plan (17 nodes, the forms merged), 20-A M.R.S. chapter 315 (Adult Education), four chapters of the Department of Education's rules (221, 225, 229, 230; chapter 222 is a stub because the Secretary of State links it only as a legacy .doc) and six pages of the Department's adult education section. No grant competition document and no HSE statute has a printed address. `src/states/maine.py` is new (`docs/research/maine-adult-education-and-sources.md`).

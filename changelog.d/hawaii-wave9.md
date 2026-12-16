@@ -1,0 +1,3 @@
+type: Added
+
+Hawaii: the seed list (`_meta/sources/hawaii.yml`: 22 entries, 18 documents, 2 stubs, 2 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) unified plan (15 nodes, the forms merged), Hawaii Administrative Rules chapters 8-33 and 8-12, the Department of Education's adult education page, its 2026 announcement of the unified community school for adults and its AEFLA grants page, and two reposts of federal files (the English language proficiency standards and the grant program overview). HRS 302A-432 and 302A-434 are stubs: `capitol.hawaii.gov` answered HTTP 403. `src/states/hawaii.py` is new (`docs/research/hawaii-adult-education-and-sources.md`).

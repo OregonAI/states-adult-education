@@ -1,0 +1,484 @@
+# Alaska seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 9, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Alaska (PYs 2026-2027 (Mod), plan node 585176, a Combined Plan); the plan page printed the Title II node addresses. The Department of Labor and Workforce Development's adult education page was the starting lead; its footer led to a copyright statement that bars reposting, so every instrument on the Department's hosts is a stub (see left_out). No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ak-title-ii-plan-b5b-i
+  url: https://wioaplans.dol.gov/node/599996
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Alaska's is a Combined State Plan.
+- id: ak-title-ii-plan-b5b-ii
+  url: https://wioaplans.dol.gov/node/600281
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Alaska's
+    is a Combined State Plan.
+- id: ak-title-ii-plan-a
+  url: https://wioaplans.dol.gov/node/614531
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Alaska's is a Combined State Plan.
+- id: ak-title-ii-plan-b
+  url: https://wioaplans.dol.gov/node/614816
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Alaska's is a Combined State
+    Plan.
+- id: ak-title-ii-plan-c
+  url: https://wioaplans.dol.gov/node/615101
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Alaska's is
+    a Combined State Plan.
+- id: ak-title-ii-plan-d
+  url: https://wioaplans.dol.gov/node/615386
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Alaska's is a Combined State Plan.
+- id: ak-title-ii-plan-e1
+  url: https://wioaplans.dol.gov/node/615671
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Alaska's is a Combined State Plan.
+- id: ak-title-ii-plan-e2
+  url: https://wioaplans.dol.gov/node/615956
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Alaska's is a Combined State Plan.
+- id: ak-title-ii-plan-f
+  url: https://wioaplans.dol.gov/node/616241
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Alaska's is a Combined State Plan.
+- id: ak-title-ii-plan-forms
+  url: https://wioaplans.dol.gov/node/616526
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616811
+  - https://wioaplans.dol.gov/node/617096
+  - https://wioaplans.dol.gov/node/617381
+  - https://wioaplans.dol.gov/node/617666
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616526, 616811,
+    617096, 617381 and 617666. Alaska''s is a Combined State Plan.'
+- id: ak-title-ii-plan-indicators
+  url: https://wioaplans.dol.gov/node/617951
+  format: html
+  citation: Alaska WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Alaska PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Alaska's is a Combined State Plan.
+- id: ak-aae-home
+  url: https://jobs.alaska.gov/aae/
+  format: html
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education (home page)'
+  title: Alaska Adult Education (home page)
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was requested once, as the first page of the host, and not held.'
+  tags:
+  - governance
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The program''s landing page: the regional, IELCE and correctional facility programs and links to student, teacher and grant pages.'
+- id: ak-aae-ged
+  url: https://jobs.alaska.gov/aae/ged.htm
+  format: html
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: General Education Development (GED) Testing'
+  title: General Education Development (GED) Testing
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: The program's high school equivalency (GED) testing page, printed on the landing page.
+- id: ak-aae-ged-transcript-request
+  url: https://jobs.alaska.gov/aae/GED_transcript_request.html
+  format: html
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: High School Equivalency Diploma and Transcript Request'
+  title: High School Equivalency Diploma and Transcript Request
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: How a graduate requests a high school equivalency diploma or transcript, printed on the landing page.
+- id: ak-aae-teacher-resources
+  url: https://jobs.alaska.gov/aae/teacher_resources.htm
+  format: html
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Teacher Resources'
+  title: Teacher Resources
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The program's page of teacher resources, printed on the landing page.
+- id: ak-aae-grant-resources
+  url: https://jobs.alaska.gov/aae/grant_resources.htm
+  format: html
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Grant Resources'
+  title: Grant Resources
+  doc_type: grant_competition
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The program's Title II grant resources page (the grant competition page of the starting list), printed on the landing page.
+- id: ak-aae-professional-development
+  url: https://jobs.alaska.gov/aae/professional_development.html
+  format: html
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Professional Development'
+  title: Professional Development
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - standards-instruction
+  - accountability
+  recheck: quarterly
+  why_relevant: The program's professional development page, which the starting list says holds the assessment guidelines.
+- id: ak-aae-policies
+  url: https://www.jobs.alaska.gov/aae/documents/AK_Adult_Ed_Policies.pdf
+  format: pdf
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education Policies'
+  title: Alaska Adult Education Policies
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - governance
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The program's policies, with the distance learning and assessment sections (an address of the starting list; no fetched page printed
+    it).
+- id: ak-aae-intake-policies
+  url: https://www.jobs.alaska.gov/aae/documents/AK_Adult_Ed_Intake_Polices.pdf
+  format: pdf
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education Intake Policies'
+  title: Alaska Adult Education Intake Policies
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - learner-eligibility
+  - providers
+  recheck: quarterly
+  why_relevant: The program's intake policies (an address of the starting list; no fetched page printed it).
+- id: ak-aae-approved-distance-curriculum
+  url: https://www.jobs.alaska.gov/aae/documents/Approved_Distance_Education_Curriculum.pdf
+  format: pdf
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Approved Distance Education Curriculum'
+  title: Approved Distance Education Curriculum
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The list of distance education curricula the program approves (an address of the starting list; no fetched page printed it).
+- id: ak-aae-distance-learning-contract
+  url: https://www.jobs.alaska.gov/aae/documents/Distance_Learning_Student_Contract.pdf
+  format: pdf
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Distance Learning Student Contract'
+  title: Distance Learning Student Contract
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The contract a distance learning student signs (an address of the starting list; no fetched page printed it). It is also a blank
+    form, out by type.
+- id: ak-aae-content-standards
+  url: https://jobs.alaska.gov/aae/documents/AlaskaAdultEdContentStds-508.pdf
+  format: pdf
+  citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education Content Standards'
+  title: Alaska Adult Education Content Standards
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education
+  stub: true
+  stub_reason: 'The Department of Labor and Workforce Development''s Copyright Statement (https://labor.alaska.gov/copyright.htm, the "Copyright
+    Info" link in the footer of the adult education page, read on 2026-12-15 UTC) says: "Documents distributed in an electronic manner (e.g., Adobe
+    Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.) are not to be altered or manipulated (largely or in part) and then
+    republished or reposted through any medium without department approval. Non-approved alteration of our original materials beyond "fair use"
+    under the Copyright Act and reposting or duplication of our electronic documents or files is expressly prohibited." The text of the documents
+    on this host is therefore not open for re-publication without the Department''s approval, and no document from it is held (brief rule: stop
+    fetching, hold nothing, quote the printed words). Lift: the Department approves reposting of its adult education documents in writing, or
+    the owner rules that a verbatim mirror is within the statement. This address was not requested: the fetching stopped on this host at the statement.'
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The program's content standards (an address of the starting list; no fetched page printed it).
+- id: watch-ak-plan-page
+  url: https://wioaplans.dol.gov/node/585176
+  format: html
+  citation: Alaska 2026 plan page on the DOL State Plan Portal
+  title: Alaska PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, Alaska Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  watch_only: true
+  tags:
+  - governance
+  - combined-plan
+  recheck: monthly
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Alaska is PYs 2026-2027 (Mod), a Combined Plan (plan node 585176; every plan document
+    carries the combined-plan tag); the portal''s home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for Alaska, so this is the newest the portal
+    shows and the cycle each document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was
+    computed) are held as 11 documents: 599996, 600281, 614531, 614816, 615101, 615386, 615671, 615956, 616241 and 617951 one document each, and
+    the five nodes of the forms (616526 certifications, 616811 assurances, 617096 authorizing or certifying representative, 617381 and 617666
+    the Section 427 assurance and its pointer) merged into ak-title-ii-plan-forms. The plan page also prints nodes 641891, 642176, 642461 and
+    642746 after the Vocational Rehabilitation performance indicators; they are Vocational Rehabilitation forms, not Title II, and were not requested.
+    The portal''s home page https://wioaplans.dol.gov/ was requested once for the five states of wave 9 and the plan page https://wioaplans.dol.gov/node/585176
+    once.'
+- text: 'NOTICE, and what it did (owner decision 1): the first page of the Department of Labor and Workforce Development''s adult education site
+    (the landing page, the stub ak-aae-home, HTTP 200), prints "Terms of Use" and "Copyright Info" in its footer. The two linked pages were each
+    requested once (https://labor.alaska.gov/copyright.htm and https://labor.alaska.gov/use.htm, both HTTP 200, not held). The Copyright Statement
+    says: "Documents distributed in an electronic manner (e.g., Adobe Acrobat documents .pdf; ... hypertext markup language .htm, .html; etc.)
+    are not to be altered or manipulated (largely or in part) and then republished or reposted through any medium without department approval.
+    Non-approved alteration of our original materials beyond "fair use" under the Copyright Act and reposting or duplication of our electronic
+    documents or files is expressly prohibited." The Terms of Use page prints a disclaimer and a limit of use to "individual job seekers, employers,
+    policy makers, planners, and analysts" and no licence. Under the rule that a notice which puts the text under terms not open for re-publication
+    ends the fetching from that host, nothing more was requested from jobs.alaska.gov, labor.alaska.gov or dol.alaska.gov, no page or file of
+    those hosts is held (nor committed as a snapshot), and every instrument on them is a stub that quotes the statement. Whether the statement
+    is meant to bar an unaltered text mirror (its first sentence bars altered republication; its second joins alteration and reposting or duplication)
+    is the owner''s to rule, and so is asking the Department for approval.'
+- text: 'Hosts and requests (Alaska): wioaplans.dol.gov 16 (plan page and 15 nodes; the home page is counted once for the wave, in the Nevada
+    seed), jobs.alaska.gov 1 (the landing page, HTTP 200), labor.alaska.gov 2 (the copyright and terms pages, HTTP 200). No host refused a request.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes); the plan page is watched.'
+- text: 'Class (b), statutes, and class (c), rules: none held. The starting list found no adult education statute or rule at the legislature''s
+    site ("nothing returned"), and the pages that would name them are the Department''s own, under the statement above. Corpus 1''s Alaska addresses
+    on www.akleg.gov (AS 14.35, AS 14.17.420, AS 14.20.025, AS 23.15.820 to 23.15.850, 4 AAC 51, 4 AAC 12, 8 AAC 82.100, 8 AAC 86) are career
+    and technical education law, not adult education, and were not requested; the legislature''s statute and code pages are script-loaded shells.'
+- text: 'Class (d), policy and manuals: stubs (the statement). The program''s pages and PDFs named above, and the following addresses that were
+    not requested: https://jobs.alaska.gov/aae/aae-directory.html (a directory of programs, which the domain pack puts out of scope: provider
+    lists), https://jobs.alaska.gov/aae/documents/Alaska_Narrative_Report_PY24.pdf (a report of results) and https://dol.alaska.gov/dets/policies/07-544.pdf
+    (a Division of Employment and Training Services policy whose subject the starting list did not confirm).'
+- text: 'Class (e), grant competitions: the Title II grant resources page is a stub (the statement). No competition notice was read.'
+- text: 'G6, the pasted-prompt scan (8-word runs shared by a node''s answer and the prompt the portal prints apart from it): item b (614816) 9,
+    8, 12, 39, 13 and 36; item c (615101) 8, 8 and 15; item d (615386) 8, 8, 13, 19, 24, 18, 10 and 12; the Section 427 node (617381) 8. No other
+    node shares a run of 8 words; nodes 599996, 600281, 615671 and 615956 print no prompt apart from the heading. Every answer is mirrored whole.'
+- text: 'Reader defects for corpus 1: none found. Alaska holds no PDF, page or Word file, so none of the readers was exercised beyond the portal''s.'

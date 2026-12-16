@@ -1,0 +1,3 @@
+type: Added
+
+Vermont: the seed list (`_meta/sources/vermont.yml`: 18 entries, 13 documents, 2 stubs, 3 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (15 nodes, the forms merged), 16 V.S.A. section 945 and the Agency of Education's Adult Diploma Program Pilot Policy Manual (42 pages, as the Legislature posted it with testimony). The Agency's host refused the one request made to it (HTTP 403), so its two documents named by leads are stubs; no rule and no grant competition document has a printed address. `src/states/vermont.py` is new (`docs/research/vermont-adult-education-and-sources.md`).
