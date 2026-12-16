@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 488,
+ "n_nodes": 554,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -63,6 +63,66 @@
    "title": "15-702. High school equivalency diploma; fees; rules",
    "doc_type": "statute",
    "path": "statutes/arizona/az-ars-15-702.md"
+  },
+  {
+   "id": "fl-fs-1003-435",
+   "title": "1003.435 High school equivalency diploma program.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-435.md"
+  },
+  {
+   "id": "fl-fs-1004-93",
+   "title": "1004.93 Adult general education.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-93.md"
+  },
+  {
+   "id": "fl-fs-1004-933",
+   "title": "1004.933 Graduation Alternative to Traditional Education (GATE) Program.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-933.md"
+  },
+  {
+   "id": "fl-fs-1004-94",
+   "title": "1004.94 Adult literacy.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-94.md"
+  },
+  {
+   "id": "fl-fs-1004-98",
+   "title": "1004.98 Workforce literacy programs.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-98.md"
+  },
+  {
+   "id": "fl-fs-1011-80-1",
+   "title": "1011.80(1) Funds for operation of workforce education programs: the definition of workforce education programs.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-80-1.md"
+  },
+  {
+   "id": "fl-fs-1011-80-4-5",
+   "title": "1011.80(4) and (5) Funds for operation of workforce education programs: programs for disabled adults, cost categories and the performance measures for adult general education.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-80-4-5.md"
+  },
+  {
+   "id": "fl-fs-1011-804",
+   "title": "1011.804 GATE Startup Grant Program.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-804.md"
+  },
+  {
+   "id": "fl-fs-1011-8041",
+   "title": "1011.8041 GATE Program Performance Fund.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-8041.md"
+  },
+  {
+   "id": "fl-fs-944-801",
+   "title": "944.801 Education for state prisoners.",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-944-801.md"
   },
   {
    "id": "id-idc-33-123",
@@ -299,6 +359,12 @@
    "path": "statutes/massachusetts/ma-mgl-c69-s1h.md"
   },
   {
+   "id": "mi-mcl-388-1707",
+   "title": "State School Aid Act of 1979, section 388.1707: Adult education programs; eligibility requirements; calculation of payments; definitions.",
+   "doc_type": "statute",
+   "path": "statutes/michigan/mi-mcl-388-1707.md"
+  },
+  {
    "id": "mn-stat-124d-51",
    "title": "124D.51 EVENING SCHOOLS; ADULT AND CONTINUING EDUCATION.",
    "doc_type": "statute",
@@ -351,6 +417,30 @@
    "title": "124D.96 WELFARE AND CORRECTIONAL INSTITUTIONS' POLICIES FOR EDUCATIONAL PROGRAMS.",
    "doc_type": "statute",
    "path": "statutes/minnesota/mn-stat-124d-96.md"
+  },
+  {
+   "id": "mo-rsmo-161-093",
+   "title": "161.093. High school equivalency certificate may be issued by state board, when.",
+   "doc_type": "statute",
+   "path": "statutes/missouri/mo-rsmo-161-093.md"
+  },
+  {
+   "id": "mo-rsmo-161-094",
+   "title": "161.094. Examinations for high school equivalency certificate, what tests acceptable.",
+   "doc_type": "statute",
+   "path": "statutes/missouri/mo-rsmo-161-094.md"
+  },
+  {
+   "id": "mo-rsmo-161-227",
+   "title": "161.227. Adult basic education English language services.",
+   "doc_type": "statute",
+   "path": "statutes/missouri/mo-rsmo-161-227.md"
+  },
+  {
+   "id": "mo-rsmo-167-275",
+   "title": "167.275. Dropouts to be reported to state literacy hot line — availability of information on website.",
+   "doc_type": "statute",
+   "path": "statutes/missouri/mo-rsmo-167-275.md"
   },
   {
    "id": "oh-orc-3301-80",
@@ -629,6 +719,12 @@
    "path": "rules/massachusetts/ma-603-cmr-47.md"
   },
   {
+   "id": "mo-5-csr-20-500-320",
+   "title": "Missouri State Plan for Adult Education",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-500-320.md"
+  },
+  {
    "id": "oh-oac-3301-41-01",
    "title": "Ohio certificate of high school equivalence.",
    "doc_type": "rule",
@@ -849,6 +945,42 @@
    "title": "ACLS Policy Memo 2025-09: CLAS E Test Administration Guidance",
    "doc_type": "policy",
    "path": "policies/massachusetts/ma-acls-policy-memo-2025-09.md"
+  },
+  {
+   "id": "mo-dese-ael-content-standards",
+   "title": "AEL Directors' Instructional Standards",
+   "doc_type": "policy",
+   "path": "policies/missouri/mo-dese-ael-content-standards.md"
+  },
+  {
+   "id": "mo-dese-ael-site-review",
+   "title": "Program Monitoring",
+   "doc_type": "policy",
+   "path": "policies/missouri/mo-dese-ael-site-review.md"
+  },
+  {
+   "id": "mo-dese-ael",
+   "title": "Adult Education & Literacy",
+   "doc_type": "policy",
+   "path": "policies/missouri/mo-dese-ael.md"
+  },
+  {
+   "id": "mo-dese-hse-test-takers",
+   "title": "Test Takers for High School Equivalency (HSE)",
+   "doc_type": "policy",
+   "path": "policies/missouri/mo-dese-hse-test-takers.md"
+  },
+  {
+   "id": "mo-dese-hse",
+   "title": "High School Equivalency (HSE)",
+   "doc_type": "policy",
+   "path": "policies/missouri/mo-dese-hse.md"
+  },
+  {
+   "id": "mo-dese-iet-general-information",
+   "title": "IET General Information",
+   "doc_type": "policy",
+   "path": "policies/missouri/mo-dese-iet-general-information.md"
   },
   {
    "id": "oh-aspire-accessibility-policy-fy27",
@@ -1991,6 +2123,72 @@
    "path": "title-ii-plans/connecticut/ct-title-ii-plan-indicators.md"
   },
   {
+   "id": "fl-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-a.md"
+  },
+  {
+   "id": "fl-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-b.md"
+  },
+  {
+   "id": "fl-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "fl-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "fl-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-c.md"
+  },
+  {
+   "id": "fl-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-d.md"
+  },
+  {
+   "id": "fl-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-e1.md"
+  },
+  {
+   "id": "fl-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-e2.md"
+  },
+  {
+   "id": "fl-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-f.md"
+  },
+  {
+   "id": "fl-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-forms.md"
+  },
+  {
+   "id": "fl-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/florida/fl-title-ii-plan-indicators.md"
+  },
+  {
    "id": "id-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -2387,6 +2585,72 @@
    "path": "title-ii-plans/massachusetts/ma-title-ii-plan-indicators.md"
   },
   {
+   "id": "mi-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-a.md"
+  },
+  {
+   "id": "mi-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-b.md"
+  },
+  {
+   "id": "mi-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "mi-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "mi-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-c.md"
+  },
+  {
+   "id": "mi-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-d.md"
+  },
+  {
+   "id": "mi-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-e1.md"
+  },
+  {
+   "id": "mi-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-e2.md"
+  },
+  {
+   "id": "mi-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-f.md"
+  },
+  {
+   "id": "mi-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-forms.md"
+  },
+  {
+   "id": "mi-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/michigan/mi-title-ii-plan-indicators.md"
+  },
+  {
    "id": "mn-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -2453,6 +2717,72 @@
    "path": "title-ii-plans/minnesota/mn-title-ii-plan-indicators.md"
   },
   {
+   "id": "mo-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-a.md"
+  },
+  {
+   "id": "mo-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-b.md"
+  },
+  {
+   "id": "mo-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "mo-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "mo-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-c.md"
+  },
+  {
+   "id": "mo-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-d.md"
+  },
+  {
+   "id": "mo-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-e1.md"
+  },
+  {
+   "id": "mo-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-e2.md"
+  },
+  {
+   "id": "mo-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-f.md"
+  },
+  {
+   "id": "mo-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-forms.md"
+  },
+  {
+   "id": "mo-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/missouri/mo-title-ii-plan-indicators.md"
+  },
+  {
    "id": "nm-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -2517,6 +2847,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/new-mexico/nm-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ny-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-a.md"
+  },
+  {
+   "id": "ny-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-b.md"
+  },
+  {
+   "id": "ny-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ny-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ny-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-c.md"
+  },
+  {
+   "id": "ny-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-d.md"
+  },
+  {
+   "id": "ny-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ny-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ny-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-f.md"
+  },
+  {
+   "id": "ny-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ny-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-york/ny-title-ii-plan-indicators.md"
   },
   {
    "id": "oh-title-ii-plan-a",

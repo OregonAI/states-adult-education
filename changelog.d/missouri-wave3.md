@@ -1,0 +1,3 @@
+type: Added
+
+Missouri: the seed list (`_meta/sources/missouri.yml`: 32 entries, 22 documents, 4 stubs, 6 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (forms merged), 4 statutes (RSMo 161.093, 161.094, 161.227, 167.275), 5 CSR 20-500.320 and six Department of Elementary and Secondary Education pages. 5 CSR 20-200.310 and the Department's two PDFs are stubs (the shared PDF checks refuse their text layers). `src/states/missouri.py` adapts corpus 1's Revisor and Code of State Regulations readers and adds a Department page reader (`docs/research/missouri-adult-education-and-sources.md`).

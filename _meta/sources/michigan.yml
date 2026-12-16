@@ -1,0 +1,332 @@
+# Michigan seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 3, 2026-12-15 UTC): the plan's address is the node the portal's home page maps for Michigan's 2026 plan (PYs 2026-2027 (Mod)); the plan page printed the Title II node
+# addresses. The Department of Labor and Economic Opportunity's two pages (the brief's starting points) answered HTTP 403 and are stubs; the statute is the brief's own address on the Legislature's site.
+# Every url and title below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC, or (the two stubs) is the address the brief gave. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: mi-title-ii-plan-b5b-i
+  sha256: "c9d67f34c4ed0b79e0e8ab5524051d7049af51441f3606f547b138386d419a2f"
+  url: https://wioaplans.dol.gov/node/600111
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section
+    231 competition.
+- id: mi-title-ii-plan-b5b-ii
+  sha256: "3adba5a3e9cc8ae1f5df160a96f13e8ab0f9466044ff3c14cc5f18e112080e1c"
+  url: https://wioaplans.dol.gov/node/600396
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: mi-title-ii-plan-a
+  sha256: "bfc2ce85d8905a83f9adf5739d15de6634774ee44375955c5abf7e403a9ced85"
+  url: https://wioaplans.dol.gov/node/614646
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: mi-title-ii-plan-b
+  sha256: "6d72179831e990b1c806cee6556d4093765ab727d0852a7b65ae644d5f278a36"
+  url: https://wioaplans.dol.gov/node/614931
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: mi-title-ii-plan-c
+  sha256: "a8221a381d236976260ea7ca42c3a7fc8438c6e5a987c5f25cd098249bd93e96"
+  url: https://wioaplans.dol.gov/node/615216
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: >-
+    c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: mi-title-ii-plan-d
+  sha256: "88cbc8781fc5c8a7e900a31a9c03b129fb239eb3947edafc67660d94c54274a2"
+  url: https://wioaplans.dol.gov/node/615501
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: mi-title-ii-plan-e1
+  sha256: "50df9befb694d264cf26eb10dd1e281b638c0378a128747bf50e7b2460e178b2"
+  url: https://wioaplans.dol.gov/node/615786
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: mi-title-ii-plan-e2
+  sha256: "45f7d9d6ccfc0cf887ed3080e4244dc40978f9ba145a0c822341cae77cb8a49e"
+  url: https://wioaplans.dol.gov/node/616071
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of
+    WIOA, if applicable
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: mi-title-ii-plan-f
+  sha256: "b3678e699c972512c441c479fc9f20d1dbb0c8832933ded137094d933d8dcad0"
+  url: https://wioaplans.dol.gov/node/616356
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: mi-title-ii-plan-forms
+  sha256: "20980924b418a1f297e837e47b92b28ffa63be92abd1c7be886783b5a8145360"
+  url: https://wioaplans.dol.gov/node/616641
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616926
+  - https://wioaplans.dol.gov/node/617211
+  - https://wioaplans.dol.gov/node/617496
+  - https://wioaplans.dol.gov/node/617781
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: >-
+    Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and
+    General Education Provision Act Section 427 Assurance
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The 5
+    portal nodes are 616641, 616926, 617211, 617496 and 617781.
+- id: mi-title-ii-plan-indicators
+  sha256: "5b62c76c5fe8e6992b6c99d0734b4e71934e7d2ad6de039ab20656af7be75958"
+  url: https://wioaplans.dol.gov/node/618066
+  format: html
+  citation: Michigan WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Michigan PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: mi-mcl-388-1707
+  sha256: "d8f45e7c3d55742af4f51bd79c829ed0e801e339e1e9ae654ee13fbb5a230ec9"
+  url: https://www.legislature.mi.gov/documents/mcl/pdf/MCL-388-1707.pdf
+  format: pdf
+  citation: MCL 388.1707
+  title: 'State School Aid Act of 1979, section 388.1707: Adult education programs; eligibility requirements; calculation of payments; definitions.'
+  identity_text: 388.1707 Adult education programs
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws)
+  tags:
+  - funding
+  - providers
+  - learner-eligibility
+  - hse
+  recheck: monthly
+  why_relevant: >-
+    The state's adult education appropriation and its rules: who may be funded (enrolled in adult basic education, adult secondary education, adult English as a second
+    language, high school equivalency test preparation or a high school completion program, 18 or older by July 1), the intermediate districts that act as fiscal agents for each prosperity
+    region, and the payment formula.
+- id: mi-leo-adult-education-program-administration
+  url: https://www.michigan.gov/leo/bureaus-agencies/wd/education-training/adult-education/adult-education-program-administration
+  format: html
+  citation: >-
+    Michigan Department of Labor and Economic Opportunity web page (adult education program administration; the page was refused and not read)
+  title: Michigan Department of Labor and Economic Opportunity page at the adult education program administration address (not read)
+  doc_type: policy
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity
+  stub: true
+  stub_reason: >-
+    The server answered HTTP 403 to the corpus Fetcher (2026-12-15 UTC, one request). A refusal is never worked around (no mirror, no archive copy, no other client); the page was
+    not read, so its title and content are not known. Lift: the Department serves the page to the Fetcher, or the owner supplies the page.
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: A Department page the brief names as a starting point for how the state administers adult education; refused, so its content is not known.
+- id: mi-leo-hse
+  url: https://www.michigan.gov/leo/bureaus-agencies/wd/education-training/hse
+  format: html
+  citation: >-
+    Michigan Department of Labor and Economic Opportunity web page (high school equivalency; the page was refused and not read)
+  title: Michigan Department of Labor and Economic Opportunity page at the high school equivalency address (not read)
+  doc_type: policy
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity
+  stub: true
+  stub_reason: >-
+    The server answered HTTP 403 to the corpus Fetcher (2026-12-15 UTC, one request). A refusal is never worked around (no mirror, no archive copy, no other client); the page was
+    not read, so its title and content are not known. Lift: the Department serves the page to the Fetcher, or the owner supplies the page.
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: A Department page the brief names as a starting point for high school equivalency; refused, so its content is not known.
+- id: watch-mi-plan-page
+  url: https://wioaplans.dol.gov/node/585291
+  format: html
+  citation: Michigan 2026 plan page on the DOL State Plan Portal
+  title: Michigan PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: michigan
+  issuing_body: >-
+    Michigan Department of Labor and Economic Opportunity, Employment and Training (the eligible agency); published
+    on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title II nodes (15) held as 11 documents.
+left_out:
+- text: >-
+    Plan chosen: the newest plan the portal maps for Michigan is PYs 2026-2027 (Mod), a Combined Plan (plan node 585291); the portal's home page maps 2016, 2018, 2020, 2022, 2024 and
+    2026 for Michigan, so this is the newest the portal shows and the cycle each document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses;
+    none was computed) are held as 11 documents: 600111, 600396, 614646, 614931, 615216, 615501, 615786, 616071, 616356 and 618066 one document each, and the five nodes of the forms
+    (616641 certifications, 616926 assurances, 617211 authorizing or certifying representative, 617496 and 617781 the Section 427 assurance and its pointer) merged into mi-title-ii-plan-forms.
+    The plan's answers print no address of an official Michigan page, so none could be followed from them. The portal's home page https://wioaplans.dol.gov/ (HTTP 200) was requested
+    once for this state (the New York pass requested it earlier; its bytes did not survive a machine restart) and the plan page https://wioaplans.dol.gov/node/585291 once.
+- text: >-
+    Refusals: both Department pages the brief names answered HTTP 403 to the Fetcher and are held as the stubs mi-leo-adult-education-program-administration and mi-leo-hse (their addresses are the
+    stubs' urls), each requested once on 2026-12-15 and not retried. Because neither was read, no page, form, manual, policy or procedure of the Department of Labor and Economic
+    Opportunity or of the Department of Education can be listed: no byte named one. Corpus 1 met the same refusal on www.michigan.gov on 2026-12-04. The owner may supply the pages.
+- text: >-
+    Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.
+- text: >-
+    Class (b), statutes: held, MCL 388.1707 (State School Aid Act of 1979, section 107, adult education programs), the brief's own address on the Legislature's site
+    (HTTP 200, a 7-page PDF). No fetched page printed the address of any other section, act or chapter index, and none was guessed or composed, so these were not reached: the
+    compulsory attendance and school-leaving provisions of the Revised School Code (the 16 and 17 year old question), the high school equivalency provisions, and the Corrections Code's
+    education provisions (education of adults in custody). Corpus 1's Michigan seed (a4bc969) lists no section on these subjects: its Legislature addresses are career and technical education
+    sections, and it records MCL 388.1707 as corpus 2's. The owner may name addresses.
+- text: >-
+    Class (c), rules: none held. The only official index for the Michigan Administrative Code, the Office of Administrative Hearings and Rules' search page
+    (https://ars.apps.lara.state.mi.us/AdminCode/AdminCode, a lead from corpus 1), answers a search by POST, which the Fetcher cannot send (corpus 1's record, 2026-12-04); it was
+    not requested here.
+- text: >-
+    Class (d), policy, manuals and other sub-statutory documents: none held; the two Department pages are the stubs above.
+- text: >-
+    Class (e), the Title II grant competition: none found. No fetched page printed an announcement of the competition or an allocation, and the Department's pages were refused.
+- text: >-
+    G6, prompt text pasted into the state's answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item c (node 615216) shares runs of 11
+    and 16 words with its prompt; item d (node 615501) runs of 34, 15, 20, 47 and 38 words; the Section 427 pointer node (617781) one run of 8 words. Items a, b and f, the performance indicators and the
+    other forms nodes share no run of 8 words; the four nodes that print no prompt apart from the heading (600111, 600396, 615786, 616071) have nothing to compare. Every answer is mirrored whole;
+    no removal rule was written.
+- text: >-
+    Reader defects: none met. The statute PDF was read whole by the shared PDF reader; its running footer ("Michigan Compiled Laws Complete Through PA
+    114 of 2026", "Rendered ...", "Courtesy of legislature.mi.gov") stays in the text, as the notes of the document say.

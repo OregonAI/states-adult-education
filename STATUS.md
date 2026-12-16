@@ -6,22 +6,22 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
+| title_ii_plan | 198 |
 | procedure | 158 |
-| title_ii_plan | 154 |
-| statute | 89 |
-| policy | 33 |
-| rule | 29 |
+| statute | 104 |
+| policy | 39 |
+| rule | 30 |
 | grant_competition | 25 |
 
-**Total: 488**
+**Total: 554**
 
 ## Source manifest
 
-643 declared source(s) across 14 group(s) in `sources`.
+740 declared source(s) across 18 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-488 of 488 document(s) overdue for re-verification.
+554 of 554 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -35,6 +35,16 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 | az-ars-15-234 | statute | never |
 | az-ars-15-305 | statute | never |
 | az-ars-15-702 | statute | never |
+| fl-fs-1003-435 | statute | never |
+| fl-fs-1004-93 | statute | never |
+| fl-fs-1004-933 | statute | never |
+| fl-fs-1004-94 | statute | never |
+| fl-fs-1004-98 | statute | never |
+| fl-fs-1011-80-1 | statute | never |
+| fl-fs-1011-80-4-5 | statute | never |
+| fl-fs-1011-804 | statute | never |
+| fl-fs-1011-8041 | statute | never |
+| fl-fs-944-801 | statute | never |
 | id-idc-33-123 | statute | never |
 | id-idc-33-2202 | statute | never |
 | in-ic-11-10-5 | statute | never |
@@ -65,15 +75,5 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 | ky-krs-151b-406 | statute | never |
 | ky-krs-151b-407 | statute | never |
 | ky-krs-151b-408 | statute | never |
-| ky-krs-151b-409 | statute | never |
-| ky-krs-151b-412 | statute | never |
-| ky-krs-151b-420 | statute | never |
-| ky-krs-158-143 | statute | never |
-| ky-krs-158-360 | statute | never |
-| ky-krs-164-035 | statute | never |
-| ky-krs-196-167 | statute | never |
-| ky-krs-197-290 | statute | never |
-| ma-mgl-c69-s1h | statute | never |
-| mn-stat-124d-51 | statute | never |
-| … | *438 more* | |
+| … | *504 more* | |
 

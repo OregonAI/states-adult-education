@@ -1,0 +1,3 @@
+type: Added
+
+Florida: the seed list (`_meta/sources/florida.yml`: 38 entries, 21 documents, 8 stubs, 9 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (forms merged), and 10 statutes (ss. 1004.93, 1004.933, 1004.94, 1004.98, 1003.435, 944.801, 1011.804, 1011.8041 and two cuts of 1011.80). The seven adult rules of chapter 6A-6 are stubs (legacy Word files only); `www.fldoe.org` answered 403, so no policy or grant announcement is held. `src/states/florida.py` adapts corpus 1's section-page reader (`docs/research/florida-adult-education-and-sources.md`).

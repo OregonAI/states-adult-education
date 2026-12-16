@@ -1,0 +1,279 @@
+# New York seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 3, 2026-12-15 UTC): the plan's address was read from the portal's home page (https://wioaplans.dol.gov/, the address the research notes give), the plan
+# page (the newest the portal maps for New York, PYs 2026-2027 (Mod)) printed the Title II node addresses, and each node was fetched through the Fetcher (src/ingest.py make_fetcher).
+# Every url and title below was copied from bytes the Fetcher returned. The three addresses the brief gave as starting points on New York's own hosts were each requested once and the
+# Fetcher refused all three (TLS chain incomplete: the host omits its intermediate certificate); they are recorded in left_out with that status and nothing was done to get past it.
+# Because no page of New York's own was readable, no statute, rule, policy, manual or grant competition is seeded: left_out says so class by class. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ny-title-ii-plan-b5b-i
+  sha256: "6e7ee19843334dacf425f5c0aab8ac772bdad4d0fc232d6ee02b6bf33cfe034b"
+  url: https://wioaplans.dol.gov/node/600161
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section
+    231 competition.
+- id: ny-title-ii-plan-b5b-ii
+  sha256: "6b57b63b2d7023b418247cd5041fa3c11f0e1911448b8668866a0597ddbaee79"
+  url: https://wioaplans.dol.gov/node/600446
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: ny-title-ii-plan-a
+  sha256: "ba7e0fe9ac66a34f1be78e497d5b9f9222122f74f36e2c0bcde9b684749b920d"
+  url: https://wioaplans.dol.gov/node/614696
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: ny-title-ii-plan-b
+  sha256: "4d45552f995ffec351aa8b93ce6f428075592cb778b4e326f7bfb7a3697f2045"
+  url: https://wioaplans.dol.gov/node/614981
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: ny-title-ii-plan-c
+  sha256: "7d3aeefea3ef7422d7e5c323fcd1c8b366f3d31fd899aea365010a79f5163792"
+  url: https://wioaplans.dol.gov/node/615266
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: >-
+    c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: ny-title-ii-plan-d
+  sha256: "440081a4a3acf17fa2f3df955a21d96149bab617309d108d4eadf9e44b6bdc17"
+  url: https://wioaplans.dol.gov/node/615551
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: ny-title-ii-plan-e1
+  sha256: "1cea72ba4e7aaec69d725cd0cfdc96d3d7ca8473269334c168906e2552548a8a"
+  url: https://wioaplans.dol.gov/node/615836
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: ny-title-ii-plan-e2
+  sha256: "b4d5953e8e034cefe0f54819808367acc07540625ef17e992ff06e149a33d134"
+  url: https://wioaplans.dol.gov/node/616121
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of
+    WIOA, if applicable
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: ny-title-ii-plan-f
+  sha256: "9ef5a36a903b4bfec3a1eaf35f49e0e6eaa529fb3f50cf97ae072567c13b0810"
+  url: https://wioaplans.dol.gov/node/616406
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: ny-title-ii-plan-forms
+  sha256: "098b5c6e723cff7194990db89e9f9961a24de6c1202e71f8ef40482396537132"
+  url: https://wioaplans.dol.gov/node/616691
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616976
+  - https://wioaplans.dol.gov/node/617261
+  - https://wioaplans.dol.gov/node/617546
+  - https://wioaplans.dol.gov/node/617831
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: >-
+    Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and
+    General Education Provision Act Section 427 Assurance
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The 5
+    portal nodes are 616691, 616976, 617261, 617546 and 617831.
+- id: ny-title-ii-plan-indicators
+  sha256: "0c28c557832debd1cabd4b81b74de003d22fb67db90bee2fd6bd02ddb565fc35"
+  url: https://wioaplans.dol.gov/node/618116
+  format: html
+  citation: New York WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: New York PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: watch-ny-plan-page
+  url: https://wioaplans.dol.gov/node/585341
+  format: html
+  citation: New York 2026 plan page on the DOL State Plan Portal
+  title: New York PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: new-york
+  issuing_body: >-
+    New York State Education Department, Adult Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
+    II nodes (15) held as 11 documents.
+left_out:
+- text: |-
+    Fetch reconciliation (2026-12-15 UTC): 20 requests, 20 addresses recorded. wioaplans.dol.gov 17 requests, every one HTTP 200: the home page https://wioaplans.dol.gov/
+    (read only to find the plan's address in its settings JSON: held nowhere, watched nowhere), the plan page https://wioaplans.dol.gov/node/585341 (watched, watch-ny-plan-page) and the 15 Title II nodes
+    (600161, 600446, 614696, 614981, 615266, 615551, 615836, 616121, 616406, 618116: one document each; 616691, 616976, 617261, 617546, 617831: merged into ny-title-ii-plan-forms). Three more
+    requests, to New York's own hosts, were refused (below).
+- text: |-
+    Plan chosen: the newest plan the portal maps for New York is PYs 2026-2027 (Mod), a Combined Plan (the portal's home page maps 2016, 2018, 2024 and 2026 for New York; the 2024 plan is a
+    Word download and a node tree). The 2026 modification is the plan held, as the spec directs (Ruling G9); each document records the cycle in source_version. The node numbers in docs/research/06 (617261 for
+    the representative node) matched the plan page's own links.
+- text: |-
+    Refused by the host, each requested once through the Fetcher on 2026-12-15 and not retried or varied: https://www.acces.nysed.gov/aepp (the Office of Adult Career and Continuing Education Services,
+    Adult Education Program Planning page; the starting address of the brief), https://www.acces.nysed.gov/hse/high-school-equivalency-hse (the high school equivalency page; the brief's second starting address) and
+    https://www.nysed.gov/standards-instruction/part-100-regulations-commissioner-education (corpus 1's address for the Part 100 index of the Commissioner's regulations, a lead). All three: the Fetcher raised
+    Refused, "TLS chain incomplete (server omits its intermediate)", the remedy it names being a reviewed chain supplement at _meta/tls-chain/<host>.pem (toolkit ADR-0012). This repository carries no chain supplement
+    (corpus 1 holds a reviewed one for www.nysed.gov only). Not worked around: no plain-HTTP request, no other client, no copy of the pages. Lift: the owner reviews and adds a chain supplement for www.acces.nysed.gov
+    and www.nysed.gov, after which the pages can be read, the indexes reconciled and the instruments below listed.
+- text: |-
+    Class (b), adult education and HSE statutes: nothing is seeded and no instrument can be named. The only pages that print where New York's adult education law is kept are the ACCES and Department pages above,
+    which were refused. The plan's own text (items a to f, as held) names no address of an official New York site for a statute. Corpus 1's one New York statute address (https://www.nysenate.gov/legislation/laws/EDN/4601,
+    Education Law 4601, advisory councils for career education) is about career and technical education, not this subject, and was not requested. Lift: the chain supplement above, then a reconciliation of the Education Law
+    and Part 100 index pages.
+- text: |-
+    Class (c), rules: nothing is seeded. The Department's Part 100 index (the page that prints the address of each section of the Commissioner's regulations, including any section on high school equivalency, the
+    education of 16 and 17 year olds and adult education) was refused (above), so no section's address is known from a fetched page and none was composed. Lift: the chain supplement above.
+- text: |-
+    Class (d), agency policy, manuals and other sub-statutory documents: nothing is seeded. The two ACCES pages that index the Adult Education Program Planning (AEPP) program documents and the high school equivalency
+    pages were refused (above). The plan's answers mention programmes and systems of the state (the Regional Adult Education Networks, ASISTS, the NYS Education Literacy Zones, the CASAS tests) but print no address of a
+    Department document; their websites are not official New York State Education Department pages and were not requested. Lift: the chain supplement above.
+- text: |-
+    Class (e), the Title II grant competition: nothing is seeded. Plan item III.b.5.B.ii (held) says how the Department releases its competitive application; the request for applications itself is on a page that
+    could not be read. Lift: the chain supplement above, then the AEPP funding page the Department prints.
+- text: |-
+    Addresses the plan nodes print and which were not requested because they are not New York State official pages or are federal pages: www.nys-education-literacy-zones.org, www.teachingtothecoreny.org,
+    www.collectedny.org, adult-education-accountability.org and www.nrsweb.org (programme and vendor sites printed in items b, e and f), the U.S. Department of Education and Labor addresses the portal prints, and the
+    federal GEPA 427 form addresses printed in the Section 427 node (federal law and forms: federal-reference or out by type).
+- text: |-
+    G6, prompt text pasted into the state's answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it, as the pilot did): item c (node 615266) shares one run of 23
+    words with its prompt; item d (node 615551) shares six runs of 8, 16, 8, 14, 27 and 18 words; node 617546 shares one run of 8 words and node 617831 (the Section 427 pointer) one of 9 words. No other New York node shares a run of 8 words. (An earlier version of this statement, in the first New York commit, came from a measuring script that skipped the first line of each answer; it is corrected here.) Every answer is mirrored whole; no removal rule was written.
