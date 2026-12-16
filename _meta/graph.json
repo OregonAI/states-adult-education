@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 554,
+ "n_nodes": 696,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -177,6 +177,18 @@
    "title": "IC 22-4.1-20: Chapter 20. Adult Education",
    "doc_type": "statute",
    "path": "statutes/indiana/in-ic-22-4-1-20.md"
+  },
+  {
+   "id": "ia-code-259a",
+   "title": "Iowa Code chapter 259A, High School Equivalency Diplomas",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-259a.md"
+  },
+  {
+   "id": "ia-code-84a-19",
+   "title": "Iowa Code 84A.19, Adult education and literacy programs",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-84a-19.md"
   },
   {
    "id": "ks-ksa-74-32-143",
@@ -521,6 +533,12 @@
    "path": "statutes/oregon/or-ors-421-084.md"
   },
   {
+   "id": "pa-act-143-of-1986",
+   "title": "Pennsylvania Adult and Family Literacy Education Act (Act 143 of 1986)",
+   "doc_type": "statute",
+   "path": "statutes/pennsylvania/pa-act-143-of-1986.md"
+  },
+  {
    "id": "va-code-22-1-223",
    "title": "§ 22.1-223. Definitions.",
    "doc_type": "statute",
@@ -641,6 +659,18 @@
    "path": "rules/illinois/il-rule-23-1507.md"
   },
   {
+   "id": "ia-iac-281-32",
+   "title": "Iowa Administrative Code chapter 281-32, High School Equivalency Diploma",
+   "doc_type": "rule",
+   "path": "rules/iowa/ia-iac-281-32.md"
+  },
+  {
+   "id": "ia-iac-871-76",
+   "title": "Iowa Administrative Code chapter 871-76, Adult Education and Literacy Programs",
+   "doc_type": "rule",
+   "path": "rules/iowa/ia-iac-871-76.md"
+  },
+  {
    "id": "ks-kar-88-24",
    "title": "K.A.R. 88-24-1 and 88-24-2. GED rules and regulations",
    "doc_type": "rule",
@@ -723,6 +753,18 @@
    "title": "Missouri State Plan for Adult Education",
    "doc_type": "rule",
    "path": "rules/missouri/mo-5-csr-20-500-320.md"
+  },
+  {
+   "id": "nc-sbccc-1d-200",
+   "title": "State Board of Community Colleges Code, Title 1 Chapter D, Subchapter 200, Basic Skills",
+   "doc_type": "rule",
+   "path": "rules/north-carolina/nc-sbccc-1d-200.md"
+  },
+  {
+   "id": "nc-sbccc-1e-500",
+   "title": "State Board of Community Colleges Code, Title 1 Chapter E, Subchapter 500, Adult High School Equivalency Test Fees",
+   "doc_type": "rule",
+   "path": "rules/north-carolina/nc-sbccc-1e-500.md"
   },
   {
    "id": "oh-oac-3301-41-01",
@@ -809,10 +851,82 @@
    "path": "rules/washington/wa-wac-180-96.md"
   },
   {
+   "id": "co-state-assessment-policy",
+   "title": "2024-25 State Assessment Policy",
+   "doc_type": "policy",
+   "path": "policies/colorado/co-state-assessment-policy.md"
+  },
+  {
    "id": "ct-csde-ccs-assessment-policies-fy27",
    "title": "Connecticut Competency System (CCS) Adult Education Assessment Policies and Guidelines, Fiscal Year 2026-2027",
    "doc_type": "policy",
    "path": "policies/connecticut/ct-csde-ccs-assessment-policies-fy27.md"
+  },
+  {
+   "id": "ga-oae-dependent-care-transportation-policy",
+   "title": "Child/Dependent Care and Transportation Policy",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-oae-dependent-care-transportation-policy.md"
+  },
+  {
+   "id": "ga-oae-underage-application-directions",
+   "title": "Directions: Underage Youth Application for Enrollment in a State-Approved Adult Education Program",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-oae-underage-application-directions.md"
+  },
+  {
+   "id": "ga-oae-underage-testing-requirements-programs",
+   "title": "State-Approved Programs: Underage Youth Testing Requirements and Directions for the Testing Approval Log",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-oae-underage-testing-requirements-programs.md"
+  },
+  {
+   "id": "ga-oae-underage-testing-requirements-students",
+   "title": "Requirements for 16 & 17 year-olds to Take the GED® Test or HiSET® Exam",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-oae-underage-testing-requirements-students.md"
+  },
+  {
+   "id": "ga-tcsg-career-plus-diploma",
+   "title": "TCSG Career Plus High School Diploma Program",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-career-plus-diploma.md"
+  },
+  {
+   "id": "ga-tcsg-ged-test",
+   "title": "GED Test in Georgia",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-ged-test.md"
+  },
+  {
+   "id": "ga-tcsg-hiset-exam",
+   "title": "HiSET Exam in Georgia",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-hiset-exam.md"
+  },
+  {
+   "id": "ga-tcsg-hope-hse-grant",
+   "title": "HOPE High School Equivalency (HSE) Examination Grant Program",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-hope-hse-grant.md"
+  },
+  {
+   "id": "ga-tcsg-hse-information",
+   "title": "High School Equivalency Options",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-hse-information.md"
+  },
+  {
+   "id": "ga-tcsg-hse-transcripts",
+   "title": "High School Equivalency Transcripts and Diplomas",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-hse-transcripts.md"
+  },
+  {
+   "id": "ga-tcsg-iet-workplace-literacy",
+   "title": "Training on the GO and Workplace Literacy",
+   "doc_type": "policy",
+   "path": "policies/georgia/ga-tcsg-iet-workplace-literacy.md"
   },
   {
    "id": "in-dwd-policy-2013-07-change-1",
@@ -861,6 +975,30 @@
    "title": "DWD Policy 2019-01, Change 8: High School Equivalency Testing",
    "doc_type": "policy",
    "path": "policies/indiana/in-dwd-policy-2019-01-change-8.md"
+  },
+  {
+   "id": "ia-de-hsed",
+   "title": "High School Equivalency Diploma",
+   "doc_type": "policy",
+   "path": "policies/iowa/ia-de-hsed.md"
+  },
+  {
+   "id": "ia-iwd-ael-program-information",
+   "title": "AEL Program Information",
+   "doc_type": "policy",
+   "path": "policies/iowa/ia-iwd-ael-program-information.md"
+  },
+  {
+   "id": "ia-iwd-ael-programs",
+   "title": "Adult Education and Literacy Programs",
+   "doc_type": "policy",
+   "path": "policies/iowa/ia-iwd-ael-programs.md"
+  },
+  {
+   "id": "ia-iwd-hsed-program",
+   "title": "High School Equivalency Diploma (HSED) Program",
+   "doc_type": "policy",
+   "path": "policies/iowa/ia-iwd-hsed-program.md"
   },
   {
    "id": "ma-acls-policy-memo-01-2020",
@@ -983,6 +1121,24 @@
    "path": "policies/missouri/mo-dese-iet-general-information.md"
   },
   {
+   "id": "nc-aefla-providers-guide",
+   "title": "2026-2027 Adult Education Providers' Guide",
+   "doc_type": "policy",
+   "path": "policies/north-carolina/nc-aefla-providers-guide.md"
+  },
+  {
+   "id": "nc-assessment-manual",
+   "title": "North Carolina Adult Education Assessment Manual 2026-2027",
+   "doc_type": "policy",
+   "path": "policies/north-carolina/nc-assessment-manual.md"
+  },
+  {
+   "id": "nc-guidance-release-memo",
+   "title": "2026-27 AEFLA Guidance Documents Release Memo (October 15, 2026)",
+   "doc_type": "policy",
+   "path": "policies/north-carolina/nc-guidance-release-memo.md"
+  },
+  {
    "id": "oh-aspire-accessibility-policy-fy27",
    "title": "Ohio Aspire SFY2027 Accessibility Policy",
    "doc_type": "policy",
@@ -1035,6 +1191,180 @@
    "title": "Use of Adult Education and Family Literacy Act Funds for Participants Child and Dependent Care",
    "doc_type": "policy",
    "path": "policies/ohio/oh-aspire-transportation-childcare-memo.md"
+  },
+  {
+   "id": "pa-pde-adult-education-programs-and-services",
+   "title": "Adult Basic and Family Literacy Education: Programs and Services",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-adult-education-programs-and-services.md"
+  },
+  {
+   "id": "pa-pde-adult-education-regulations",
+   "title": "Adult Basic and Family Literacy Education Regulations",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-adult-education-regulations.md"
+  },
+  {
+   "id": "pa-pde-digital-literacy-competencies",
+   "title": "Digital Literacy Competencies for Adult Educators (June 2023)",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-digital-literacy-competencies.md"
+  },
+  {
+   "id": "pa-pde-guidelines-2026-27",
+   "title": "Adult Education and Family Literacy Guidelines 2026-27",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-guidelines-2026-27.md"
+  },
+  {
+   "id": "pa-pde-hse-cssd",
+   "title": "High School Equivalency/ Commonwealth Secondary School Diploma (CSSD)",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-hse-cssd.md"
+  },
+  {
+   "id": "pa-pde-ielce-content-guide",
+   "title": "Integrated English Literacy and Civics Education (IELCE) Content Guide (December 2026)",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-ielce-content-guide.md"
+  },
+  {
+   "id": "pa-pde-ielce-program-checklist",
+   "title": "Checklist for Section 243 Integrated English Language and Civics Education Program",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-ielce-program-checklist.md"
+  },
+  {
+   "id": "pa-pde-indicators-of-program-quality",
+   "title": "Indicators of Program Quality (June 2019)",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-indicators-of-program-quality.md"
+  },
+  {
+   "id": "pa-pde-monitoring-risk-rubric",
+   "title": "Division of Adult Education Monitoring Risk Rubric",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-monitoring-risk-rubric.md"
+  },
+  {
+   "id": "pa-pde-national-reporting-system",
+   "title": "National Reporting System",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-national-reporting-system.md"
+  },
+  {
+   "id": "pa-pde-policy-c100",
+   "title": "C.100 Adult Education and Family Literacy Performance Standards",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-c100.md"
+  },
+  {
+   "id": "pa-pde-policy-c130",
+   "title": "C.130 Verifying and Reporting Data",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-c130.md"
+  },
+  {
+   "id": "pa-pde-policy-c135",
+   "title": "C.135 Cohorts for the Primary Indicators of Performance",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-c135.md"
+  },
+  {
+   "id": "pa-pde-policy-c330",
+   "title": "C.330 Early Childhood Assessment",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-c330.md"
+  },
+  {
+   "id": "pa-pde-policy-c800",
+   "title": "C.800 Nonimmigrant Foreign Students with F-1 Visa",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-c800.md"
+  },
+  {
+   "id": "pa-pde-policy-c900",
+   "title": "C.900 Safety, Security, and Accessibility",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-c900.md"
+  },
+  {
+   "id": "pa-pde-policy-d100",
+   "title": "D.100 Adult Learner Assessment",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-d100.md"
+  },
+  {
+   "id": "pa-pde-policy-d120",
+   "title": "D.120 Measuring Progress for Students with Significant Disabilities",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-d120.md"
+  },
+  {
+   "id": "pa-pde-policy-d130",
+   "title": "D.130 Distance Learning",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-d130.md"
+  },
+  {
+   "id": "pa-pde-policy-d150",
+   "title": "D.150 Parent Education and Interactive Literacy Activities",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-d150.md"
+  },
+  {
+   "id": "pa-pde-policy-d160",
+   "title": "D.160 Interactive Literacy Activities (ILA) Assessment",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-d160.md"
+  },
+  {
+   "id": "pa-pde-policy-f100",
+   "title": "F.100 Professional Development",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-f100.md"
+  },
+  {
+   "id": "pa-pde-policy-g100",
+   "title": "G.100 Adult Education and the Workforce Development System",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-g100.md"
+  },
+  {
+   "id": "pa-pde-policy-h100",
+   "title": "H.100 Residency Requirements for Issuance of the Commonwealth Secondary School Diploma",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-h100.md"
+  },
+  {
+   "id": "pa-pde-policy-h200",
+   "title": "H.200 High School Equivalency Testing for Institutionalized Youth",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-h200.md"
+  },
+  {
+   "id": "pa-pde-policy-h300",
+   "title": "H.300 Verification of High School Equivalency Test Candidate Identity and Pennsylvania Residency",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-h300.md"
+  },
+  {
+   "id": "pa-pde-policy-h400",
+   "title": "H.400 Pennsylvania Recognized High School Equivalency Tests",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-h400.md"
+  },
+  {
+   "id": "pa-pde-policy-h500",
+   "title": "H.500 Official Practice Test as a Condition for High School Equivalency Testing",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-h500.md"
+  },
+  {
+   "id": "pa-pde-policy-h600",
+   "title": "H.600 Issuance of the Commonwealth Secondary School Diploma",
+   "doc_type": "policy",
+   "path": "policies/pennsylvania/pa-pde-policy-h600.md"
   },
   {
    "id": "wa-sbctc-policy-4-50",
@@ -1283,6 +1613,60 @@
    "path": "procedures/connecticut/ct-csde-teacher-certification.md"
   },
   {
+   "id": "ga-oae-assessment-policies-manual",
+   "title": "Adult Learner Assessment Policies and Procedures Manual",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-assessment-policies-manual.md"
+  },
+  {
+   "id": "ga-oae-family-literacy-indicators",
+   "title": "Family Literacy Indicators of Program Quality",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-family-literacy-indicators.md"
+  },
+  {
+   "id": "ga-oae-financial-procedures-fy27",
+   "title": "Monthly & Quarterly Financial Procedures",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-financial-procedures-fy27.md"
+  },
+  {
+   "id": "ga-oae-galis-reports-user-guide",
+   "title": "GALIS Reports User Guide",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-galis-reports-user-guide.md"
+  },
+  {
+   "id": "ga-oae-grant-closeout-procedures",
+   "title": "Adult Education & Family Literacy Act: Closeout Procedures",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-grant-closeout-procedures.md"
+  },
+  {
+   "id": "ga-oae-ielce-content-competencies",
+   "title": "Integrated English Literacy and Civics Education (IELCE) Content Competencies",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-ielce-content-competencies.md"
+  },
+  {
+   "id": "ga-oae-monitoring-guide-fy26",
+   "title": "Local Program Monitoring Guide",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-monitoring-guide-fy26.md"
+  },
+  {
+   "id": "ga-oae-policies-operating-procedures",
+   "title": "Policies & Operating Procedures",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-policies-operating-procedures.md"
+  },
+  {
+   "id": "ga-oae-time-effort-policies-procedures",
+   "title": "Time and Effort Reporting System: Policies & Procedures",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-oae-time-effort-policies-procedures.md"
+  },
+  {
    "id": "id-ae-barriers-guidance",
    "title": "Updated Guidance on Barriers to Employment Data Collection and Reporting",
    "doc_type": "procedure",
@@ -1407,6 +1791,12 @@
    "title": "Indiana High School Equivalency Testing Requirements (IC 22-4.1-18-1)",
    "doc_type": "procedure",
    "path": "procedures/indiana/in-hse-testing-requirements-memo.md"
+  },
+  {
+   "id": "ia-de-hsed-alternative-pathways-guide",
+   "title": "Implementation Guide: Alternative Pathways to a High School Equivalency Diploma",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-de-hsed-alternative-pathways-guide.md"
   },
   {
    "id": "ks-ao-k-handbook",
@@ -1623,6 +2013,30 @@
    "title": "Integrated Education and Training (IET) Policy",
    "doc_type": "procedure",
    "path": "procedures/new-mexico/nm-hed-iet-policy-2024.md"
+  },
+  {
+   "id": "nc-ahs-implementation-guide",
+   "title": "Adult High School Implementation Guide 2024",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-ahs-implementation-guide.md"
+  },
+  {
+   "id": "nc-federal-programs-monitoring-guide",
+   "title": "Federal Programs Monitoring and Compliance Guide, Program Year 2026-27",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-federal-programs-monitoring-guide.md"
+  },
+  {
+   "id": "nc-mphse-operating-guidelines",
+   "title": "Multiple Pathways to High School Equivalency (MPHSE) Diploma Program Operating Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-mphse-operating-guidelines.md"
+  },
+  {
+   "id": "nc-transition-to-success-manual",
+   "title": "Transition to Success Implementation Manual",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-transition-to-success-manual.md"
   },
   {
    "id": "oh-22-application-review-process",
@@ -1913,6 +2327,12 @@
    "path": "procedures/oregon/or-oregon-assessment-policy-2026-27.md"
   },
   {
+   "id": "pa-pde-monitoring-tool",
+   "title": "Division of Adult Education Local Program Monitoring Tool Checklist (PY 2023-24)",
+   "doc_type": "procedure",
+   "path": "procedures/pennsylvania/pa-pde-monitoring-tool.md"
+  },
+  {
    "id": "wa-adult-education-state-plan-2024-27",
    "title": "Washington State Adult Education 4-year Plan – 2024-2027",
    "doc_type": "procedure",
@@ -2057,6 +2477,72 @@
    "path": "title-ii-plans/arizona/az-title-ii-plan-indicators.md"
   },
   {
+   "id": "co-title-ii-plan-a",
+   "title": "In 2014, Colorado began a standards-based instruction initiative to promote the quality of adult education and family literacy outcomes to prepare learners for success in adult education, postsecondary education, employment, and the educational advancement of their children. The AEI office officially adopted the College and Career Readiness Standards (CCRS) and the English Language Proficiency (ELP) standards as frameworks to prepare Adult Education and Family Literacy Act (AEFLA)-funded programs for the new demands of high school equivalency exams. This adoption also aligns with the Colorado Academic Standards. Statewide adoption of the CCRS promotes the explicit goal to equip students with the skills and knowledge needed for success in postsecondary education, employment, and beyond. AEI provides technical assistance on an as-needed basis to grantees for standards implementation.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-a.md"
+  },
+  {
+   "id": "co-title-ii-plan-b",
+   "title": "The Colorado Department of Education (CDE) AEI office is the State’s Eligible Agency for oversight of funding provided through the Adult Education and Family Literacy Act grant. AEI is responsible for administering funds to eligible providers and monitoring grantee use of those funds. For 2024-2027, AEI will provide funding to eligible providers at the local level for the provision of adult education and family literacy services as a component of the Colorado talent development system through a competitive request for application (RFA) process. The competitive grant process for local adult education and family literacy providers will follow the requirements outlined in 34 CFR 463 subpart C. The request for applications opened in February of 2024 and will conclude before July of 2024. Funds from this competition will be available for a four-year grant cycle. After the initial year of this multi-year adult education grant award (PY2024), the AEI Office requires sub-recipients to apply for the renewal of funding through a non-competitive grant continuation for the following program year.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-b.md"
+  },
+  {
+   "id": "co-title-ii-plan-b5b-i",
+   "title": "The Colorado Department of Education (CDE) AEI office is the State’s Eligible Agency for oversight of funding provided through the Adult Education and Family Literacy Act grant. AEI is responsible for administering funds to eligible providers and monitoring grantee use of those funds. For 2024-2027, AEI will provide funding to eligible providers at the local level for the provision of adult education and family literacy services as a component of the Colorado talent development system through a competitive request for application (RFA) process. The competitive grant process for local adult education and family literacy providers will follow the requirements outlined in 34 CFR 463 subpart C. The request for applications opened in February of 2024 and will conclude before July of 2024. Funds from this competition will be available for a four-year grant cycle. After the initial year of this multi-year adult education grant award (PY2024), the AEI Office requires sub-recipients to apply for the renewal of funding through a non-competitive grant continuation for the following program year.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "co-title-ii-plan-b5b-ii",
+   "title": "The Colorado Department of Education (CDE) Office of Adult Education Initiatives (AEI) will ensure direct and equitable access to grants and contracts and will use the same grant or contract process for all eligible providers in the state. All applicants follow a detailed request for applications (RFA), and each application is evaluated by a team of trained reviewers and AEI staff.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "co-title-ii-plan-c",
+   "title": "Each eligible agency using funds provided under Programs for Corrections Education and Other Institutionalized Individuals to carry out a program for criminal offenders within a correctional institution must give priority to serving individuals who are likely to leave the correctional institution within 5 years of participation in the program.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-c.md"
+  },
+  {
+   "id": "co-title-ii-plan-d",
+   "title": "Describe how the eligible agency will, using the considerations specified in section 231(e) of WIOA and in accordance with 34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated English Literacy and Civics Education (IELCE) programs under section 243 of WIOA. Describe how adult English language learners, including professionals with degrees and credentials in their native countries, are served in IELCE programs.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-d.md"
+  },
+  {
+   "id": "co-title-ii-plan-e1",
+   "title": "State Leadership will focus on effective grant management practices, data-driven decision making and promoting effective instructional practices and retention practices of both instructors and learners. AEI will designate State Leadership funds to effectively and efficiently provide support and service to the field. In accordance with section 223 of WIOA, funds for State Leadership will continue to support local programs in their integration of services with core partners, development of career pathways, and ultimately, to benefit all Coloradans and targeted populations.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-e1.md"
+  },
+  {
+   "id": "co-title-ii-plan-e2",
+   "title": "AEI will work with grantees to evaluate professional learning needs at the start of the grant cycle. Depending on grantee needs, professional learning may include: the use of instructional technology; developing content and models for integrated education and training and career pathways; developing and implementing programs that meet the State adjusted levels of performance; the development and implementation of a system to assist in the transition from adult education to postsecondary education, including linkages with postsecondary educational institutions or institutions of higher education; integration of literacy and English language instruction with occupational skill training; activities to promote workplace adult education and literacy activities.; incorporating standards into lesson planning; the content of occupational and industry skill standards widely used by business and industry in Colorado; developing and piloting of strategies for improving teacher quality and retention; developing and implementing programs and services to meet the needs of adult learners with learning disabilities or English language learners. . AEI will use State Leadership funds to deliver online professional learning through the Colorado WIOA Moodle.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-e2.md"
+  },
+  {
+   "id": "co-title-ii-plan-f",
+   "title": "The Colorado Department of Education Office of Adult Education Initiatives (AEI) will assess the quality of sub-grant recipients through ongoing grantee monitoring and oversight. AEI will conduct risk assessment, data validation and desk, virtual and on-site monitoring as needed and in accordance with materials approved by the Office of Career, Technical and Adult Education. Quality will be evaluated through program visits, performance reports, and on-site program monitoring. Additionally, the grantees’ ability to meet the federally negotiated performance targets will be reviewed. Grantees must provide data from all enrolled adult learners, progress measures attained by all learners that have attended at least 12 hours of instruction. Documented progress of student performance measures must include at a minimum:",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-f.md"
+  },
+  {
+   "id": "co-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-forms.md"
+  },
+  {
+   "id": "co-title-ii-plan-indicators",
+   "title": "Performance indicators table",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/colorado/co-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ct-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -2187,6 +2673,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/florida/fl-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ga-title-ii-plan-a",
+   "title": "Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-a.md"
+  },
+  {
+   "id": "ga-title-ii-plan-b",
+   "title": "Local Activities",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-b.md"
+  },
+  {
+   "id": "ga-title-ii-plan-b5b-i",
+   "title": "Distribution",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ga-title-ii-plan-b5b-ii",
+   "title": "Direct and Equitable Access",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ga-title-ii-plan-c",
+   "title": "Corrections Education and Other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-c.md"
+  },
+  {
+   "id": "ga-title-ii-plan-d",
+   "title": "Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-d.md"
+  },
+  {
+   "id": "ga-title-ii-plan-e1",
+   "title": "State Leadership",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ga-title-ii-plan-e2",
+   "title": "OAE also utilizes state leadership funds to carry out the following permissible activities in WIOA Section 233:",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ga-title-ii-plan-f",
+   "title": "Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-f.md"
+  },
+  {
+   "id": "ga-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ga-title-ii-plan-indicators",
+   "title": "Performance indicators table",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/georgia/ga-title-ii-plan-indicators.md"
   },
   {
    "id": "id-title-ii-plan-a",
@@ -2385,6 +2937,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/indiana/in-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ia-title-ii-plan-a",
+   "title": "Iowa adopted and implemented standards-based instruction to promote the quality of and improve adult education and literacy outcomes and to support learner success in adult education, postsecondary education or training, and employment. Providers facilitate participant progress by aligning curriculum and instruction with standards and by participating in relevant professional development.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-a.md"
+  },
+  {
+   "id": "ia-title-ii-plan-b",
+   "title": "Effective July 1, 2023, Iowa Workforce Development (IWD) serves as the State’s Eligible Agency for the Adult Education and Family Literacy Act (AEFLA) funds. IWD administers grants and provides program and performance oversight to ensure accountability and continuous improvement of adult education services statewide. A new two-year competitive grant cycle began July 1, 2025. Funding is based on demonstrated effectiveness and fulfillment of grant expectations verified through annual status updates, financial and performance reports, and risk-based monitoring.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-b.md"
+  },
+  {
+   "id": "ia-title-ii-plan-b5b-i",
+   "title": "All organizations who meet the definition of “Eligible Provider” as provided in WIOA Title II— AEFLA Federal Requirements and described below are invited to submit bids. The Department will review all proposals to determine eligibility as defined by the requirements below. Applicants determined to be ineligible because they did not meet the eligible provider requirements will not be considered for funding. Applicants will be notified in writing that they are ineligible.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ia-title-ii-plan-b5b-ii",
+   "title": "IWD will use internal processes to ensure that there is direct and equitable access to the grant funds. All currently funded providers and all other identified eligible agencies receive a grant or contract application notification by email. This includes all known community-based organizations, community colleges, libraries, literacy councils, public housing authorities, and any other provider that is eligible pursuant to Section 203(5). An announcement is posted on the Iowa Grants website at http://www.iowagrants.gov/ and a press release will be issued to further reach potential interested parties. In addition, IWD provides application information at conferences, workshops, and other activities attended by potential providers. IWD requires all eligible providers for Sections 225, 231 and 243 to use the same application process. This ensures that all applications are evaluated using the same rubric and scoring criteria. Statewide leadership activities are provided through contracted service providers in compliance with state contracting requirements. IWD ensures that all eligible providers have direct and equitable access to apply for grants or contracts. It also ensures that the same grant or contract announcement, application, and proposal process is used for all eligible providers through the grant management system. During the initial period of the grant submission process, any eligible agency that contacts IWD with an interest in participating will be provided the information needed. IWD believes that these approaches meet the requirements specified in AEFLA and is satisfied that every effort is made to ensure direct and equitable access.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ia-title-ii-plan-c",
+   "title": "Eligible providers may allocate up to 20% of their awarded 231 funds to provide corrections education and education for other institutionalized individuals when such facilities are located within their service area. Priority shall be given to eligible individuals who are likely to leave the correctional institution within 5 years of participation in the program (WIOA§225). IWD will ensure that only up to twenty percent of the 82.5 percent of the local grants and contracts under Section 231 of WIOA is used for corrections education and the education of other institutionalized individuals, per federal regulations 34 CFR 463.61(a).",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-c.md"
+  },
+  {
+   "id": "ia-title-ii-plan-d",
+   "title": "Entities must provide narrative details to demonstrate how they will meet each consideration along with alignment of English language acquisition with the CCRS. In addition, each program will demonstrate their connection to a career pathway and whether access to career advising is embedded in the activity. The review of proposals will include rating responses to each of the 13 considerations. To determine if an applicant is an entity of demonstrated effectiveness, all applicants will be required to provide data demonstrating their ability to improve English language acquisition and civics education concurrently and contextually with workplace skills, along with access to work-based learning through an integrated education and training model of instruction. Each application will be reviewed to determine whether it meets the standard of demonstrated effectiveness.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-d.md"
+  },
+  {
+   "id": "ia-title-ii-plan-e1",
+   "title": "Iowa's adult education and literacy team is committed to the required state leadership activities and has identified a number of areas in which services are being provided through technical assistance or through targeted training. Funds under section 222(a)(2) will not exceed more than 12.5 percent of the AEFLA funds. Activities that support the required leadership activities include:",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ia-title-ii-plan-e2",
+   "title": "Iowa's adult education and literacy team uses funds made available under section 222 (a)(2) to provide activities such as the operation of professional development programs; the provision of technology assistance; program improvement and support; alignment studies with standards and competencies, incorporating 21st century skills; and promoting workplace adult education and literacy activities. Additional supported activities include coordination with other agencies to increase enrollment and successful completion in adult education programs and linkages with post-secondary institutions.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ia-title-ii-plan-f",
+   "title": "Iowa Workforce Development (IWD) assesses the quality of Adult Education and Family Literacy Act (AEFLA) funded providers on an annual and ongoing basis, including: professional development evaluations and reports; on site and desktop monitoring; program status updates; monthly performance reviews; and quarterly financial reviews. The results of these assessments provide the basis for program improvement actions and plans.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-f.md"
+  },
+  {
+   "id": "ia-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ia-title-ii-plan-indicators",
+   "title": "Performance indicators table",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/iowa/ia-title-ii-plan-indicators.md"
   },
   {
    "id": "ks-title-ii-plan-a",
@@ -2915,6 +3533,72 @@
    "path": "title-ii-plans/new-york/ny-title-ii-plan-indicators.md"
   },
   {
+   "id": "nc-title-ii-plan-a",
+   "title": "The state of North Carolina adopted the North Carolina Community College System College and Career Readiness Adult Education Standards in 2010. In April 2013, when the Office of Career, Technical, and Adult Education (OCTAE) introduced the College and Career Readiness Standards for Adult Education, the NCCCS College and Career Readiness Adult Education Standards were reviewed and aligned to reflect the new OCTAE standards. At that time, the standards were renamed, “The NCCC Adult Education Content Standards” (NCCCAECS). NC requires that all adult education instruction be aligned to the NCCC Adult Education Content Standards. NC requires that English language instruction be aligned to the OCTAE English Language Proficiency Standards for Adult Education (ELPS). The ELPS outline language demands across academic areas that must be developed for success in postsecondary and occupational training.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-a.md"
+  },
+  {
+   "id": "nc-title-ii-plan-b",
+   "title": "The North Carolina Community College System Office's College and Career Readiness Department will run all competitions (231, 225, and 243), in accordance with 34 CFR 463 subpart C. Requests for Proposals (RFP) for the following sections will be released on a 4-year grant cycle: Adult Education and Family Literacy (231), Integrated English Literacy and Civics Education (243), and Corrections and Other Institutionalized Individuals (225). The current awards were competed in the 2021-2025 release. The next competition for funds will be released in Spring 2025 for the 2025-2029 grant cycle.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-b.md"
+  },
+  {
+   "id": "nc-title-ii-plan-b5b-i",
+   "title": "The NC Community College System (NCCCS), College and Career Readiness (CCR) office will allocate AEFLA funds for multiyear awards for four years with a re-application process for continued funding in year two, three, and four for grantees. The NCCCS, CCR office will compete for funds separately for sections 231, 225, and 243. NCCCS office has a formal Request for Proposal (RFP) process that ensures all eligible providers have direct and equitable access to apply for grant and contract (section 231(c)(1) of WIOA 34 CFR. All three applications will use the same review process. The RFP process includes screening for program’s demonstrated effectiveness and past effectiveness. Additionally, the RFP includes a process for Local Workforce Development Boards to determine whether programs are consistent with the approved local workforce development plan (section 107(d)(11)(B)(i)(I) of WIOA and 34 CFR. An eligible provider must demonstrate past effectiveness by providing performance data on its record in improving the skills of eligible individuals who are basic skills deficient in the content domains of reading, mathematics, and English language acquisition. An eligible provider must also provide information regarding its outcomes for participants related to employment, attainment of secondary school diploma or its recognized equivalent, and transition to postsecondary education and training, per federal regulations 34 CFR 463.24. An eligible provider must demonstrate past effectiveness in two ways:",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "nc-title-ii-plan-b5b-ii",
+   "title": "The NCCCS will require all eligible providers’ use the same application process for sections 231, 225, and 243. All three programs will use the same grant application and process. The RFP process standardizes the announcement of requests for proposal (RFP), application and review process so that the same process is used for all eligible providers. Funds will be allocated through a competitive Request for Proposal (RFP) to eligible providers who may be the following but not limited to:",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "nc-title-ii-plan-c",
+   "title": "The North Carolina Community College System Office’s College and Career Readiness Department (CCR) releases Requests for Proposals (RFP) for Section 225 Corrections and Other Institutionalized Individuals using the same timeline and guidelines as Section 231 and Section 243. The current awards were competed in the 2021-2025 grant cycle. The next competition for all sections will be released in Spring 2025 for the 2025-2029 grant cycle.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-c.md"
+  },
+  {
+   "id": "nc-title-ii-plan-d",
+   "title": "Describe how the eligible agency will, using the considerations specified in section 231(e) of WIOA and in accordance with 34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated English Literacy and Civics Education (IELCE) programs under section 243 of WIOA. Describe how adult English language learners, including professionals with degrees and credentials in their native countries, are served in IELCE programs.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-d.md"
+  },
+  {
+   "id": "nc-title-ii-plan-e1",
+   "title": "The North Carolina Community College’s College and Career Readiness program (CCR) will use state leadership funds to carry out the following required state leadership activities under section 223 of WIOA:",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-e1.md"
+  },
+  {
+   "id": "nc-title-ii-plan-e2",
+   "title": "College and Career Readiness (CCR) will use funds to carry out permissible state leaderships activities to support statewide initiatives to promote the purpose of this title to include the development and implementation of technology applications, translation technology, and distance education, including professional development to support the use of instructional technology.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-e2.md"
+  },
+  {
+   "id": "nc-title-ii-plan-f",
+   "title": "North Carolina will use the following strategies to assess the quality of providers and programs.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-f.md"
+  },
+  {
+   "id": "nc-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-forms.md"
+  },
+  {
+   "id": "nc-title-ii-plan-indicators",
+   "title": "Performance indicators table",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-carolina/nc-title-ii-plan-indicators.md"
+  },
+  {
    "id": "oh-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -3045,6 +3729,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/oregon/or-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "pa-title-ii-plan-a",
+   "title": "Pennsylvania’s content standards for adult education are in full alignment with State-adopted challenging academic contents standards. The Pennsylvania State Board of Education adopted the Pennsylvania Core Standards in November 2013. The standards went into effect March 1, 2014. PDE, Division of Adult Education began formal Statewide implementation of the College and Career Readiness Standards for Adult Education (CCRS) during PY 2014-15. Prior to implementation of the CCRS, Division of Adult Education staff completed a crosswalk of the CCRS to the Pennsylvania Core Standards. All items included in the CCRS are also in the Pennsylvania Core Standards; in many cases, the wording of the standards is identical. In PY 2016-17, PDE Division of Adult Education began implementation of the English Language Proficiency Standards (ELPS) as a means to make the CCRS accessible to English language learners. The ELPS are integrated with and support the use of the CCRS.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-a.md"
+  },
+  {
+   "id": "pa-title-ii-plan-b",
+   "title": "PDE Division of Adult Education held a full and open competition in spring 2022 for Section 231 Adult Basic Education Direct Service grants for a five-year grant cycle from July 1, 2022, to June 30, 2027. The division will conduct another full and open competition for a five-year grant cycle for Title II Section 231 funds in early 2027 for grants to be awarded July 1, 2027. The division will ensure that the competition is held in accordance with 34 CFR 463 subpart C. The content of the section 231 grant applications will address the thirteen considerations in 34 CFR 463.20(d) and seven requirements in 34 CFR 463.22, as well as additional priorities determined by PDE. Eligible providers will be required to demonstrate clear alignment of proposed activities and services to the strategies and goals of the Local Plans for the areas to be served.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-b.md"
+  },
+  {
+   "id": "pa-title-ii-plan-b5b-i",
+   "title": "The PDE Division of Adult Education conducts full and open competitions to distribute Title II funds. The competition for Section 243 funds is held separately from the competition for Section 231 and 225 funds. The next competition for Section 243 funds will be held in spring 2026. The next competition for Section 231 and 225 funds will be held in spring 2027.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "pa-title-ii-plan-b5b-ii",
+   "title": "PDE has policies, procedures, and guidelines in place to ensure that all eligible providers have direct and equal access to apply and compete for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin, the Commonwealth’s official gazette for information and rulemaking. Once the notice is published, all grant information is posted to the PDE website on the Division of Adult Education Grant Competitions webpage, which is accessible to the public. The division creates a grant competition information video with closed captions, which is available to the public on YouTube. Policies established by PDE’s Communications Office ensure the accessibility of all grant-related documents that are posted to the website. The Division of Adult Education conducts its grant competitions through its eGrants system. Through this system all eligible providers have access to the same grant application for each project being competed. A PDF of the content of the grant, including the content of Help Buttons, is posted on the Division of Adult Education Grant Competitions webpage, so that all interested parties can review it prior to accessing eGrants.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "pa-title-ii-plan-c",
+   "title": "PDE Division of Adult Education will compete funds for services under Section 225 as part of the overall application for Section 231 funds. Eligible providers submitting applications under Section 231 will have the option to include corrections education under Section 225 as part of the services to be provided. Thus, Section 225 funds will be included in the multi–year Adult Basic Education Direct Service grants where there is a local need. All aspects of the grant competition as described above in the Title II Local Activities section of the State Plan apply to Section 225 funds; therefore, the competition for Section 225 will be conducted in accordance with 34 CFR 463 subpart C. The competition will be open to all eligible providers as defined in 34 CFR 463.23. PDE has policies, procedures, and guidelines in place to ensure that all eligible providers have direct and equal access to apply and compete for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin, the commonwealth’s official gazette for information and rulemaking. Once the notice is published, the Request for Grant Applications Guidelines and all other grant information is posted to the PDE website on the Division of Adult Education Grant Competitions webpage, which is accessible to the public. The division creates a grant competition information video with accompanying transcript, which is available to the public on YouTube. Policies established by PDE’s Communications Office ensure the accessibility of all grant-related documents that are posted to the website. PDE will conduct the grant competition through its eGrants system. Through this system all eligible providers have access to the same grant application for funds, including Section 225 funds. The applications in which Section 225 funds are included will address the seven requirements in 34 CFR 463.22 and thirteen considerations in 34CFR 463.20(d). All applications will be reviewed by teams of at least three using the same rubric and scoring criteria. The rubric will include guidance to reviewers that applicants must prioritize corrections education services to individuals who are likely to leave the correctional institution within five years of participation in the program.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-c.md"
+  },
+  {
+   "id": "pa-title-ii-plan-d",
+   "title": "PDE holds a separate competition for funds to establish and operate Integrated English Literacy and Civics Education (IELCE) programs under Section 243 of WIOA. PDE Division of Adult Education held its third full and open competition for Section 243 IELCE grants in early 2023 and awarded grants for July 1, 2023, to June 30, 2026. The division will conduct the next full and open competition in early 2026 for a three-year grant cycle beginning July 1, 2026. PDE will establish grant amount ranges with corresponding contracted enrollment ranges. Applicants will propose the amounts and contracted enrollment within those ranges that they deem appropriate to address the need they have identified and provide the proposed services.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-d.md"
+  },
+  {
+   "id": "pa-title-ii-plan-e1",
+   "title": "The overarching goal of PDE’s investment of State leadership funds is to support a system of professional development and technical assistance to ensure a high-quality adult education system that aligns with the goals of the State, Regional, and Local Plans to meet the needs of workers and employers in the Commonwealth. The system emphasizes program improvement based on data and high-quality research-based technical assistance and professional development opportunities that promote such program improvement.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-e1.md"
+  },
+  {
+   "id": "pa-title-ii-plan-e2",
+   "title": "As described in the prior section, the overarching goal of PDE’s investment of State leadership funds is to support a system of professional development and technical assistance to ensure a high-quality adult education system that aligns with the goals of the State, Regional, and Local Plans to meet the needs of workers and employers in the Commonwealth. The system emphasizes program improvement based on data and high-quality research-based technical assistance and professional development opportunities that promote such program improvement.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-e2.md"
+  },
+  {
+   "id": "pa-title-ii-plan-f",
+   "title": "PDE Division of Adult Education will establish agency performance outcome measures and targets for monitoring, assessment, and evaluation of local programs. The agency performance measures will encompass those outcomes on which adult education and literacy activities have the greatest and most direct impact: measurable skill gains, including educational functioning level gain, attainment of a high school equivalency credential, and transition to postsecondary education or training. In addition, the division will establish targets for employment in the second quarter after exit and median earnings in the second quarter after exit.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-f.md"
+  },
+  {
+   "id": "pa-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-forms.md"
+  },
+  {
+   "id": "pa-title-ii-plan-indicators",
+   "title": "Performance indicators table",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-indicators.md"
   },
   {
    "id": "va-title-ii-plan-a",
@@ -3185,6 +3935,24 @@
    "path": "grant-competitions/connecticut/ct-csde-pep-eligibility.md"
   },
   {
+   "id": "ga-oae-grant-competition-page",
+   "title": "Adult Education and Family Literacy Act Grant Competition",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/georgia/ga-oae-grant-competition-page.md"
+  },
+  {
+   "id": "ga-oae-grant-guidelines-regional",
+   "title": "Adult Education Regional Grant Application Guidelines, Fiscal Years 2026 - 2029",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/georgia/ga-oae-grant-guidelines-regional.md"
+  },
+  {
+   "id": "ga-oae-grant-guidelines-statewide",
+   "title": "Adult Education Grant Application Guidelines, Fiscal Years 2026 - 2029",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/georgia/ga-oae-grant-guidelines-statewide.md"
+  },
+  {
    "id": "il-iccb-hsdalp-process",
    "title": "High School Diploma for Adult Learners Program: application requirements",
    "doc_type": "grant_competition",
@@ -3201,6 +3969,18 @@
    "title": "Multi-Year Integrated English Literacy and Civics Education (IELCE) Grant Application (Request for Application)",
    "doc_type": "grant_competition",
    "path": "grant-competitions/indiana/in-py24-ielce-rfa.md"
+  },
+  {
+   "id": "ia-iwd-aefla-grant-fy2026",
+   "title": "FY 2026 Adult Education And Family Literacy Act (AEFLA) Grant",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/iowa/ia-iwd-aefla-grant-fy2026.md"
+  },
+  {
+   "id": "ia-iwd-aefla-grants",
+   "title": "Adult Education and Family Literacy Grants",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/iowa/ia-iwd-aefla-grants.md"
   },
   {
    "id": "ma-fy27-0285-0563-corrections",
@@ -3327,6 +4107,78 @@
    "title": "Request for Applications #26-095: WIOA Title II ABS Grants, Integrated English Literacy and Civics Education (IELCE)",
    "doc_type": "grant_competition",
    "path": "grant-competitions/oregon/or-rfa-26-095-title-ii-ielce.md"
+  },
+  {
+   "id": "pa-pde-grant-adult-basic-education-content",
+   "title": "Adult Basic Education Direct Service Grant Application Content (grant cycle July 1, 2022 - June 30, 2027)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-adult-basic-education-content.md"
+  },
+  {
+   "id": "pa-pde-grant-adult-basic-education-rga",
+   "title": "Adult Basic Education Direct Service RGA Guidelines (grant cycle July 1, 2022 - June 30, 2027)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-adult-basic-education-rga.md"
+  },
+  {
+   "id": "pa-pde-grant-family-literacy-content",
+   "title": "Family Literacy Direct Service Grant Application Content (grant cycle July 1, 2025 - June 30, 2028)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-family-literacy-content.md"
+  },
+  {
+   "id": "pa-pde-grant-family-literacy-rga",
+   "title": "Family Literacy Direct Service RGA Guidelines (grant cycle July 1, 2025 - June 30, 2028)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-family-literacy-rga.md"
+  },
+  {
+   "id": "pa-pde-grant-federal-state-leadership-content",
+   "title": "Federal State Leadership Grant Content",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-federal-state-leadership-content.md"
+  },
+  {
+   "id": "pa-pde-grant-federal-state-leadership-rga",
+   "title": "Federal State Leadership RGA Guidelines",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-federal-state-leadership-rga.md"
+  },
+  {
+   "id": "pa-pde-grant-section-243-ielce-content",
+   "title": "Section 243 Integrated English Literacy and Civics Education Program Grant Content",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-section-243-ielce-content.md"
+  },
+  {
+   "id": "pa-pde-grant-section-243-ielce-rga",
+   "title": "Section 243 Integrated English Literacy and Civics Education Program RGA Guidelines",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-section-243-ielce-rga.md"
+  },
+  {
+   "id": "pa-pde-grant-statewide-distance-ielce-content",
+   "title": "Statewide Distance Integrated English Literacy and Civics Education Program Grant Content",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-statewide-distance-ielce-content.md"
+  },
+  {
+   "id": "pa-pde-grant-statewide-distance-ielce-rga",
+   "title": "Statewide Distance Integrated English Literacy and Civics Education Program RGA Guidelines",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-statewide-distance-ielce-rga.md"
+  },
+  {
+   "id": "pa-pde-grant-tutoring-content",
+   "title": "Tutoring Program for Adults Grant Content",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-tutoring-content.md"
+  },
+  {
+   "id": "pa-pde-grant-tutoring-rga",
+   "title": "Tutoring Program for Adults RGA Guidelines",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/pennsylvania/pa-pde-grant-tutoring-rga.md"
   }
  ],
  "edges": []
