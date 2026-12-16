@@ -44,7 +44,7 @@ tags:
 
 ## At a glance
 
-How the state assesses the quality of its providers (item f).
+How the state assesses the quality of its providers (item f). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

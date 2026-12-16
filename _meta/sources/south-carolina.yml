@@ -344,8 +344,9 @@ sources:
   jurisdiction: south-carolina
   issuing_body: South Carolina Department of Education, Office of Adult Education
   stub: true
-  stub_reason: 'Not held: the file (a Word file of about 3.9 MB, HTTP 200) was fetched once to see what it was, and the Department''s
-    Terms (read after it) forbid copying; no snapshot of it is committed. The Department of Education''s User Agreement and Terms of
+  stub_reason: 'Not held: the file (a Word file of about 3.9 MB, HTTP 200) was fetched once to see what it was, three seconds after
+    the Department''s Terms page was fetched and before that page''s text had been read (a lapse of the notices rule, disclosed below);
+    the Department''s Terms, read next, forbid copying; no snapshot of it is committed. The Department of Education''s User Agreement and Terms of
     Service (https://ed.sc.gov/privacy-legal/, linked from the footer of every page of its sites) prints: ''You may not modify, copy,
     reproduce, republish, upload, post, transmit or distribute in any way any material from our Site including code and software. Requests
     for permission to reproduce or distribute materials found on the Site should be sent to: Office of General Counsel''. The Terms
@@ -392,7 +393,7 @@ left_out:
     matters and is disclosed: the first page of each host printed no notice itself, only a footer link (''Privacy / Legal'' for the
     Department; ''Disclaimer * Policies'' for the Agency); this pass requested those pages'' linked documents before it requested the
     notice pages, so it made more requests to both hosts than a stop on the first sight of a notice would have (34 requests in all this
-    state, 18 of them to the two hosts; counted below). Nothing from them is in the repository except the quoted words and the addresses;
+    state, 18 of them to the two host groups, ed.sc.gov with adulted.ed.sc.gov (six of the 18 at adulted.ed.sc.gov) and www.scstatehouse.gov; counted below). Two of the 18, the 2025-30 request for proposals and the IELCE subgrant page, were requested after the Department''s Terms page had been fetched (three and seventeen seconds later) but before its text had been read, a lapse of the notices rule; nothing from them is committed. Nothing from them is in the repository except the quoted words and the addresses;
     the fetched bytes were kept in a scratch folder only and deleted. Owner decision: whether public law and a state agency''s public
     policy documents are held despite such notices (the notices rule, as written, says no).'
 - text: 'Requests this state made, besides every address entered above (an entry, a stub or a watch entry), with HTTP status; every
@@ -411,7 +412,7 @@ left_out:
     of a regulation that is not the adult education regulation, in a format this corpus does not read; not held); https://www.scstatehouse.gov/disclaimer.php
     and https://www.scstatehouse.gov/policies.php (the footer links of the Agency''s page, read for the notice); https://ed.sc.gov/privacy-legal/
     (the footer link of the Department''s pages, read for the notice); https://www.ed.sc.gov/finance/grants/scde-grant-opportunities/ielce-program-subgrant
-    (a lead: the IELCE subgrant page, whose rows are listed next; fetched before the notice was read, not held).'
+    (a lead: the IELCE subgrant page, whose rows are listed next; fetched fifteen seconds after the Terms page was fetched and before its text had been read, a lapse of the notices rule; not held).'
 - text: 'The IELCE subgrant page''s rows (the grant documents of the 2025-30 competition; none requested, and none would be held under
     the notice): Request for Proposals (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/2025-30-aefla-rfpdocx/);
     AEFLA FY 2025-26 Budget Planning Form updated (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/aefla-fy-2025-2026-budget-planning-formxlsx/);

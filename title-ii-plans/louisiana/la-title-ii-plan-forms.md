@@ -50,7 +50,7 @@ tags:
 
 ## At a glance
 
-The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492176, 492461, 492746, 493031, 578636, 578921 and 579206.
+The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492176, 492461, 492746, 493031, 578636, 578921 and 579206. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

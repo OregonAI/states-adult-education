@@ -44,7 +44,7 @@ tags:
 
 ## At a glance
 
-The state's Title II performance indicator levels, as the portal's table prints them.
+The state's Title II performance indicator levels, as the portal's table prints them. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

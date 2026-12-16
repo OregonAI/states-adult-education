@@ -44,7 +44,7 @@ tags:
 
 ## At a glance
 
-The state's alignment of its content standards (item a).
+The state's alignment of its content standards (item a). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

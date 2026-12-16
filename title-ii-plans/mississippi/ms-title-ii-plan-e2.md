@@ -45,7 +45,7 @@ tags:
 
 ## At a glance
 
-Permissible state leadership activities under section 223 (item e.2).
+Permissible state leadership activities under section 223 (item e.2). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

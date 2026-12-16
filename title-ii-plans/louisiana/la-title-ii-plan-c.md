@@ -44,7 +44,7 @@ tags:
 
 ## At a glance
 
-The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

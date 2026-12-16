@@ -47,7 +47,7 @@ tags:
 
 ## At a glance
 
-The state's description of its adult education and literacy activities under section 203 (item b).
+The state's description of its adult education and literacy activities under section 203 (item b). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

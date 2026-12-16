@@ -20,8 +20,9 @@ Hosts and requests: `wioaplans.dol.gov` 16 (the plan page and 15 nodes; the home
 - Department of Education (ed.sc.gov, adulted.ed.sc.gov): the User Agreement and Terms of Service (footer link "Privacy / Legal") prints "You may not modify, copy, reproduce, republish, upload, post, transmit or distribute in any way any
   material from our Site including code and software. Requests for permission to reproduce or distribute materials found on the Site should be sent to: Office of General Counsel". Under the notices rule: stop, hold nothing, stub.
 - Legislative Services Agency (www.scstatehouse.gov): the Disclaimer (footer link) prints "This information is intended for personal, not commercial, uses." A non-commercial limit: stop, hold nothing, stub.
-- Process lapse, disclosed: the first page of each host printed no notice itself, only the footer links; I requested the documents the pages link before I requested the notice pages, so 18 requests were made to the two hosts where a
+- Process lapse, disclosed: the first page of each host printed no notice itself, only the footer links; I requested the documents the pages link before I requested the notice pages, so 18 requests were made to the hosts (six of them at adulted.ed.sc.gov) where a
   stop at the first notice would have made fewer. The fetched bytes were kept in a scratch folder only (never in the repository) and deleted.
+- Second lapse, disclosed: the Department's Terms page was fetched at 04:38:52Z, and two more requests to that host followed at 04:38:55Z (the 2025-30 request for proposals) and 04:39:09Z (the IELCE subgrant page) before its text had been read. Nothing from either is committed.
 
 ## 4. Done-check, the five classes
 

@@ -108,3 +108,11 @@ def test_the_merged_forms_are_each_nodes_text_in_order_and_cited_only_when_every
     states.check_identity(FORMS_SRC, text, "html")
     with pytest.raises(ValueError, match="not the cited"):
         states.check_identity(FORMS_SRC, node(CERTIFICATIONS), "html")
+
+
+def test_every_title_ii_plan_entry_says_its_cycle_is_the_newest_the_portal_shows():
+    import yaml
+    seed = yaml.safe_load((Path(__file__).resolve().parents[2] / "_meta" / "sources" / "louisiana.yml").read_text())
+    plans = [e for e in seed["sources"] if e.get("doc_type") == "title_ii_plan"]
+    assert len(plans) == 11
+    assert all("the newest the portal shows for the state" in e["why_relevant"] for e in plans)

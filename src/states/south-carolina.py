@@ -1,7 +1,7 @@
 """South Carolina: the Title II (AEFLA) items of the state's WIOA plan on the DOL State Plan Portal (read by the shared `src/title_ii_plan.py`). Nothing else
 is held: the Department of Education's site (ed.sc.gov, adulted.ed.sc.gov) prints a user agreement that forbids copying its materials, and the Legislative
 Services Agency's site (www.scstatehouse.gov) prints that its information is intended for personal, not commercial, uses; the seed list stubs their instruments
-with the printed words (the notices rule of corpus 2, 2026-12-16). So this module has no reader of its own. Hooks are described in src/states/__init__.py.
+with the printed words (the notices rule of corpus 2). So this module has no reader of its own. Hooks are described in src/states/__init__.py.
 The notes are docs/research/south-carolina-adult-education-and-sources.md."""
 from __future__ import annotations
 

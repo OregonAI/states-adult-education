@@ -47,7 +47,7 @@ tags:
 
 ## At a glance
 
-How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

@@ -21,7 +21,7 @@ sources:
   - combined-plan
   recheck: quarterly
   why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
-    section 231 competition.
+    section 231 competition. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-b5b-ii
   sha256: "c33072194bf2dea84e5929cc50d20d38ac7e72c17c4448cb4bb5de6d1a696623"
   url: https://wioaplans.dol.gov/node/469121
@@ -40,7 +40,7 @@ sources:
   - providers
   - combined-plan
   recheck: quarterly
-  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-a
   sha256: "7aa34e5fbc98bc84051e7ff6855957002fada417d54fb6ab73fadd8304c9080e"
   url: https://wioaplans.dol.gov/node/490211
@@ -56,7 +56,7 @@ sources:
   - standards-instruction
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's alignment of its content standards (item a).
+  why_relevant: The state's alignment of its content standards (item a). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-b
   sha256: "b60c787ea9c92218ef2b766f1449fd7f2b622003fb4a7ea0365e8ce108e4e199"
   url: https://wioaplans.dol.gov/node/490496
@@ -75,7 +75,7 @@ sources:
   - accountability
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-c
   sha256: "9d9d52132a37450c595a503f8e1b102b2673d9cc84727c86313f8f84a0b65ee2"
   url: https://wioaplans.dol.gov/node/490781
@@ -91,7 +91,7 @@ sources:
   - corrections
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-d
   sha256: "214ce76ef7d40be9cfe89a68732328418b1d998ed935922a5252c316d2701387"
   url: https://wioaplans.dol.gov/node/491066
@@ -107,7 +107,7 @@ sources:
   - english-language
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's IELCE program item (item d).
+  why_relevant: The state's IELCE program item (item d). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-e1
   sha256: "aba69ec6cbcab44624df317f03b0fa5d4afa619087f584d064a226b0dfdc6c90"
   url: https://wioaplans.dol.gov/node/491351
@@ -124,7 +124,7 @@ sources:
   - standards-instruction
   - combined-plan
   recheck: quarterly
-  why_relevant: Required state leadership activities under section 223 (item e.1).
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-e2
   sha256: "f7e9eb4e9711289b5ee6a41e3061ac106749e5504d856c9464b6fe9adee5d5d3"
   url: https://wioaplans.dol.gov/node/491636
@@ -141,7 +141,7 @@ sources:
   - standards-instruction
   - combined-plan
   recheck: quarterly
-  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-f
   sha256: "c40de18327d3f1eac31ae87eef537d443ea3eafe2681f7235ce027326cebf664"
   url: https://wioaplans.dol.gov/node/491921
@@ -157,7 +157,7 @@ sources:
   - accountability
   - combined-plan
   recheck: quarterly
-  why_relevant: How the state assesses the quality of its providers (item f).
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-title-ii-plan-forms
   sha256: "c3ed36c7c9ae9ae0b6cf740aaeb3e8d6e414264e2a42eb3f2aeaa68e62504dec"
   url: https://wioaplans.dol.gov/node/492206
@@ -183,7 +183,7 @@ sources:
   recheck: quarterly
   why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
     the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
-    nodes are 492206, 492491, 492776, 493061, 578666, 578951 and 579236.'
+    nodes are 492206, 492491, 492776, 493061, 578666, 578951 and 579236. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).'
 - id: ms-title-ii-plan-indicators
   sha256: "aa1403f6f8f52807405626fe0c1b86a57d1e631212c08cb03ec165a7f6f4bc53"
   url: https://wioaplans.dol.gov/node/493346
@@ -199,7 +199,7 @@ sources:
   - accountability
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: ms-oae-program-guidelines-2026-27
   sha256: "8772462ab728a5da66c43a69780ae043f47bf381da57bf87fbe7f03e222a295d"
   url: https://www.sos.ms.gov/adminsearch/ACCode/00000798c.pdf

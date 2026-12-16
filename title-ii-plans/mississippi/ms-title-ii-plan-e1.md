@@ -45,7 +45,7 @@ tags:
 
 ## At a glance
 
-Required state leadership activities under section 223 (item e.1).
+Required state leadership activities under section 223 (item e.1). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 

@@ -22,7 +22,7 @@ sources:
   - combined-plan
   recheck: quarterly
   why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
-    section 231 competition.
+    section 231 competition. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-b5b-ii
   sha256: "98fc1621e51f16a4b162733fffa16e2b0b5559e7ac0efcadab56b4f71abb29e0"
   url: https://wioaplans.dol.gov/node/469091
@@ -41,7 +41,7 @@ sources:
   - providers
   - combined-plan
   recheck: quarterly
-  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-a
   sha256: "d632dcf68f6dc2f558a0130d6f6dce44dbe083f1c3e89919a90b5c557bbc8333"
   url: https://wioaplans.dol.gov/node/490181
@@ -57,7 +57,7 @@ sources:
   - standards-instruction
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's alignment of its content standards (item a).
+  why_relevant: The state's alignment of its content standards (item a). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-b
   sha256: "0f6deb2911ce5681368b689c718d8de52a37e9bc8233178d90367431f49b0a18"
   url: https://wioaplans.dol.gov/node/490466
@@ -76,7 +76,7 @@ sources:
   - accountability
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-c
   sha256: "705245cbb3bead503852ab54b823d73c66402ed9a85cb0cad3d7e69c6be6a365"
   url: https://wioaplans.dol.gov/node/490751
@@ -92,7 +92,7 @@ sources:
   - corrections
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-d
   sha256: "42e98c354ee1cbf3b8da6b27bace7492d1f4e3933c35059e951f63197d6b1fda"
   url: https://wioaplans.dol.gov/node/491036
@@ -108,7 +108,7 @@ sources:
   - english-language
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's IELCE program item (item d).
+  why_relevant: The state's IELCE program item (item d). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-e1
   sha256: "fbf0698cb0da4042d18f8ea0c959215c0f9b131bdf8168000601348520b8ff7f"
   url: https://wioaplans.dol.gov/node/491321
@@ -125,7 +125,7 @@ sources:
   - standards-instruction
   - combined-plan
   recheck: quarterly
-  why_relevant: Required state leadership activities under section 223 (item e.1).
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-e2
   sha256: "5da310d0a68bb934c58f26f2490d3975b55e17c8e6565cc3dbf803c208d88a79"
   url: https://wioaplans.dol.gov/node/491606
@@ -142,7 +142,7 @@ sources:
   - standards-instruction
   - combined-plan
   recheck: quarterly
-  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-f
   sha256: "9c558464f88fd3347dbc57823ae6d24bb7dfc89e339ac69f76054c68fa9eda5d"
   url: https://wioaplans.dol.gov/node/491891
@@ -158,7 +158,7 @@ sources:
   - accountability
   - combined-plan
   recheck: quarterly
-  why_relevant: How the state assesses the quality of its providers (item f).
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-title-ii-plan-forms
   sha256: "7aa93732d7501df2128f838520742939275ab3526b3b06219e04c7cfa15a253c"
   url: https://wioaplans.dol.gov/node/492176
@@ -184,7 +184,7 @@ sources:
   recheck: quarterly
   why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
     the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
-    nodes are 492176, 492461, 492746, 493031, 578636, 578921 and 579206.'
+    nodes are 492176, 492461, 492746, 493031, 578636, 578921 and 579206. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).'
 - id: la-title-ii-plan-indicators
   sha256: "a2c71e9a9db1667c357e9ad9a990520ab655ce3a9165e899e5c1c8817da0946a"
   url: https://wioaplans.dol.gov/node/493316
@@ -200,7 +200,7 @@ sources:
   - accountability
   - combined-plan
   recheck: quarterly
-  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 - id: la-rs-17-3217-1
   sha256: "4ed9726ef40484c5407114ed34a46807212d9e1810ef22c2d62d1c05e56ddce2"
   url: https://legis.la.gov/legis/Law.aspx?d=80676

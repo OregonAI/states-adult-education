@@ -46,7 +46,7 @@ tags:
 
 ## At a glance
 
-How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231 competition.
+How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231 competition. The plan is PYs 2024-2027, the newest the portal shows for the state (owner ruling G9).
 
 ## Full text
 
