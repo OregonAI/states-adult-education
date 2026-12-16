@@ -59,6 +59,15 @@ def test_the_notes_for_a_cut_name_the_chapter_and_the_section():
     assert "chapter 800" in note and "800.68" in note
 
 
+def test_the_notes_for_each_cut_name_that_entrys_own_section_not_800_68():
+    for sec, start in (("800.78", "§800.78. Deobligation of AEL Funds.\n(a) The Commission may deobligate"),
+                       ("800.79", "§800.79. Voluntary Deobligation of AEL Funds.\nTo request"),
+                       ("800.80", "§800.80. Reallocation of AEL Funds.\n(a) For an AEL")):
+        src = {"id": "tx-twc-rule-" + sec.replace(".", "-"), "doc_type": "rule", "jurisdiction": "texas", "slice": {"section_start": start}}
+        note = states.hook("texas", "notes")(src, "pdf", "")
+        assert f"section {sec}" in note and "800.68" not in note
+
+
 def test_the_ael_fund_sections_that_follow_the_general_deobligation_rules_are_each_cut_whole():
     for start, first, end, last in (
             ("§800.78. Deobligation of AEL Funds.\n(a) The Commission may deobligate funds from an AEL grant recipient during the",

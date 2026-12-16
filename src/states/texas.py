@@ -106,8 +106,10 @@ def notes(src, fmt, text):
                 "are not read; neither are the links' addresses (the page's links to the test vendor, the Help Desk and the rules application "
                 "are not part of the text).")
     if fmt == "pdf" and src.get("slice"):
+        heading = re.match(r"§(\d+\.\d+)\. (.+?)\.?\s*$", (src["slice"].get("section_start") or "").splitlines()[0].strip())
+        which = f"section {heading.group(1)} ({heading.group(2)})" if heading else "the one section named by this entry"
         return ("Text extracted with pdftotext -layout from the Texas Workforce Commission's PDF of chapter 800 (General Administration) of its "
-                "rules, cut to the one section in scope, section 800.68 (Adult Education and Literacy): the whole lines from the section's "
+                f"rules, cut to the one section in scope, {which}: the whole lines from the section's "
                 "heading in the body of the chapter to the line before the next section's. The page footers the PDF prints inside the "
                 "section stay. The effective_date is the newest date the section's history note prints after `effective`.")
     return None

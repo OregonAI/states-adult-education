@@ -19,9 +19,9 @@ source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: 'Text extracted with pdftotext -layout from the Texas Workforce Commission''s PDF of
-  chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.68 (Adult
-  Education and Literacy): the whole lines from the section''s heading in the body of the chapter to the
-  line before the next section''s. The page footers the PDF prints inside the section stay. The effective_date
+  chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.79 (Voluntary
+  Deobligation of AEL Funds): the whole lines from the section''s heading in the body of the chapter to
+  the line before the next section''s. The page footers the PDF prints inside the section stay. The effective_date
   is the newest date the section''s history note prints after `effective`.'
 last_verified: ''
 verified_by: ''
@@ -62,4 +62,4 @@ How an AEL grant recipient requests a voluntary deobligation of funds and who ge
 
 ## Curator notes
 
-Text extracted with pdftotext -layout from the Texas Workforce Commission's PDF of chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.68 (Adult Education and Literacy): the whole lines from the section's heading in the body of the chapter to the line before the next section's. The page footers the PDF prints inside the section stay. The effective_date is the newest date the section's history note prints after `effective`.
+Text extracted with pdftotext -layout from the Texas Workforce Commission's PDF of chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.79 (Voluntary Deobligation of AEL Funds): the whole lines from the section's heading in the body of the chapter to the line before the next section's. The page footers the PDF prints inside the section stay. The effective_date is the newest date the section's history note prints after `effective`.

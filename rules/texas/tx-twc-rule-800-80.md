@@ -18,10 +18,10 @@ source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: 'Text extracted with pdftotext -layout from the Texas Workforce Commission''s PDF of
-  chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.68 (Adult
-  Education and Literacy): the whole lines from the section''s heading in the body of the chapter to the
-  line before the next section''s. The page footers the PDF prints inside the section stay. The effective_date
-  is the newest date the section''s history note prints after `effective`.'
+  chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.80 (Reallocation
+  of AEL Funds): the whole lines from the section''s heading in the body of the chapter to the line before
+  the next section''s. The page footers the PDF prints inside the section stay. The effective_date is
+  the newest date the section''s history note prints after `effective`.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -91,4 +91,4 @@ Ch. 800 General Administration                       36
 
 ## Curator notes
 
-Text extracted with pdftotext -layout from the Texas Workforce Commission's PDF of chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.68 (Adult Education and Literacy): the whole lines from the section's heading in the body of the chapter to the line before the next section's. The page footers the PDF prints inside the section stay. The effective_date is the newest date the section's history note prints after `effective`.
+Text extracted with pdftotext -layout from the Texas Workforce Commission's PDF of chapter 800 (General Administration) of its rules, cut to the one section in scope, section 800.80 (Reallocation of AEL Funds): the whole lines from the section's heading in the body of the chapter to the line before the next section's. The page footers the PDF prints inside the section stay. The effective_date is the newest date the section's history note prints after `effective`.
