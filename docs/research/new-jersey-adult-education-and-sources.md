@@ -40,3 +40,7 @@ Item b a run of 41 words, item c runs of 15 and 10, item d runs of 8 and 21, the
 ## 6. Notices
 
 `www.nj.gov` prints "Copyright (c) State of New Jersey, 1996-" beside a Legal Statement and Disclaimers link that was not requested: an ordinary copyright footer, recorded.
+
+## Beside-column text
+
+The reader keeps a page's first column, and also the "Advisory" card of a beside-column when a page holds one: on `nj-njdoe-pathways-overview` it prints that no state-authorized test vendor or the Department recognizes online correspondence testing programs, held nowhere else. The rest of the beside-column (the GED Testing Service vendor box) is not read.

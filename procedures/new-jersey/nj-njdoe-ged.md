@@ -18,8 +18,9 @@ status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s text column on www.nj.gov (the Department of Education''s
   Adult Education section): the heading and every paragraph, list item and table row of the column, one
-  line each. The aside some pages hold beside the column, the State''s menus, the section''s side menu,
-  the breadcrumb and the footer are not read. The page prints no effective date.'
+  line each. The Advisory card a page holds beside the column is read after the column''s text; the rest
+  of the aside (the GED Testing Service box), the State''s menus, the section''s side menu, the breadcrumb
+  and the footer are not read. The page prints no effective date.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -106,4 +107,4 @@ Non-English | Minimum passing score of 35 on each test, including 40 on test 6
 
 ## Curator notes
 
-Text taken from the page's text column on www.nj.gov (the Department of Education's Adult Education section): the heading and every paragraph, list item and table row of the column, one line each. The aside some pages hold beside the column, the State's menus, the section's side menu, the breadcrumb and the footer are not read. The page prints no effective date.
+Text taken from the page's text column on www.nj.gov (the Department of Education's Adult Education section): the heading and every paragraph, list item and table row of the column, one line each. The Advisory card a page holds beside the column is read after the column's text; the rest of the aside (the GED Testing Service box), the State's menus, the section's side menu, the breadcrumb and the footer are not read. The page prints no effective date.

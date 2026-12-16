@@ -18,8 +18,9 @@ status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s text column on www.nj.gov (the Department of Education''s
   Adult Education section): the heading and every paragraph, list item and table row of the column, one
-  line each. The aside some pages hold beside the column, the State''s menus, the section''s side menu,
-  the breadcrumb and the footer are not read. The page prints no effective date.'
+  line each. The Advisory card a page holds beside the column is read after the column''s text; the rest
+  of the aside (the GED Testing Service box), the State''s menus, the section''s side menu, the breadcrumb
+  and the footer are not read. The page prints no effective date.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -47,7 +48,10 @@ The overview of the ways an adult earns a New Jersey high school diploma: the ap
 Pathways to a High School Diploma
 The GED is the high school equivalency test approved by the United States Department of Education and the NJ State Board of Education. The GED is aligned to federal Career and College Readiness Standards and designed to measure skills and concepts associated with four years of regular high school instruction. The test is developed by adult and secondary educators and subject matter specialists. Each of the GED subject tests correspond to the general framework of most high school curricula: writing skills, social studies, science, interpreting literature and the arts, and mathematics.
 As of December 22, 2016, GED Testing Service, LLC, Washington DC was determined to be a qualified vendor as a test provider for the New Jersey Department of Education’s (NJDOE’s) List of Approved High School Equivalency Assessments, and their Assessment Tests are approved for use in NJDOE’s approved Test Centers.
+Advisory
+None of the state-authorized test vendors recognizes online correspondence testing programs and neither does the New Jersey Department of Education.
+Beware of Misleading Diploma Claims
 
 ## Curator notes
 
-Text taken from the page's text column on www.nj.gov (the Department of Education's Adult Education section): the heading and every paragraph, list item and table row of the column, one line each. The aside some pages hold beside the column, the State's menus, the section's side menu, the breadcrumb and the footer are not read. The page prints no effective date.
+Text taken from the page's text column on www.nj.gov (the Department of Education's Adult Education section): the heading and every paragraph, list item and table row of the column, one line each. The Advisory card a page holds beside the column is read after the column's text; the rest of the aside (the GED Testing Service box), the State's menus, the section's side menu, the breadcrumb and the footer are not read. The page prints no effective date.

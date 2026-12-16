@@ -18,7 +18,8 @@ ROW = {"justify-content-center", "my-5", "row"}
 
 def njdoe_page_to_text(raw: bytes) -> str:
     """A page of the Adult Education section: inside `main`, the row that holds the page, and in it the first column (the text column, whose width class
-    differs from page to page). The beside-column some pages hold (the GED Testing Service box, an aside), the State's menus, the section's side menu, the
+    differs from page to page), then the "Advisory" card of a beside-column when a page holds one (a warning about online testing programs). The rest of the
+    beside-column (the GED Testing Service box, an aside), the State's menus, the section's side menu, the
     breadcrumb and the footer are not read."""
     main = find(parse(raw), lambda n: n.tag == "main")
     row = find(main, lambda n: n.tag == "div" and ROW <= n.classes) if main is not None else None
@@ -26,6 +27,12 @@ def njdoe_page_to_text(raw: bytes) -> str:
     if not columns:
         raise ValueError("the page has no text column: not a page of the Adult Education section, or its layout changed")
     lines = [l for l in render(columns[0]) if l.strip()]
+    for column in columns[1:]:
+        for card in find_all(column, lambda n: n.tag == "div" and "card" in n.classes):
+            head = find(card, lambda n: n.tag == "h3" and "card-header" in n.classes)
+            if head is not None and "".join(render(head)).strip() == "Advisory":
+                first = find(card, lambda n: n.tag == "li")
+                lines += [l for l in render(head) + (render(first) if first is not None else []) if l.strip()]
     if not lines:
         raise ValueError("the page's text column is empty")
     return "\n".join(lines) + "\n"
@@ -79,6 +86,6 @@ def notes(src, fmt, text):
         return t2.NOTES
     if fmt == "html":
         return ("Text taken from the page's text column on www.nj.gov (the Department of Education's Adult Education section): the heading and every "
-                "paragraph, list item and table row of the column, one line each. The aside some pages hold beside the column, the State's menus, "
+                "paragraph, list item and table row of the column, one line each. The Advisory card a page holds beside the column is read after the column's text; the rest of the aside (the GED Testing Service box), the State's menus, "
                 "the section's side menu, the breadcrumb and the footer are not read. The page prints no effective date.")
     return None

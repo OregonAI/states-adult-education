@@ -9,6 +9,7 @@ from src import states
 
 FIX = Path(__file__).resolve().parent.parent / "fixtures" / "new-jersey"
 GED = (FIX / "njdoe-ged.html").read_bytes()
+PATHWAYS = (FIX / "njdoe-pathways.html").read_bytes()
 ACC = (FIX / "njdoe-accommodations.html").read_bytes()
 HOST = "www.nj.gov"
 SRC = {"id": "nj-njdoe-ged", "jurisdiction": "new-jersey", "doc_type": "procedure", "format": "html",
@@ -57,3 +58,13 @@ def test_a_page_with_no_text_column_is_refused_not_read_as_empty():
 def test_the_notes_say_what_was_read_and_what_was_not():
     notes = states.hook("new-jersey", "notes")(SRC, "html", "")
     assert "text column" in notes and "aside" in notes
+
+
+def test_an_advisory_card_beside_the_column_is_read_after_the_text_and_other_asides_are_not():
+    lines = page(PATHWAYS).splitlines()
+    i = lines.index("Advisory")
+    assert i > 1 and lines[i + 1] == ("None of the state-authorized test vendors recognizes online correspondence testing programs "
+                                      "and neither does the New Jersey Department of Education.")
+    assert lines[i + 2] == "Beware of Misleading Diploma Claims"
+    assert not any("Washington, DC" in l for l in lines)
+    assert "Advisory" not in page(GED).splitlines()
