@@ -1,0 +1,678 @@
+# Alabama seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): the portal's home page, Alabama's plan page and its 15 Title II nodes; the
+# Alabama Community College System's pages that its own pages link (the Adult Education page, the Program Memoranda page and every file it lists); the starting addresses
+# given for this pass (leads), each requested once. Alabama's newest plan in the portal is PYs 2026-2027 (Mod), a Combined plan, node 585171. No drift run was made.
+sources:
+- id: al-title-ii-plan-b5b-i
+  sha256: "230f06239238eb40225a44d0eb9008244a8abd76d59ff1a268a49a79759f7e00"
+  url: https://wioaplans.dol.gov/node/599991
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: al-title-ii-plan-b5b-ii
+  sha256: "d63f491daafe44e80140444e32fda4fca182501a159fe04cc2e3d44b061baeb7"
+  url: https://wioaplans.dol.gov/node/600276
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: al-title-ii-plan-a
+  sha256: "6d20429078cb6b0c49848a9d1fca7fc5df662bdad593c4604c374ee49efe8ab1"
+  url: https://wioaplans.dol.gov/node/614526
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: al-title-ii-plan-b
+  sha256: "5bfe948d0c83f0ddd5c7c266f1533c9cbeb2c55fb3ea56366842b9e19929068f"
+  url: https://wioaplans.dol.gov/node/614811
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: al-title-ii-plan-c
+  sha256: "adbfea8d9470b08c6b5f2d854c020657dfac9d70dce68756b6098e13022656d3"
+  url: https://wioaplans.dol.gov/node/615096
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: al-title-ii-plan-d
+  sha256: "560b9b6f6a9a4f7a308037f1887a280e6400b639f92dfed4cd2a4b3ebbe7a670"
+  url: https://wioaplans.dol.gov/node/615381
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: al-title-ii-plan-e1
+  sha256: "f37af6beb6d20ec7608ced3692c3d01893dd4167b31c599094a005bc988d271d"
+  url: https://wioaplans.dol.gov/node/615666
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: al-title-ii-plan-e2
+  sha256: "809cb501e4756e54255f7a507c2e3abd14274caea1ccf0f3f39a443756152108"
+  url: https://wioaplans.dol.gov/node/615951
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: al-title-ii-plan-f
+  sha256: "da8468e26d19dd242e89cb3e4b3020fbe930494af57ffd058dbc5395213dddb4"
+  url: https://wioaplans.dol.gov/node/616236
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: al-title-ii-plan-forms
+  sha256: "b14ae6d45ea417f8c752d34e60330751cfe503ea64ab4cc94e1e444c340c5633"
+  url: https://wioaplans.dol.gov/node/616521
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616806
+  - https://wioaplans.dol.gov/node/617091
+  - https://wioaplans.dol.gov/node/617376
+  - https://wioaplans.dol.gov/node/617661
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616521, 616806, 617091, 617376 and 617661.'
+- id: al-title-ii-plan-indicators
+  sha256: "e38f98d9c73d9dd9a06545a0f57d741e9ac0d04c162c63dbd82e01c87b9aa3e9"
+  url: https://wioaplans.dol.gov/node/617946
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Alabama PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: al-accs-ae-policy-operations-manual
+  sha256: "f938efc6effbad8b61fb587295ad80531f59872786e0431ede9d959c63c387b7"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261022-AdultEducationPolicyandOperationsManual-10.15.26.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Policies and Operating Procedures Manual (reviewed and revised
+    October 1, 2026)
+  title: Adult Education Policies and Operating Procedures Manual
+  identity_text: Operating Procedures Manual
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Division''s manual for the 2024-2028 funding period: the program''s design, performance areas, enrollment and exit,
+    plan of instruction, assessment, planning time and professional development, with the common terms. Listed as ''Policies and Operating
+    Procedures Manual'' under Guidelines and Manuals on the Division''s Program Memoranda page.'
+- id: al-accs-ae-assessment-policy-py26-27
+  sha256: "65da8e5454c6fd8fca1efd4052493686570117d638e00434835c65edeb8d8614"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261118-PY26-27ALAdultEducationAssessmentPolicyUpdated-11.13.26.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, PY 2026-2027 Assessment Policy Guidelines
+  title: ACCS Adult Education Assessment Policy Guidelines PY 2026-2027
+  identity_text: Assessment Policy
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The Division''s assessment policy for program year 2026-2027: who is assessed, the assessments permitted, publisher
+    timeframes, Targeted Instructional Progress (TIP) testing, quality control, accommodations and distance education. The page lists
+    it as ''PY 2026-2027 Assessment Policy Guidelines'' (file dated 11.13.26).'
+- id: al-accs-ae-iet-ielce-manual
+  sha256: "5474c1e207a3b9ba1f4283b326d93e03f3a1672cb61d380ae158686905590a2d"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261118-IETandIELCEPolicyandProceduresManual.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education, Integrated Education and Training (IET) and Integrated English Literacy
+    and Civics Education (IELCE) Policy and Procedures Manual (October 26, 2026)
+  title: Integrated Education and Training (IET) and Integrated English Literacy and Civics Education (IELCE) Policy and Procedures
+    Manual
+  identity_text: Policy and Procedures Manual
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - iet-career-pathways
+  - english-language
+  - providers
+  - funding
+  recheck: quarterly
+  why_relevant: 'The Division''s policy and procedures for IET and IELCE programs under WIOA Title II sections 231 and 243: purpose
+    and authority, definitions, program design, eligibility and reporting. Listed under Guidelines and Manuals on the Program Memoranda
+    page.'
+- id: al-accs-ae-nrs-data-quality-checklist
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261119-NRSLocalProgramDataQualityChecklist.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, NRS Data Quality Checklist
+  title: NRS Data Quality Checklist
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  stub: true
+  stub_reason: 'The file was fetched (HTTP 200, 313,224 bytes) and read: it is the Division''s Local Program Data Quality Checklist,
+    a self-assessment tool with a cover sheet to fill in, four tables of items a program rates and a ''My Program at a Glance'' improvement
+    plan to complete. Each part is a form for a program to complete, not a standard (spec, Open table, G3: a data quality checklist
+    is held only if it passes R10 and is not a form). Lift: the owner rules that the checklist is a data manual the corpus holds.'
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: 'A list of what a local program checks about its own data: stubbed as a self-assessment form (G3).'
+- id: al-accs-ae-tip-testing-request-form
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261104-TIPTestingRequestForm-Updated10-15-26.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, TIP Testing Request Form (updated 10-15-26)
+  title: TIP Testing Request Form
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  stub: true
+  stub_reason: 'A blank form (the Targeted Instructional Progress testing request a program submits), listed under Guidelines and Manuals
+    on the Program Memoranda page; blank forms and templates are out by type (spec, Scope). The address was not requested. Lift: none
+    while it is a blank form; the owner may rule otherwise.'
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The form a program submits to ask for TIP testing, as the Division's memoranda page lists it.
+- id: al-accs-ae-memo-26-2
+  sha256: "f0e001f89d1b41521be02d9504e63a263c6ce0ea9508f9d60c53dee1950acbdc"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261005-ProgramMemo26-2.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-2
+  title: 'Program Memorandum 26-2: Daily Entry of Student Contact Hours into the Adult Education Data Management System'
+  identity_text: Daily Entry of Student Contact Hours into the Adult Education Data Management System
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-2 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Requires programs to enter student contact hours into the Adult
+    Education Data Management System daily.
+- id: al-accs-ae-memo-26-3
+  sha256: "8733574dfe2ca7860283879e967018b5fb782839117c7729cee6c502bebb9705"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261014-ProgramMemo26-3.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-3
+  title: 'Program Memorandum 26-3: Collection and use of Social Security Numbers (SSNs) by ACCS Adult Education Programs'
+  identity_text: Collection and use of Social Security Numbers (SSNs) by ACCS Adult Education Programs
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - accountability
+  - learner-eligibility
+  - providers
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-3 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Sets how programs collect and use students' Social Security Numbers.
+- id: al-accs-ae-memo-26-4
+  sha256: "04e23afdfa81b221c397d23d874cc34abff833800b778f4df7d29a3d0274b000"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261102-ProgramMemo26-4.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-4
+  title: 'Program Memorandum 26-4: Co-enrollment and Service Coordination with the Alabama Department of Vocational Rehabilitation'
+  identity_text: Co-enrollment and Service Coordination with the Alabama Department of Vocational Rehabilitation
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-4 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Sets co-enrollment and service coordination between adult education
+    programs and the Alabama Department of Vocational Rehabilitation.
+- id: al-accs-ae-memo-26-5
+  sha256: "cba8836e017e78bb38e8eb2f04451b343530dcce26ebe3451d1374d14a3d530d"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261022-ProgramMemo26-5.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-5
+  title: 'Program Memorandum 26-5: Issuance of the Adult Education Policy and Operations Manual'
+  identity_text: Issuance of the Adult Education Policy and Operations Manual
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-5 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Announces the issuance of the Division's Policy and Operations Manual.
+- id: al-accs-ae-memo-26-6
+  sha256: "7891d8b668fe2616e8a4efac55f2fa2d235c98242a6b09fcd9d52c2060556900"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261022-ProgramMemo26-6.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-6
+  title: 'Program Memorandum 26-6: Non-Degree Credentials of Value Policy for Alabama Adult Education Programs'
+  identity_text: Non-Degree Credentials of Value Policy for Alabama Adult Education Programs
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - accountability
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-6 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. The Division's policy on non-degree credentials of value for adult
+    education programs.
+- id: al-accs-ae-memo-26-7
+  sha256: "de21103605a230ac00cedb7f07d4c9e85d6a4de98e24adc37e2a484202ca1f96"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261023-ProgramMemo26-7.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-7
+  title: 'Program Memorandum 26-7: High School Equivalency Testing and Adult Education Enrollment Eligibility Guidelines for Students
+    Aged 16 and 17'
+  identity_text: High School Equivalency Testing and Adult Education Enrollment Eligibility Guidelines for Students Aged 16 and 17
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-7 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. The Division's guidelines for high school equivalency testing and
+    adult education enrollment of 16 and 17 year olds.
+- id: al-accs-ae-memo-26-8
+  sha256: "d0c4efa9ef6eaac44d03df94b9d09030b5a46a42e943150d49c3f5b34a3f9068"
+  url: https://www.accs.edu/wp-content/uploads/2026/10/20261023-ProgramMemo26-8.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-8
+  title: 'Program Memorandum 26-8: Artificial Intelligence (AI) Work Product Quality Standards'
+  identity_text: Artificial Intelligence (AI) Work Product Quality Standards
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'Program Memorandum 26-8 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Standards for the use of AI tools by the Division''s staff. Its
+    subject is the Division''s own work product rather than adult education provision: held because the Program Memoranda page lists
+    it as official policy of the Division (owner decision in the report).'
+- id: al-accs-ae-memo-26-9
+  sha256: "37d064ffaae2e0139dbf82f15ec1bd055000c2e4e33dd5fabf2f1cebd5234e3d"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261104-ProgramMemo26-9.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-9
+  title: 'Program Memorandum 26-9: Updated Assessment Policy Guidelines and Tip Testing Form'
+  identity_text: Updated Assessment Policy Guidelines and Tip Testing Form
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-9 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Changes the targeted test rate for PY 2026-2027 and the Targeted
+    Instructional Progress testing guidelines.
+- id: al-accs-ae-memo-26-10
+  sha256: "b31b7b380e5610e40a4ff4e7e9c8f07c9a1f9274403cf09d51fb634dc9931fed"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261119-ProgramMemo26-10.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-10
+  title: 'Program Memorandum 26-10: Issuance of the Integrated Education and Training (IET) and Integrated English Literacy and Civics
+    Education (IELCE) Policy and Procedures Manual'
+  identity_text: Issuance of the Integrated Education and Training (IET) and Integrated English Literacy and Civics Education (IELCE)
+    Policy and Procedures Manual
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - iet-career-pathways
+  - english-language
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-10 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Announces the issuance of the Division's IET and IELCE manual.
+- id: al-accs-ae-memo-26-11
+  sha256: "46dfe482e8d7f3ad8af7f42d21284bb278e01c9d21ed5632f71c092ba3591f6b"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261120-ProgramMemo26-11.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-11
+  title: 'Program Memorandum 26-11: Full-Time Program Director Requirement for Alabama Adult Education Programs'
+  identity_text: Full-Time Program Director Requirement for Alabama Adult Education Programs
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - providers
+  - funding
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-11 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Requires every funded adult education program to be led by a full-time
+    program director.
+- id: al-accs-ae-memo-26-12
+  sha256: "850185f4899f2de4065ae8517586871a23eecb24e984c3e2c143ae081aa0f8da"
+  url: https://www.accs.edu/wp-content/uploads/2026/11/20261123-ProgramMemo26-12.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-12
+  title: 'Program Memorandum 26-12: Data Validation and Validation Policy'
+  identity_text: Data Validation and Validation Policy
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-12 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. The Division's data validation policy for adult education programs.
+- id: al-accs-ae-memo-26-13
+  sha256: "95856994b81026707cf8591da660bba1f084be27ba4cc0ede80d16812f9e5f01"
+  url: https://www.accs.edu/wp-content/uploads/2026/12/PM-26-13-Pause-in-A-RESET-Services.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-13
+  title: 'Program Memorandum 26-13: Pause in A-RESET Services'
+  identity_text: Pause in A-RESET Services
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-13 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Announces a pause in the A-RESET collaboration with the Alabama
+    Department of Human Resources and the continued availability of TANF funding for programs.
+- id: al-accs-ae-memo-26-14
+  sha256: "929d20312d70f90f7f45ca637f2f8be21a10ee3b87947a3ca88b25240e7fd5e9"
+  url: https://www.accs.edu/wp-content/uploads/2026/12/PM-26-14-Designation-and-Funding-of-Local-IET-Career-Plus-Coordinators.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-14
+  title: 'Program Memorandum 26-14: Designation and Funding of Local IET Career Plus Coordinators'
+  identity_text: Designation and Funding of Local IET Career Plus Coordinators
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - iet-career-pathways
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: Program Memorandum 26-14 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
+    policy for the administration and operation of adult education. Sets the designation and funding of local IET Career Plus coordinators.
+- id: al-accs-ae-memo-26-1
+  url: https://www.accs.edu/wp-content/uploads/2026/08/20260813-ProgramMemo26-1.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-1
+  title: 'Program Memorandum 26-1: Guidelines on the Preparation, Distribution, and Placement of Division Program Memoranda'
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  stub: true
+  stub_reason: 'The file was fetched (HTTP 200, 217,232 bytes) and the shared PDF reader refuses it: its text layer has unmapped ligature
+    glyphs (the ''ti'' of ''Preparation'', ''Distribution'', ''Adult Education Division'' prints as U+FFFD), so the words are not proven
+    (the reader''s refusal; tests/alabama/test_alabama_pages.py proves it from the real bytes). Lift: a corpus 1 / toolkit fix that
+    maps the glyph (issue text in the build report), or a Word or other copy of the memorandum from the Division.'
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: The memorandum that sets how the Division prepares, distributes and places its Program Memoranda.
+- id: al-accs-ae-ged
+  sha256: "0c09d2917854ed8a45944606b80beb88b74c2ea90e7f71507788ef73164e2360"
+  url: https://www.accs.edu/adult-education/ged/
+  format: html
+  citation: 'Alabama Community College System, Adult Education web page: Get Your GED'
+  title: Get Your GED
+  identity_text: Free GED Prep
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The Division''s page on the GED: who qualifies (including the extra requirements for 16 and 17 year olds), the test''s
+    cost, subjects and passing score, retakes, accommodations and where to test. Linked as ''GED classes, testing, verifications, and
+    age waivers'' from the Division''s page on accs.edu.'
+- id: al-accs-ae-hsdo
+  sha256: "ba60a5570c25f0b0e025ab15281cb04ac4ba41dc97923cd4ba13b431ce6d65bb"
+  url: https://www.accs.edu/adult-education/high-school-diploma-option/
+  format: html
+  citation: 'Alabama Community College System, Adult Education web page: High School Diploma Option'
+  title: High School Diploma Option
+  identity_text: High School Diploma Option Program
+  doc_type: policy
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Division''s page on the Alabama Nontraditional High School Diploma Option (HSDO): who qualifies (18 and older,
+    in two options), the transcript audit process, costs and who issues the diploma.'
+- id: al-accs-ae-rfp-guidelines-fy2024-28
+  sha256: "9ed1a83aaeae1954c0e64c7f417f4675809e5363e2a5f65d3dcece1a0078a67e"
+  url: https://www.accs.edu/wp-content/uploads/2024/04/RFP-Guidelines-4.1.2024-FINAL.pdf
+  format: pdf
+  citation: Alabama Community College System, Adult Education Division, Guidelines and General Instructions for the Request for Funding
+    Proposal (RFP), Fiscal Year 2024 to Fiscal Year 2028
+  title: Guidelines and General Instructions for the Adult Education Request for Funding Proposal (RFP), FY 2024-FY 2028
+  identity_text: Request for Funding Proposal
+  doc_type: grant_competition
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  tags:
+  - funding
+  - providers
+  - english-language
+  - iet-career-pathways
+  - corrections
+  recheck: annually
+  why_relevant: 'The guidelines of the Title II (section 231 competition, with sections 225 and 243) request for funding proposal that
+    governs grants for October 1, 2024 to September 30, 2028: eligible applicants, funding priority, allowable use of funds, local administrative
+    cost limits, program personnel and the program''s requirements. In force until the grant period ends (spec, G8). The address is
+    the Division''s own file, given as a lead (the page the file names, accs.edu/ae-rfp, answers 404).'
+- id: watch-al-ae-home
+  url: https://www.accs.edu/adult-education/
+  format: html
+  citation: Alabama Community College System, Adult Education page
+  title: Adult Education
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Division''s page on accs.edu: quick links to the program memoranda, the GED and High School Diploma Option pages
+    and the provider list. Watched for new pages.'
+- id: watch-al-ae-memoranda
+  url: https://www.accs.edu/adult-education/adult-education-program-memoranda/
+  format: html
+  citation: Alabama Community College System, Adult Education Program Memoranda
+  title: Adult Education Program Memoranda
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - accountability
+  why_relevant: 'The index of the Division''s Program Memoranda and its Guidelines and Manuals (19 rows on 2026-12-16: five guidelines
+    and manuals and 14 memoranda, each held, stubbed or listed in left_out). Watched for new memoranda.'
+- id: watch-al-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585171
+  format: html
+  citation: Alabama WIOA Combined State Plan PYs 2026-2027 (Mod)
+  title: Alabama PYs 2026-2027 (Mod)
+  doc_type: procedure
+  jurisdiction: alabama
+  issuing_body: Alabama Community College System, Adult Education Division
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - combined-plan
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for
+    a newer plan or modification.
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above (an entry, a stub or a watch entry): https://wioaplans.dol.gov/
+    (200; the portal home page, fetched once for the five states of this wave: its settings JSON maps each of 57 jurisdictions and each
+    plan year to a plan node; Alabama''s newest is 2026, node 585171, watched above); https://www.accs.edu/adulteducation/about/ (200;
+    the About page of a second Adult Education site that accs.edu serves under /adulteducation/, whose links go to /adultedstaging/
+    as well; a lead; not held, a description of the program); https://www.accs.edu/adulteducation/resources/ (200; links to childcare,
+    food assistance and TANF benefit sites, not an instrument); https://www.accs.edu/adulteducation/correctional-education/ (200; a
+    description of J.F. Ingram State Technical College''s program and the parole day reporting centers'' addresses, a provider list,
+    not an instrument; the Division''s rules for corrections education are the plan''s item c and the RFP guidelines, both held); https://www.accs.edu/?page_id=188190
+    (404; the address the Division''s menu prints for ''Provider RFP''; dead, not retried); https://www.accs.edu/ae-rfp (404; a lead,
+    and the address the RFP guidelines print for the competition''s page; dead, not retried); https://www.accs.edu/adulteducation/get-your-ged/
+    (200; a lead) and https://www.accs.edu/adulteducation/hsdo/ (200; printed on the About page): the same two topics as the main-site
+    pages held (al-accs-ae-ged, al-accs-ae-hsdo), worded differently (the second site says 18 or older for the GED test with no residency
+    rule for adults and describes the diploma option for 18 and older with at least 10 credits, where the held GED page says 16, and
+    19 for the diploma option); the main-site pages carry the newer stamp (GED page 2026-12-14) and are linked from the Division''s
+    page; the second site''s pages are marketing pages with the 2024 footer and are not held. Lift: the owner decides that both sites''
+    pages are held. Alabama''s rules and Code are not held. The Legislative Services Agency''s Alabama Administrative Code page https://admincode.legislature.state.al.us/administrative-code/290-6-1
+    (an address from corpus 1''s seed list, a lead; 200, 1,835 bytes) is a JavaScript application shell (''Alabama Administrative Code'',
+    no rule text), and the Legislature''s Code of Alabama page https://alison.legislature.state.al.us/code-of-alabama?section=16-37-1
+    (a lead; 200, 156,318 bytes) is a shell as well: its text has the site''s navigation, the breadcrumb ''Title 16 Chapter 37 Section
+    16-37-1'' and no section text. So the adult education rules (the State Board''s and the Community College System''s chapters) and
+    Code sections (Title 16) are unreadable by an honest fetch, and no fetched page prints the address of an adult education rule or
+    statute: none is entered as a stub because no instrument address is printed (an address built from the site would be composed).
+    The chapter-API address given as a lead (https://admincode.legislature.state.al.us/api/chapter/290-3-1) is an API behind the shell
+    and was not requested. No other host (a republisher or mirror) was used. Lift: the Legislature serves the text of the Code and the
+    Administrative Code as pages or files, or the owner supplies addresses of files. Addresses given as leads and not requested because
+    the Division''s Program Memoranda page lists a newer edition: https://www.accs.edu/wp-content/uploads/2024/03/AdultEdProcedureManual-Revised02.06.2024.pdf,
+    https://www.accs.edu/wp-content/uploads/2019/05/AE-Prodedure-Manual-2017-18-updated-01-23-18-1.pdf and https://www.accs.edu/wp-content/uploads/2021/02/Adult-Ed-Procedure-Manual.pdf
+    (older editions of the procedure manual; the page lists the Policies and Operating Procedures Manual reviewed October 1, 2026);
+    https://www.accs.edu/wp-content/uploads/2024/04/PY24-25-AL-Assessment-Policy-04.01.2024-Pending-Final-Approval.pdf and https://www.accs.edu/wp-content/uploads/2019/05/2017-18-Assessment-Policy-for-Alabama.pdf
+    (older assessment policies; the page lists PY 2026-2027); https://www.accs.edu/wp-content/uploads/2021/02/AE-RFP-Guidelines-2.pdf
+    (the older RFP guidelines; the FY 2024-28 guidelines are held); https://www.accs.edu/wp-content/uploads/2024/04/RFP-231-225-243-Application-FINAL-2.docx
+    (the application for the competition, a blank form to complete, out by type: a stub if the owner wants the address recorded); https://www.accs.edu/adulteducation/alabamas-high-school-diploma-option-program-is-offering-a-pathway-to-opportunity/
+    (a news item); https://www.accs.edu/adult-education/adult-education-program-memoranda/ rows are all entered above. Pages the Division
+    prints links to and that were not requested, out by subject: the Learn English, Family Enrichment, Alabama Career Essentials and
+    MAPS course pages, the provider list (a provider list, out), the FAQs, news, success stories and contact pages. Program Memoranda
+    page reconciliation, row by row (19 rows on 2026-12-16, every file requested once, HTTP 200): Guidelines and Manuals: Policies and
+    Operating Procedures Manual (held, al-accs-ae-policy-operations-manual); PY 2026-2027 Assessment Policy Guidelines (held, al-accs-ae-assessment-policy-py26-27);
+    TIP Testing Request Form (stub, a blank form, not requested); IET and IELCE Policy and Procedures Manual (held, al-accs-ae-iet-ielce-manual);
+    NRS Data Quality Checklist (stub, a self-assessment form). 2026 Memoranda 26-1 (stub, the reader refuses an unmapped glyph) and
+    26-2 to 26-14 (13 held as al-accs-ae-memo-26-2 to al-accs-ae-memo-26-14). The page prints only the 2026 memoranda: no earlier year
+    is listed, so none is held or left out. Done-check classes for Alabama: (a) Title II plan items: held, 11 documents (PYs 2026-2027
+    (Mod), Combined). (b) Statutes: none held; the Code of Alabama is served as a JavaScript shell (see above). (c) Rules: none held;
+    the Administrative Code is served as a JavaScript shell (see above). (d) Agency policy, manuals and other sub-statutory documents:
+    held, the Policies and Operating Procedures Manual, the PY 2026-2027 assessment policy, the IET and IELCE manual, 13 Program Memoranda
+    and two web pages (GED, High School Diploma Option); stubs: Program Memorandum 26-1, the NRS Data Quality Checklist and the TIP
+    Testing Request Form. (e) Title II grant competition: held, the FY 2024-FY 2028 RFP guidelines; the competition''s page is not served
+    (404) and the application is a blank form.'
