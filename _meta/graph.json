@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 925,
+ "n_nodes": 1016,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -63,6 +63,12 @@
    "title": "15-702. High school equivalency diploma; fees; rules",
    "doc_type": "statute",
    "path": "statutes/arizona/az-ars-15-702.md"
+  },
+  {
+   "id": "de-code-14-ch-24",
+   "title": "14 Del. C. chapter 24, Prison Educational Unit",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-code-14-ch-24.md"
   },
   {
    "id": "fl-fs-1003-435",
@@ -371,6 +377,12 @@
    "path": "statutes/louisiana/la-rs-17-3217-1.md"
   },
   {
+   "id": "me-mrs-20-a-ch315",
+   "title": "Maine Revised Statutes Title 20-A chapter 315, Adult Education",
+   "doc_type": "statute",
+   "path": "statutes/maine/me-mrs-20-a-ch315.md"
+  },
+  {
    "id": "ma-mgl-c69-s1h",
    "title": "Section 1H: Adult basic education and literacy services system; grants; objectives",
    "doc_type": "statute",
@@ -515,6 +527,18 @@
    "path": "statutes/nebraska/ne-rs-79-733.md"
   },
   {
+   "id": "nh-rsa-186-61",
+   "title": "RSA 186:61, Establishment of Adult High School Education Program",
+   "doc_type": "statute",
+   "path": "statutes/new-hampshire/nh-rsa-186-61.md"
+  },
+  {
+   "id": "nh-rsa-186-62",
+   "title": "RSA 186:62, Establishment of Other Adult Education Programs",
+   "doc_type": "statute",
+   "path": "statutes/new-hampshire/nh-rsa-186-62.md"
+  },
+  {
    "id": "oh-orc-3301-80",
    "title": "Certificate of high school equivalence.",
    "doc_type": "statute",
@@ -599,6 +623,114 @@
    "path": "statutes/pennsylvania/pa-act-143-of-1986.md"
   },
   {
+   "id": "ri-gl-16-63-1",
+   "title": "R.I. Gen. Laws § 16-63-1, Short title",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-1.md"
+  },
+  {
+   "id": "ri-gl-16-63-10",
+   "title": "R.I. Gen. Laws § 16-63-10, Community education",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-10.md"
+  },
+  {
+   "id": "ri-gl-16-63-11",
+   "title": "R.I. Gen. Laws § 16-63-11, Cooperative agreements",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-11.md"
+  },
+  {
+   "id": "ri-gl-16-63-12",
+   "title": "R.I. Gen. Laws § 16-63-12, Study of adult basic education entitlement",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-12.md"
+  },
+  {
+   "id": "ri-gl-16-63-13",
+   "title": "R.I. Gen. Laws § 16-63-13, Adult education financing",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-13.md"
+  },
+  {
+   "id": "ri-gl-16-63-14",
+   "title": "R.I. Gen. Laws § 16-63-14, Appropriations of state funds",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-14.md"
+  },
+  {
+   "id": "ri-gl-16-63-15",
+   "title": "R.I. Gen. Laws § 16-63-15, Local support",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-15.md"
+  },
+  {
+   "id": "ri-gl-16-63-16",
+   "title": "R.I. Gen. Laws § 16-63-16, Severability",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-16.md"
+  },
+  {
+   "id": "ri-gl-16-63-17",
+   "title": "R.I. Gen. Laws § 16-63-17, Liberal construction of chapter required",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-17.md"
+  },
+  {
+   "id": "ri-gl-16-63-18",
+   "title": "R.I. Gen. Laws § 16-63-18, High school equivalency testing",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-18.md"
+  },
+  {
+   "id": "ri-gl-16-63-2",
+   "title": "R.I. Gen. Laws § 16-63-2, Legislative findings and policy",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-2.md"
+  },
+  {
+   "id": "ri-gl-16-63-3",
+   "title": "R.I. Gen. Laws § 16-63-3, Definitions",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-3.md"
+  },
+  {
+   "id": "ri-gl-16-63-4",
+   "title": "R.I. Gen. Laws § 16-63-4, Rights of adults",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-4.md"
+  },
+  {
+   "id": "ri-gl-16-63-5",
+   "title": "R.I. Gen. Laws § 16-63-5, Categories of adult education programs and service",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-5.md"
+  },
+  {
+   "id": "ri-gl-16-63-6",
+   "title": "R.I. Gen. Laws § 16-63-6, Office of adult education — Coordinator",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-6.md"
+  },
+  {
+   "id": "ri-gl-16-63-7",
+   "title": "R.I. Gen. Laws § 16-63-7, Functions of office",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-7.md"
+  },
+  {
+   "id": "ri-gl-16-63-8",
+   "title": "R.I. Gen. Laws § 16-63-8, State plan for adult education",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-8.md"
+  },
+  {
+   "id": "ri-gl-16-63-9",
+   "title": "R.I. Gen. Laws § 16-63-9, Delivery system",
+   "doc_type": "statute",
+   "path": "statutes/rhode-island/ri-gl-16-63-9.md"
+  },
+  {
    "id": "tx-labor-code-315",
    "title": "Chapter 315. Adult Education and Literacy Programs",
    "doc_type": "statute",
@@ -609,6 +741,12 @@
    "title": "Chapter 317. Workforce Diploma Pilot Program",
    "doc_type": "statute",
    "path": "statutes/texas/tx-labor-code-317.md"
+  },
+  {
+   "id": "vt-vsa-16-945",
+   "title": "16 V.S.A. § 945, Adult education and secondary credential program",
+   "doc_type": "statute",
+   "path": "statutes/vermont/vt-vsa-16-945.md"
   },
   {
    "id": "va-code-22-1-223",
@@ -821,6 +959,30 @@
    "path": "rules/louisiana/la-lac-28-cxvii-bulletin-120.md"
   },
   {
+   "id": "me-doe-rule-221",
+   "title": "Chapter 221: Adult Education Administrative Cost Reimbursement",
+   "doc_type": "rule",
+   "path": "rules/maine/me-doe-rule-221.md"
+  },
+  {
+   "id": "me-doe-rule-225",
+   "title": "Chapter 225: High School Completion",
+   "doc_type": "rule",
+   "path": "rules/maine/me-doe-rule-225.md"
+  },
+  {
+   "id": "me-doe-rule-229",
+   "title": "Chapter 229: Adult Education Fees",
+   "doc_type": "rule",
+   "path": "rules/maine/me-doe-rule-229.md"
+  },
+  {
+   "id": "me-doe-rule-230",
+   "title": "Chapter 230: Adult Education Program Requirements",
+   "doc_type": "rule",
+   "path": "rules/maine/me-doe-rule-230.md"
+  },
+  {
    "id": "ma-603-cmr-47",
    "title": "603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval",
    "doc_type": "rule",
@@ -831,6 +993,12 @@
    "title": "Missouri State Plan for Adult Education",
    "doc_type": "rule",
    "path": "rules/missouri/mo-5-csr-20-500-320.md"
+  },
+  {
+   "id": "nh-ed-700",
+   "title": "Chapter Ed 700, Adult High School, Basic Education Program and High School Equivalency Program",
+   "doc_type": "rule",
+   "path": "rules/new-hampshire/nh-ed-700.md"
   },
   {
    "id": "nj-njac-6a-20",
@@ -1275,6 +1443,42 @@
    "title": "Policy 1.106 WorkReady U - Curriculum and Instruction",
    "doc_type": "policy",
    "path": "policies/louisiana/la-lctcs-policy-1-106.md"
+  },
+  {
+   "id": "me-doe-ae-acquisition",
+   "title": "English Language Acquisition",
+   "doc_type": "policy",
+   "path": "policies/maine/me-doe-ae-acquisition.md"
+  },
+  {
+   "id": "me-doe-ae-collegeandcareers",
+   "title": "College & Careers",
+   "doc_type": "policy",
+   "path": "policies/maine/me-doe-ae-collegeandcareers.md"
+  },
+  {
+   "id": "me-doe-ae-grants",
+   "title": "Grants & Subsidy",
+   "doc_type": "policy",
+   "path": "policies/maine/me-doe-ae-grants.md"
+  },
+  {
+   "id": "me-doe-ae-hse",
+   "title": "High School Completion/HiSET™",
+   "doc_type": "policy",
+   "path": "policies/maine/me-doe-ae-hse.md"
+  },
+  {
+   "id": "me-doe-ae-programs",
+   "title": "Adult Education Program Administration",
+   "doc_type": "policy",
+   "path": "policies/maine/me-doe-ae-programs.md"
+  },
+  {
+   "id": "me-doe-ae-stars",
+   "title": "MaineSTARS",
+   "doc_type": "policy",
+   "path": "policies/maine/me-doe-ae-stars.md"
   },
   {
    "id": "ma-acls-policy-memo-01-2020",
@@ -2951,6 +3155,12 @@
    "path": "procedures/texas/tx-twc-ael-testing-guide.md"
   },
   {
+   "id": "vt-aoe-adp-pilot-policy-manual",
+   "title": "Adult Education and Literacy Adult Diploma Program Pilot Policy Manual",
+   "doc_type": "procedure",
+   "path": "procedures/vermont/vt-aoe-adp-pilot-policy-manual.md"
+  },
+  {
    "id": "wa-adult-education-state-plan-2024-27",
    "title": "Washington State Adult Education 4-year Plan – 2024-2027",
    "doc_type": "procedure",
@@ -3399,6 +3609,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/connecticut/ct-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "de-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-a.md"
+  },
+  {
+   "id": "de-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-b.md"
+  },
+  {
+   "id": "de-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "de-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "de-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-c.md"
+  },
+  {
+   "id": "de-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-d.md"
+  },
+  {
+   "id": "de-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-e1.md"
+  },
+  {
+   "id": "de-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-e2.md"
+  },
+  {
+   "id": "de-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-f.md"
+  },
+  {
+   "id": "de-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-forms.md"
+  },
+  {
+   "id": "de-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/delaware/de-title-ii-plan-indicators.md"
   },
   {
    "id": "fl-title-ii-plan-a",
@@ -3995,6 +4271,72 @@
    "path": "title-ii-plans/louisiana/la-title-ii-plan-indicators.md"
   },
   {
+   "id": "me-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-a.md"
+  },
+  {
+   "id": "me-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-b.md"
+  },
+  {
+   "id": "me-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "me-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "me-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-c.md"
+  },
+  {
+   "id": "me-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-d.md"
+  },
+  {
+   "id": "me-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-e1.md"
+  },
+  {
+   "id": "me-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-e2.md"
+  },
+  {
+   "id": "me-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-f.md"
+  },
+  {
+   "id": "me-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-forms.md"
+  },
+  {
+   "id": "me-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maine/me-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ma-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -4389,6 +4731,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/nebraska/ne-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "nh-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-a.md"
+  },
+  {
+   "id": "nh-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-b.md"
+  },
+  {
+   "id": "nh-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "nh-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "nh-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-c.md"
+  },
+  {
+   "id": "nh-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-d.md"
+  },
+  {
+   "id": "nh-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-e1.md"
+  },
+  {
+   "id": "nh-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-e2.md"
+  },
+  {
+   "id": "nh-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-f.md"
+  },
+  {
+   "id": "nh-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-forms.md"
+  },
+  {
+   "id": "nh-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/new-hampshire/nh-title-ii-plan-indicators.md"
   },
   {
    "id": "nj-title-ii-plan-a",
@@ -4853,6 +5261,72 @@
    "path": "title-ii-plans/pennsylvania/pa-title-ii-plan-indicators.md"
   },
   {
+   "id": "ri-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-a.md"
+  },
+  {
+   "id": "ri-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-b.md"
+  },
+  {
+   "id": "ri-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ri-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ri-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-c.md"
+  },
+  {
+   "id": "ri-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-d.md"
+  },
+  {
+   "id": "ri-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ri-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ri-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-f.md"
+  },
+  {
+   "id": "ri-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ri-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/rhode-island/ri-title-ii-plan-indicators.md"
+  },
+  {
    "id": "sc-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -5049,6 +5523,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/texas/tx-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "vt-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-a.md"
+  },
+  {
+   "id": "vt-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-b.md"
+  },
+  {
+   "id": "vt-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "vt-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "vt-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-c.md"
+  },
+  {
+   "id": "vt-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-d.md"
+  },
+  {
+   "id": "vt-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-e1.md"
+  },
+  {
+   "id": "vt-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-e2.md"
+  },
+  {
+   "id": "vt-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-f.md"
+  },
+  {
+   "id": "vt-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-forms.md"
+  },
+  {
+   "id": "vt-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/vermont/vt-title-ii-plan-indicators.md"
   },
   {
    "id": "va-title-ii-plan-a",
@@ -5265,6 +5805,12 @@
    "title": "Federal Legislation and Grants: Eligibility",
    "doc_type": "grant_competition",
    "path": "grant-competitions/connecticut/ct-csde-pep-eligibility.md"
+  },
+  {
+   "id": "de-doe-rfp-doe26008-abe",
+   "title": "Request for Proposals for Professional Services: Adult Education Services (contract number DOE26008-ABE)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/delaware/de-doe-rfp-doe26008-abe.md"
   },
   {
    "id": "ga-oae-grant-competition-page",

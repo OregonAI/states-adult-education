@@ -1,0 +1,3 @@
+type: Added
+
+New Hampshire: the seed list (`_meta/sources/new-hampshire.yml`: 24 entries, 14 documents, 7 stubs, 3 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (15 nodes, the forms merged), RSA 186:61 and 186:62 and the Board's rule chapter Ed 700 from the General Court's site. The Department of Education's host refused the one request made to it (HTTP 403, as it refused corpus 1), so its equivalency pages, the data and assessment appendix and four grant competition documents are stubs at the leads' addresses. `src/states/new-hampshire.py` is new (`docs/research/new-hampshire-adult-education-and-sources.md`).

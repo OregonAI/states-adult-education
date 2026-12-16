@@ -1,0 +1,3 @@
+type: Added
+
+Rhode Island: the seed list (`_meta/sources/rhode-island.yml`: 32 entries, 29 documents, 1 stub, 2 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2024-2027 combined plan (17 nodes, the forms merged) and all 18 sections of the Adult Education Act (chapter 63 of Title 16 of the General Laws). The Department's host answered the one request made to it with a Cloudflare managed challenge, so its Adult Education and GED page is a stub; no rule, policy or grant competition document has a printed address. `src/states/rhode-island.py` is new (`docs/research/rhode-island-adult-education-and-sources.md`).

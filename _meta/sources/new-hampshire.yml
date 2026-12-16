@@ -1,0 +1,471 @@
+# New Hampshire seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 7, 2026-12-15 UTC): the plan is the newest the portal's home page maps for New Hampshire (PYs 2026-2027 (Mod), plan node 585326); the plan page printed the Title II node addresses. The brief's starting
+# addresses were leads: the Department of Education's host refused the one request made to it (HTTP 403), so its pages, the Bureau's appendix and the grant competition documents are stubs at the leads' addresses; the General
+# Court's addresses (the rule chapter and two statute sections were leads; the two tables of contents were printed by fetched pages). Every fetched address is recorded here, as an entry, a stub, a watch entry or inside a
+# left_out item. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: nh-title-ii-plan-b5b-i
+  sha256: "6dc422c22a120503f62fe20473f2540a1952a4be66871b84ee3672de9d04b6aa"
+  url: https://wioaplans.dol.gov/node/600146
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition.
+- id: nh-title-ii-plan-b5b-ii
+  sha256: "c74dd7e2a582b0d9cdb31e7d12537b8e506ef5487d6688c29e9cc0ff7eb5b7cf"
+  url: https://wioaplans.dol.gov/node/600431
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: nh-title-ii-plan-a
+  sha256: "8acabf5306b1fff0fdb0b398b02e39d534af06637c613ab23e7900c5c1c46885"
+  url: https://wioaplans.dol.gov/node/614681
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: nh-title-ii-plan-b
+  sha256: "fb31b336c65c7a98f7b8dde83e8b91c2d49aa9f048d3d3aa366602acff706cf6"
+  url: https://wioaplans.dol.gov/node/614966
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: nh-title-ii-plan-c
+  sha256: "9daf0450df6ff3ff8dc6a5725a4bd56ecc188d567d4a35ae9ca2162c63d17021"
+  url: https://wioaplans.dol.gov/node/615251
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: nh-title-ii-plan-d
+  sha256: "ca467f2ca1c5d36f02ed989c6d0bdc21aa84d998cc66a87cf524c5a026e26108"
+  url: https://wioaplans.dol.gov/node/615536
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: nh-title-ii-plan-e1
+  sha256: "34a5653bbf540c228c83b3b8c8727a37f973dbb85e8887fdbb05cf70133a7949"
+  url: https://wioaplans.dol.gov/node/615821
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: nh-title-ii-plan-e2
+  sha256: "2553b48f87401c217a213a49c9678aa2c6dca3f6417a4f60e928dbe98457c8f2"
+  url: https://wioaplans.dol.gov/node/616106
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: nh-title-ii-plan-f
+  sha256: "50e339d37ef886af917f7741e079a15ac0274fb2d953575ca072a872608abd29"
+  url: https://wioaplans.dol.gov/node/616391
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: nh-title-ii-plan-forms
+  sha256: "a3f70eefda37c8250c5b3792054a7054848db29e87afb568e45af5ef39c1638c"
+  url: https://wioaplans.dol.gov/node/616676
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616961
+  - https://wioaplans.dol.gov/node/617246
+  - https://wioaplans.dol.gov/node/617531
+  - https://wioaplans.dol.gov/node/617816
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616676, 616961,
+    617246, 617531, 617816.'
+- id: nh-title-ii-plan-indicators
+  sha256: "dfff9397961ad8980e8edd0e3561b619dc794bff5b119531ef5d5c555c50f4c4"
+  url: https://wioaplans.dol.gov/node/618101
+  format: html
+  citation: New Hampshire WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: New Hampshire PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: nh-rsa-186-61
+  sha256: "1575f73fd10ac4e3f113901197a9b18bfad055410049ad60368b9e914f152dc4"
+  url: https://gc.nh.gov/rsa/html/XV/186/186-61.htm
+  format: html
+  citation: RSA 186:61
+  title: RSA 186:61, Establishment of Adult High School Education Program
+  identity_text: 186:61 Establishment of Adult High School Education Program.
+  doc_type: statute
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire General Court (Revised Statutes Annotated)
+  tags:
+  - adult-diploma
+  - hse
+  - youth-16-17
+  - governance
+  - funding
+  recheck: monthly
+  why_relevant: The statute that has the State Board of Education establish and promote programs for adult legal residents and for students at
+    least sixteen years of age to earn a high school diploma or its equivalent, makes the programs the Department's to administer, and directs
+    the Board to make rules on adult diplomas, high school equivalency certificates and testing centers.
+- id: nh-rsa-186-62
+  sha256: "adfdabb3fd41fe16b8b381d49da96d0ce3dab220b66f51b3a272d5e2a5d54968"
+  url: https://www.gc.nh.gov/rsa/html/XV/186/186-62.htm
+  format: html
+  citation: RSA 186:62
+  title: RSA 186:62, Establishment of Other Adult Education Programs
+  identity_text: 186:62 Establishment of Other Adult Education Programs.
+  doc_type: statute
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire General Court (Revised Statutes Annotated)
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: The statute that has the State Board of Education promote other programs of adult and continuing education and adopt rules on
+    their standards and accreditation.
+- id: nh-ed-700
+  sha256: "ca1eba8a75f35a1410d357875109c526fdc6cd314cfd45b7c2bd147be755db19"
+  url: https://gc.nh.gov/rules/state_agencies/ed700.html
+  format: html
+  citation: N.H. Admin. Rules Ed 700
+  title: Chapter Ed 700, Adult High School, Basic Education Program and High School Equivalency Program
+  identity_text: CHAPTER Ed 700 ADULT HIGH SCHOOL, BASIC EDUCATION PROGRAM AND HIGH SCHOOL EQUIVALENCY PROGRAM
+  doc_type: rule
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire State Board of Education (Administrative Rules, published by the General Court)
+  tags:
+  - adult-diploma
+  - hse
+  - youth-16-17
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The State Board's rules for the adult high school diploma program, the basic education program and the high school equivalency
+    program, including permission to take the equivalency test for applicants under 18 (Ed 704).
+- id: nh-doe-hse
+  url: https://education.nh.gov/who-we-are/division-of-learner-support/bureau-of-adult-education/nh-high-school-equivalency
+  format: html
+  citation: 'NH Department of Education, web page: NH High School Equivalency Testing'
+  title: NH High School Equivalency Testing
+  doc_type: policy
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: The Department's page on high school equivalency testing (title as the search lead gave it).
+- id: nh-doe-hse-16-17
+  url: https://education.nh.gov/who-we-are/division-of-learner-support/bureau-of-adult-education/high-school-equivalency-testing-for-students-16-and-17-years-of-age
+  format: html
+  citation: 'NH Department of Education, web page: High School Equivalency Testing for Students 16 and 17 Years of Age'
+  title: High School Equivalency Testing for Students 16 and 17 Years of Age
+  doc_type: policy
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - hse
+  - youth-16-17
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: The Department's page on equivalency testing for students 16 and 17 (title as the search lead gave it); in scope by ruling G1.
+- id: nh-doe-appendix-c-data-assessment
+  url: https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/appendixc-data-assessment-2023_0.pdf
+  format: pdf
+  citation: NH Department of Education, Appendix C, data and assessment (2023)
+  title: Appendix C, Data Collection and Assessment (2023; the lead's file name is appendixc-data-assessment-2023_0.pdf)
+  doc_type: procedure
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - accountability
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: The Bureau's assessment and data collection policy appendix (the search lead names it as 2023 and says to check for a newer edition).
+- id: nh-doe-rfp-bae-2023-002
+  url: https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/rfp-bae-2023-002-adult-diploma.pdf
+  format: pdf
+  citation: NH Department of Education, RFP BAE-2023-002, adult diploma
+  title: RFP BAE-2023-002, adult diploma
+  doc_type: grant_competition
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - funding
+  - providers
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: A Title II grant competition document of the Bureau of Adult Education (RFP BAE-2023-002, adult diploma, as the search lead named
+    it; the lead notes that the contract term of the 2023 adult diploma competition runs to 2026-06-30, so it may be an old edition).
+- id: nh-doe-rfp-bae-2023-003
+  url: https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/bae-rfp-2023-003-ietielce-final_1.pdf
+  format: pdf
+  citation: NH Department of Education, RFP BAE-2023-003, integrated education and training and IELCE
+  title: RFP BAE-2023-003, integrated education and training and IELCE
+  doc_type: grant_competition
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - funding
+  - providers
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: A Title II grant competition document of the Bureau of Adult Education (RFP BAE-2023-003, integrated education and training and
+    IELCE, as the search lead named it; the lead notes that the contract term of the 2023 adult diploma competition runs to 2026-06-30, so it
+    may be an old edition).
+- id: nh-doe-rfp-bae-2023-001-addendum-2
+  url: https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/bae-rfp-2023-001-addendum2.pdf
+  format: pdf
+  citation: NH Department of Education, RFP BAE-2023-001, addendum 2
+  title: RFP BAE-2023-001, addendum 2
+  doc_type: grant_competition
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - funding
+  - providers
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: A Title II grant competition document of the Bureau of Adult Education (RFP BAE-2023-001, addendum 2, as the search lead named
+    it; the lead notes that the contract term of the 2023 adult diploma competition runs to 2026-06-30, so it may be an old edition).
+- id: nh-doe-expanded-access-federal-funds
+  url: https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/adult-ed-expanded-access-federal-funds-final.pdf
+  format: pdf
+  citation: NH Department of Education, Adult education expanded access, federal funds
+  title: Adult education expanded access, federal funds
+  doc_type: grant_competition
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education
+  tags:
+  - funding
+  - providers
+  stub: true
+  stub_reason: 'The host education.nh.gov refused this corpus''s fetcher: the one request this build made to it (the Bureau of Adult Education
+    landing page, https://www.education.nh.gov/adulted) answered HTTP 403 on 2026-12-15 UTC, and corpus 1 recorded the same refusal on 2026-12-04.
+    this build''s rule is one request to a host that refuses or challenges it, so this address (a search lead, whose title is the lead''s and was
+    not read) was not requested. Lift: the owner rules that the Department''s host may be fetched, or the Department confirms how it wants an
+    automated reader to reach its documents.'
+  why_relevant: A Title II grant competition document of the Bureau of Adult Education (Adult education expanded access, federal funds, as the
+    search lead named it; the lead notes that the contract term of the 2023 adult diploma competition runs to 2026-06-30, so it may be an old
+    edition).
+- id: watch-nh-plan-page
+  url: https://wioaplans.dol.gov/node/585326
+  format: html
+  citation: New Hampshire 2026 plan page on the DOL State Plan Portal
+  title: New Hampshire PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire Department of Education, Bureau of Adult Education (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+- id: watch-nh-rsa-chapter-186
+  url: https://www.gc.nh.gov/rsa/html/NHTOC/NHTOC-XV-186.htm
+  format: html
+  citation: New Hampshire Statutes, Title XV chapter 186 table of contents
+  title: 'CHAPTER 186: THE STATE SCHOOL ORGANIZATION'
+  doc_type: procedure
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire General Court (Revised Statutes Annotated)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The General Court''s list of the sections of RSA chapter 186, which holds the adult education sections 186:61 and 186:62: a new
+    or repealed section shows here.'
+- id: watch-nh-rsa-title-xv
+  url: https://www.gc.nh.gov/rsa/html/NHTOC/NHTOC-XV.htm
+  format: html
+  citation: New Hampshire Statutes, Title XV (Education) table of contents
+  title: New Hampshire Statutes - Table of Contents
+  doc_type: procedure
+  jurisdiction: new-hampshire
+  issuing_body: New Hampshire General Court (Revised Statutes Annotated)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The General Court''s list of the chapters of Title XV, Education: a new chapter on adult education or high school equivalency
+    shows here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for New Hampshire is PYs 2026-2027 (Mod), a Combined Plan (plan node 585326, badge "Combined");
+    the portal''s home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for New Hampshire, so this is the newest the portal shows and the cycle
+    each document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held
+    as 11 documents: 600146, 600431, 614681, 614966, 615251, 615536, 615821, 616106, 616391 and 618101 one document each, and the five nodes of
+    the forms (616676 certifications, 616961 assurances, 617246 authorizing or certifying representative, 617531 and 617816 the Section 427 statement
+    and its "Compliance can be found on the following page(s) of the application" pointer) merged into nh-title-ii-plan-forms. The portal''s home
+    page https://wioaplans.dol.gov/ was requested once for the five states of wave 7 (it is recorded in the Maine seed; its bytes are not held)
+    and the plan page https://wioaplans.dol.gov/node/585326 once.'
+- text: 'Hosts and requests (New Hampshire): wioaplans.dol.gov 16 (the plan page and 15 nodes; the home page is counted in the Maine seed), gc.nh.gov
+    and www.gc.nh.gov 5 (the rule chapter, two statute sections and two tables of contents), www.education.nh.gov 1. Every request to the portal
+    and to the General Court was made once and answered HTTP 200 and none printed a notice against copying (the General Court''s pages print no
+    footer at all). The one request to the Department of Education, https://www.education.nh.gov/adulted (the Bureau of Adult Education landing
+    page, a lead), answered HTTP 403 ("Refused"; the fetcher raised the refusal and its curl transport was not used, since no challenge was reported);
+    corpus 1 recorded a plain 403 from the same host on 2026-12-04 and this build''s rule is one request to a host that refuses or challenges it,
+    so nothing more was requested from education.nh.gov or from the same Department under its other host name (https://education.nh.gov/...):
+    the leads for its pages, the Bureau''s appendix and the grant competition documents are stubs at the leads'' own addresses, which were not
+    requested and whose titles are the leads'', not read. The body of the 403 is not held.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, RSA 186:61 (Establishment of Adult High School Education Program) and 186:62 (Establishment of Other Adult
+    Education Programs), one page each, the two sections the General Court''s table of contents of chapter 186 lists under the heading Adult Education
+    (the contents of Title XV lists no chapter on adult education, and the chapter 186 contents lists no other adult education, equivalency or
+    literacy section by title). Not requested: the single-section pages for sections the Ed 700 appendix cites (RSA 194:18-19, which the rule''s
+    appendix lists for Ed 703; not adult education by title in the Title XV contents) and the 2026 repeal of 186:70 (a section of the DEI provisions,
+    not adult education).'
+- text: 'Class (c), rules: held, chapter Ed 700 (Adult High School, Basic Education Program and High School Equivalency Program: parts Ed 701
+    to Ed 704, whole, from the General Court''s page, which prints the chapter as a Word export). Not requested: the filing history lead (https://gencourt.state.nh.us/rules/Filing_history/sourceed.html,
+    an index of rule filings, not an instrument) and the older host name of the rule chapter and of RSA 186:61 (the same pages).'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: stubs only, all at the leads'' addresses on the Department''s host that
+    refused (see the stub_reason of each): the high school equivalency page, the equivalency page for students 16 and 17 (ruling G1) and Appendix
+    C, the data and assessment policy (a lead named it 2023 and says to check for a newer edition). Not stubbed: the Bureau''s landing, about,
+    professional connections and adult and continuing education pages (descriptions and lists; the same host, not requested).'
+- text: 'Class (e), the Title II grant competition: stubs, the four Bureau documents the leads name (RFP BAE-2023-002 adult diploma, whose lead
+    says the contract runs to 2026-06-30; RFP BAE-2023-003 integrated education and training and IELCE; RFP BAE-2023-001 addendum 2; and the expanded
+    access federal funds document); whether each governs a grant period still running (spec G8) cannot be told without reading it. Lift: as for
+    class (d).'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints
+    apart from it): item d (node 615536) shares runs of 8, 10 and 12 words with its prompt and the Section 427 statement (617531) one of 8; the
+    other nodes that print a prompt share no run of 8 words, and the four nodes that print no prompt apart from the heading (600146, 600431, 615821,
+    616106) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The General Court''s statute pages and its Word-exported rule chapter are read from their body by the shared
+    HTML reader; the rule''s document properties sit in the head and are not read.'

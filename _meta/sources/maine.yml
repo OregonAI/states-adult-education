@@ -1,0 +1,516 @@
+# Maine seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 7, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Maine (PYs 2024-2027, plan node 451991; the portal maps no 2026 plan for Maine); the plan page printed the Title II node
+# addresses. The brief's starting addresses were leads; every address below was either one of them (the Department's adult education landing page, one lead) or printed by a page the Fetcher (src/ingest.py make_fetcher) returned
+# on 2026-12-15 UTC. Every fetched address is recorded here, as an entry, a stub, a watch entry or inside a left_out item. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: me-title-ii-plan-b5b-i
+  sha256: "b49703dd1146d602086e5589a9829e34e857d86174445ea7a75582c3963e25a0"
+  url: https://wioaplans.dol.gov/node/468811
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Maine's is a Unified State Plan.
+- id: me-title-ii-plan-b5b-ii
+  sha256: "448d9a7372cb630ca1ec8a62709cd617a81cfeeb41054ac2250b6ab91d386f02"
+  url: https://wioaplans.dol.gov/node/469096
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Maine's
+    is a Unified State Plan.
+- id: me-title-ii-plan-a
+  sha256: "4e1ad21dab3d43b38cc0a39fad15c67933c016615b912568881445d04a2132e3"
+  url: https://wioaplans.dol.gov/node/490186
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Maine's is a Unified State Plan.
+- id: me-title-ii-plan-b
+  sha256: "c87fa5110f2fae3441fba14068414990579bc365d5757e827a4695beb4a24577"
+  url: https://wioaplans.dol.gov/node/490471
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Maine's is a Unified State
+    Plan.
+- id: me-title-ii-plan-c
+  sha256: "94d9053d190a163c50b6b77d1f6e4430bb3b37654b13c6648eebea4686b39381"
+  url: https://wioaplans.dol.gov/node/490756
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Maine's is a
+    Unified State Plan.
+- id: me-title-ii-plan-d
+  sha256: "21ffd2a56249e4e0f055ac56fd1a37e3559f541edf3090c0f016af343f1d132d"
+  url: https://wioaplans.dol.gov/node/491041
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Maine's is a Unified State Plan.
+- id: me-title-ii-plan-e1
+  sha256: "9aebdf43f820c90aa245c26c3f400e9c734cb63607e06db1139eeedccdb8423f"
+  url: https://wioaplans.dol.gov/node/491326
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Maine's is a Unified State Plan.
+- id: me-title-ii-plan-e2
+  sha256: "c2e93da37d2667968d7935ae3318d82167f04cd61d8612b1702eb72c8a1ee1f9"
+  url: https://wioaplans.dol.gov/node/491611
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Maine's is a Unified State Plan.
+- id: me-title-ii-plan-f
+  sha256: "964450a08e99bffb3c20726f8254c4d325e89fd4c2e7512a76800d8bc3544f16"
+  url: https://wioaplans.dol.gov/node/491896
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Maine's is a Unified State Plan.
+- id: me-title-ii-plan-forms
+  sha256: "a79d8dc0ff5c2225ebf6182045eae7329b93d5bef7c525a3a98509d9edd3c834"
+  url: https://wioaplans.dol.gov/node/492181
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492466
+  - https://wioaplans.dol.gov/node/492751
+  - https://wioaplans.dol.gov/node/493036
+  - https://wioaplans.dol.gov/node/578641
+  - https://wioaplans.dol.gov/node/578926
+  - https://wioaplans.dol.gov/node/579211
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492181, 492466,
+    492751, 493036, 578641, 578926, 579211. Maine''s is a Unified State Plan.'
+- id: me-title-ii-plan-indicators
+  sha256: "90b0aca349784e8e59dff0e63cd8b8e1c2fe2fdb5446fd0c3e64dcab9b8ab6a1"
+  url: https://wioaplans.dol.gov/node/493321
+  format: html
+  citation: Maine WIOA Unified State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Maine PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Maine's is a Unified State Plan.
+- id: me-mrs-20-a-ch315
+  sha256: "d67ee1b3df7253cfae516626bb387d1271884d5d47558c124fba1d3b2d25ebbe"
+  url: http://www.mainelegislature.org/legis/statutes/20-A/title20-Ach315.pdf
+  format: pdf
+  citation: 20-A M.R.S. ch. 315
+  title: Maine Revised Statutes Title 20-A chapter 315, Adult Education
+  identity_text: MRS Title 20-A, Chapter 315. ADULT EDUCATION
+  doc_type: statute
+  jurisdiction: maine
+  issuing_body: Maine Legislature (Maine Revised Statutes, published by the Office of the Revisor of Statutes)
+  tags:
+  - governance
+  - funding
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The chapter that declares the State's policy on adult education, defines adult education and the programs it covers, gives the
+    Department its rulemaking and oversight powers, sets eligibility, reimbursement, fees and transportation (sections 8601 to 8613). Whole chapter,
+    in scope.
+- id: me-doe-rule-221
+  sha256: "c1456b164e9e5830a6e331e31f9296a9238af459879a08650e67fb5f9eb29a97"
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c221.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 221
+  title: 'Chapter 221: Adult Education Administrative Cost Reimbursement'
+  identity_text: 'Chapter 221: ADULT EDUCATION ADMINISTRATIVE COST REIMBURSEMENT'
+  doc_type: rule
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (05-071; Maine Secretary of State, Bureau of Corporations, Elections and Commissions, rulemaking
+    page)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The rule that specifies the elements of adult education administrative costs for which school administrative units, regions and
+    centers may claim reimbursement.
+- id: me-doe-rule-225
+  sha256: "b7e5264a35f2987bd8be17dd87a5b2d8c830ff9a865a3ab62d09968cfd1f976f"
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/071c225%20-%20JUL%202025.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 225
+  title: 'Chapter 225: High School Completion'
+  identity_text: 'Chapter 225: HIGH SCHOOL COMPLETION'
+  doc_type: rule
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (05-071; Maine Secretary of State, Bureau of Corporations, Elections and Commissions, rulemaking
+    page)
+  tags:
+  - adult-diploma
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Department''s rule on adult high school diploma programs (the Secretary of State''s list calls the chapter Adult High School
+    Completion Programs): definitions, the Department''s approval of programs, and how they operate.'
+- id: me-doe-rule-229
+  sha256: "6d122b9b11e6a695c15a387057f8ed1b74766fcc131b5acc10e53dc440b7ead5"
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c229.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 229
+  title: 'Chapter 229: Adult Education Fees'
+  identity_text: 'Chapter 229: ADULT EDUCATION FEES'
+  doc_type: rule
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (05-071; Maine Secretary of State, Bureau of Corporations, Elections and Commissions, rulemaking
+    page)
+  tags:
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The rule on the collection and use of fees in adult education programs (registration fees for basic literacy instruction, English
+    language acquisition and high school completion courses).
+- id: me-doe-rule-230
+  sha256: "76209088ce550f09dc551453088c66d9d3b9deaf89738a860fec03d0ce5f4a4e"
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c230.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 230
+  title: 'Chapter 230: Adult Education Program Requirements'
+  identity_text: 'Chapter 230: ADULT EDUCATION PROGRAM REQUIREMENTS'
+  doc_type: rule
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (05-071; Maine Secretary of State, Bureau of Corporations, Elections and Commissions, rulemaking
+    page)
+  tags:
+  - learner-eligibility
+  - youth-16-17
+  - providers
+  recheck: monthly
+  why_relevant: The rule that sets general adult education program requirements, including the requirements and waivers for students under age
+    17 who have withdrawn from school.
+- id: me-doe-rule-222
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c222.doc
+  format: doc
+  citation: 05-071 C.M.R. ch. 222
+  title: 'Chapter 222: Adult Career and Technical Education, and Workforce Training and Re-training, Cost Reimbursement'
+  doc_type: rule
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (05-071; Maine Secretary of State, Bureau of Corporations, Elections and Commissions, rulemaking
+    page)
+  tags:
+  - funding
+  - providers
+  stub: true
+  stub_reason: 'The Secretary of State''s list of the Department''s rules (HTTP 200) links this chapter only as a legacy Word .doc file (the address
+    is the one printed there; the file itself was not requested). A legacy .doc is a stub by type (docs/spec.md, Corpus rules 6): the toolkit
+    reads .docx only and there is no converter. Lift: the Secretary of State posts a .docx or PDF of chapter 222, or the owner approves a legacy
+    .doc reader.'
+  why_relevant: The Department's rule on cost reimbursement for adult career and technical education and workforce training and re-training programs
+    of school administrative units; named for its subject by the Secretary of State's list.
+- id: me-doe-ae-hse
+  sha256: "571b187f17b1f3cc0723fef6065f67cd9a6b3db7bcb187f5fdd22a87210341c7"
+  url: https://www.maine.gov/doe/learning/adulted/hsequivalency
+  format: html
+  citation: 'Maine Department of Education, web page: High School Completion/HiSET™'
+  title: High School Completion/HiSET™
+  identity_text: High School Completion/HiSET™
+  doc_type: policy
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Department''s page on high school completion: that the HiSET replaces the GED in Maine, its five subtests, and that adult
+    high school diploma programs are awarded by the local school district.'
+- id: me-doe-ae-grants
+  sha256: "349e4472fd44cf0b693c942b68d86cfa9cfadcf11b3c299858085917372e918e"
+  url: https://www.maine.gov/doe/index.php/learning/adulted/grants
+  format: html
+  citation: 'Maine Department of Education, web page: Grants & Subsidy'
+  title: Grants & Subsidy
+  identity_text: Grants & Subsidy
+  doc_type: policy
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  tags:
+  - funding
+  - governance
+  recheck: monthly
+  why_relevant: The Department's page on the federal and State funds for adult education (the federally funded grants and their reports, the State-funded
+    College Transition grants and the State subsidies).
+- id: me-doe-ae-programs
+  sha256: "b80d64bf425fd9d7a38b05cdae2975e53a6de5dfd2c3dc57c6c1f8389563759f"
+  url: https://www.maine.gov/doe/learning/adulted/programs
+  format: html
+  citation: 'Maine Department of Education, web page: Adult Education Program Administration'
+  title: Adult Education Program Administration
+  identity_text: Adult Education Program Administration
+  doc_type: policy
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  - accountability
+  recheck: monthly
+  why_relevant: 'The Department''s page for program administrators: data collection, grants and State subsidy, policies and regulations, WIOA
+    resources and the MCCA guidance.'
+- id: me-doe-ae-stars
+  sha256: "b01514dbbda26a3542fa4b0e7cd118fade893d93b2fc0849b1517cc813d1a71a"
+  url: https://www.maine.gov/doe/index.php/learning/adulted/stars
+  format: html
+  citation: 'Maine Department of Education, web page: MaineSTARS'
+  title: MaineSTARS
+  identity_text: MaineSTARS
+  doc_type: policy
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  tags:
+  - accountability
+  recheck: monthly
+  why_relevant: 'The Department''s page on MaineSTARS, the adult education data reporting system: the intake form, and that programs adhere to
+    the definitions for each field and value.'
+- id: me-doe-ae-collegeandcareers
+  sha256: "69896ab206e3fe682eafdc9e9096e5208424993b5bdebce36586ffe50ee790e8"
+  url: https://www.maine.gov/doe/learning/adulted/collegeandcareers
+  format: html
+  citation: 'Maine Department of Education, web page: College & Careers'
+  title: College & Careers
+  identity_text: College & Careers
+  doc_type: policy
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: monthly
+  why_relevant: 'The Department''s page on Maine College and Career Access (MCCA) and WorkReady: the transition programs offered through local
+    adult education programs.'
+- id: me-doe-ae-acquisition
+  sha256: "3d46e04eba9f83a215df025a859746fa87158089ed6d3474bd34160c9effa3be"
+  url: https://www.maine.gov/doe/learning/adulted/acquisition
+  format: html
+  citation: 'Maine Department of Education, web page: English Language Acquisition'
+  title: English Language Acquisition
+  identity_text: English Language Acquisition
+  doc_type: policy
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  tags:
+  - english-language
+  recheck: monthly
+  why_relevant: The Department's page on English language acquisition programming, including integrated English language and civics education.
+- id: watch-me-plan-page
+  url: https://wioaplans.dol.gov/node/451991
+  format: html
+  citation: Maine 2024 plan page on the DOL State Plan Portal
+  title: Maine PYs 2024-2027 Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (17) held as 11 documents.'
+- id: watch-me-ae-landing
+  url: https://www.maine.gov/doe/learning/adulted
+  format: html
+  citation: 'Maine Department of Education, web page: Adult Education'
+  title: Adult Education
+  doc_type: procedure
+  jurisdiction: maine
+  issuing_body: Maine Department of Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The index of the Department's adult education section (its menu lists the section's pages). A new or changed link here is a new
+    or changed instrument.
+- id: watch-me-doe-rules-index
+  url: https://www.maine.gov/sos/rulemaking/agency-rules/department-education-and-state-board-education-rules
+  format: html
+  citation: Maine Secretary of State, Department of Education and State Board of Education rules
+  title: Department of Education and State Board of Education Rules
+  doc_type: procedure
+  jurisdiction: maine
+  issuing_body: Maine Department of Education (05-071; Maine Secretary of State, Bureau of Corporations, Elections and Commissions, rulemaking
+    page)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Secretary of State''s list of the Department''s rule chapters (05-071): a new, amended or repealed adult education chapter
+    shows here.'
+- id: watch-me-ch315-contents
+  url: http://www.mainelegislature.org/legis/statutes/20-A/title20-Ach315sec0.html
+  format: html
+  citation: 'Title 20-A, Chapter 315: Adult Education, section list'
+  title: 'Title 20-A, Chapter 315: ADULT EDUCATION'
+  doc_type: procedure
+  jurisdiction: maine
+  issuing_body: Maine Legislature (Maine Revised Statutes, published by the Office of the Revisor of Statutes)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Legislature''s section list of the adult education chapter (with its PDF and Word links): a new or repealed section shows
+    here.'
+- id: watch-me-title-20a-contents
+  url: http://www.mainelegislature.org/legis/statutes/20-A/title20-Ach0sec0.html
+  format: html
+  citation: Title 20-A, Education, contents
+  title: Title 20-A Contents
+  doc_type: procedure
+  jurisdiction: maine
+  issuing_body: Maine Legislature (Maine Revised Statutes, published by the Office of the Revisor of Statutes)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Legislature''s contents of Title 20-A, which the Department''s pages link as Maine Education Statutes: a new chapter on adult
+    education or high school equivalency shows here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Maine is PYs 2024-2027, a Unified Plan (plan node 451991, badge "Unified Plan"); the
+    portal''s home page maps 2016, 2018, 2020, 2022 and 2024 for Maine and no 2026 plan, so this is the newest the portal shows and the cycle
+    each document records is "PYs 2024-2027". Its 17 Title II nodes (the plan page printed their addresses; none was computed) are held as 11
+    documents: 468811, 469096, 490186, 490471, 490756, 491041, 491326, 491611, 491896 and 493321 one document each, and the seven nodes of the
+    forms (492181 certifications, 492466 assurances, 492751 authorizing or certifying representative, and 493036, 578641, 578926 and 579211 the
+    four questions of the Section 427 statement) merged into me-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/ (HTTP
+    200, 72,524 bytes; its bytes are not held) was requested once for the five states of wave 7 and the plan page https://wioaplans.dol.gov/node/451991
+    once. The portal''s footer prints a disclaimer (the site was produced with federal funds; links go to resources kept by outside organizations)
+    and no notice against copying.'
+- text: 'Hosts and requests (Maine): wioaplans.dol.gov 19 (the home page, the plan page and 17 nodes; the home page is counted in the Maine seed
+    only), www.maine.gov 17 (12 pages of the Department''s adult education section, the Secretary of State''s list of the Department''s rules,
+    and the four rule chapters), www.mainelegislature.org 3 (the contents of Title 20-A, the section list of chapter 315 and its PDF). Every request
+    was made once and answered HTTP 200; no host refused a request. The Department''s footer prints "Copyright 2026 All rights reserved. Maine.gov
+    Site Policies" and the Site Policies page (https://www.maine.gov/doe/sitepolicies, HTTP 200) lists the State''s web policies (privacy, security,
+    accessibility, link policy, photo use, content disclaimer) by title only, with none of their text and no notice against copying; the policy
+    pages themselves were not requested. The Secretary of State''s pages print no notice. The Legislature''s chapter PDF prints the Revisor''s
+    notice that "The State of Maine claims a copyright in its codified statutes" and requires a republication to include the disclaimer it quotes
+    ("All copyrights and other rights to statutory text are reserved by the State of Maine ... Refer to the Maine Revised Statutes Annotated and
+    supplements for certified text") and asks for one copy of any statutory publication; the notice is part of the held PDF text, so the disclaimer
+    travels with the document (owner decision recorded in the report: whether to send the Revisor the copy it requests).'
+- text: 'Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged; Section 427 is four question nodes in this plan); the
+    plan page is watched.'
+- text: 'Class (b), statutes: held, 20-A M.R.S. chapter 315, Adult Education (sections 8601 to 8613, the whole chapter, from the PDF the section
+    list prints). Not held: the Legislature''s Word copy of the chapter and the single-section pages the section list prints (the same text; the
+    PDF is held whole). Title 20-A''s contents (fetched) lists no other chapter on adult education, high school equivalency or literacy by title
+    (chapter 229 is dual enrolment career and technical education, chapter 313 career and technical education: corpus 1''s), so no statute on
+    HSE or on the education of adults in custody is held; none was found at an address a fetched page prints (Lift: the Department or the Legislature
+    prints one).'
+- text: 'Class (c), rules: held, chapters 221 (Adult Education Administrative Cost Reimbursement), 225 (High School Completion, the Secretary
+    of State''s list calls it Adult High School Completion Programs), 229 (Adult Education Fees) and 230 (Adult Education Program Requirements)
+    of 05-071 Department of Education, Word files whose addresses the Secretary of State''s list prints. Stub: chapter 222 (Adult Career and Technical
+    Education, and Workforce Training and Re-training, Cost Reimbursement), printed only as a legacy .doc (see its stub_reason). Not requested,
+    because not adult education by subject (the rest of the 05-071 list): chapter 127 (Instructional Program, Assessment, and Diploma Requirements)
+    is the general high school credit rule (boundary register row 5.3, left out under G13); chapters 231, 232 and 236 (vocational program funding,
+    secondary vocational programs, program evaluation) are corpus 1''s. The Department''s own "Policy & Legislation" page was not requested.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, six pages of the Department''s adult education section (High School
+    Completion/HiSET, Grants & Subsidy, Program Administration, MaineSTARS, College & Careers, English Language Acquisition), typed policy as
+    the pilot states type the Departments'' pages. Fetched and not held, because they describe the programs and state no requirement the held
+    statute and rules do not state: Literacy and Adult Basic Education (https://www.maine.gov/doe/learning/adulted/basic), WIOA (https://www.maine.gov/doe/learning/adulted/wioa;
+    it says the State Office awards AEFLA funds to local providers through a competitive bidding process), How to Request GED and HiSET Transcripts
+    (https://www.maine.gov/doe/learning/adulted/GEDtranscriptrequests; a pointer to DiplomaSender), Professional Learning (https://www.maine.gov/doe/index.php/learning/adulted/pd;
+    a pointer to a professional development portal and Schoology), all HTTP 200. Not requested: the providers list (https://www.maine.gov/doe/learning/adulted/providers:
+    a provider list, out by type), the contact page, the FY25 Data Fact Sheet PDF and the business journal article the landing page links (data
+    and news, not instruments), the newsroom, and the Schoology groups (mevl.schoology.com) where the pages say the MCCA guidance, the MaineSTARS
+    intake form and the technical assistance materials are kept: a learning platform whose groups no fetched page prints an address for (Lift:
+    the Department prints a public address for the guidance, the intake form and the policies and procedures its Grants & Subsidy page says it
+    drafts, or the owner supplies them; they are not stubs because no address is known). The HiSET vendor pages (hiset.org: Test at a Glance,
+    Prepare for the HiSET) and the federal addresses the pages link (lincs.ed.gov, dol.gov, aefla.ed.gov, ed.gov) are out by type or by host and
+    were not requested.'
+- text: 'Class (e), the Title II grant competition: the plan says the State awards Title II funds through a competitive, multi-year grant process
+    (node 468811) and the WIOA page says AEFLA funds are awarded through a competitive bidding process, but no fetched page prints an address
+    for the request for applications, so none is held and none is a stub (Lift: the Department prints an address for it, or the owner supplies
+    it). The Grants & Subsidy page is held as policy.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints
+    apart from it): item b (node 490471) shares runs of 11, 92 and 11 words with its prompt, item c (490756) one of 9, item d (491041) runs of
+    25 and 18, and the indicators (493321) one of 8; the other nodes that print a prompt share no run of 8 words, and the four nodes that print
+    no prompt apart from the heading (468811, 469096, 491326, 491611) have nothing to compare. Every answer is mirrored whole; no removal rule
+    was written.'
+- text: 'Reader defects: none met. The Department''s pages are read from their main block; the legislature''s PDF reads whole by the shared PDF
+    reader and the four Word rule chapters by the toolkit''s reader (none has a table, so there is no alt text to note).'

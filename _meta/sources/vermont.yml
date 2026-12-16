@@ -1,0 +1,355 @@
+# Vermont seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 7, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Vermont (PYs 2026-2027 (Mod), plan node 585421); the plan page printed the Title II node addresses. The brief's starting
+# addresses were leads: the Agency of Education's host refused the one request made to it (HTTP 403) and was not requested again, so the two Agency documents recorded as stubs are at the leads' addresses; the
+# Legislature's addresses (the section, the Title 16 index and the manual filed as testimony were leads; the chapter's section list was printed by the section's page). Every fetched address is recorded here, as an
+# entry, a stub, a watch entry or inside a left_out item. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: vt-title-ii-plan-b5b-i
+  sha256: "929fb2b7eb2546d210e173fba9f6bf0aba2d7a41179e70d6637ddec7937274d0"
+  url: https://wioaplans.dol.gov/node/600241
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition.
+- id: vt-title-ii-plan-b5b-ii
+  sha256: "b9c44c50d6a8cd5fe40721fbc045b1c9bdccd529df31d8660657bc7db09ab2ba"
+  url: https://wioaplans.dol.gov/node/600526
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: vt-title-ii-plan-a
+  sha256: "6156b355b96616b0549b26538ffe2332acd007adb1335418601472be36ceb8df"
+  url: https://wioaplans.dol.gov/node/614776
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: vt-title-ii-plan-b
+  sha256: "cc5112559e70460004c4d740f22c8ec853922ebbd42ddb36aabf157853c5b971"
+  url: https://wioaplans.dol.gov/node/615061
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: vt-title-ii-plan-c
+  sha256: "a9e6e8c8421d8b42d3eb40529ce5e9fff69212046636865f46a98e0490c634d5"
+  url: https://wioaplans.dol.gov/node/615346
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: vt-title-ii-plan-d
+  sha256: "66b83c4d2ab5dbd7732cce20214e58bd646212a686bd72a1bbd480a16c1402d1"
+  url: https://wioaplans.dol.gov/node/615631
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: vt-title-ii-plan-e1
+  sha256: "f7758a20b6b725c625027f5cebaa130f4bdbf6b17a6c034ef4c90ecfa7deb3ee"
+  url: https://wioaplans.dol.gov/node/615916
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: vt-title-ii-plan-e2
+  sha256: "84a47e70d2adb68a74593107630138ed91959d0377d2398599ee2efab69071b0"
+  url: https://wioaplans.dol.gov/node/616201
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: vt-title-ii-plan-f
+  sha256: "c4de00d542595b764c2f13b4d9ad1c368d8403805b272e4434bb99fb7de45d54"
+  url: https://wioaplans.dol.gov/node/616486
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: vt-title-ii-plan-forms
+  sha256: "20373c13158d1b462e957413b32b46ccd9500eedc0aabfcd4301472d70c2b9c1"
+  url: https://wioaplans.dol.gov/node/616771
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617056
+  - https://wioaplans.dol.gov/node/617341
+  - https://wioaplans.dol.gov/node/617626
+  - https://wioaplans.dol.gov/node/617911
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616771, 617056,
+    617341, 617626, 617911.'
+- id: vt-title-ii-plan-indicators
+  sha256: "97793da4c110be510488b63edee6605b040d332835abe7b70f9c20e0de84c81b"
+  url: https://wioaplans.dol.gov/node/618196
+  format: html
+  citation: Vermont WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Vermont PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: vt-vsa-16-945
+  sha256: "7af559410558525b71d0438d813f6adc6251e1b399d7ab16f3ff7bd57005f1b2"
+  url: https://legislature.vermont.gov/statutes/section/16/023/00945
+  format: html
+  citation: 16 V.S.A. § 945
+  title: 16 V.S.A. § 945, Adult education and secondary credential program
+  identity_text: § 945. Adult education and secondary credential program
+  doc_type: statute
+  jurisdiction: vermont
+  issuing_body: Vermont General Assembly (Vermont Statutes Online)
+  tags:
+  - adult-diploma
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  - governance
+  recheck: monthly
+  why_relevant: The statute that has the Secretary maintain the Adult Diploma Program and the GED program for Vermont residents at least 16 years
+    of age who have no high school diploma and are not enrolled, and permits additional programs for adult students with the lowest literacy skills.
+- id: vt-aoe-adp-pilot-policy-manual
+  sha256: "27931b596f8619ff68791c081b602bea03759f554688af44e5980159f2985f33"
+  url: https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Commerce/Bills/S.313/Witness%20Documents/S.313~Michelle%20Faust~Follow%20up%20Testimony,%20Pilot%20Policy%20Manual~4-17-2026.pdf
+  format: pdf
+  citation: Vermont Agency of Education, Adult Education and Literacy Adult Diploma Program Pilot Policy Manual (revised March 13, 2026)
+  title: Adult Education and Literacy Adult Diploma Program Pilot Policy Manual
+  identity_text: ADULT DIPLOMA PROGRAM PILOT POLICY MANUAL
+  doc_type: procedure
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education, Education Programs Division (the manual's cover); posted by the Vermont General Assembly (House Commerce
+    workgroup) as a witness document
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  - providers
+  - accountability
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Agency''s policy manual for the Adult Diploma Program pilot: definitions, intake, required components, graduation requirements
+    and agreements, transcripts, the assessment menu, roles of the Agency, providers and participating high schools, reporting and funding.'
+- id: vt-aoe-distance-education-proxy-hours-fy24
+  url: https://education.vermont.gov/documents/fy24-ael-distance-education-proxy-hours-guidelines
+  format: html
+  citation: Vermont Agency of Education, FY24 AEL Distance Education Proxy Hours Guidelines
+  title: FY24 AEL Distance Education Proxy Hours Guidelines
+  doc_type: procedure
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education
+  tags:
+  - accountability
+  - providers
+  stub: true
+  stub_reason: 'The host education.vermont.gov refused this corpus''s fetcher: the one request this build made to it (https://education.vermont.gov/student-learning/adult-education/initiatives-and-resources,
+    a lead) answered HTTP 403 on 2026-12-15 UTC, so by the brief this build stopped on the host and did not request this address (a search lead,
+    whose title is the lead''s and was not read). Lift: the owner rules that the Agency''s host may be fetched, or the Agency confirms how it
+    wants an automated reader to reach its documents.'
+  why_relevant: 'The Agency''s guidelines on counting distance education proxy hours for adult education and literacy providers (the lead names
+    it FY24, so it may be an old edition: held only if the Agency''s page links it as current).'
+- id: vt-aoe-assessment-blueprint-comparison-guide
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-ael-assessment-blueprint-comparison-guide.pdf
+  format: pdf
+  citation: Vermont Agency of Education, AEL Assessment Blueprint Comparison Guide
+  title: AEL Assessment Blueprint Comparison Guide
+  doc_type: procedure
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education
+  tags:
+  - accountability
+  stub: true
+  stub_reason: 'The host education.vermont.gov refused this corpus''s fetcher: the one request this build made to it (https://education.vermont.gov/student-learning/adult-education/initiatives-and-resources,
+    a lead) answered HTTP 403 on 2026-12-15 UTC, so by the brief this build stopped on the host and did not request this address (a search lead,
+    whose title is the lead''s and was not read). Lift: the owner rules that the Agency''s host may be fetched, or the Agency confirms how it
+    wants an automated reader to reach its documents.'
+  why_relevant: The Agency's guide comparing the blueprints of the assessments adult education and literacy providers use (title as the search
+    lead gave it).
+- id: watch-vt-plan-page
+  url: https://wioaplans.dol.gov/node/585421
+  format: html
+  citation: Vermont 2026 plan page on the DOL State Plan Portal
+  title: Vermont PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: vermont
+  issuing_body: Vermont Agency of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+- id: watch-vt-vsa-chapter-23
+  url: https://legislature.vermont.gov/statutes/chapter/16/023
+  format: html
+  citation: The Vermont Statutes Online, Title 16 chapter 23 (Courses of Study), section list
+  title: 'Chapter 023 : Courses of Study'
+  doc_type: procedure
+  jurisdiction: vermont
+  issuing_body: Vermont General Assembly (Vermont Statutes Online)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Legislature''s list of the sections of Title 16 chapter 23, which holds the adult education section 945: a new, amended or
+    repealed section shows here.'
+- id: watch-vt-vsa-title-16
+  url: https://legislature.vermont.gov/statutes/title/16
+  format: html
+  citation: The Vermont Statutes Online, Title 16 (Education), chapter list
+  title: 'Title 16 : Education'
+  doc_type: procedure
+  jurisdiction: vermont
+  issuing_body: Vermont General Assembly (Vermont Statutes Online)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Legislature''s list of the chapters of Title 16: a new chapter on adult education or high school equivalency shows here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Vermont is PYs 2026-2027 (Mod), a Combined Plan (plan node 585421, badge "Combined");
+    the portal''s home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for Vermont, so this is the newest the portal shows and the cycle each
+    document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11
+    documents: 600241, 600526, 614776, 615061, 615346, 615631, 615916, 616201, 616486 and 618196 one document each, and the five nodes of the
+    forms (616771 certifications, 617056 assurances, 617341 authorizing or certifying representative, 617626 and 617911 the Section 427 statement
+    and its "Compliance can be found on the following page(s) of the application" pointer) merged into vt-title-ii-plan-forms. The portal''s home
+    page https://wioaplans.dol.gov/ was requested once for the five states of wave 7 (it is recorded in the Maine seed; its bytes are not held)
+    and the plan page https://wioaplans.dol.gov/node/585421 once.'
+- text: 'Hosts and requests (Vermont): wioaplans.dol.gov 16 (the plan page and 15 nodes; the home page is counted in the Maine seed), legislature.vermont.gov
+    4 (the Title 16 index, section 945, the section list of chapter 23 and the manual filed as testimony), education.vermont.gov 1. Every request
+    to the portal and to the Legislature was made once and answered HTTP 200. The Legislature''s pages print "Copyright 2026 State of Vermont.
+    All rights reserved." and a "Disclaimers" link (not requested), and each statute page prints above the section "The Vermont Statutes Online
+    is an unofficial copy of the Vermont Statutes Annotated that is provided as a convenience"; none is a notice against copying, and the unofficial-copy
+    note is the Legislature''s about its site, so the document''s notes quote it. The one request to the Agency of Education, https://education.vermont.gov/student-learning/adult-education/initiatives-and-resources
+    (the Adult Education and Literacy initiatives and resources page, a lead), answered HTTP 403 ("Refused"; the fetcher raised the refusal and
+    its curl transport was not used, since no challenge was reported). Corpus 1 fetched 140 pages of this host without a refusal, so the refusal
+    is new; this build stopped on the host at once, as the brief directs, and nothing more was requested from it. The body of the 403 is not held.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, 16 V.S.A. section 945 (Adult education and secondary credential program: the Adult Diploma Program, the GED
+    program for residents at least 16 years of age, and additional programs for adult students), the one adult education section the Legislature''s
+    section list of chapter 23 (Courses of Study, fetched) prints. The list''s other sections are flexible pathways (941, 942, 944 dual enrollment,
+    946 and 947 early college, 948 virtual learning), K-12 courses and driver education: not adult education by subject (boundary register row
+    5.3, left out under G13); 943 is repealed. Chapter 37 (Career Technical Education) is corpus 1''s. The Title 16 index (fetched) lists chapters
+    only by title and none other is adult education by title; the lead for chapter 1 (the definitions chapter, which the lead says holds the adult
+    education definition) and for chapter 37 were not requested (Lift: a later pass requests the Legislature''s page for chapter 1), and no statute on the education of adults in custody has an address a fetched
+    page prints (Lift: the Legislature''s page for it is named).'
+- text: 'Class (c), rules: none held. The State Board of Education''s rules have no address a fetched page prints: the Legislature''s section
+    page links only "State Agency Rules at Lexis/Nexis" (http://www.lexisnexis.com/hottopics/codeofvtrules/), a commercial host that is not an
+    official rules publisher and was not requested; the leads found none. Lift: the Secretary of State or the Board prints an address for its
+    rules on the Adult Diploma Program and the GED.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, the Agency''s Adult Education and Literacy Adult Diploma Program
+    Pilot Policy Manual (42 pages, revised March 13, 2026), from the copy the Legislature''s House Commerce workgroup posted as a witness document
+    on S.313 (the lead''s address, which is the entry vt-aoe-adp-pilot-policy-manual''s url; HTTP 200, 761,897 bytes); the Agency''s own posting
+    could not be fetched, so whether a later edition exists there is not known. Stubs on the Agency''s host that refused: the FY24 AEL distance
+    education proxy hours guidelines (the lead says it is an old edition) and the AEL assessment blueprint comparison guide. Not requested (the
+    same host, leads only): the AEL full range of services page, the Adult Diploma Program FAQ (a class the owner''s G3 default leaves out), the
+    ADP versus HSCP comparison chart and the memo on the repeal of the High School Completion Program for the FY25 transition year (about a program
+    that was repealed), and the adult education initiatives page and its node address (https://education.vermont.gov/node/253). The initiatives
+    and resources page, which the lead says lists the AEL grant conditions, the policy manual and the assessment manual, answered 403: the Agency''s
+    policy manual, assessment manual and grant conditions are known only from that lead and are not stubs because no address for them is known
+    (Lift: the owner rules that the Agency''s host may be fetched, or the Agency confirms how it wants an automated reader to reach them).'
+- text: 'Class (e), the Title II grant competition: none found at an address a fetched page prints (the leads found none; the Agency''s initiatives
+    and resources page, which the lead says lists the grant conditions, refused). Lift: as for class (d).'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints
+    apart from it): item d (node 615631) shares runs of 8, 9 and 17 words with its prompt and the Section 427 statement (617626) one of 8; the
+    other nodes that print a prompt share no run of 8 words, and the four nodes that print no prompt apart from the heading (600241, 600526, 615916,
+    616201) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The Legislature''s section page is read from its main block by the shared HTML reader and the manual by the
+    shared PDF reader.'
