@@ -47,16 +47,31 @@ def test_every_stub_names_what_would_lift_it_and_has_an_issuing_body_and_no_docu
             assert not (ROOT / "_meta" / "snapshots" / f"{e['id']}.txt").exists(), e["id"]
 
 
-def test_only_the_plan_is_held_and_nothing_from_a_host_that_prints_a_notice_has_a_snapshot_or_a_document():
-    """The notices rule: ed.sc.gov (the User Agreement forbids copying) and www.scstatehouse.gov (the Disclaimer says personal, not commercial, uses)."""
+def test_the_plan_the_code_chapter_and_two_regulations_are_held_and_nothing_from_the_department_of_educations_hosts_has_a_snapshot_or_a_document():
+    """The Department of Education's User Agreement forbids copying its materials: not decided, so ed.sc.gov is stubbed. The Legislature's disclaimer ("personal, not commercial, uses") is
+    covered by the owner's ruling of 2026-12-15 for statutes and rules: the Code chapter and the regulations are held and the sentence is printed in their notes."""
     held = [e for e in ENTRIES if not e.get("stub") and not e.get("watch_only")]
-    assert {e["doc_type"] for e in held} == {"title_ii_plan"}
-    assert all(e["url"].startswith("https://wioaplans.dol.gov/") for e in held)
+    assert {e["doc_type"] for e in held} == {"title_ii_plan", "statute", "rule"}
+    assert sorted(e["id"] for e in held if e["doc_type"] != "title_ii_plan") == ["sc-code-59-43", "sc-reg-43-237-1", "sc-reg-43-259"]
+    assert all(e["url"].startswith(("https://wioaplans.dol.gov/", "https://www.scstatehouse.gov/")) for e in held)
     for e in ENTRIES:
-        if any(h in e["url"] for h in ("ed.sc.gov", "scstatehouse.gov")):
+        if "ed.sc.gov" in e["url"]:
             assert e.get("stub"), e["id"]
             assert not list(SNAP.glob(f"{e['id']}.*")), e["id"]
             assert not list(ROOT.glob(f"*/south-carolina/{e['id']}.md")), e["id"]
+        if "scstatehouse.gov" in e["url"]:
+            assert not e.get("stub") and "stub_reason" not in e, e["id"]
+            assert (SNAP / f"{e['id']}.txt").is_file() and list(ROOT.glob(f"*/south-carolina/{e['id']}.md")), e["id"]
+
+
+def test_the_two_regulations_are_slices_of_the_chapter_file_and_the_unsure_ones_are_left_out_with_the_reason():
+    regs = {e["id"]: e for e in ENTRIES if e["id"].startswith("sc-reg-")}
+    assert set(regs) == {"sc-reg-43-237-1", "sc-reg-43-259"}
+    assert all(e["slice"]["section_start"].startswith(e["citation"].split()[3].replace("-", "–")) for e in regs.values())
+    left_out = " ".join(" ".join(x["text"].split()) for x in SEED["left_out"])
+    for number in ("43-229", "43-234", "43-265"):
+        assert number in left_out
+    assert "none is held, because its subject is not adult education or high school equivalency" in left_out
 
 
 def test_every_stub_quotes_the_words_the_host_printed_and_names_the_lift():
@@ -64,8 +79,6 @@ def test_every_stub_quotes_the_words_the_host_printed_and_names_the_lift():
         if not e.get("stub"):
             continue
         reason = e["stub_reason"]
-        if "scstatehouse.gov" in e["url"]:
-            assert "intended for personal, not commercial, uses" in reason, e["id"]
-        else:
-            assert "You may not modify, copy, reproduce, republish, upload, post, transmit or distribute" in reason, e["id"]
+        assert "ed.sc.gov" in e["url"], e["id"]
+        assert "You may not modify, copy, reproduce, republish, upload, post, transmit or distribute" in reason, e["id"]
         assert "Lift:" in reason, e["id"]

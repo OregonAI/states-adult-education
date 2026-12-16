@@ -2,7 +2,9 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
 # Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): South Carolina's plan page and its 15 Title II nodes; the leads for this pass, each requested once
 # (the Department's and the Office's pages, the Legislature's Code and Regulations files, the State Board's index, the grant pages) and the two notice pages. South Carolina's newest plan in the portal is
-# PYs 2026-2027 (Mod), a Combined plan, node 585396. Two hosts print notices that stop this corpus holding their text (see the first left_out item): only the plan is held. No drift run was made.
+# PYs 2026-2027 (Mod), a Combined plan, node 585396. Two hosts print notices (see the first left_out item). The Department of Education's is not decided: its instruments stay stubs. The General Assembly's site
+# (www.scstatehouse.gov) prints "This information is intended for personal, not commercial, uses."; by the owner's ruling of 2026-12-15 (statutes and rules are held where a site prints a reuse notice)
+# the Code chapter and the two regulations are held, and the sentence is printed in each document's curator notes. Two requests were made on 2026-12-16 for them (the chapter page and the chapter file, once each; the file's two cuts share one snapshot). No drift run was made.
 sources:
 - id: sc-title-ii-plan-b5b-i
   sha256: "6b1e825bd4e69e920400ee4103229f6e633495dfa866577e03182f5cebea4fc0"
@@ -199,6 +201,7 @@ sources:
   recheck: quarterly
   why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
 - id: sc-code-59-43
+  sha256: "09b0d1974f701b2754b178cb689bbc7072486446d4bc7b749fd6c8f401657dd1"
   url: https://www.scstatehouse.gov/code/t59c043.php
   format: html
   citation: S.C. Code Ann. Title 59, Chapter 43 (Adult Education Generally)
@@ -206,11 +209,6 @@ sources:
   doc_type: statute
   jurisdiction: south-carolina
   issuing_body: South Carolina General Assembly
-  stub: true
-  stub_reason: 'Not held: the page was read to see whether it could be held, and its footer links a Disclaimer. The Legislative Services
-    Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer of every page of the site) prints:
-    ''This information is intended for personal, not commercial, uses.'' (a non-commercial limit). Lift: the Agency''s written permission
-    or the owner''s ruling that the Code of Laws and the Code of Regulations, which are public law, are held despite the notice.'
   tags:
   - governance
   - funding
@@ -218,54 +216,53 @@ sources:
   - hse
   recheck: annually
   why_relevant: 'The chapter of the Code of Laws on adult education: the powers of a district board of trustees, the powers and duties
-    of the State Board of Education over adult education, high school equivalency diploma tests (59-43-25) and funding (59-43-30). Stubbed
-    under the notices rule.'
+    of the State Board of Education over adult education, high school equivalency diploma tests (59-43-25) and funding (59-43-30). Held
+    under the owner''s ruling of 2026-12-15: the Legislative Services Agency''s disclaimer sentence is printed in the document''s curator
+    notes.'
 - id: sc-reg-43-237-1
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
   url: https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf#page=102
   format: pdf
   citation: S.C. Code Regs. 43-237.1 (Adult Education Program)
   title: S.C. Code Regs. 43-237.1 Adult Education Program
+  slice:
+    section_start: 43–237.1. Adult Education Program.
+    section_end_before: 43–238. Health Education Requirements.
   doc_type: rule
   jurisdiction: south-carolina
   issuing_body: South Carolina State Board of Education
-  stub: true
-  stub_reason: 'Not held: the chapter file (174 pages, the State Board of Education''s Chapter 43) was read to see whether it could
-    be held. The Legislative Services Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer
-    of every page of the site) prints: ''This information is intended for personal, not commercial, uses.'' (a non-commercial limit).
-    Lift: the Agency''s written permission or the owner''s ruling that the Code of Laws and the Code of Regulations, which are public
-    law, are held despite the notice.'
   tags:
   - governance
   - providers
   - learner-eligibility
   - hse
   recheck: annually
-  why_relevant: The State Board regulation that sets out the program of adult education (its purpose, who is served and how programs
-    are run), last amended June 27, 2014 per the State Board's index. It is a section of the chapter file, which would have been held
-    as a slice. Stubbed under the notices rule.
+  why_relevant: 'The State Board regulation that sets out the program of adult education (its purpose, who is served and how programs
+    are run), last amended June 27, 2014 per the State Board''s index and the regulation''s own history note. It is one regulation cut
+    from the Legislature''s 174-page chapter file. Held under the owner''s ruling of 2026-12-15: the Legislative Services Agency''s
+    disclaimer sentence is printed in the document''s curator notes.'
 - id: sc-reg-43-259
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
   url: https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf#page=132
   format: pdf
   citation: S.C. Code Regs. 43-259 (Adult Education)
   title: S.C. Code Regs. 43-259 Adult Education
+  slice:
+    section_start: 43–259. Adult Education.
+    section_end_before: 43–260. Repealed by State Register Volume 39, Issue No. 6, Doc. No. 4532, eff June
   doc_type: rule
   jurisdiction: south-carolina
   issuing_body: South Carolina State Board of Education
-  stub: true
-  stub_reason: 'Not held: the chapter file (174 pages, the State Board of Education''s Chapter 43) was read to see whether it could
-    be held. The Legislative Services Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer
-    of every page of the site) prints: ''This information is intended for personal, not commercial, uses.'' (a non-commercial limit).
-    Lift: the Agency''s written permission or the owner''s ruling that the Code of Laws and the Code of Regulations, which are public
-    law, are held despite the notice.'
   tags:
   - adult-diploma
   - hse
   - learner-eligibility
   - standards-instruction
   recheck: annually
-  why_relevant: 'The State Board regulation on adult education: the high school diploma an adult education program may award, its approval
-    by the Department and the credit it grants, and the high school equivalency (GED) program. It is a section of the chapter file,
-    which would have been held as a slice. Stubbed under the notices rule.'
+  why_relevant: 'The State Board regulation on adult education: the state high school equivalency diploma (eligibility, passing scores,
+    testing and application) and the adult education high school diploma program (graduation requirements, course credit, approved
+    programs and the granting of credit). It is one regulation cut from the Legislature''s 174-page chapter file. Held under the owner''s
+    ruling of 2026-12-15: the Legislative Services Agency''s disclaimer sentence is printed in the document''s curator notes.'
 - id: sc-oae-guidelines-regulations
   url: https://adulted.ed.sc.gov/about/guidelines-and-regulations
   format: html
@@ -378,24 +375,24 @@ sources:
   why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for
     a newer plan or modification.
 left_out:
-- text: 'NOTICES. Two hosts of South Carolina print a notice that stops this corpus from holding their text, and no document from either
-    is held and no snapshot of either is committed (the instruments are the stubs above, with the printed words quoted). (1) The Department
-    of Education (ed.sc.gov, www.ed.sc.gov, adulted.ed.sc.gov): The Department of Education''s User Agreement and Terms of Service (https://ed.sc.gov/privacy-legal/,
-    linked from the footer of every page of its sites) prints: ''You may not modify, copy, reproduce, republish, upload, post, transmit
-    or distribute in any way any material from our Site including code and software. Requests for permission to reproduce or distribute
-    materials found on the Site should be sent to: Office of General Counsel''. The Terms also print that ''Materials published on the
-    Site are protected by copyright, trademarks, and other intellectual property laws.'' Lift: the Department''s written permission
-    (the Terms name its Office of General Counsel for requests) or the owner''s ruling that a state agency''s public policy documents
-    are held despite the notice. (2) The General Assembly''s site (www.scstatehouse.gov): The Legislative Services Agency''s Disclaimer
-    page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer of every page of the site) prints: ''This information
-    is intended for personal, not commercial, uses.'' (a non-commercial limit). Lift: the Agency''s written permission or the owner''s
-    ruling that the Code of Laws and the Code of Regulations, which are public law, are held despite the notice. The order of events
-    matters and is disclosed: the first page of each host printed no notice itself, only a footer link (''Privacy / Legal'' for the
-    Department; ''Disclaimer * Policies'' for the Agency); this pass requested those pages'' linked documents before it requested the
-    notice pages, so it made more requests to both hosts than a stop on the first sight of a notice would have (34 requests in all this
-    state, 18 of them to the two host groups, ed.sc.gov with adulted.ed.sc.gov (six of the 18 at adulted.ed.sc.gov) and www.scstatehouse.gov; counted below). Two of the 18, the 2025-30 request for proposals and the IELCE subgrant page, were requested after the Department''s Terms page had been fetched (three and seventeen seconds later) but before its text had been read, a lapse of the notices rule; nothing from them is committed. Nothing from them is in the repository except the quoted words and the addresses;
-    the fetched bytes were kept in a scratch folder only and deleted. Owner decision: whether public law and a state agency''s public
-    policy documents are held despite such notices (the notices rule, as written, says no).'
+- text: 'NOTICES. Two hosts of South Carolina print a notice. (1) The Department of Education (ed.sc.gov, www.ed.sc.gov, adulted.ed.sc.gov): the Department''s User Agreement
+    and Terms of Service (https://ed.sc.gov/privacy-legal/, linked from the footer of every page of its sites) prints: ''You may not modify, copy, reproduce, republish, upload,
+    post, transmit or distribute in any way any material from our Site including code and software. Requests for permission to reproduce or distribute materials found on the
+    Site should be sent to: Office of General Counsel''. The Terms also print that ''Materials published on the Site are protected by copyright, trademarks, and other intellectual
+    property laws.'' That is a prohibition on copying the Department''s documents, and it is NOT decided (the owner''s ruling of 2026-12-15 covers statutes and rules, not agency
+    documents): no document from the Department''s hosts is held, no snapshot of one is committed, and its instruments are the stubs above, with the printed words quoted. Lift: the
+    Department''s written permission (the Terms name its Office of General Counsel for requests) or the owner''s ruling that a state agency''s public policy documents are held
+    despite the notice. (2) The General Assembly''s site (www.scstatehouse.gov): the Legislative Services Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php,
+    linked from the footer of every page of the site, read 2026-12-15) prints: ''This information is intended for personal, not commercial, uses.'' By the owner''s ruling of
+    2026-12-15 (statutes and rules are held even where the official site prints a general reuse notice, and the state''s own notice is printed on the document), the Code of Laws
+    chapter and the two State Board regulations are held, and the curator notes of each print that sentence, name the disclaimer page, and say that the document''s own source (the
+    Code page links the disclaimer in its footer; the chapter PDF) does not print it. The order of events in the first pass matters and is disclosed: the first page of each host
+    printed no notice itself, only a footer link (''Privacy / Legal'' for the Department; ''Disclaimer * Policies'' for the Agency); that pass requested those pages'' linked documents
+    before it requested the notice pages, so it made more requests to both hosts than a stop on the first sight of a notice would have (34 requests in all this state, 18 of them to the
+    two host groups, ed.sc.gov with adulted.ed.sc.gov (six of the 18 at adulted.ed.sc.gov) and www.scstatehouse.gov; counted below). Two of the 18, the 2025-30 request for proposals
+    and the IELCE subgrant page, were requested after the Department''s Terms page had been fetched (three and seventeen seconds later) but before its text had been read, a lapse of the
+    notices rule; nothing from them is committed. The first pass kept its fetched bytes in a scratch folder only and deleted them. Not decided, and not touched: agency documents whose
+    terms forbid copying (ed.sc.gov), and sites that ask not to be scraped.'
 - text: 'Requests this state made, besides every address entered above (an entry, a stub or a watch entry), with HTTP status; every
     one answered 200 and none was refused or challenged: https://wioaplans.dol.gov/ (the portal home page, fetched once for the five
     states of this wave and recorded in alabama.yml: its settings JSON maps each jurisdiction and plan year to a plan node; South Carolina''s
@@ -406,7 +403,7 @@ left_out:
     address in the page''s bytes); https://ed.sc.gov/state-board/state-board-of-education-regulations (a lead: the State Board''s index
     of regulations, which prints each regulation''s number, title and amendment date and an address in the Legislature''s chapter file
     for each; its two rows on adult education, 43-237.1 and 43-259, are the rule stubs above); https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf
-    (the chapter file the index''s addresses lead to: 174 pages, 502,164 bytes; not held, see the notice); https://www.scstatehouse.gov/regs/2566.doc,
+    (the chapter file the index''s addresses lead to: 174 pages, 502,164 bytes; first requested on 2026-12-16 UTC in the first pass and not kept, then requested once more the same day and held as the source of the two regulations, see the notice); https://www.scstatehouse.gov/regs/2566.doc,
     https://www.scstatehouse.gov/regs/2942.DOC and https://www.scstatehouse.gov/regs/2138.DOC (leads: legacy Word files, each a past
     amendment of Regulation 43-259 Graduation Requirements, effective 2002, 2006 and 1997, as the files'' own headers print; old editions
     of a regulation that is not the adult education regulation, in a format this corpus does not read; not held); https://www.scstatehouse.gov/disclaimer.php
@@ -432,13 +429,21 @@ left_out:
     Adult Education pages (the Learner, Partner and Practitioner sections, Mission and Vision, Locations and Services, Events Calendar,
     Career Readiness Credentials, Instructional Resources, Professional Development Opportunities), whose addresses the fetched pages
     print as relative links.'
-- text: 'Regulations 43-229 (Defined Program for the Palmetto Unified School District), 43-234 (Defined Program, Grades 9-12 and Graduation
-    Requirements) and 43-265 (Parenting/Family Literacy) are in the same chapter file and are cited by the adult education pages or
-    concern family literacy; they are regulations of the K-12 program and are not stubbed as adult education instruments (43-234 is
-    cited by Regulation 43-259 for the credit of adult education diploma courses). Owner decision: whether they are in scope.'
+- text: 'Second pass, 2026-12-16 UTC, for the owner''s ruling of 2026-12-15: two requests through the Fetcher, one each, both HTTP 200 (www.scstatehouse.gov): the Code chapter page
+    of the entry sc-code-59-43 (24,765 bytes; the host redirected the address to its form without the .php) and the chapter file https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf
+    (502,164 bytes). Their bytes are the snapshots of sc-code-59-43 and, as one file, of sc-reg-43-237-1 and sc-reg-43-259 (the second regulation''s address, the same file at another page,
+    was not requested again). The disclaimer page was not requested again: its sentence is the one recorded above.'
+- text: 'Regulations 43-229 (Defined Program for the Palmetto Unified School District (PUSD)), 43-234 (Defined Program, Grades 9-12 and Graduation Requirements) and 43-265 (Parenting/Family
+    Literacy) are in the same chapter file; each was read there on 2026-12-16 (no further request) and none is held, because its subject is not adult education or high school equivalency under
+    docs/spec.md Scope. 43-229 is the defined program of one school district (PUSD, the schools of the Department of Juvenile Justice''s district): its subject is that district''s K-12 program
+    and its early-childhood and instructional-day rules; it has a part on the district''s adult education program and on high school equivalency for its 17-to-21-year-old students, which is a
+    provision of a district program and not a rule of adult education (a slice of that part would be an owner decision). 43-234 sets the K-12 graduation requirements; it mentions adult
+    education only to let an adult education program grant the credit (Regulation 43-259 cites it for that). 43-265 requires every school district to run a parenting or family literacy program
+    for the parents of children from birth to five, to strengthen parent involvement and school readiness; adult literacy is one of its four goals and its definition of family literacy
+    follows the federal Act, so it is the closest of the three (an owner decision if the analyst should have it).'
 - text: 'Done-check classes for South Carolina: (a) Title II plan items: held, 11 documents from 15 Title II nodes of the Combined State
     Plan for PYs 2026-2027 (Mod), node 585396, the newest the portal shows (G9); the forms are merged from 5 nodes (G4). (b) Statute:
-    stubbed, Title 59 chapter 43 (notice). (c) Rules: stubbed, 43-237.1 and 43-259 (notice). (d) Agency policy: stubbed, the Guidelines
+    held, Title 59 chapter 43 (the Legislature''s notice is printed in its curator notes). (c) Rules: held, 43-237.1 and 43-259 (the same notice; cut from the chapter file). (d) Agency policy: stubbed, the Guidelines
     and Regulations page, the HSD approval page and the GED page (notice); the Adult Education Assessment Policy, which the guidelines
     page says is approved annually by the federal Office of Career, Technical, and Adult Education, was not found at an address (the
     resource lists load by script). (e) Grant competition: stubbed, the 2025-30 AEFLA request for proposals (notice).'
