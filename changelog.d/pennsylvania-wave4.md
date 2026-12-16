@@ -1,0 +1,3 @@
+type: Added
+
+Pennsylvania: the seed list (`_meta/sources/pennsylvania.yml`: 59 entries, 54 documents, 1 stub, 4 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (15 nodes, the forms merged), the Pennsylvania Adult and Family Literacy Education Act (Act 143 of 1986), the Division of Adult Education's guidelines, 19 policy manual sections, monitoring and quality documents and pages, and 12 documents of the grant competitions in force. 22 Pa. Code section 4.72 is a stub: its host prints a notice against reproduction for profit. `src/states/pennsylvania.py` is new (`docs/research/pennsylvania-adult-education-and-sources.md`).

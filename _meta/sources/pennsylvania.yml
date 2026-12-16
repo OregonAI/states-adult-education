@@ -1,0 +1,1117 @@
+# Pennsylvania seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 4, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Pennsylvania (PYs 2026-2027 (Mod), plan node 585381); the plan page printed the Title II node addresses. The Department's two pages
+# were the brief's starting addresses and the chapter 4 table of contents of the Pennsylvania Code was corpus 1's lead; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: pa-title-ii-plan-b5b-i
+  sha256: "7b74c56643346d98bf32eaa1e28851afb312465431cf4ed1ce58500fa4df6deb"
+  url: https://wioaplans.dol.gov/node/600201
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: The PDE Division of Adult Education conducts full and open competitions to distribute Title II funds. The competition for Section
+    243 funds is held separately from the competition for Section 231 and 225 funds. The next competition for Section 243 funds will
+    be held in spring 2026. The next competition for Section 231 and 225 funds will be held in spring 2027.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: pa-title-ii-plan-b5b-ii
+  sha256: "1998a6ff08fddee11afa817bb7e6dc4cd9173c33d325e1cc1283b7ce597e451d"
+  url: https://wioaplans.dol.gov/node/600486
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: PDE has policies, procedures, and guidelines in place to ensure that all eligible providers have direct and equal access to
+    apply and compete for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin, the Commonwealth’s
+    official gazette for information and rulemaking. Once the notice is published, all grant information is posted to the PDE website
+    on the Division of Adult Education Grant Competitions webpage, which is accessible to the public. The division creates a grant competition
+    information video with closed captions, which is available to the public on YouTube. Policies established by PDE’s Communications
+    Office ensure the accessibility of all grant-related documents that are posted to the website. The Division of Adult Education conducts
+    its grant competitions through its eGrants system. Through this system all eligible providers have access to the same grant application
+    for each project being competed. A PDF of the content of the grant, including the content of Help Buttons, is posted on the Division
+    of Adult Education Grant Competitions webpage, so that all interested parties can review it prior to accessing eGrants.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: pa-title-ii-plan-a
+  sha256: "7f23cc7f29c35cd29bb3168d970c555101ee39c5de282937f51786e3c4140b6a"
+  url: https://wioaplans.dol.gov/node/614736
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: Pennsylvania’s content standards for adult education are in full alignment with State-adopted challenging academic contents
+    standards. The Pennsylvania State Board of Education adopted the Pennsylvania Core Standards in November 2013. The standards went
+    into effect March 1, 2014. PDE, Division of Adult Education began formal Statewide implementation of the College and Career Readiness
+    Standards for Adult Education (CCRS) during PY 2014-15. Prior to implementation of the CCRS, Division of Adult Education staff completed
+    a crosswalk of the CCRS to the Pennsylvania Core Standards. All items included in the CCRS are also in the Pennsylvania Core Standards;
+    in many cases, the wording of the standards is identical. In PY 2016-17, PDE Division of Adult Education began implementation of
+    the English Language Proficiency Standards (ELPS) as a means to make the CCRS accessible to English language learners. The ELPS
+    are integrated with and support the use of the CCRS.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: pa-title-ii-plan-b
+  sha256: "ec8db84dbab066a07f5e32e9a6c10a7ad660a8b5fa02c808c15e7c27af983e0a"
+  url: https://wioaplans.dol.gov/node/615021
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: PDE Division of Adult Education held a full and open competition in spring 2022 for Section 231 Adult Basic Education Direct
+    Service grants for a five-year grant cycle from July 1, 2022, to June 30, 2027. The division will conduct another full and open
+    competition for a five-year grant cycle for Title II Section 231 funds in early 2027 for grants to be awarded July 1, 2027. The
+    division will ensure that the competition is held in accordance with 34 CFR 463 subpart C. The content of the section 231 grant
+    applications will address the thirteen considerations in 34 CFR 463.20(d) and seven requirements in 34 CFR 463.22, as well as additional
+    priorities determined by PDE. Eligible providers will be required to demonstrate clear alignment of proposed activities and services
+    to the strategies and goals of the Local Plans for the areas to be served.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: pa-title-ii-plan-c
+  sha256: "79ed2d9ddfe71fab61ea15a892460e84ebb2d94ac036b50eba1d8db22559778a"
+  url: https://wioaplans.dol.gov/node/615306
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: PDE Division of Adult Education will compete funds for services under Section 225 as part of the overall application for Section
+    231 funds. Eligible providers submitting applications under Section 231 will have the option to include corrections education under
+    Section 225 as part of the services to be provided. Thus, Section 225 funds will be included in the multi–year Adult Basic Education
+    Direct Service grants where there is a local need. All aspects of the grant competition as described above in the Title II Local
+    Activities section of the State Plan apply to Section 225 funds; therefore, the competition for Section 225 will be conducted in
+    accordance with 34 CFR 463 subpart C. The competition will be open to all eligible providers as defined in 34 CFR 463.23. PDE has
+    policies, procedures, and guidelines in place to ensure that all eligible providers have direct and equal access to apply and compete
+    for funds. The notice of availability of funds is first published through the Pennsylvania Bulletin, the commonwealth’s official
+    gazette for information and rulemaking. Once the notice is published, the Request for Grant Applications Guidelines and all other
+    grant information is posted to the PDE website on the Division of Adult Education Grant Competitions webpage, which is accessible
+    to the public. The division creates a grant competition information video with accompanying transcript, which is available to the
+    public on YouTube. Policies established by PDE’s Communications Office ensure the accessibility of all grant-related documents that
+    are posted to the website. PDE will conduct the grant competition through its eGrants system. Through this system all eligible providers
+    have access to the same grant application for funds, including Section 225 funds. The applications in which Section 225 funds are
+    included will address the seven requirements in 34 CFR 463.22 and thirteen considerations in 34CFR 463.20(d). All applications will
+    be reviewed by teams of at least three using the same rubric and scoring criteria. The rubric will include guidance to reviewers
+    that applicants must prioritize corrections education services to individuals who are likely to leave the correctional institution
+    within five years of participation in the program.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: pa-title-ii-plan-d
+  sha256: "facdcf990f24f6013550b699853b67fa6af520e535a99d61744e3f6ac9b5da76"
+  url: https://wioaplans.dol.gov/node/615591
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: PDE holds a separate competition for funds to establish and operate Integrated English Literacy and Civics Education (IELCE)
+    programs under Section 243 of WIOA. PDE Division of Adult Education held its third full and open competition for Section 243 IELCE
+    grants in early 2023 and awarded grants for July 1, 2023, to June 30, 2026. The division will conduct the next full and open competition
+    in early 2026 for a three-year grant cycle beginning July 1, 2026. PDE will establish grant amount ranges with corresponding contracted
+    enrollment ranges. Applicants will propose the amounts and contracted enrollment within those ranges that they deem appropriate
+    to address the need they have identified and provide the proposed services.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: pa-title-ii-plan-e1
+  sha256: "14d045fd74c37b157efc7675277b9e0b0b3bfc4e9795bb2a4dd9d2bca96e1d30"
+  url: https://wioaplans.dol.gov/node/615876
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: The overarching goal of PDE’s investment of State leadership funds is to support a system of professional development and technical
+    assistance to ensure a high-quality adult education system that aligns with the goals of the State, Regional, and Local Plans to
+    meet the needs of workers and employers in the Commonwealth. The system emphasizes program improvement based on data and high-quality
+    research-based technical assistance and professional development opportunities that promote such program improvement.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: pa-title-ii-plan-e2
+  sha256: "6bcb111c97271cff22ca6639e03e8ecf7c829e71d6c2005ca8937f41fbc41df8"
+  url: https://wioaplans.dol.gov/node/616161
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: As described in the prior section, the overarching goal of PDE’s investment of State leadership funds is to support a system
+    of professional development and technical assistance to ensure a high-quality adult education system that aligns with the goals
+    of the State, Regional, and Local Plans to meet the needs of workers and employers in the Commonwealth. The system emphasizes program
+    improvement based on data and high-quality research-based technical assistance and professional development opportunities that promote
+    such program improvement.
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: pa-title-ii-plan-f
+  sha256: "b0332e47f42d58cd89b8db9708147b3af17dafda4a0a79cadc4cab32ba97b336"
+  url: https://wioaplans.dol.gov/node/616446
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: 'PDE Division of Adult Education will establish agency performance outcome measures and targets for monitoring, assessment,
+    and evaluation of local programs. The agency performance measures will encompass those outcomes on which adult education and literacy
+    activities have the greatest and most direct impact: measurable skill gains, including educational functioning level gain, attainment
+    of a high school equivalency credential, and transition to postsecondary education or training. In addition, the division will establish
+    targets for employment in the second quarter after exit and median earnings in the second quarter after exit.'
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: pa-title-ii-plan-forms
+  sha256: "cb14f0a6cfc6bc862e9f8593a6519853b123399039830933d8e4e528a6a8dd9f"
+  url: https://wioaplans.dol.gov/node/616731
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617016
+  - https://wioaplans.dol.gov/node/617301
+  - https://wioaplans.dol.gov/node/617586
+  - https://wioaplans.dol.gov/node/617871
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616731, 617016, 617301, 617586 and 617871.'
+- id: pa-title-ii-plan-indicators
+  sha256: "c33d62cd9710d2d9f4652acdd9965ed08bb7fb4bb5ffb531de2ce5c299878687"
+  url: https://wioaplans.dol.gov/node/618156
+  format: html
+  citation: Pennsylvania WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Performance indicators table
+  identity_text: Pennsylvania PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: pa-act-143-of-1986
+  sha256: "157f83dd8ffc6e0a0be29a5ff052f292d9c005c1aa66c63fa776e74329d17e82"
+  url: https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1986&ActNum=0143.&SessInd=0
+  format: pdf
+  citation: Act of Oct. 22, 1986, P.L. 1452, No. 143, Pennsylvania Adult and Family Literacy Education Act
+  title: Pennsylvania Adult and Family Literacy Education Act (Act 143 of 1986)
+  identity_text: PENNSYLVANIA ADULT AND FAMILY LITERACY EDUCATION ACT
+  doc_type: statute
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania General Assembly
+  tags:
+  - governance
+  - funding
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The state''s adult basic and family literacy statute: findings, the grant program, the Department''s duties, limits
+    on funding (including the shares for volunteer training, family literacy and institutionalized adults), the interagency coordinating
+    council and monitoring. Printed on the Division''s Regulations page and held from the General Assembly''s own PDF.'
+- id: pa-pde-hse-cssd
+  sha256: "96fbc18d797c148b532f680a8091cf9b032ca69f414460dac84186253ece73dd"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/high-school-equivalency-and-commonwealth-secondary-school-diploma-cssd
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: High School Equivalency/ Commonwealth Secondary
+    School Diploma (CSSD)'
+  title: High School Equivalency/ Commonwealth Secondary School Diploma (CSSD)
+  identity_text: High School Equivalency/ Commonwealth Secondary School Diploma (CSSD)
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The Department''s page on the Commonwealth Secondary School Diploma: the GED, HiSET and 30 College Credit options,
+    the eligibility rules (including testing at 16 or 17 and that the diploma is issued at 18), and the application.'
+- id: pa-pde-adult-education-programs-and-services
+  sha256: "46b31edd6e695a3f6b4705f5f523468fe2944c9e6398c01e0f89043d76f6dfc3"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/programs-and-services
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: Adult Basic and Family Literacy Education:
+    Programs and Services'
+  title: 'Adult Basic and Family Literacy Education: Programs and Services'
+  identity_text: Adult Basic Education
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - hse
+  recheck: monthly
+  why_relevant: 'The Department''s description of the services it funds: adult basic and secondary education, distance learning, family
+    literacy, HSE test preparation, IET, IELCE and workforce preparation.'
+- id: pa-pde-national-reporting-system
+  sha256: "cf6f4c489644f68d8887458ad2b541a40efd63a9ecf4230b4e6e30e229b224e8"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/national-reporting-system
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: National Reporting System'
+  title: National Reporting System
+  identity_text: National Reporting System
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  recheck: monthly
+  why_relevant: The Department's statement of the National Reporting System and the six primary indicators of performance it reports.
+- id: pa-pde-adult-education-regulations
+  sha256: "b79e2fc77b2b43fad1c92833d9020b4fa14774672615a0d7a51b5d984cb1e764"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/adult-basic-and-family-literacy-education-regulations
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: Adult Basic and Family Literacy Education
+    Regulations'
+  title: Adult Basic and Family Literacy Education Regulations
+  identity_text: Adult Basic and Family Literacy Education Regulations
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  recheck: monthly
+  why_relevant: 'The Department''s page on the laws behind its adult education funding: Act 143 of 1986 (its priorities and funding
+    limits) and Title II of WIOA (the six primary indicators).'
+- id: pa-pde-policy-c100
+  sha256: "fa754b2d1fba62325dfc2e1ccad2b147d3271e3acae05f431fb36dbf61ea3e3f"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/administrative-documents/c-100-adult-education-and-family-literacy-performance-standards
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: C.100 Adult Education and Family Literacy
+    Performance Standards'
+  title: C.100 Adult Education and Family Literacy Performance Standards
+  identity_text: Adult Education and Family Literacy Performance Standards
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: 'Policy C.100 of the Division''s policy manual: program performance standards and the consequences of failing to meet
+    contracted enrollment or performance targets.'
+- id: pa-pde-policy-c130
+  sha256: "44536c45142079f9a2e03b07039a9eb1a48a33fb3490576b0db6a473c81ca99a"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/administrative-documents/c-130-verifying-and-reporting-data
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: C.130 Verifying and Reporting Data'
+  title: C.130 Verifying and Reporting Data
+  identity_text: Verifying and Reporting Data
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: 'Policy C.130 of the Division''s policy manual: verifying and reporting program data.'
+- id: pa-pde-ielce-program-checklist
+  sha256: "121c53c5c0eb496d1318664d6e41751a7ae9d96030cc0289532e912130a54b07"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/administrative-documents/checklist-for-section-243-integrated-english-language-and-civics
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: Checklist for Section 243 Integrated English
+    Language and Civics Education Program'
+  title: Checklist for Section 243 Integrated English Language and Civics Education Program
+  identity_text: Checklist for Section 243 Integrated English Language and Civics Education
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - english-language
+  - providers
+  recheck: monthly
+  why_relevant: The Division's checklist of what a Section 243 IELCE program must have, on the Administrative Documents library.
+- id: pa-pde-monitoring-risk-rubric
+  sha256: "37a1c2a9523a632628484113989cedebf3918c6473625c402f8ba4f6b167108a"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/administrative-documents/monitoring-risk-rubric
+  format: html
+  citation: 'Pennsylvania Department of Education, Division of Adult Education, web page: Division of Adult Education Monitoring Risk
+    Rubric'
+  title: Division of Adult Education Monitoring Risk Rubric
+  identity_text: Monitoring Risk Rubric
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: The rubric the Division uses to rate a program's monitoring risk.
+- id: pa-pde-policy-c135
+  sha256: "64fa497b5cb171582e14cb7f8331d1e64bfd904cbee22ea195bddd88f02694f7"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/c135%20cohorts%20for%20the%20primary%20indicators%20of%20performance.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, C.135 Cohorts for the Primary Indicators
+    of Performance
+  title: C.135 Cohorts for the Primary Indicators of Performance
+  identity_text: Cohorts for the Primary
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Cohorts for the Primary Indicators of Performance.
+    The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-c330
+  sha256: "778b2d78a9104ac1065cca25f16693919900f8cbd3cb056eb1b265e4c9811fb5"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/c330%20early%20childhood%20assessment.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, C.330 Early Childhood Assessment
+  title: C.330 Early Childhood Assessment
+  identity_text: Early Childhood Assessment Bureau
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Early Childhood Assessment. The Division''s
+    Administrative Documents page links it as current.'
+- id: pa-pde-policy-c800
+  sha256: "868de0b986629af313a94c1c7ac8ddeb287569dfba43a94ff86b3e2657e7033c"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/c800%20nonimmigrant%20foreign%20students%20with%20f-1%20visa.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, C.800 Nonimmigrant Foreign Students with
+    F-1 Visa
+  title: C.800 Nonimmigrant Foreign Students with F-1 Visa
+  identity_text: Nonimmigrant Foreign Students with
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - learner-eligibility
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Nonimmigrant Foreign Students with F-1 Visa.
+    The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-c900
+  sha256: "bc5e89e75a0b55f804714f0f41862faf49102510a372786dd4bc39136f6f131e"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/c900%20safety%20security%20and%20accessibility.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, C.900 Safety, Security, and Accessibility
+  title: C.900 Safety, Security, and Accessibility
+  identity_text: Safety, Security, and Accessibility
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Safety, Security, and Accessibility. The Division''s
+    Administrative Documents page links it as current.'
+- id: pa-pde-policy-d100
+  sha256: "201caafc1af5bb8cc09b63f74e2d18bea8914fec9648a25a3ab1c5570945ec99"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/d100%20adult%20learner%20assessment.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, D.100 Adult Learner Assessment
+  title: D.100 Adult Learner Assessment
+  identity_text: Adult Learner Assessment Bureau
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Adult Learner Assessment. The Division''s Administrative
+    Documents page links it as current.'
+- id: pa-pde-policy-d120
+  sha256: "15dd1086f50a036cd1d40b756c0d14eba7a75402e324905469a6cbf6b83adba4"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/d120%20measuring%20progress%20for%20students%20with%20significant%20disabilities.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, D.120 Measuring Progress for Students
+    with Significant Disabilities
+  title: D.120 Measuring Progress for Students with Significant Disabilities
+  identity_text: Measuring Progress for Students
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Measuring Progress for Students with Significant
+    Disabilities. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-d130
+  sha256: "a8d683e8f7f3dfc3768a201be16689622edcd457c4d31ef2a76dd10ab75befaa"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/d130%20distance%20learning.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, D.130 Distance Learning
+  title: D.130 Distance Learning
+  identity_text: Distance Learning Bureau of
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Distance Learning. The Division''s Administrative
+    Documents page links it as current.'
+- id: pa-pde-policy-d150
+  sha256: "132fd5886b8475ce3e565a8c6c4a838d0f6965eb3b60c272c354b1b4bb4c0fb2"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/d150%20parent%20education%20and%20interactive%20literacy%20activities.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, D.150 Parent Education and Interactive
+    Literacy Activities
+  title: D.150 Parent Education and Interactive Literacy Activities
+  identity_text: Parent Education and Interactive
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Parent Education and Interactive Literacy Activities.
+    The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-d160
+  sha256: "2330e3ff1d2f651bbb2cac527775b07911635bca9a52d17fd2fd1683e260e966"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/d160%20interactive%20literacy%20activities%20assessment.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, D.160 Interactive Literacy Activities
+    (ILA) Assessment
+  title: D.160 Interactive Literacy Activities (ILA) Assessment
+  identity_text: Interactive Literacy Activities Assessment
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Interactive Literacy Activities (ILA) Assessment.
+    The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-f100
+  sha256: "58bd31e405c28d24aaf459c5fedff3b9f1134a71e6f40ed49eeeab6881e0a3d5"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/f100%20professional%20development.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, F.100 Professional Development
+  title: F.100 Professional Development
+  identity_text: Professional Development Bureau of
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Professional Development. The Division''s Administrative
+    Documents page links it as current.'
+- id: pa-pde-policy-g100
+  sha256: "b8aa71528cd4fefbfd168017bf2e8fe9d46d916b7de02ee0ad5417f32946121e"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/g100%20adult%20education%20and%20workforce%20development%20system.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, G.100 Adult Education and the Workforce
+    Development System
+  title: G.100 Adult Education and the Workforce Development System
+  identity_text: Adult Education and the
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Adult Education and the Workforce Development
+    System. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-h100
+  sha256: "f1d9f17e50353938f04dcdecb8dab80b48ac80c54bc30dea74adf6f2ed277df7"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/h100%20residency%20requirements%20for%20issuance%20of%20the%20commonwealth%20secondary%20school%20diploma.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, H.100 Residency Requirements for Issuance
+    of the Commonwealth Secondary School Diploma
+  title: H.100 Residency Requirements for Issuance of the Commonwealth Secondary School Diploma
+  identity_text: Residency Requirements for Issuance
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Residency Requirements for Issuance of the Commonwealth
+    Secondary School Diploma. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-h200
+  sha256: "b8833513fbc9d4c060ca7be3ec09308083af0e3c0bab12f772ded32b2f596c81"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/h200%20high%20school%20equivalency%20testing%20for%20institutionalized%20youth.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, H.200 High School Equivalency Testing
+    for Institutionalized Youth
+  title: H.200 High School Equivalency Testing for Institutionalized Youth
+  identity_text: High School Equivalency Testing
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: High School Equivalency Testing for Institutionalized
+    Youth. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-h300
+  sha256: "5d4a7dfadb421193c8956b65d7e9e1e1c656b1709d6fba35c20dd70a42d15ccf"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/h300%20verification%20of%20high%20school%20equivalency%20test%20candidate%20identity%20and%20pennsylvania%20residency.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, H.300 Verification of High School Equivalency
+    Test Candidate Identity and Pennsylvania Residency
+  title: H.300 Verification of High School Equivalency Test Candidate Identity and Pennsylvania Residency
+  identity_text: Verification of High School
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Verification of High School Equivalency Test
+    Candidate Identity and Pennsylvania Residency. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-h400
+  sha256: "e134cb2c65d6969510becd3610add968d0e5b3a1f4fca9942b4adfc8b97cd557"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/h400%20pa%20recognized%20hse%20tests.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, H.400 Pennsylvania Recognized High School
+    Equivalency Tests
+  title: H.400 Pennsylvania Recognized High School Equivalency Tests
+  identity_text: Pennsylvania Recognized High School
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Pennsylvania Recognized High School Equivalency
+    Tests. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-h500
+  sha256: "123cdbbfd46acb08d24d94dfe0ae9b73e08a5f539ed8d81d4ce9d5759aeaeba2"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/h500%20official%20practice%20test%20as%20a%20condition%20for%20high%20school%20equivalency%20testing.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, H.500 Official Practice Test as a Condition
+    for High School Equivalency Testing
+  title: H.500 Official Practice Test as a Condition for High School Equivalency Testing
+  identity_text: Official Practice Test as
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Official Practice Test as a Condition for High
+    School Equivalency Testing. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-policy-h600
+  sha256: "9f8fb129b830342033e396d0cd32f5e16d65d08f88e8a34d1fee13be709503d3"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/policymanual/h600%20issuance%20of%20the%20commonwealth%20secondary%20school%20diploma.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Policy Manual, H.600 Issuance of the Commonwealth Secondary
+    School Diploma
+  title: H.600 Issuance of the Commonwealth Secondary School Diploma
+  identity_text: Issuance of the Commonwealth
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: 'A section of the Division''s policy manual, the Division''s policy on: Issuance of the Commonwealth Secondary School
+    Diploma. The Division''s Administrative Documents page links it as current.'
+- id: pa-pde-guidelines-2026-27
+  sha256: "9465e6ef98a6732c6ac4a4a0cb9806791fff5df0231d2977b1b0587cf5e5e5d2"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/guidelines/2026-27%20adult%20education%20and%20family%20literacy%20guidelines.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Adult Education and Family Literacy Guidelines 2026-27
+  title: Adult Education and Family Literacy Guidelines 2026-27
+  identity_text: Adult Education and Family Literacy Guidelines
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The Division''s guidelines for funded programs for program year 2026-27: funding, program requirements, assessment,
+    reporting and monitoring.'
+- id: pa-pde-ielce-content-guide
+  sha256: "6cb935260e339d18c3118801e984e419953c0e9c8ac816dae6a2340e36133d67"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/guidelines/ielce%20content%20guide.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Integrated English Literacy and Civics Education (IELCE)
+    Content Guide (December 2026)
+  title: Integrated English Literacy and Civics Education (IELCE) Content Guide (December 2026)
+  identity_text: Integrated English Literacy and Civics Education (IELCE) Content Guide
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - english-language
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The Division's content guide for IELCE programs.
+- id: pa-pde-monitoring-tool
+  sha256: "10e3976aaf098cd86282c3b211322bb5bcf2fcb7f04daa2ed05438edb8364b02"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/monitoring%20tool.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Local Program Monitoring Tool Checklist (PY 2023-24)
+  title: Division of Adult Education Local Program Monitoring Tool Checklist (PY 2023-24)
+  identity_text: Division of Adult Education Local Program Monitoring Tool Checklist
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The checklist the Division uses to monitor a local program, as the Administrative Documents page links it (the edition
+    it prints is PY 2023-24).
+- id: pa-pde-digital-literacy-competencies
+  sha256: "b925dbf48a5a4d633303c54a569423d8baa2de128abaef23db7b725171552d69"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/digital%20literacy%20teacher%20competencies.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Digital Literacy Competencies for Adult Educators (June
+    2023)
+  title: Digital Literacy Competencies for Adult Educators (June 2023)
+  identity_text: Digital Literacy Competencies for Adult Educators
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The Division's competencies for adult educators' digital literacy, linked from its Administrative Documents page.
+- id: pa-pde-indicators-of-program-quality
+  sha256: "f8f1caa156311ae6b0d67587ca7f345cd7ced36ec34c3b9547d1fb67000100d7"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/admindocs/indicators%20of%20program%20quality.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Indicators of Program Quality (June 2019)
+  title: Indicators of Program Quality (June 2019)
+  identity_text: Indicators of Program Quality
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The Division's indicators of program quality for adult education programs, linked from its Administrative Documents
+    page.
+- id: pa-pde-grant-statewide-distance-ielce-rga
+  sha256: "1a087e4494ee563cc3fcabb560de07fcb53be4095ea663630b08a891d911f413"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/2026%20statewide%20distance%20ielce%20program%20rga%20guidelines.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Statewide Distance Integrated English Literacy and Civics
+    Education Program RGA Guidelines
+  title: Statewide Distance Integrated English Literacy and Civics Education Program RGA Guidelines
+  identity_text: Request for Grant Application Guidelines Section 243 Statewide Distance
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Statewide Distance
+    Integrated English Literacy and Civics Education Program RGA Guidelines. The cycle in force is the one the page or the document
+    prints.'
+- id: pa-pde-grant-statewide-distance-ielce-content
+  sha256: "f2865c4bfee14041fe27f0e46682bf0f3e1967694bfbf62df159b467ea75adc8"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/statewide%20distance%20ielce%20grant%20content.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Statewide Distance Integrated English Literacy and Civics
+    Education Program Grant Content
+  title: Statewide Distance Integrated English Literacy and Civics Education Program Grant Content
+  identity_text: Statewide Distance Integrated English Literacy and Civics Education Program Grant Content
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Statewide Distance
+    Integrated English Literacy and Civics Education Program Grant Content. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-section-243-ielce-rga
+  sha256: "16993f97857b27365f4c37a8160b0f9ab39de2a766247e655d10825e833d7170"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/section%20243%20integrated%20english%20literacy%20and%20civics%20education%20grant%20rga.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Section 243 Integrated English Literacy and Civics Education
+    Program RGA Guidelines
+  title: Section 243 Integrated English Literacy and Civics Education Program RGA Guidelines
+  identity_text: Request for Grant Application Guidelines Section 243 Integrated English Literacy and Civics Education Program
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Section 243 Integrated
+    English Literacy and Civics Education Program RGA Guidelines. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-section-243-ielce-content
+  sha256: "039e097c415539e31ea7a608c12caf36aa26a5096768556bdbd98713309be720"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/section%20243%20integrated%20english%20literacy%20and%20civics%20education%20program%20grant%20content.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Section 243 Integrated English Literacy and Civics Education
+    Program Grant Content
+  title: Section 243 Integrated English Literacy and Civics Education Program Grant Content
+  identity_text: Section 243 Integrated English Literacy and Civics Education Program Grant Content
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Section 243 Integrated
+    English Literacy and Civics Education Program Grant Content. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-tutoring-rga
+  sha256: "14155e5098561c009978b05e72fc9259cd26012308527311d9ca9a03e628f7be"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/tutoring%20program%20for%20adults%20rga%20guidelines.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Tutoring Program for Adults RGA Guidelines
+  title: Tutoring Program for Adults RGA Guidelines
+  identity_text: Request for Grant Application Guidelines Tutoring Program for Adults
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Tutoring Program for
+    Adults RGA Guidelines. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-tutoring-content
+  sha256: "218845f8b8c538428db0f9f494a6d9002f813457c1d9c33fee2237adcab46990"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/tutoring%20program%20for%20adults%20grant%20application%20content.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Tutoring Program for Adults Grant Content
+  title: Tutoring Program for Adults Grant Content
+  identity_text: Content of Tutoring Program for Adults Grant Application
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Tutoring Program for
+    Adults Grant Content. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-federal-state-leadership-rga
+  sha256: "2200fde4768cb1444dffd38d801a26a0d358cce36736fb0f1e83113820328fc2"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/federal%20state%20leadership%20rga.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Federal State Leadership RGA Guidelines
+  title: Federal State Leadership RGA Guidelines
+  identity_text: Request for Grant Application Guidelines Federal State Leadership
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Federal State Leadership
+    RGA Guidelines. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-federal-state-leadership-content
+  sha256: "7880bed265057ee46d142d8bfad600b8dd2e65fff3d480440579f2ce71a7dec6"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/federal%20state%20leadership%20grant%20content.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Federal State Leadership Grant Content
+  title: Federal State Leadership Grant Content
+  identity_text: Federal State Leadership Grant Content
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Federal State Leadership
+    Grant Content. The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-family-literacy-rga
+  sha256: "395d36e39251082bb2a2eb2761ccd932116d10c3e60be3a4a79068d0944e5672"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/family%20literacy%20direct%20service%20rga%20guidelines.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Family Literacy Direct Service RGA Guidelines (grant
+    cycle July 1, 2025 - June 30, 2028)
+  title: Family Literacy Direct Service RGA Guidelines (grant cycle July 1, 2025 - June 30, 2028)
+  identity_text: Request for Grant Application Guidelines Family Literacy Direct Service
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Family Literacy Direct
+    Service RGA Guidelines (grant cycle July 1, 2025 - June 30, 2028). The cycle in force is the one the page or the document prints.'
+- id: pa-pde-grant-family-literacy-content
+  sha256: "c3298aee936dbf8cad08ff78222b669dc2c18149e0782c4151990e371f3b53b4"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/family%20literacy%20direct%20service%20grant%20application%20content.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Family Literacy Direct Service Grant Application Content
+    (grant cycle July 1, 2025 - June 30, 2028)
+  title: Family Literacy Direct Service Grant Application Content (grant cycle July 1, 2025 - June 30, 2028)
+  identity_text: Content of Family Literacy Direct Service Grant Application
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Family Literacy Direct
+    Service Grant Application Content (grant cycle July 1, 2025 - June 30, 2028). The cycle in force is the one the page or the document
+    prints.'
+- id: pa-pde-grant-adult-basic-education-rga
+  sha256: "12d6ef4d87c5880a6e3c504878541a5f816e50aea46c8280788bea962b42da44"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/historical/070122-063027-adultbasic/adult%20basic%20education%20direct%20service%20rga%20guidelines.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Adult Basic Education Direct Service RGA Guidelines (grant
+    cycle July 1, 2022 - June 30, 2027)
+  title: Adult Basic Education Direct Service RGA Guidelines (grant cycle July 1, 2022 - June 30, 2027)
+  identity_text: Request for Grant Application Guidelines Adult Basic Education Direct Service
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Adult Basic Education
+    Direct Service RGA Guidelines (grant cycle July 1, 2022 - June 30, 2027). The cycle in force is the one the page or the document
+    prints.'
+- id: pa-pde-grant-adult-basic-education-content
+  sha256: "c073105da4f1816dda2096a001cadd56b5cff217f92b4b6a293cbc7e80532f16"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/adult-basic-and-family-literacy-education/grantcompetitions/historical/070122-063027-adultbasic/adult%20basic%20education%20direct%20service%20grant%20application%20content.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Division of Adult Education, Adult Basic Education Direct Service Grant Application
+    Content (grant cycle July 1, 2022 - June 30, 2027)
+  title: Adult Basic Education Direct Service Grant Application Content (grant cycle July 1, 2022 - June 30, 2027)
+  identity_text: Content of Adult Basic Education Direct Service Grant Application
+  doc_type: grant_competition
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'A document of the Division''s Title II and state grant competitions as the Grants page links it: Adult Basic Education
+    Direct Service Grant Application Content (grant cycle July 1, 2022 - June 30, 2027). The cycle in force is the one the page or the
+    document prints.'
+- id: pa-code-22-4-72
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.72.html&d=reduce
+  format: html
+  citation: 22 Pa. Code section 4.72, Credentials other than the high school diploma
+  title: 22 Pa. Code section 4.72 (Credentials other than the high school diploma)
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education (Pennsylvania Code, published by the Legislative Reference Bureau)
+  stub: true
+  stub_reason: 'The Pennsylvania Code and Bulletin site prints on every page it served: ''No part of the information on this site may
+    be reproduced for profit or sold for profit.'' A restriction of that kind is a non-commercial restriction, and the wave rule is
+    to stop fetching from the host, hold no document from it, commit no snapshot of its pages, and list it as an owner decision. Two
+    pages were requested before the notice was read (the chapter 4 table of contents and section 4.72, HTTP 200 each, bytes not committed).
+    Lift: the owner decides whether ''for profit'' leaves a free, non-commercial corpus free to hold the text, or the Legislative Reference
+    Bureau grants permission.'
+  tags:
+  - hse
+  - adult-diploma
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Commonwealth Secondary School Diploma rule the Division''s pages cite (22 Pa. Code section 4.72): who may be issued
+    the diploma and when persons 16 to 18 may take the GED tests.'
+- id: watch-pa-adult-education-index
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education
+  format: html
+  citation: Pennsylvania Department of Education, Adult Basic and Family Literacy Education page (index)
+  title: Adult Basic and Family Literacy Education (index)
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Division''s landing page: it links the administrative documents, advisor assignments, grants, National Reporting
+    System, programs and services and regulations pages.'
+- id: watch-pa-administrative-documents
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/administrative-documents
+  format: html
+  citation: Pennsylvania Department of Education, Administrative Documents page (index)
+  title: Administrative Documents (index)
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The Division's library of guidelines, the policy manual sections, monitoring tools and performance data; a new or changed
+    link is a new or changed instrument.
+- id: watch-pa-grants
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/grants
+  format: html
+  citation: Pennsylvania Department of Education, Grants page (index)
+  title: Adult Basic and Family Literacy Education Grants (index)
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - funding
+  why_relevant: 'The Division''s grants page: the competitions open, closed and historical, with each grant cycle.'
+- id: watch-pa-plan-page
+  url: https://wioaplans.dol.gov/node/585381
+  format: html
+  citation: Pennsylvania 2026 plan page on the DOL State Plan Portal
+  title: Pennsylvania PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Division of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (15) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Pennsylvania is PYs 2026-2027 (Mod), a Combined Plan (plan node 585381), so
+    the cycle each document records is "PYs 2026-2027 (Mod)" and each carries the combined-plan tag. Its 15 Title II nodes (the plan
+    page printed their addresses; none was computed) are held as 11 documents: 600201, 600486, 614736, 615021, 615306, 615591, 615876,
+    616161, 616446 and 618156 one document each, and the five nodes of the forms (616731 certifications, 617016 assurances, 617301 authorizing
+    or certifying representative, 617586 the Section 427 assurance and 617871 the compliance pointer) merged into pa-title-ii-plan-forms.
+    The portal''s home page https://wioaplans.dol.gov/ (HTTP 200) was requested once for the five states of wave 4 (the Georgia seed
+    records it) and the plan page https://wioaplans.dol.gov/node/585381 once.'
+- text: 'Hosts and requests (Pennsylvania), 65 in all, every one HTTP 200: wioaplans.dol.gov 16 (the plan page and 15 nodes), www.pa.gov
+    45 (the two starting pages, the Division''s landing page, four of its subpages, four policy and checklist pages and 34 PDFs the
+    Administrative Documents and Grants pages link), www.pacodeandbulletin.gov 2 (the chapter 4 table of contents and section 4.72),
+    www.legis.state.pa.us 1 (https://www.legis.state.pa.us/cfdocs/Legis/LI/uconsCheck.cfm?txtType=HTM&yr=1986&sessInd=0&smthLwInd=0&act=0143,
+    printed on the Regulations page; it answered with the General Assembly''s page for Act 143 of 1986 on www.palegis.us, which is the
+    page that printed the address of the Act''s PDF; the page''s own bytes are not held) and www.palegis.us 1 (the Act''s PDF, an entry
+    of this seed).'
+- text: 'NOTICE (owner decision): the Pennsylvania Code and Bulletin site, www.pacodeandbulletin.gov, prints on each page: "No part
+    of the information on this site may be reproduced for profit or sold for profit." That is a non-commercial restriction, so no document
+    is held from the host and no snapshot of its pages is committed; 22 Pa. Code section 4.72 is a stub quoting the words (pa-code-22-4-72).
+    I fetched two pages from the host (the chapter 4 table of contents, https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/chap4toc.html&d=reduce,
+    which was corpus 1''s lead, and section 4.72, whose address that page printed) before I had read the footer: my lapse, reported
+    in the build report. Neither page''s bytes are in this repository. No other page of the host was requested.'
+- text: 'Notices on the other hosts: the Department''s pages on www.pa.gov print an ordinary footer (accessibility, privacy, security
+    and social media policy links, the Right-to-Know link) and no notice against copying; those policy pages were not requested. The
+    General Assembly''s pages print "Copyright 2026" in a meta tag and a "Legal Notices" link in the footer (not requested), not a restriction
+    on copying the text of an Act.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, the Pennsylvania Adult and Family Literacy Education Act (Act 143 of 1986, as amended, 5 pages)
+    from the General Assembly''s PDF, whose address the page printed. Not held: the Act''s other versions the page offers (HTML and
+    Word views of the same text), and the federal Workforce Innovation and Opportunity Act (federal law, out by host). The Public School
+    Code and other Pennsylvania statutes the Department''s pages cite are not adult education by title and were not requested.'
+- text: 'Class (c), rules: 22 Pa. Code section 4.72 (credentials other than the high school diploma, the Commonwealth Secondary School
+    Diploma) is a stub because of the notice above. Chapter 4''s other sections and the rest of Title 22 are not adult education by
+    title and were not requested.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, the 2026-27 Adult Education and Family Literacy Guidelines,
+    the IELCE Content Guide, the Division''s policy manual sections the Administrative Documents page links (C.100, C.130, C.135, C.330,
+    C.800, C.900, D.100, D.120, D.130, D.150, D.160, F.100, G.100 and H.100 to H.600), the monitoring tool, the monitoring risk rubric,
+    the digital literacy competencies, the indicators of program quality, the IELCE program checklist, and the Division''s pages on
+    HSE, programs and services, the National Reporting System and regulations. Not requested: the 2025-26 guidelines (an earlier edition;
+    the newest is held), the draft 2026-27 guidelines (a draft), the Integrated Education and Training Planning Tool and Proposal (a
+    Word template, a form), the performance-data workbooks for program years 2022-23 to 2024-25 (statistics, not instruments), the advisor
+    assignments page (a contact list), the Statewide Distance Learning Project documents (the page says no grants were awarded), the
+    Division''s monitoring page under Federal Programs (for other Titles), the PIMS manuals (data collection for schools), and the Pennsylvania
+    Adult Education Resources site (paadultedresources.org, a directory of programs on a host that is not the Department''s). The policy
+    manual''s A, B and E series are not printed on any fetched page.'
+- text: 'Class (e), the Title II grant competitions: held, the documents of the competitions in force: Statewide Distance IELCE, Section
+    243 IELCE, Tutoring Program for Adults and Federal State Leadership (the Grants page lists each as "Competition: Closed", meaning
+    applications are closed; the Federal State Leadership guidelines print a grant period of July 1, 2026 to June 30, 2027 with renewals;
+    the Statewide Distance IELCE guidelines mention June 30, 2027; the Section 243 and Tutoring guidelines print no grant period that
+    I found), Family Literacy Direct Service (grant cycle July 1, 2025 to June 30, 2028 on the page) and Adult Basic Education Direct
+    Service (grant cycle July 1, 2022 to June 30, 2027), each as its request for grant application guidelines and its grant content
+    document (12 PDFs). Not held: the earlier Tutoring Program, Section 243 and Federal State Leadership cycles the page lists as historical
+    (their grant periods have ended), the information webinars (video and slides), the tables for demonstrated effectiveness (Excel
+    forms) and the eGrants application (an application system). Whether the top-level Tutoring and Section 243 documents are for competitions
+    whose grant periods have begun could not be decided from the page; the owner may want it checked.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item b (615021) shares runs of 10, 11 and 9 words with its prompt, item c (615306) one of 10 words, item
+    d (615591) runs of 14, 11 and 9 words, and one forms node (617586, the Section 427 assurance) one of 8 words. Items a (614736) and
+    f (616446), the performance indicators, the other forms nodes and the nodes that print no prompt apart from the heading (600201,
+    600486, 615876, 616161) share no run of 8 words. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects met: none in the shared readers. Word files print table alt text run together (corpus-toolkit #266), which applies
+    to no Pennsylvania document (none is Word). The pa.gov pages print zero-width spaces inside some headings ("Programs an​d Services");
+    they are mirrored as published. The Division''s index prints a revision date for each policy manual section ("rev. 7/1/26"); the
+    PDFs print "Reviewed July 2025" or similar inside, and no effective date is recorded for them.'
