@@ -37,7 +37,7 @@ in part is granted."
 
 ## 5. G6, the pasted-prompt scan
 
-Ten nodes share no eight-word sequence with the node's federal prompt. Item b shares runs of 9 and 8 words, item d runs of 65, 32, 44 and 37, item f one of 11, and the second Section 427 node one of 8.
+Eleven of the 15 nodes share no eight-word sequence with the node's federal prompt. Item b shares runs of 9 and 8 words, item d runs of 65, 32, 44 and 37, item f one of 11, and the second Section 427 node one of 8.
 The portal prints the answer apart from its prompt and the mirror holds every answer whole.
 
 ## 6. Found beyond the research notes
