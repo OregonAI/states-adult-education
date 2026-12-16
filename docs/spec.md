@@ -236,6 +236,19 @@ is a file in `_meta/sources/`. [R30; R31; Note 03 §4; Note 09 §2]
     names, home paths or secrets. [R48; Hard rules 6 and 13]
 14. **Full text, never summaries.** `## Full text` is verbatim from the committed snapshot; the curator's words go only in
     `## At a glance`, `## Curator notes` and `## Cross-references`. [R40]
+15. **Reuse notices (owner ruling, 2026-12-15).** Statutes and rules are held even where the official site prints a general
+    reuse notice, and the state's own notice is printed on the document, in its curator notes, word for word, with its source
+    named: as the document's own snapshot prints it where it does; otherwise as the state's disclaimer page or the seed file
+    records it, and the note says which. Nothing is removed. Done for 22 Pa. Code section 4.72 (the Pennsylvania Code and
+    Bulletin: "No part of the information on this site may be reproduced for profit or sold for profit.", printed by the section
+    page itself) and for the South Carolina Code of Laws chapter 59-43 and S.C. Code Regs. 43-237.1 and 43-259 (the Legislative
+    Services Agency's disclaimer page: "This information is intended for personal, not commercial, uses."; neither the Code page
+    nor the regulations PDF prints the sentence, and each note says so). The four Utah Code sections stay stubs, for another
+    reason: the Legislature's terms of use no longer block them, but the address each entry names answers with a script shell
+    that holds no text and prints no address that serves it (Access: no composed address is requested). Not decided, and not
+    touched or written about as if decided: agency documents whose terms forbid copying (South Carolina's ed.sc.gov, North
+    Dakota's Department of Public Instruction, Alaska's Department of Labor and Workforce Development, West Virginia's wvde.us),
+    and sites that ask not to be scraped (Maryland's regs.maryland.gov; the District of Columbia's code.dccouncil.gov).
 
 ## Relationships
 
