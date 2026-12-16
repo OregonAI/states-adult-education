@@ -1,0 +1,5 @@
+How to Become a High School Equivalency Testing Center
+The Texas State Board of Education (SBOE) has authorized TEA to contract with GED Testing Service to provide the GED test for individuals to earn the Texas Certificate of High School Equivalency (TxCHSE). Tests may only be administered by TEA-authorized testing centers under Texas Administrative Code §89.42 Official Testing Centers.
+To request approval to administer GED exams in your testing center, please complete the online application. Upon approval, your information will be provided to Pearson VUE/GED Testing Service to assist them in initiating the contracting process with your test center.
+Technical Requirements to administer exams:
+- PVTC Technical Requirements

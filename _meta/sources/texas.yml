@@ -1,0 +1,1028 @@
+# Texas seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 5, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Texas (PYs 2026-2027 (Mod), plan node 585411); the plan page printed the Title II node addresses. The agency's landing
+# page and the agency's other starting addresses of the brief were requested once through the Fetcher (src/ingest.py make_fetcher); every other address below was printed by a page the Fetcher returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: tx-title-ii-plan-b5b-i
+  sha256: "78a142ed694e2def7695430570e157abc5b85151d1182cb96acfe1046722a055"
+  url: https://wioaplans.dol.gov/node/600231
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: WIOA Title II §§211, 225, and 231, provide the methodology for awarding state grants for AEL activities and state how funds
+    are to be used for corrections. In accordance with the methodology and pursuant to Title 40, TAC §800.68, as outlined below, AEL
+    allocations are made available to each workforce area through a county-level allocation methodology. In November 2022, TWC revised
+    the language on the deobligation and reallocation of funds to provide greater flexibility to recapture unused funds and redistribute
+    funds to providers that are meeting or exceeding expenditure and performance benchmarks.
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: tx-title-ii-plan-b5b-ii
+  sha256: "2f8cc192ca7202f397ac034b75e852742abc76693f52c02b9d421b8289a89083"
+  url: https://wioaplans.dol.gov/node/600516
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: 'TWC’s AEL department will hold a full and open competition consistent with the standards of 2 CFR §200.319. All eligible applicants
+    will be granted direct and equitable access to apply and compete for grants and contracts. The following steps will be initiated
+    to ensure direct and equitable access:'
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: tx-title-ii-plan-a
+  sha256: "a3104560b0c4548a484f181845b5a04cb851431bf1a65672e9578450b78b5d84"
+  url: https://wioaplans.dol.gov/node/614766
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: A standards-based approach helps students learn the most relevant skills, rather than allowing textbooks to dictate classroom
+    practice. Multiple standards and expectations are integrated in instructional activities to promote college and career readiness
+    and the development of a skilled workforce. The use of technology in the classroom prepares adult education students for the demands
+    of a digital work environment. State efforts support an ongoing commitment to ensure that content standards are relevant and meet
+    the needs of today’s students.
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: tx-title-ii-plan-b
+  sha256: "87bd8e931b9c85d84f0d3c7f6ec7d6aefc9c2c274b62112a2e99e26d7961a8b4"
+  url: https://wioaplans.dol.gov/node/615051
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: Texas state law establishes adult education as a department within TWC, and TWC serves as the administrative entity for AEL
+    programs (Title 4, Texas Labor Code, §315). Under the Workforce Innovation and Opportunity Act (WIOA), TWC is the eligible agency
+    with sole responsibility for administering and supervising policy for AEL activities in the state.
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: tx-title-ii-plan-c
+  sha256: "a1bdf2f27eb50a608865e8a32d99bb81afe91b397cad811c58bdb4bbfdbfbfa0"
+  url: https://wioaplans.dol.gov/node/615336
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: 'TWC’s AEL grant recipients use funds, as allowable, to provide educational programs for individuals in correctional institutions
+    and other institutionalized individuals. Academic programs include the following:'
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: tx-title-ii-plan-d
+  sha256: "dea0104f72461b0a2bbb55fb32397e78260f6dbfa32ef7a520125bddf3e31a32"
+  url: https://wioaplans.dol.gov/node/615621
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: 'Note: Due to OCTAE’s July 2022 review of TWC unpublished RFA, Texas made changes to the statewide AEL competition that was
+    published fall 2023. Until 2023, TWC required the implementation of IEL/CE programs into all of its statewide grants. TWC AEL believes
+    that by requiring applicants to be prepared and responsive to how they will leverage resources and coenroll ELLs across funding
+    streams, programs will be better able to support the vast number of internationally trained professionals in Texas. OCTAE’s interpretation
+    of WIOA federal statutory language on fair and equitable access requires applicants to be able to apply for funds separately. As
+    such, TWC AEL revised rule language to support a more robust and targeted approach to serving ELLs, especially internationally trained
+    professionals, based on applicants that demonstrated a need for funding instead of a county-level allocation methodology, as applied
+    to WIOA §231 funds and outlined in this combined state plan.'
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: tx-title-ii-plan-e1
+  sha256: "7c8dfdfe86fb0b743f0ece452dd188ce71b758ad8dff3ece5122c2ff13dc32f0"
+  url: https://wioaplans.dol.gov/node/615906
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: TWC continues to use State Leadership funds to support activities that put the statewide system in a strategic position for
+    continuous improvement across program outcomes and for innovation in new directions related to full system integration with core
+    programs and postsecondary education and training.
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: tx-title-ii-plan-e2
+  sha256: "1b409795efc46e93d889e460e02426d3781c5b3da88a6109364e6e7c41e779a7"
+  url: https://wioaplans.dol.gov/node/616191
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: 'The Commission may designate other activities of statewide significance that promote the purpose of WIOA, including, but not
+    limited to, the following:'
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: tx-title-ii-plan-f
+  sha256: "34c9b0d6df295fa1c9964c39a6784eaee8e21e78b4aadaf40a733d919afafb33"
+  url: https://wioaplans.dol.gov/node/616476
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: Ongoing Program Monitoring and Oversight
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: tx-title-ii-plan-forms
+  sha256: "e4b8dfe7496d462b4a160346e6f394373985db52e68870ed02484e78c9c34bb3"
+  url: https://wioaplans.dol.gov/node/616761
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617046
+  - https://wioaplans.dol.gov/node/617331
+  - https://wioaplans.dol.gov/node/617616
+  - https://wioaplans.dol.gov/node/617901
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616761, 617046, 617331, 617616 and 617901.'
+- id: tx-title-ii-plan-indicators
+  sha256: "daa6255a4a5c77117611b43086c980b64783b50f1f51b4b59b6d0232950a731f"
+  url: https://wioaplans.dol.gov/node/618186
+  format: html
+  citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Performance indicators table
+  identity_text: Texas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: tx-labor-code-315
+  sha256: "42c6ef37932786f711f66b0105bc27894c3770eb108d987a1f28165693273ad3"
+  url: https://www.twc.texas.gov/sites/default/files/ui/docs/tuca-chapter-315-twc.pdf
+  format: pdf
+  citation: Texas Labor Code, Chapter 315, Adult Education and Literacy Programs
+  title: Chapter 315. Adult Education and Literacy Programs
+  identity_text: CHAPTER 315. ADULT EDUCATION AND LITERACY PROGRAMS
+  doc_type: statute
+  jurisdiction: texas
+  issuing_body: Texas Legislature (Labor Code); this copy is published by the Texas Workforce Commission
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The state''s adult education and literacy statute: the Commission''s duties, the delivery of adult education, assessment,
+    the Adult Education and Literacy Advisory Committee, state funding, performance incentive funding and competitive procurement of
+    provider contracts. Held from the Commission''s own PDF of the chapter, which its statutes page links; the Legislature''s own statute
+    page serves a script shell.'
+- id: tx-labor-code-317
+  sha256: "7c48d70c3bf5a9bf1a15bfd1659911bd26ee0a9b88ef0dfc8bf0c052692a27e6"
+  url: https://www.twc.texas.gov/sites/default/files/ui/docs/tuca-chapter-317-twc.pdf
+  format: pdf
+  citation: Texas Labor Code, Chapter 317, Workforce Diploma Pilot Program
+  title: Chapter 317. Workforce Diploma Pilot Program
+  identity_text: CHAPTER 317. WORKFORCE DIPLOMA PILOT PROGRAM
+  doc_type: statute
+  jurisdiction: texas
+  issuing_body: Texas Legislature (Labor Code); this copy is published by the Texas Workforce Commission
+  tags:
+  - adult-diploma
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: 'The statute for the Workforce Diploma Pilot Program, an alternative pathway for adults who have not earned a high school
+    diploma: provider eligibility and approval, reimbursement for student achievement, reports and expiration. Held from the Commission''s
+    own PDF of the chapter.'
+- id: tx-twc-rule-805
+  sha256: "8b2d40378cdbb4797b9226b07bd584d4dc3d5a3d4521f8e3897c5ae0c4ca1f1a"
+  url: https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-805-adult-education-and-literacy-twc.pdf
+  format: pdf
+  citation: Texas Administrative Code, Title 40, Part 20, Chapter 805, Adult Education and Literacy
+  title: Chapter 805. Adult Education and Literacy
+  identity_text: CHAPTER 805. ADULT EDUCATION AND LITERACY
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission (Texas Administrative Code, Title 40, Part 20); this copy is the Commission's own PDF
+  tags:
+  - governance
+  - funding
+  - providers
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Commission''s rules for adult education and literacy: general provisions, staff qualifications and training, procurement
+    and the program delivery system, the advisory committee, match, tuition and fees, staff development, and the high school equivalency
+    subsidy program (Subchapter E). The chapter is held whole: every section is on the subject. The Commission''s Current Rules page
+    links this PDF.'
+- id: tx-twc-rule-800-68
+  sha256: "baddf2c9a6771072bcf9193534d7908b373ad6fd3a973b56b968831bde1c01fe"
+  url: https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-800-general-administration-twc.pdf
+  format: pdf
+  citation: Texas Administrative Code, Title 40, Part 20, section 800.68, Adult Education and Literacy
+  title: Section 800.68. Adult Education and Literacy
+  identity_text: §800.68. Adult Education and Literacy.
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission (Texas Administrative Code, Title 40, Part 20); this copy is the Commission's own PDF
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: monthly
+  slice:
+    section_start: '§800.68. Adult Education and Literacy.
+
+      (a) AEL funds available to the Commission to provide services under the federal Adult'
+    section_end_before: 'Return to Table of Contents
+
+      §800.71. General Deobligation and Reallocation Provisions.'
+  why_relevant: 'The one section of the Commission''s general administration chapter on adult education: how the Commission uses AEFLA,
+    state matching and TANF funds, the share awarded to local providers and the enrollment and performance criteria for renewal and
+    additional funding. The rest of chapter 800 is not on the subject; the entry is cut to this section.'
+- id: tx-twc-rule-800-78
+  sha256: "baddf2c9a6771072bcf9193534d7908b373ad6fd3a973b56b968831bde1c01fe"
+  url: https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-800-general-administration-twc.pdf
+  format: pdf
+  citation: Texas Administrative Code, Title 40, Part 20, section 800.78, Deobligation of AEL Funds
+  title: Section 800.78. Deobligation of AEL Funds
+  identity_text: §800.78. Deobligation of AEL Funds.
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission (Texas Administrative Code, Title 40, Part 20); this copy is the Commission's own PDF
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: monthly
+  slice:
+    section_start: '§800.78. Deobligation of AEL Funds.
+
+      (a) The Commission may deobligate funds from an AEL grant recipient during the'
+    section_end_before: 'Return to Table of Contents
+
+      §800.79. Voluntary Deobligation of AEL Funds.'
+  why_relevant: When the Commission may deobligate funds from an AEL grant recipient that is not meeting the expenditure thresholds,
+    and what the recipient must submit. Cut from the same chapter 800 PDF, as are the other AEL fund sections.
+- id: tx-twc-rule-800-79
+  sha256: "baddf2c9a6771072bcf9193534d7908b373ad6fd3a973b56b968831bde1c01fe"
+  url: https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-800-general-administration-twc.pdf
+  format: pdf
+  citation: Texas Administrative Code, Title 40, Part 20, section 800.79, Voluntary Deobligation of AEL Funds
+  title: Section 800.79. Voluntary Deobligation of AEL Funds
+  identity_text: §800.79. Voluntary Deobligation of AEL Funds.
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission (Texas Administrative Code, Title 40, Part 20); this copy is the Commission's own PDF
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: monthly
+  slice:
+    section_start: '§800.79. Voluntary Deobligation of AEL Funds.
+
+      To request a voluntary deobligation of funds allocated to the workforce area, an AEL'
+    section_end_before: 'Return to Table of Contents
+
+      §800.80. Reallocation of AEL Funds.'
+  why_relevant: How an AEL grant recipient requests a voluntary deobligation of funds and who gets them first. Cut from the chapter
+    800 PDF.
+- id: tx-twc-rule-800-80
+  sha256: "baddf2c9a6771072bcf9193534d7908b373ad6fd3a973b56b968831bde1c01fe"
+  url: https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-800-general-administration-twc.pdf
+  format: pdf
+  citation: Texas Administrative Code, Title 40, Part 20, section 800.80, Reallocation of AEL Funds
+  title: Section 800.80. Reallocation of AEL Funds
+  identity_text: §800.80. Reallocation of AEL Funds.
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission (Texas Administrative Code, Title 40, Part 20); this copy is the Commission's own PDF
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: monthly
+  slice:
+    section_start: '§800.80. Reallocation of AEL Funds.
+
+      (a) For an AEL grant recipient to be eligible to receive deobligated AEL funds, the'
+    section_end_before: 'Return to Table of Contents
+
+      SUBCHAPTER C. SAVINGS INCENTIVE PROGRAM FOR STATE AGENCIES'
+  why_relevant: The conditions under which deobligated AEL funds are reallocated to other AEL grant recipients. Cut from the chapter
+    800 PDF.
+- id: tx-twc-ael-guide
+  sha256: "6082d3e8b98081d6975d45a52e9d8bb07fbf6d2cc3d7982fdf940ce9ba2a767a"
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/texas-ael-guide-vfeb2026-twc.pdf
+  format: pdf
+  citation: Texas Workforce Commission, Adult Education and Literacy Guide (cover date July 1, 2025; the Providers and Teachers page
+    links it as "AEL Guide PY 25-26 v. Feb2026")
+  title: Adult Education and Literacy Guide
+  identity_text: Adult Education and Literacy Guide
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  - learner-eligibility
+  - hse
+  recheck: quarterly
+  why_relevant: 'The Commission''s guide for AEL grant recipients, 194 pages: program requirements, funding, staffing, enrollment and
+    eligibility, services, reporting and monitoring. The Providers and Teachers page links two versions; the later (v. Feb2026) is held,
+    the earlier is listed as left out.'
+- id: tx-twc-ael-testing-guide
+  sha256: "8bbe6e2d42e399da53f5ad342315b39509cebf1f6bf6a2812ebf714e1b4eabfb"
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/ael-testing-guide-twc.pdf
+  format: pdf
+  citation: Texas Workforce Commission, Adult Education and Literacy Testing Guide (July 1, 2026; the page links it as "AEL Texas Testing
+    Guide PY 26-27")
+  title: Adult Education and Literacy Testing Guide
+  identity_text: Adult Education and Literacy Testing Guide
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  tags:
+  - accountability
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: 'The Commission''s assessment policy for AEL programs for program year 2026-27: approved assessments, test administration,
+    pre- and post-testing, and the training and security rules for testing.'
+- id: tx-twc-ael-performance-guide
+  sha256: "b10021412d81f9d265f12eba55ce50de73e47c942578f3a34b244eaf213a4989"
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/ael-performance-guide-twc.pdf
+  format: pdf
+  citation: Texas Workforce Commission, Adult Education and Literacy Performance Guide (July 1, 2026)
+  title: Adult Education and Literacy Performance Guide
+  identity_text: Performance Guide
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  tags:
+  - accountability
+  - funding
+  recheck: quarterly
+  why_relevant: 'The Commission''s guide to the education, training and employment outcomes it measures for AEL programs: the performance
+    indicators, measurable skill gains, how each outcome is counted and how performance is reported.'
+- id: tx-twc-ael-distance-learning-policy
+  sha256: "83c96957472738db9ab8676d777d1494054a379d405757b05eaebe4c9c1cb562"
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/adult-education-literacy-distance-learning-policy-twc.docx
+  format: docx
+  citation: Texas Workforce Commission, State Policy Document for Distance Learning
+  title: State Policy Document for Distance Learning
+  identity_text: Distance learning is formal learning activity
+  doc_type: policy
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  tags:
+  - providers
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The Commission''s state policy for distance learning in AEL programs: definition, student eligibility and orientation,
+    instructional hours and assessment. Held as the Word file the Providers and Teachers page links.'
+- id: tx-twc-ael-contracted-measures-py-2026-27
+  sha256: "511734d0d91239eaef8a7084d77ccb23fb5582fa547121291828e600570c7d16"
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/ael-contracted-measures-targets-and-performance-based-criteria-py-2026-2027.pdf
+  format: pdf
+  citation: Texas Workforce Commission, Adult Education and Literacy Contracted Measures, Targets and Performance-Based Criteria for
+    Program Year 2026-2027, Discussion Paper
+  title: Adult Education and Literacy Contracted Measures, Targets and Performance-Based Criteria for Program Year 2026-2027 (Discussion
+    Paper)
+  identity_text: Contracted Measures, Targets and Performance-Based Criteria
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  tags:
+  - accountability
+  - funding
+  recheck: quarterly
+  why_relevant: The Commission staff's paper on the contracted measures, enrollment targets and performance-based criteria for AEL grant
+    recipients for program year 2026-27, as the Providers and Teachers page links it under Annual Performance Targets. It is a discussion
+    paper put to the Commission, held as published.
+- id: tx-twc-ael-enrollment-form-instructions
+  sha256: "322aae566e0f7272a06bfc05ac5666d66cbc17bee127f86887a3b3d06fed1975"
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/instructions-for-ael-teams-enrollment-intake-form-7-14-2026-twc.pdf
+  format: pdf
+  citation: Texas Workforce Commission, Adult Education and Literacy Enrollment Form Instructions (July 2026)
+  title: Adult Education and Literacy Enrollment Form Instructions (July 2026)
+  identity_text: Enrollment Form Instructions
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  tags:
+  - accountability
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Commission''s field-by-field instructions for the AEL enrollment intake form entered in its data system (TEAMS):
+    the participant record elements WIOA requires and how a provider records each. The blank form is a stub.'
+- id: tx-tea-hse-eligibility
+  sha256: "24e33adf8e1cbcbb87ff1d0dcaac99853f359aac49c9bb0a0643839e645958b0"
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/eligibility-requirements-high-school-equivalency-testing
+  format: html
+  citation: 'Texas Education Agency, web page: Eligibility Requirements for High School Equivalency Testing'
+  title: Eligibility Requirements for High School Equivalency Testing
+  identity_text: Eligibility Requirements for High School Equivalency Testing
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'Who may take the high school equivalency tests in Texas: residency, identification, age and the exceptions for 16 and
+    17 year olds, with the statute and rule the agency cites for them.'
+- id: tx-tea-hse-faq
+  sha256: "de7e958d5f9d09fe769b2cf6a7bfebe0f66a11810d8e0cf3e9a63bcbba98a49c"
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/frequently-asked-questions-about-high-school-equivalency-testing
+  format: html
+  citation: 'Texas Education Agency, web page: Frequently Asked Questions About High School Equivalency Testing'
+  title: Frequently Asked Questions About High School Equivalency Testing
+  identity_text: Frequently Asked Questions About High School Equivalency Testing
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The agency's answers on verifying and purchasing a certificate, taking the test, eligibility, score requirements and
+    accommodations.
+- id: tx-tea-hse-steps
+  sha256: "5ee1bf8a48ee7b2dbcc165dbd5e6749da6c0206295d781d0abc6fbb92d41f85f"
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/steps-earn-texas-certificate-high-school-equivalency
+  format: html
+  citation: 'Texas Education Agency, web page: Steps to Earn a Texas Certificate of High School Equivalency'
+  title: Steps to Earn a Texas Certificate of High School Equivalency
+  identity_text: Steps to Earn a Texas Certificate of High School Equivalency
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: 'The agency''s three steps to a Texas Certificate of High School Equivalency: prepare, schedule and take the tests,
+    and receive the certificate.'
+- id: tx-tea-hse-test-scores
+  sha256: "0150ad3bbf1d0403ff831399c7f3b9e5d26d805a904289fcd55a955649d48d62"
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/test-score-requirements
+  format: html
+  citation: 'Texas Education Agency, web page: Test Score Requirements'
+  title: Test Score Requirements
+  identity_text: Test Score Requirements
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: The passing scores the agency requires for the current high school equivalency test and the historical requirements
+    for each earlier series since 1942.
+- id: tx-tea-hse-age-exceptions
+  sha256: "62cbb91fa0e73270f33e2f04aeec45b3b26c926fb0c780cdb9260a626c3f4456"
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/exception-forms-16-and-17-year-olds-take-ged-exams
+  format: html
+  citation: 'Texas Education Agency, web page: Exception Forms for 16 and 17-Year-Olds to take GED Exams'
+  title: Exception Forms for 16 and 17-Year-Olds to take GED Exams
+  identity_text: Exception Forms for 16 and 17-Year-Olds to take GED Exams
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The agency''s process for a 17-year-old or a court-ordered 16 or 17-year-old to test: registration, the Help Desk ticket,
+    who submits it and what the agency verifies. The forms the page links are blank forms (stubs).'
+- id: tx-tea-hse-testing-centers
+  sha256: "6214e010813596d9b0bc7d59b9862e6ac2864067984363ceea85c76d52efe407"
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/how-become-high-school-equivalency-testing-center
+  format: html
+  citation: 'Texas Education Agency, web page: How to Become a High School Equivalency Testing Center'
+  title: How to Become a High School Equivalency Testing Center
+  identity_text: How to Become a High School Equivalency Testing Center
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - hse
+  - providers
+  recheck: monthly
+  why_relevant: 'How a testing center is authorized to give the high school equivalency tests: the State Board of Education''s authority,
+    the rule on official testing centers and the application.'
+- id: tx-tac-19-89-41
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=154044&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.41
+  title: §89.41 Policy
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 89.41 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (policy),
+    which the agency's page lists as the program's authorization.
+- id: tx-tac-19-89-42
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=181539&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.42
+  title: §89.42 Official Testing Centers
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 89.42 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (official
+    testing centers), which the agency's page lists as the program's authorization.
+- id: tx-tac-19-89-43
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=179331&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.43
+  title: §89.43 Eligibility for a Texas Certificate of High School Equivalency
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: Section 89.43 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (eligibility
+    for a texas certificate of high school equivalency), which the agency's page lists as the program's authorization.
+- id: tx-tac-19-89-44
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=154047&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.44
+  title: §89.44 Identification
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 89.44 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (identification),
+    which the agency's page lists as the program's authorization.
+- id: tx-tac-19-89-45
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=168307&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.45
+  title: §89.45 Retesting
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 89.45 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (retesting),
+    which the agency's page lists as the program's authorization.
+- id: tx-tac-19-89-46
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=179332&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.46
+  title: §89.46 Accommodations
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 89.46 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (accommodations),
+    which the agency's page lists as the program's authorization.
+- id: tx-tac-19-89-47
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=179329&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
+  format: html
+  citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.47
+  title: §89.47 Issuance of the Certificate
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (State Board of Education rule; Texas Administrative Code, Title 19)
+  stub: true
+  stub_reason: 'The Secretary of State''s Texas Administrative Code application (texas-sos.appianportalsgov.com) serves a script shell:
+    the one address of it requested (the one printed for section 89.41, 2,567 bytes) holds only the application''s scripts and no rule
+    text, and the Fetcher reads no script. Lift: an official page that serves the section''s text as markup or a file, or a reader for
+    the application.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Section 89.47 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (issuance
+    of the certificate), which the agency's page lists as the program's authorization.
+- id: tx-ed-7-111
+  url: https://www.statutes.legis.state.tx.us/Docs/ED/htm/ED.7.htm
+  format: html
+  citation: Texas Education Code, section 7.111, High School Equivalency Examinations
+  title: Section 7.111. High School Equivalency Examinations
+  doc_type: statute
+  jurisdiction: texas
+  issuing_body: Texas Legislature (Education Code)
+  stub: true
+  stub_reason: 'The Legislature''s statute site serves an application shell, not text: the page the agency prints for section 7.111
+    (chapter 7, 250,874 bytes) is byte for byte the page served for Labor Code chapter 315, which is the application''s scripts. Lift:
+    an official address that serves the statute''s text as markup or a file.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The statute that authorizes the high school equivalency examinations and says who may take them, which the Texas Education
+    Agency's pages cite as the program's authority.
+- id: tx-ed-48-302
+  url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm
+  format: html
+  citation: Texas Education Code, section 48.302, Subsidy for High School Equivalency Examination for Certain Individuals
+  title: Section 48.302. Subsidy for High School Equivalency Examination for Certain Individuals
+  doc_type: statute
+  jurisdiction: texas
+  issuing_body: Texas Legislature (Education Code)
+  stub: true
+  stub_reason: 'The Legislature''s statute site serves an application shell, not text (the page requested for Labor Code chapter 315
+    and the one requested for Education Code chapter 7 were identical script shells), so the address printed for section 48.302 was
+    not requested. Lift: an official address that serves the statute''s text as markup or a file.'
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  why_relevant: The statute behind the high school equivalency subsidy program that the Commission's rule (chapter 805, subchapter E)
+    carries out.
+- id: tx-twc-ael-content-standards
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/ael-content-standards-twc.pdf
+  format: pdf
+  citation: Texas Workforce Commission, Texas Adult Education and Literacy Content Standards v. 4
+  title: Texas Adult Education and Literacy Content Standards v. 4
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  stub: true
+  stub_reason: 'The file is 30,591,818 bytes (218 pages, mostly images). It was fetched and read (52,970 words, no reader refusal) and
+    not committed: a snapshot of that size would be a 30 MB blob in a public repository''s history for ever, and a repository size limit
+    is the owner''s to set. Lift: the owner decides what size of snapshot the repository may hold (then the entry becomes a document),
+    or the Commission publishes a smaller file.'
+  tags:
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: The Commission's content standards for adult education and literacy, the standards handbook the Providers and Teachers
+    page links under Policy and Guidance.
+- id: tx-twc-ael-enrollment-intake-form
+  url: https://www.twc.texas.gov/sites/default/files/wf/docs/ael-teams-enrollment-intake-form-july-2026-twc.pdf
+  format: pdf
+  citation: Texas Workforce Commission, AEL TEAMS Enrollment Intake Form (July 2026)
+  title: AEL TEAMS Enrollment Intake Form (July 2026)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  stub: true
+  stub_reason: 'A blank form (the enrollment intake form providers fill in for each learner): blank forms are stubs (spec, Scope). The
+    address is the one the Providers and Teachers page prints; it was not requested. Lift: none; the instructions for the form are held
+    (tx-twc-ael-enrollment-form-instructions).'
+  tags:
+  - accountability
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The blank enrollment intake form for the Commission's data system, whose instructions are held.
+- id: tx-tea-form-high-school-non-enrollment
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/highschoolwithdrawalformhd2-0.pdf
+  format: pdf
+  citation: Texas Education Agency, High School Non-Enrollment Form
+  title: High School Non-Enrollment Form
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  stub: true
+  stub_reason: 'A blank form: blank forms are stubs (spec, Scope). The address is the one the age exceptions page prints; it was not
+    requested. Lift: none.'
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The blank form that verifies a 16 or 17 year old has withdrawn from school before testing.
+- id: tx-tea-form-mckinney-17-year-old
+  url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/17yearoldmckinneyhomelessassistanceacthd-0.pdf
+  format: pdf
+  citation: Texas Education Agency, 17-Year-Old Test-Taker Eligibility based on the McKinney Homeless Assistance Act
+  title: 17-Year-Old Test-Taker Eligibility based on the McKinney Homeless Assistance Act
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  stub: true
+  stub_reason: 'A blank form: blank forms are stubs (spec, Scope). The address is the one the age exceptions page prints; it was not
+    requested. Lift: none.'
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The blank form for an eligible homeless 17 year old to test.
+- id: tx-tea-form-parent-consent-17-year-old
+  url: https://tea.sharefile.com/d-s377841bd9b2d4c309b1a31f1f7a5331d
+  format: pdf
+  citation: Texas Education Agency, Parent or Guardian Consent of 17-Year-Old Test-Taker
+  title: Parent or Guardian Consent of 17-Year-Old Test-Taker
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  stub: true
+  stub_reason: 'A blank form, and the address the age exceptions page prints is a file-sharing service''s, not a page of the agency''s
+    site: blank forms are stubs (spec, Scope). It was not requested. Lift: none.'
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The blank parent or guardian consent form for a 17 year old to test.
+- id: watch-tx-twc-ael-landing
+  url: https://www.twc.texas.gov/programs/adult-education-literacy
+  format: html
+  citation: Texas Workforce Commission, Adult Education & Literacy Program page (index)
+  title: Adult Education & Literacy Program (index)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The program''s landing page: it links the strategic plans, the content standards, the outcome reports, the monthly
+    performance report and the providers and teachers page; a new or changed link is a new or changed instrument.'
+- id: watch-tx-twc-ael-providers
+  url: https://www.twc.texas.gov/programs/adult-education-literacy/teachers-providers
+  format: html
+  citation: Texas Workforce Commission, AEL Providers and Teachers page (index)
+  title: AEL Providers and Teachers (index)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - providers
+  why_relevant: The page that links the guides, the testing guide, the performance guide, the distance learning policy, the content
+    standards, the annual performance targets and the forms.
+- id: watch-tx-twc-current-rules
+  url: https://www.twc.texas.gov/agency/laws-rules-policy/rules-adoptions-proposals/current-rules
+  format: html
+  citation: Texas Workforce Commission, Current TWC Rules page (index)
+  title: Current TWC Rules (index)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The Commission's list of its rule chapters with the date each was last modified; chapter 805 and chapter 800 are held
+    from it.
+- id: watch-tx-twc-enabling-statutes
+  url: https://www.twc.texas.gov/agency/laws-rules-policy/primary-enabling-state-statutes
+  format: html
+  citation: Texas Workforce Commission, Primary Enabling State Statutes page (index)
+  title: Primary Enabling State Statutes (index)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The Commission's list of the Labor Code chapters it administers, with its own PDF of each; chapters 315 and 317 are
+    held from it.
+- id: watch-tx-tea-hse
+  url: https://tea.texas.gov/student-assessment/certificate-of-high-school-equivalency
+  format: html
+  citation: Texas Education Agency, Texas Certificate of High School Equivalency / GED page (index)
+  title: Texas Certificate of High School Equivalency / GED (index)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  watch_only: true
+  recheck: monthly
+  tags:
+  - hse
+  why_relevant: 'The agency''s page on the Texas Certificate of High School Equivalency: it links the eligibility, FAQ, steps, score,
+    age exception and testing center pages held here and prints the statute and rules that authorize the program.'
+- id: watch-tx-twc-grant-opportunities
+  url: https://www.twc.texas.gov/agency/funding-opportunities/grant-opportunities
+  format: html
+  citation: Texas Workforce Commission, Grant Opportunities page (index)
+  title: Grant Opportunities (index)
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - funding
+  why_relevant: The Commission's page on how it solicits grants (requests for applications in its procurement portal and the state business
+    daily); AEL competitions are posted there.
+- id: watch-tx-plan-page
+  url: https://wioaplans.dol.gov/node/585411
+  format: html
+  citation: Texas 2026 plan page on the DOL State Plan Portal
+  title: Texas PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Workforce Commission, Adult Education and Literacy (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (15) held as 11 documents.'
+left_out:
+- text: 'Fetch reconciliation (2026-12-16 UTC): 49 requests, 49 addresses recorded (one of them mine in error, below). A seeded address
+    is recorded by its entry (held, stub or watched), and is not repeated here. wioaplans.dol.gov 17 requests, every one HTTP 200: the
+    home page https://wioaplans.dol.gov/ (read for the plan''s address in its settings JSON, which it shares with the other four states
+    of the wave: held nowhere, watched nowhere), the plan page (watched, watch-tx-plan-page) and the 15 Title II nodes (nodes 600231,
+    600516, 614766, 615051, 615336, 615621, 615906, 616191, 616476 and 618186: one document each; nodes 616761, 617046, 617331, 617616
+    and 617901: merged into tx-title-ii-plan-forms). www.twc.texas.gov 20 requests, every one HTTP 200: eight pages that are not seeded,
+    https://www.twc.texas.gov/agency/laws-rules-policy (read for its rules and statutes links and for the Linking Policy), https://www.twc.texas.gov/agency/laws-rules-policy/rules
+    (read for its links), https://www.twc.texas.gov/texas-workforce-diploma-pilot-program (read; left out below) and https://www.twc.texas.gov/agency/funding-opportunities
+    (read for its links); and sixteen seeded addresses: the AEL landing page, the providers and teachers page, the current rules page,
+    the primary enabling statutes page and the grant opportunities page (all five watched), chapter 805 (tx-twc-rule-805), chapter 800
+    (tx-twc-rule-800-68, -78, -79 and -80 are cut from this one file), Labor Code chapters 315 and 317 (tx-labor-code-315, tx-labor-code-317),
+    the AEL Guide, the Testing Guide, the Performance Guide, the distance learning policy, the content standards (stub), the contracted
+    measures paper and the enrollment form instructions (tx-twc-ael-guide, tx-twc-ael-testing-guide, tx-twc-ael-performance-guide, tx-twc-ael-distance-learning-policy,
+    tx-twc-ael-content-standards, tx-twc-ael-contracted-measures-py-2026-27, tx-twc-ael-enrollment-form-instructions). tea.texas.gov
+    7 requests, every one HTTP 200: https://tea.texas.gov/student-assessment/certificate-of-high-school-equivalency, which the Commission''s
+    page prints (the brief''s lead; watched, watch-tx-tea-hse), and the six pages tx-tea-hse-eligibility, -faq, -steps, -test-scores,
+    -age-exceptions and -testing-centers. Script and shell hosts, HTTP 200 each: https://statutes.capitol.texas.gov/Docs/LA/htm/LA.315.htm
+    (the brief''s lead for Labor Code chapter 315), the address the agency prints for Education Code section 7.111 (stub tx-ed-7-111),
+    the address the agency prints for section 89.41 (stub tx-tac-19-89-41), and https://twc-texas-gov.bonfirehub.com/portal/?tab=openOpportunities
+    (the Commission''s procurement portal, which its AEL page and its grants page print): a script-loaded page, see class (e).'
+- text: 'My error in the fetch (recorded, not repeated): the first request to the Secretary of State''s rules application was made to
+    a truncated address, https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId (HTTP 200, 2,492 bytes, a script shell),
+    because my fetch helper split the printed address at its first equals sign; an address no page printed. The printed address was
+    then requested once and is recorded above. Nothing was kept from the first.'
+- text: 'Plan chosen: the newest plan the portal maps for Texas is PYs 2026-2027 (Mod), a Combined Plan (the home page maps 2016, 2018,
+    2020, 2022, 2024 and 2026 for Texas); that modification is the plan held, as the spec directs (Ruling G9), and each document records
+    the cycle in source_version. The 15 nodes the plan page prints are the nine narrative items, the five form nodes (merged) and the
+    performance indicators; the node numbers in docs/research/06 (617331 for the representative) matched the plan page''s own links.'
+- text: 'Notices read before anything was held, on the first fetched page of each host: www.twc.texas.gov prints "Copyright © Texas
+    Workforce Commission. All rights reserved." in its footer, and its Linking Policy (on https://www.twc.texas.gov/agency/laws-rules-policy)
+    says "TWC asserts its copyright on all content created by TWC and reserves all other rights under relevant copyright statutes" and
+    forbids presenting TWC content as one''s own or misrepresenting its origin: an ordinary copyright footer, not a request not to copy
+    and no licence limit on re-publication; every document here names the Commission as its source and carries its address, so none
+    is presented as the corpus''s own. Recorded for the owner. tea.texas.gov prints no copyright or terms line in its footer (an address
+    block, links and social media). wioaplans.dol.gov: no notice read on the home page. twc-texas-gov.bonfirehub.com (a vendor-run portal)
+    prints links to Terms of Service and Privacy Policy that were not requested; nothing is held from it.'
+- text: 'Class (a), the Title II plan: held, 11 documents from 15 nodes. G6, prompt text pasted into the state''s answers (measured
+    by 8-word runs of the answer against the federal prompt the portal prints apart from it, as the pilot did): item b (node 615051)
+    shares five runs, of 9, 21, 18, 11 and 8 words; item d (node 615621) two runs of 8 words each; the Section 427 node 617616 one run
+    of 8 words. No other Texas node shares a run of 8 words.'
+- text: 'Class (b), statutes: Labor Code chapters 315 (Adult Education and Literacy Programs) and 317 (Workforce Diploma Pilot Program)
+    are held from the Commission''s own PDFs of them, which its statutes page links (the Legislature''s page for chapter 315, https://statutes.capitol.texas.gov/Docs/LA/htm/LA.315.htm,
+    was requested once and is an application shell of 250,874 bytes, byte for byte the page served for Education Code chapter 7). Education
+    Code section 7.111 (high school equivalency examinations) and section 48.302 (the equivalency subsidy) are stubs for the same reason.
+    Not requested: Education Code chapter 29 (https://statutes.capitol.texas.gov/sotwdocs/ed/htm/ed.29.htm, a lead; corpus 1 found the
+    host serves a shell for it, and the chapter is mostly compensatory education for children, not on the subject) and the whole Education
+    Code PDF (https://statutes.capitol.texas.gov/docs/sdocs/educationcode.pdf, a lead; a whole code title is not held). The Commission''s
+    page lists other Labor Code chapters (301 and 302, the Commission and the Division of Workforce Development; 303 to 314 and 316,
+    318 and 319, other programs): not on the subject, not requested. Lift for the Legislature''s own pages: an official address that
+    serves the text as markup.'
+- text: 'Class (c), rules: 40 TAC chapter 805 (Adult Education and Literacy) is held whole from the Commission''s own PDF of it, which
+    its Current Rules page links; the PDF is the Commission''s copy and the Secretary of State''s application (texas-sos.appianportalsgov.com)
+    serves a script shell. Four sections of chapter 800 (General Administration) are cut from the Commission''s chapter PDF because
+    they are on the subject: 800.68 (Adult Education and Literacy), 800.78 (Deobligation of AEL Funds), 800.79 (Voluntary Deobligation
+    of AEL Funds) and 800.80 (Reallocation of AEL Funds). Not held from chapter 800: 800.71 to 800.77 and 800.81 (deobligation and reallocation
+    provisions that apply to every program''s funds: left to the corpus that owns the general rule, owner decision of the boundary register),
+    the definition of "Adult Education and Literacy (AEL)" inside section 800.2 and the fiscal-year row for AEL in section 800.6 (parts
+    of general sections), and the rest of the chapter. The State Board of Education''s 19 TAC sections 89.41 to 89.47 (the Texas Certificate
+    of High School Equivalency) are seven stubs: the application serves a script shell. 19 TAC section 21.50 (Texas First Diploma, printed
+    on the same page at https://texas-sos.appianportalsgov.com/rules-and-meetings?$locale=en_US&interface=VIEW_TAC_SUMMARY&queryAsDate=07%2F09%2F2025&recordId=209800)
+    and 40 TAC section 805.71 (inside the held chapter 805) were not requested: the first is not shown to be about adults and is behind
+    the same shell. The Commission''s rule adoption notices for chapter 805 (agency-hosted PDFs fr-805-ch-rev-10-22-twc.pdf and fr-805-hses-12-20-twc.pdf,
+    old editions; leads) were not requested: the chapter in force is held.'
+- text: 'Class (d), agency policy and manuals. Held: the Adult Education and Literacy Guide (the later of the two versions the Providers
+    and Teachers page links; the other, https://www.twc.texas.gov/sites/default/files/wf/docs/texas-ael-guide-twc.pdf, "AEL Guide PY
+    25-26", is the earlier version of the same guide and was not requested), the Testing Guide, the Performance Guide, the State Policy
+    Document for Distance Learning, the PY 2026-27 contracted measures discussion paper (the PY 2025-26 and 2024-25 papers the page
+    also links are earlier years and were not requested), the enrollment form instructions, and six Texas Education Agency pages on
+    equivalency testing. The Content Standards are a stub (size). Left out: the AEL strategic plans 2021-2026 and 2026-2031 and the
+    FY2026 progress report, the four outcome reports to the Legislature, the monthly performance report workbook (May 2026), the intake
+    services study and the state reports (reports, not instruments); the three user guides for the enrollment and dashboard reports
+    (software user documentation); the TEAMS access instructions and the Information Resources Usage Agreement (access agreements);
+    the four administrative forms (blank forms on a signature service''s addresses); the training pages of the Texas Center for the
+    Advancement of Literacy and Learning (tcall.tamu.edu, a university''s pages); the Advisory Committee page (membership and meetings);
+    the Workforce Diploma Pilot Program approved providers page (https://www.twc.texas.gov/texas-workforce-diploma-pilot-program: a
+    provider list, out by type; read) and its annual legislative report.'
+- text: 'Texas Education Agency pages not held: GED test information, GED preparation resources and certificate and transcript search
+    information (pages about the test vendor''s service and the certificate lookup: test content and vendor pages are out, spec Open
+    Question 3), the High School Equivalency Program page (a federal program for migrant students, not Title II), the TxCHSE annual
+    statistical report and the official policy letter on verifications (reports and a letter; not requested), and the certificate search
+    application (an application). The "Texas First Diploma" line on the agency''s page was not requested.'
+- text: 'Class (e), the Title II grant competition: nothing is held. The Commission posts its requests for applications in its procurement
+    portal (https://twc-texas-gov.bonfirehub.com/portal/?tab=openOpportunities, requested once: a page that loads its list by script)
+    and on the state business daily (https://www.txsmartbuy.gov/esbd-grants, printed on the grants page and not requested: a state-wide
+    procurement application). The PY 2026-27 contracted measures paper names the competitions the current grants were awarded under
+    (requests for applications 32024-00017 and 32024-00149); no page fetched prints an address for either. The lead the brief gave for
+    the grant competition, the news page "TWC Awards Over $83 Million in Grants for Expansion of Adult Education and Literacy Programs",
+    is a news release, not a competition document, and was not requested. Lift: an address for a request for applications that a fetched
+    official page prints, or a reader for the portal''s script.'
+- text: 'Addresses printed by the fetched pages and not requested because they are not Texas state official pages, are federal pages,
+    or are applications and logins: the DOL and federal addresses of the plan nodes; the TEAMS login (apps.twc.texas.gov), the certificate
+    search (tealprod.tea.state.tx.us), the TEA Help Desk, GED Testing Service and Pearson VUE pages; the Qualtrics application form
+    for testing centers. Not requested for the same reason: https://www.twc.texas.gov/news/twc-awards-over-83-million-grants-expansion-adult-education-and-literacy-programs
+    (a lead, a news release).'
