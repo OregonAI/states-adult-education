@@ -1,0 +1,491 @@
+# South Dakota seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 8, 2026-12-16 UTC): the plan is the newest the portal's home page maps for South Dakota (PYs 2026-2027 (Mod), plan node 585401); the plan page printed the Title II node addresses. The
+# agency's and the Legislature's starting addresses came from the brief (leads); every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-16 UTC.
+# No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: sd-title-ii-plan-b5b-i
+  sha256: "cd482c1dc7809e361c828acf34b70cf0706b78b7033741596b64a4ed4126a93d"
+  url: https://wioaplans.dol.gov/node/600221
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. South Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-b5b-ii
+  sha256: "598b65714ca88e7acec93d9257c030f5263c60d3342ac09e339d986f5218c05f"
+  url: https://wioaplans.dol.gov/node/600506
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). South
+    Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-a
+  sha256: "569fcfd67b89351594e7112f2b9f2d43e2b598f59478270ef53304eb5c6b6c54"
+  url: https://wioaplans.dol.gov/node/614756
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). South Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-b
+  sha256: "51cae469bf16c119add7b286825b6a00d5ffdf2c846f03c75a7211f8599718e2"
+  url: https://wioaplans.dol.gov/node/615041
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). South Dakota's is a Combined
+    State Plan.
+- id: sd-title-ii-plan-c
+  sha256: "f4d511b42f9bc7643a0ee8ee5736d461da949e212e2fa107ad4fef168524e6cc"
+  url: https://wioaplans.dol.gov/node/615326
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). South Dakota's
+    is a Combined State Plan.
+- id: sd-title-ii-plan-d
+  sha256: "55abd2619d8e1f43421ab4cf5069474fecc44383172e2f9dffe6943b6ff20113"
+  url: https://wioaplans.dol.gov/node/615611
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). South Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-e1
+  sha256: "6e39ad3fd280052441f797f54196db5d57257eb8b18109b5732e7bceed1a1585"
+  url: https://wioaplans.dol.gov/node/615896
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). South Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-e2
+  sha256: "9da1bc04f6060ed5e9a660d909656b6e7aec4c746be19bd926f0e8796f719079"
+  url: https://wioaplans.dol.gov/node/616181
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). South Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-f
+  sha256: "f393678797b06d0b195cec203a1878b944093d780036725d0fb80acd3e53a0dd"
+  url: https://wioaplans.dol.gov/node/616466
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). South Dakota's is a Combined State Plan.
+- id: sd-title-ii-plan-forms
+  sha256: "f8ce00949e682a6dd8c4d2bf9202d338052250a4d1682e2929d9d84c8a920fc8"
+  url: https://wioaplans.dol.gov/node/616751
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617036
+  - https://wioaplans.dol.gov/node/617321
+  - https://wioaplans.dol.gov/node/617606
+  - https://wioaplans.dol.gov/node/617891
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616751, 617036,
+    617321, 617606 and 617891. South Dakota''s is a Combined State Plan.'
+- id: sd-title-ii-plan-indicators
+  sha256: "548d44bc671c0d0411ed5f17a71955a533b04cd057bc886cffb57c2f3142564e"
+  url: https://wioaplans.dol.gov/node/618176
+  format: html
+  citation: South Dakota WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: South Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. South Dakota's is a Combined State Plan.
+- id: sd-dlr-adult-education-page
+  sha256: "8d071946c1f1c2e9b11717cabf757a2388cb4aba03f57a06022106c9c470533d"
+  url: https://dlr.sd.gov/workforce_services/individuals/adult_education.aspx
+  format: html
+  citation: 'South Dakota Department of Labor and Regulation, web page: Adult Education'
+  title: 'Workforce Services for Individuals: Adult Education (Adult Education and Literacy Program)'
+  identity_text: Adult Education
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: The eligible agency's own page on the Adult Education and Literacy (AEL) Program under Title II - the program's purposes, its provider list link, the brochure and the GED fact sheet, and the contact.
+- id: sd-rfp-26rfp19640
+  sha256: "6e74092ecc632e8897236f3b74fd130fc62fc907b9bd77fd9cd8a7e680a71876"
+  url: https://dlr.sd.gov/workforce_services/wioa/documents/WIOA-Title-II-2026-RFP-26RFP19640.pdf
+  format: pdf
+  citation: South Dakota Department of Labor and Regulation, RFP 26RFP19640
+  title: Request for Proposal 26RFP19640, Provision of Adult Education and Literacy Services in South Dakota (WIOA Title II, 2026)
+  identity_text: 26RFP19640
+  doc_type: grant_competition
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - funding
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The 2026 Title II grant competition (proposals due May 1, 2026): who may apply, the services sought, the application sections and the award criteria for the multiyear AEFLA grants.'
+- id: sd-rfp-26rfp19640-rubric
+  sha256: "b9e5264c369f695369503843d532eac8ae4551ed8cf7bd06208133326777e59d"
+  url: https://dlr.sd.gov/workforce_services/wioa/documents/Rubric-for-RFP-26RFP19640.pdf
+  format: pdf
+  citation: South Dakota Department of Labor and Regulation, Application Rubric for RFP 26RFP19640
+  title: Application Rubric for RFP 26RFP19640, Provision of Adult Education and Literacy Services in South Dakota
+  identity_text: 26RFP19640
+  doc_type: grant_competition
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - funding
+  - accountability
+  recheck: monthly
+  why_relevant: How readers score the Title II applications of the 2026 competition (the criteria of WIOA section 231 and the points for each).
+- id: sd-rfp-26rfp19640-responses
+  sha256: "0c5898b5162c6b2c411f6e6e3b0c3b9514fcfe3b87d24385e35ca1e8055b81a6"
+  url: https://dlr.sd.gov/workforce_services/wioa/documents/Responses-to-Written-Inquiries-for-RFP-26RFP19640.pdf
+  format: pdf
+  citation: South Dakota Department of Labor and Regulation, Responses to Written Inquiries for RFP 26RFP19640
+  title: Responses to Written Inquiries for RFP 26RFP19640 (16 April 2026)
+  identity_text: 26RFP19640
+  doc_type: grant_competition
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Agency's answers to applicants' written questions on the 2026 Title II competition (costs, scope, eligibility).
+- id: sd-title-ii-annual-narrative-py22
+  sha256: "792dcd089c13db995e90cf2c86794f5ade90c12cb4b9b1a79e26311c973a85d5"
+  url: https://dlr.sd.gov/workforce_services/wioa/documents/wioa_title_ii_annual_narrative_py22.pdf
+  format: pdf
+  citation: South Dakota Department of Labor and Regulation, WIOA Title II Annual Narrative, program year 2022
+  title: WIOA Title II Annual Narrative, program year 2022 (State Leadership funds and activities)
+  identity_text: Describe how the State has used funds made available under section 223
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - accountability
+  - funding
+  recheck: monthly
+  why_relevant: The state's account of how it used its State Leadership funds (AEFLA section 223) and ran the Title II program in program year 2022-23; the newest of the two Title II narratives the agency's WIOA page lists.
+- id: sd-title-ii-annual-narrative-py21
+  sha256: "736898b5594f00f77b72cc154efce09d20ce02c4a9c737b3ead238981b20f352"
+  url: https://dlr.sd.gov/workforce_services/wioa/documents/wioa_title_ii_annual_narrative_py21.pdf
+  format: pdf
+  citation: South Dakota Department of Labor and Regulation, WIOA Title II Annual Narrative, program year 2021
+  title: WIOA Title II Annual Narrative, program year 2021 (State Leadership funds and activities)
+  identity_text: Describe how the State has used funds made available under section 223
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - accountability
+  - funding
+  recheck: monthly
+  why_relevant: The state's account of how it used its State Leadership funds (AEFLA section 223) and ran the Title II program in program year 2021; the older of the two Title II narratives the agency's WIOA page lists (a different year's report, not an older edition of the PY22 one).
+- id: sd-doe-ged-page
+  sha256: "30c0110ea6ddfd3f5dcfd40046c0001eabd068679ca2806e9ca953961afd20df"
+  url: https://doe.sd.gov/ged/
+  format: html
+  citation: 'South Dakota Department of Education, web page: High School Equivalency (GED)'
+  title: High School Equivalency (GED), South Dakota Department of Education
+  identity_text: High School Equivalency
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The state's page on the GED as the official high school equivalency credential - who may test (16 and 17 year olds in a school program or in alternative instruction, foreign exchange students, adults), the providers, the resources and how to order a duplicate transcript.
+- id: sd-doe-path-to-ged-26
+  sha256: "d0342a17cd48e78e4a5b4196343fb269442829d5d365853e4368ae0b75f1d569"
+  url: https://doe.sd.gov/ged/documents/PathtoGED-26.pdf
+  format: pdf
+  citation: South Dakota Department of Education, 16 or 17 Year Olds' Path to Earning the GED Credential
+  title: 16 or 17 Year Olds' Path to Earning the GED Credential (flyer)
+  identity_text: PATH TO EARNING THE
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The paths for a student aged 16 or 17 to earn the GED credential - attending school (district approval and waiver) or not attending school.
+- id: sd-doe-ged-faq-1025
+  sha256: "c575b8b3fcb568c2cc2b2e02e76e14b9803770aa1bf2a0d6edf124e0c6f2b901"
+  url: https://doe.sd.gov/ged/documents/GED-FAQ-1025.pdf
+  format: pdf
+  citation: 'South Dakota Department of Education, The GED in South Dakota: Frequently Asked Questions (October 2025)'
+  title: 'The GED in South Dakota: Frequently Asked Questions'
+  identity_text: FREQUENTLY ASKED QUESTIONS
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The Department's answers on the GED test, who may test, ages, fees and results in South Dakota.
+- id: sd-doe-ged-fact-sheet-2025
+  sha256: "b751d499c3b4b379c9dd368b732fef2782637ebbef4a53931d653a0a5ad696ce"
+  url: https://doe.sd.gov/ged/documents/2025-FactSheet.pdf
+  format: pdf
+  citation: South Dakota Department of Education, High School Equivalency, South Dakota Quick Facts 2025
+  title: 'High School Equivalency: South Dakota Quick Facts, 2025'
+  identity_text: High School Equivalency
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  - accountability
+  recheck: monthly
+  why_relevant: The Department's 2025 quick facts on GED credentials earned and the pass rate; the agency's adult education page links this sheet.
+- id: sd-doe-harnessing-ged
+  sha256: "c32cd78b288c2eef5d7cd7137d21cb41d99df8fb0bce4d83e1100b8dbd9dbba0"
+  url: https://doe.sd.gov/ged/documents/Harnessing.pdf
+  format: pdf
+  citation: South Dakota Department of Education, Harnessing the Possibilities with the GED Credential
+  title: Harnessing the Possibilities with the GED Credential (for students at risk of not graduating)
+  identity_text: A high school education opens the door to opportunity
+  doc_type: policy
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The Department's guide for school-aged students and parents on the GED credential as an alternative to graduation (the alternative instruction path of SDCL 13-27-3).
+- id: sd-doe-ordering-duplicate-before-2014
+  sha256: "e7fe4f60a5f5e373751f09c5e2500b2092d3bfe9b4328d556d3ed552b982401f"
+  url: https://doe.sd.gov/ged/documents/Ordering-Before-2014.pdf
+  format: pdf
+  citation: South Dakota Department of Education, Ordering Duplicate GED Transcripts and Diplomas (credential earned before 2014)
+  title: Ordering Duplicate GED Transcripts and Diplomas (credential earned before 2014)
+  identity_text: Ordering Duplicate GED
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: How a person who earned the credential before 2014 orders a duplicate transcript or diploma.
+- id: sd-doe-ordering-duplicate-after-2014
+  sha256: "eecb905ecc3de8714f848ec5d2d89ebabdb7ca008e8994cb610f6181605a7678"
+  url: https://doe.sd.gov/ged/documents/Ordering-After-2014.pdf
+  format: pdf
+  citation: South Dakota Department of Education, Ordering Duplicate GED Transcripts and Diplomas (credential earned after 2014)
+  title: Ordering Duplicate GED Transcripts and Diplomas (credential earned after 2014)
+  identity_text: Ordering Duplicate GED
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: How a person who earned the credential after 2014 orders a duplicate transcript or diploma.
+- id: sd-sdcl-13-27-1-4
+  url: https://sdlegislature.gov/Statutes/13-27-1.4
+  format: html
+  citation: South Dakota Codified Laws 13-27-1.4
+  title: SDCL 13-27-1.4 (high school equivalency testing of a student aged 16 or 17 in a school program)
+  doc_type: statute
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Legislature (South Dakota Codified Laws)
+  tags:
+  - youth-16-17
+  - hse
+  recheck: monthly
+  stub: true
+  stub_reason: The page the Legislature's site serves at this address is a script shell (the title reads Loading and the body holds only a script that fetches the section after the page loads); the corpus's fetcher reads no script output. The section text is on the Legislature's print form (an address under /api/Statutes/ printed by an official page), and no page read here printed that address for this section. Lift - an official page prints the section's print-form address, or the toolkit reads the site's script-built page.
+  why_relevant: The conditions under which a student at least 16 years old may take the GED test as part of a school-sponsored program; cited by the Department of Education's GED page.
+- id: sd-sdcl-13-27-3
+  url: https://sdlegislature.gov/Statutes/13-27-3
+  format: html
+  citation: South Dakota Codified Laws 13-27-3
+  title: SDCL 13-27-3 (alternative instruction, GED testing at 16 or older)
+  doc_type: statute
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Legislature (South Dakota Codified Laws)
+  tags:
+  - youth-16-17
+  - hse
+  recheck: monthly
+  stub: true
+  stub_reason: The page the Legislature's site serves at this address is a script shell (the title reads Loading and the body holds only a script that fetches the section after the page loads); the corpus's fetcher reads no script output. The section text is on the Legislature's print form (an address under /api/Statutes/ printed by an official page), and no page read here printed that address for this section. Lift - an official page prints the section's print-form address, or the toolkit reads the site's script-built page.
+  why_relevant: The provision under which a student at least 16 years old in alternative instruction may take the GED test; cited by the Department of Education's GED page.
+- id: watch-sd-plan-page
+  url: https://wioaplans.dol.gov/node/585401
+  format: html
+  citation: South Dakota 2026 plan page on the DOL State Plan Portal
+  title: South Dakota PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
+- id: watch-sd-wioa-page
+  url: https://dlr.sd.gov/workforce_services/wioa/default.aspx
+  format: html
+  citation: South Dakota Department of Labor and Regulation, WIOA page
+  title: Workforce Innovation and Opportunity Act (DLR page listing the state plans and the annual narratives)
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it lists the state plans and the Title II annual narratives; a new narrative or plan here is a new instrument.'
+- id: watch-sd-subrecipients-page
+  url: https://dlr.sd.gov/workforce_services/wioa/subrecipients.aspx
+  format: html
+  citation: South Dakota Department of Labor and Regulation, DLR Subrecipients page
+  title: DLR Subrecipients (page listing the RFP, rubric and written inquiries of the Title II competition)
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it lists the 2026 Title II RFP documents; a new competition document here is a new instrument.'
+- id: watch-sd-wioa-manual-page
+  url: https://dlr.sd.gov/workforce_services/wioa/manual.aspx
+  format: html
+  citation: South Dakota Department of Labor and Regulation, WIOA Manual page
+  title: WIOA Manual (list of the Manual's policies and forms)
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Labor and Regulation
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches (the Manual''s policies and forms): a new or changed policy on adult education or the GED here is a changed instrument.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for South Dakota is PYs 2026-2027 (Mod), a Combined Plan (plan node 585401; the portal''s home page maps 2016 to 2026), so the cycle each document records is "PYs 2026-2027 (Mod)" and each carries the combined-plan tag. Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 600221, 600506, 614756, 615041, 615326, 615611, 615896, 616181, 616466 and 618176 one document each, and the five nodes of the forms (616751 certifications, 617036 assurances, 617321 authorizing or certifying representative, 617606 the Section 427 assurance, 617891 its pointer) merged into sd-title-ii-plan-forms. The plan''s "C. Vocational Rehabilitation Program" and other program parts are not Title II. The plan page https://wioaplans.dol.gov/node/585401 was requested once and is the watched page; the portal''s home page was requested once for wave 8 and is counted in the Montana seed.'
+- text: 'The eligible agency: the Department of Labor and Regulation (the agency''s own pages, the Title II RFP and the plan''s authorizing or certifying representative node 617321, whose organization reads "South Dakota Department of Labor and Regulation"). The Department of Education runs the high school equivalency (GED) program and prints it on its own host; both are recorded as issuing bodies on their own documents.'
+- text: 'Hosts and requests (South Dakota), 42 in all: wioaplans.dol.gov 16 (plan page and 15 nodes, all 200), dlr.sd.gov 13 (the adult education page, the WIOA page, the subrecipients page, the providers page and the WIOA Manual page, all 200; six PDFs, all 200; two 404s, below), www.sd.gov 1 (the state portal''s Disclaimer article, 200), doe.sd.gov 8 (the GED page, the Online Disclaimer page, six PDFs, all 200), sdlegislature.gov 3 (all 200), boardsandcommissions.sd.gov 1 (200). NOTICES read: the first page of dlr.sd.gov printed the footer "Copyright ©2016 South Dakota Department of Labor & Regulation" and the links Accessibility Policy, Disclaimer, Privacy Policy; the Disclaimer link (https://www.sd.gov/cs/kb?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1, an article of the state portal, titled "South Dakota Online Disclaimer and Limitation of Liability") was fetched before the second request to dlr.sd.gov. The article is built by script after the page loads, so the page the fetcher returned holds only its title and no terms text; the footer and the title name a liability disclaimer and no restriction on copying, so the host was not stopped (an ordinary copyright footer). The first page of doe.sd.gov printed "© 2026 South Dakota Department of Education" and an "Online Disclaimer and Limitation of Liability" link; that page (https://doe.sd.gov/Disclaimer.aspx) was fetched before the next request to the host and says the information is "made available as a public service, without express or implied warranties", disclaims accuracy and liability, and says nothing about copying or reuse. sdlegislature.gov and boardsandcommissions.sd.gov returned a script shell and a PDF: no footer or terms text was printed.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: stubbed, not held. The Department of Education''s GED page cites SDCL 13-27-1.4 (a student at least 16 may take the GED test in a school program) and SDCL 13-27-3 (alternative instruction); the pages the official Legislature site serves at the printed addresses are script shells (HTTP 200, the title reads Loading), see the stubs sd-sdcl-13-27-1-4 and sd-sdcl-13-27-3. The brief''s one print-form lead, https://sdlegislature.gov/api/Statutes/13-3.html?all=true (HTTP 200, 245,000 characters in UTF-16), is SDCL chapter 13-3, Duties of Secretary of Education: the chapter is about the secretary''s duties in general (it mentions adult education once, in 13-3-1.4: "general supervision over all accredited elementary and secondary schools in the state, including adult education, kindergarten, preschool, and summer schools"), so it is out by subject and is not held. The print-form address of another section was not composed; the leads https://sdlegislature.gov/Statutes/13 and https://sdlegislature.gov/Statutes/13-1 (the Title 13 index and chapter 13-1) were not requested, because the pattern of the one shell showed the Legislature''s pages are script-built and no printed link led to a text form. SDCL 13-33-3 (adult education), 13-28-35 (adult education tuition) and 13-27-1.2 (GED testing rules authority): the search shows only a republisher for the sections, not an official address, and none was requested.'
+- text: 'Class (c), rules: none held. The search for an Administrative Rules of South Dakota (ARSD) rule on adult education or GED testing returned nothing and no page read here printed an address of one. Not requested.'
+- text: 'Class (d), policy, manuals and other documents: held, the agency''s Adult Education page, the Title II annual narratives of program years 2022 and 2021 (the two the agency''s WIOA page lists, each a year''s own report), and, from the Department of Education, the GED page, the 16 or 17 year olds'' path flyer (PathtoGED-26), the FAQ of October 2025, the 2025 quick facts sheet, the Harnessing the Possibilities guide and the two instructions for ordering a duplicate transcript. Fetched and not held: the WIOA Manual policy 5.38, Participants Reaching Employment Potential (https://dlr.sd.gov/workforce_services/wioa/wioa_manual/5.38_adult_prep.pdf, HTTP 200, one page: a WIOA Title I Adult service model for participants who pursue the GED with a Title II partner; Title I is in no corpus (_meta/domain.yml out_of_scope), so out by subject); the AEL Program Providers page https://dlr.sd.gov/workforce_services/individuals/adult_education_providers.aspx (HTTP 200; a directory of providers with addresses and telephone numbers, out by type); the WIOA Manual page (HTTP 200; the index of the Manual''s policies and forms, which has no policy on adult education or the GED other than that Title I policy 5.38; held as a watched page, and its other policies are Title I, Title III or one-stop policies out by subject; the policies in Amharic, Somali and Spanish are translations of those); the board agenda item https://boardsandcommissions.sd.gov/bcuploads/agenda-090325-item-m-adult-ed-and-literacy.pdf (HTTP 200; 27 slides of a presentation to the Workforce Development Council dated 3 September 2025, partly provider introductions, out by type: slides). Not fetched, by type: the brochure https://DLR.SD.GOV/workforce_services/individuals/publications/ael_brochure.pdf, the testing centers list, the prep programs list, the Helpful Resources list, the "What''s Next After the GED" and Board of Regents flyers and the two GED data summaries (statistics, not instruments); the two waiver forms (blank forms, on an e-signature service). Old editions the leads gave and no page read here linked as current were not requested: the ABE/ESL standardized testing policy (a search dated it to a 2018 revision for PY 2019-20), https://doe.sd.gov/ged/documents/GED-FAQs-25.pdf, https://doe.sd.gov/GED/documents/16-17YearOlds.pdf and https://doe.sd.gov/GED/documents/PathtoGED.pdf (the GED page prints newer files for the last three: GED-FAQ-1025 and PathtoGED-26) and the 2022, 2020 and 2017 Title II RFPs. Not requested, by subject: the 2024-2028 Combined State Plan PDF and the other plans, the other annual narratives (all-WIOA narratives, not Title II), the Subrecipient Management Policy 6.16 and other subrecipient templates, the one stop operator RFP, the Appendix A agreement template (a template). The 2025 Combined Plan''s Title II sections are the portal nodes held.'
+- text: 'Two lead addresses returned HTTP 404 and were not retried or varied: https://dlr.sd.gov/workforce_services/individuals/high_school_equivalency/ (the Department of Labor and Regulation''s HSE page: no such page now; the Department of Education''s GED page is the HSE page of record) and https://DLR.SD.GOV/workforce_services/individuals/publications/adult-education-fact-sheet.pdf (the adult education fact sheet; the agency''s adult education page prints the brochure and the Department of Education''s quick facts sheet instead).'
+- text: 'Class (e), the Title II grant competition: held, RFP 26RFP19640, Provision of Adult Education and Literacy Services in South Dakota (proposals due May 1, 2026; for the grant period beginning July 1, 2026), its application rubric and the Responses to Written Inquiries of 16 April 2026; the three are linked from the DLR Subrecipients page. The rubric prints blank "Applicant Name" and "Reader #" lines of a scoring form; it is held whole.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item b (node 615041) shares runs of 9 and 8 words, item c (615326) one of 14, item d (615611) runs of 10, 8, 11, 12, 12, 11, 10 and 10, and the Section 427 assurance node (617606) one of 8. Items a and f, the authorizing representative, the performance indicators and the other forms nodes share no run of 8 words; the nodes that print no prompt apart from the heading (600221, 600506, 615896, 616181) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met in the PDFs (all read by the shared PDF reader; the RFP, the rubric and the written inquiries print blank form lines and the slides of the agenda item were not held). The agency''s pages and the Department of Education''s GED page are read by this state''s own page readers (the agency page''s article `secondarycontent`; the GED page''s `content` section).'
