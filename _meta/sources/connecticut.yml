@@ -1,0 +1,1332 @@
+# Connecticut seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process: the portal's home page (its settings JSON maps each state's plans to nodes) and Connecticut's plan page were fetched through the Fetcher (src/ingest.py make_fetcher)
+# on 2026-12-15, then the plan page's Title II nodes. The Department of Education's pages were reached from the Department's career and technical education page (an address corpus 1's
+# Connecticut seed list holds), which prints the link to the Department's home page, which prints the link 'Adult Education'; every other address is printed on a page fetched (a
+# relative link resolved against its page). The General Assembly's host (www.cga.ct.gov, the General Statutes) and the Regulations site (eregulations.ct.gov) refused the Fetcher: see left_out.
+# Connecticut's newest plan in the portal is PYs 2026-2027 (Mod), a Unified plan. No drift run was made.
+sources:
+- id: ct-title-ii-plan-b5b-i
+  sha256: "5fc6240a6345882ef9fc37034b32373e68e64b5d57f3fdfb143b4eb50c7c226d"
+  url: https://wioaplans.dol.gov/node/600026
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Connecticut's is a Unified State Plan.
+- id: ct-title-ii-plan-b5b-ii
+  sha256: "3751ed2962d6723e1301d78033b2651f54c84efaaffde76c3dd48b2f3ac5fb0d"
+  url: https://wioaplans.dol.gov/node/600311
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers
+    to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Connecticut's is a Unified
+    State Plan.
+- id: ct-title-ii-plan-a
+  sha256: "a430f7b1752f89383261321c81290c4814f567b62b12e169e70445f316822464"
+  url: https://wioaplans.dol.gov/node/614561
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). The plan is the 2026-2027 modification, the newest the
+    portal shows for the state (owner ruling G9). Connecticut's is a Unified State Plan.
+- id: ct-title-ii-plan-b
+  sha256: "65bf90f2dd6ba95a01e9232584a4c7c5f1bbb7dd3fdfca40862ca0704d15412c"
+  url: https://wioaplans.dol.gov/node/614846
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). The plan is
+    the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Connecticut's is a Unified State
+    Plan.
+- id: ct-title-ii-plan-c
+  sha256: "fabb991786e09ea870fc473f96c1deb70bff5fb8199ffd856f6b7a9db6f99f97"
+  url: https://wioaplans.dol.gov/node/615131
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item
+    c). The plan is the 2026-2027 modification, the newest the portal shows for the state (owner ruling G9). Connecticut's is
+    a Unified State Plan.
+- id: ct-title-ii-plan-d
+  sha256: "cdb27b6e7d1443045ee01242377b79e73f48e863bc8e0cd6a8409fce65a2ef20"
+  url: https://wioaplans.dol.gov/node/615416
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). The plan is the 2026-2027 modification, the newest the portal shows for
+    the state (owner ruling G9). Connecticut's is a Unified State Plan.
+- id: ct-title-ii-plan-e1
+  sha256: "f398968faa4f1ad25934b04b6d1da8ee25e9832775bcdf1402ef1dfec87f3bfa"
+  url: https://wioaplans.dol.gov/node/615701
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). The plan is the 2026-2027 modification, the
+    newest the portal shows for the state (owner ruling G9). Connecticut's is a Unified State Plan.
+- id: ct-title-ii-plan-e2
+  sha256: "d62660e2ba4cc5e3b2c5181f0cb7cdc5db0124adae55ab2c249c4d8fcbc317a5"
+  url: https://wioaplans.dol.gov/node/615986
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223
+    of WIOA, if applicable
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). The plan is the 2026-2027 modification,
+    the newest the portal shows for the state (owner ruling G9). Connecticut's is a Unified State Plan.
+- id: ct-title-ii-plan-f
+  sha256: "c0d5e4d90224ff7cf1cc2bed2f8a560d948bed6c3aacbb6256e7d015eaa5eb12"
+  url: https://wioaplans.dol.gov/node/616271
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). The plan is the 2026-2027 modification, the newest
+    the portal shows for the state (owner ruling G9). Connecticut's is a Unified State Plan.
+- id: ct-title-ii-plan-indicators
+  sha256: "c5c99f4b4872edec53ba80fe7807c3f64dbe7b52387e8a0e57d4ed8941f8b66e"
+  url: https://wioaplans.dol.gov/node/617981
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels for program years 2026 and 2027, a table.
+- id: ct-title-ii-plan-forms
+  sha256: "4bb1c7cacd29233f4190b724a9a87f8d2a55a280f3b4e2885e5cc57889ef5e90"
+  url: https://wioaplans.dol.gov/node/616556
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616841
+  - https://wioaplans.dol.gov/node/617126
+  - https://wioaplans.dol.gov/node/617411
+  - https://wioaplans.dol.gov/node/617696
+  format: html
+  citation: Connecticut WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative
+    and General Education Provision Act Section 427 Assurance
+  identity_text: Connecticut PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The
+    five portal nodes are 616556, 616841, 617126, 617411 and 617696.'
+- id: ct-csde-ged-eligibility-and-testing
+  sha256: "35e1c79602074eab43ae94500fb6383fa2955193a01c31649b34e43702022bf2"
+  url: https://portal.ct.gov/sde/adult-ed/ged/getting-a-ged-in-connecticut
+  format: html
+  citation: Connecticut State Department of Education, Connecticut GED® Eligibility and Testing Information
+  title: Connecticut GED® Eligibility and Testing Information
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: 'The Department''s overview of the Connecticut GED test: the four subjects, the free preparation classes and the
+    Connecticut State High School Diploma issued on passing.'
+- id: ct-csde-ged-eligibility
+  sha256: "73ee1f2a4fe99f2b75849dc3184961614491d03b98a6020500498775ecc11d56"
+  url: https://portal.ct.gov/sde/adult-ed/ged/getting-a-ged-in-connecticut/eligibility
+  format: html
+  citation: 'Connecticut State Department of Education, Connecticut GED® Eligibility and Testing Information: Eligibility'
+  title: 'Connecticut GED® Eligibility and Testing Information: Eligibility'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: 'Who may take the GED test in Connecticut: residency, withdrawal from school for 17 and 18 year olds, homeschooled
+    test takers and proof of identity and residency.'
+- id: ct-csde-ged-registration-and-testing
+  sha256: "9535142e10896c9c2efe253612db7f9c5a649ca4390c69ea283b5827c1884915"
+  url: https://portal.ct.gov/sde/adult-ed/ged/getting-a-ged-in-connecticut/register
+  format: html
+  citation: 'Connecticut State Department of Education, Connecticut GED® Eligibility and Testing Information: Registration and
+    Testing'
+  title: 'Connecticut GED® Eligibility and Testing Information: Registration and Testing'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'How a test taker registers for and sits the GED test in Connecticut: the account, the practice test, the registration
+    fee and the day of the test.'
+- id: ct-csde-ged-transcript-request
+  sha256: "b6e84d05ce9453edb05a3f53b21d09f55b0ab8e79d27d6395d4ea1eb7de0119e"
+  url: https://portal.ct.gov/sde/adult-ed/ged/download-the-ged-transcript-request-form
+  format: html
+  citation: Connecticut State Department of Education, GED® Transcript Request Form
+  title: GED® Transcript Request Form
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: How a GED test taker requests a transcript, and how third parties verify an education.
+- id: ct-csde-assessment-accountability-how-to
+  sha256: "93978ab4adf732982af4b73b7ac15b283fdfe51091f5040afc51dfdc86e225bd"
+  url: https://portal.ct.gov/sde/adult-ed/accountability/adult-education-assessment-and-accountability/how-to
+  format: html
+  citation: 'Connecticut State Department of Education, Adult Education Assessment and Accountability: How To'
+  title: 'Adult Education Assessment and Accountability: How To'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The Connecticut Competency System, CASAS assessment, the WIOA common measures, LACES and the data-driven framework
+    for program improvement and accountability.
+- id: ct-csde-enhancement-projects
+  sha256: "70aadf6c4b372c60999e605dffa46b33fdf384498f0ac167ffb55aabe31329b1"
+  url: https://portal.ct.gov/sde/adult-ed/adult-education-incentive-projects
+  format: html
+  citation: Connecticut State Department of Education, Adult Education Enhancement Projects
+  title: Adult Education Enhancement Projects
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - funding
+  - english-language
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's family literacy and other enhancement project grants for adult education.
+- id: ct-csde-program-monitoring
+  sha256: "492e23bb2b8e8a53f35584e6846ca2bfc9f7e105c6dfb9f9f9ee8b21faf6905e"
+  url: https://portal.ct.gov/sde/adult-ed/adult-education-program-monitoring
+  format: html
+  citation: Connecticut State Department of Education, Adult Education Program Monitoring
+  title: Adult Education Program Monitoring
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: 'How the Department monitors adult education providers: the Program Quality and Compliance Review, and the mid-year
+    and end-of-year reports of grant recipients.'
+- id: ct-csde-programs-and-services-how-to
+  sha256: "787d99c7e93253b27cfb7d5b6381df47376c8c569ca5e8bda17030bd421c2c31"
+  url: https://portal.ct.gov/sde/adult-ed/adult-education-programs-and-services/how-to
+  format: html
+  citation: 'Connecticut State Department of Education, Adult Education Programs and Services: How To'
+  title: 'Adult Education Programs and Services: How To'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - adult-diploma
+  - hse
+  - english-language
+  recheck: quarterly
+  why_relevant: The instructional programs Connecticut adult education offers, the three pathways to a high school diploma and
+    how an adult enrolls.
+- id: ct-csde-teacher-certification
+  sha256: "d1dd359243b7131e7216121da5de3ef8a99f7730741895c8b2b9b3a7886cba58"
+  url: https://portal.ct.gov/sde/adult-ed/adult-education-teacher-certification
+  format: html
+  citation: Connecticut State Department of Education, Adult Education Teacher Certification
+  title: Adult Education Teacher Certification
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The certification adult education teachers need in Connecticut, and the endorsements the Department classifies
+    as adult education.
+- id: ct-csde-teacher-certification-how-to
+  sha256: "a12a8d19d0f5f90fe476e1531286259b5e6167b981f96c68826594047b9f8259"
+  url: https://portal.ct.gov/sde/adult-ed/adult-education-teacher-certification/how-to
+  format: html
+  citation: 'Connecticut State Department of Education, Adult Education Teacher Certification: How To'
+  title: 'Adult Education Teacher Certification: How To'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: How an adult education teacher applies for Connecticut certification.
+- id: ct-csde-disability-guidelines
+  sha256: "130de473824941b92378fd25ceeeba31f6481a27c545992946347a21baa8445d"
+  url: https://portal.ct.gov/sde/adult-ed/disability-guidelines-for-adult-education
+  format: html
+  citation: Connecticut State Department of Education, Disability Guidelines for Adult Education
+  title: Disability Guidelines for Adult Education
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The Department''s technical assistance model for adults with disabilities: the disability contact person and
+    the Disability Focus Group.'
+- id: ct-csde-federal-legislation-and-grants
+  sha256: "da0aab5001d4cc8b189f0ab4c674265d0f467a83d0f573713524b3be0fcd279d"
+  url: https://portal.ct.gov/sde/adult-ed/federal/federal-legislation-and-grants
+  format: html
+  citation: Connecticut State Department of Education, Federal Legislation and Grants
+  title: Federal Legislation and Grants
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: The Department's page on WIOA Title II funds, the plan and the Employer Resource Guide.
+- id: ct-csde-pep-eligibility
+  sha256: "c675c97cfdc1fac1158343a6fabd77d6c3cee9136bdfc146ccdd034d3f3e2d0d"
+  url: https://portal.ct.gov/sde/adult-ed/federal/federal-legislation-and-grants/eligibility
+  format: html
+  citation: 'Connecticut State Department of Education, Federal Legislation and Grants: Eligibility'
+  title: 'Federal Legislation and Grants: Eligibility'
+  doc_type: grant_competition
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: Who is eligible for the Adult Education Program Enhancement Project (PEP) grant, the Title II grant of the five
+    workforce development areas.
+- id: ct-csde-state-grants
+  sha256: "a06964d23262ab028327b4629b686675a21349625bd0ffde894f0f59cf3dd9f6"
+  url: https://portal.ct.gov/sde/adult-ed/state/adult-education-state-grants
+  format: html
+  citation: Connecticut State Department of Education, Adult Education State Grants
+  title: Adult Education State Grants
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The state grant for adult education: what providers must offer under section 10-71 and when they apply.'
+- id: ct-csde-state-grants-laws
+  sha256: "b03d7c4590c7e01783f96a878f8a981009f3b89c5c59de90f9ab34d4f171af13"
+  url: https://portal.ct.gov/sde/adult-ed/state/adult-education-state-grants/regulations
+  format: html
+  citation: 'Connecticut State Department of Education, Adult Education State Grants: Laws/Regulations'
+  title: 'Adult Education State Grants: Laws/Regulations'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: The sections of the General Statutes that govern the state adult education grant, as the Department lists them.
+- id: ct-csde-educator-evaluation-documents
+  sha256: "f77e78bf8785cfe3856d7735351563aadeac1c9e983980bda67cf24d09a47d64"
+  url: https://portal.ct.gov/sde/adult-ed/policies-and-procedures/teacher-evaluation/documents
+  format: html
+  citation: 'Connecticut State Department of Education, Adult Education Educator Evaluation: Documents/Forms'
+  title: 'Adult Education Educator Evaluation: Documents/Forms'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's evaluation and support plan for adult educators and its training materials.
+- id: ct-csde-educator-evaluation-how-to
+  sha256: "982140eebb3f67ed01199aa87f57ea1138db15b10ef5b7bba277669fb7de6001"
+  url: https://portal.ct.gov/sde/adult-ed/policies-and-procedures/teacher-evaluation/how-to
+  format: html
+  citation: 'Connecticut State Department of Education, Adult Education Educator Evaluation: How To'
+  title: 'Adult Education Educator Evaluation: How To'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: How adult education providers adopt the evaluation and support plan for adult educators.
+- id: ct-csde-operational-memo-2020-09-11
+  sha256: "06e338d567075ca2fee56e5e9a1419885f7cfb844abba5d33af8bc94f9db52df"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2020-2021/op-memo-121-1.pdf?rev=791a6be017a84064bb6662034f0cf1a9&hash=20C81250CF584297C61D8354FB32DB42
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 01-21, September 11, 2020'
+  title: 'Adult Education Operational Memorandum # 01-21, September 11, 2020'
+  identity_text: 'Adult Education Operational Memorandum # 01-21'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of September 11, 2020 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2019-09-13
+  sha256: "7243e0fb867c342da38f17da86b28744e8fce9498e58c0fdfbae4ca6915b29f8"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2019_2020/op_memo_1_20.pdf?rev=8540e1fc9f734ab794e3b8c160bb6ab5&hash=5686EDA3383FA1733F35DA1D9943D8A5
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 01-20, September 13, 2019'
+  title: 'Adult Education Operational Memorandum # 01-20, September 13, 2019'
+  identity_text: 'Adult Education Operational Memorandum # 01-20'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of September 13, 2019 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2020-01-02
+  sha256: "ab14fae9fa4d0ce5fc4bf6ba91f22a514b7c9669c421601747986ec32df39a58"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2019_2020/op_memo_2_20.pdf?rev=e5ec12b9f6124eb2b66f2a1469b316e8&hash=FE085C57ECBC849EE98989FC5DEA5D2D
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #02-20, January 2, 2020'
+  title: 'Adult Education Operational Memorandum #02-20, January 2, 2020'
+  identity_text: 'Adult Education Operational Memorandum #02-20'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of January 2, 2020 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2020-03-20
+  sha256: "e37843bab770c773c7dd9258448a835de6c67e667a8d201784b806531eafa5b3"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2019_2020/op_memo_3_20.pdf?rev=ddecd0977a2a4076b62e9b21da79c30d&hash=809F67BD682780F67CF9743F3D1D0A37
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #03-20, March 20, 2020'
+  title: 'Adult Education Operational Memorandum #03-20, March 20, 2020'
+  identity_text: 'Adult Education Operational Memorandum #03-20'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of March 20, 2020 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2020-06-03
+  sha256: "de9bbe6a4cd2178d74f59708ce5c495ec30ea418af667d3f16284f874c3c6e5d"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2019_2020/op-memo-420.pdf?rev=e57f92979baf481282ddebe00bf8987c&hash=179F0D19AFEBD5B62FFB048209D32B81
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #4-20, June 3, 2020'
+  title: 'Adult Education Operational Memorandum #4-20, June 3, 2020'
+  identity_text: 'Adult Education Operational Memorandum #4-20'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of June 3, 2020 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2018-09-07
+  sha256: "6c098681e31a5fc0f208a47095b0fb91828d7958332b78ff2368496dcd0c4097"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2018_2019/op-memo-119-final.pdf?rev=e600629970dc463b93acee05a9646af8&hash=A3F905E861F0735E90AF018A440651A5
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 01-18, September 7, 2018'
+  title: 'Adult Education Operational Memorandum # 01-18, September 7, 2018'
+  identity_text: 'Adult Education Operational Memorandum # 01-18'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of September 7, 2018 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2019-01-03
+  sha256: "203571a433694d42fc406446f43a0569add0bb4312bdfcf9757fffa92d7852eb"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2018_2019/op-memo-219-final.pdf?rev=c470d35981ee459681a2e14afa742231&hash=27790A1D2E2DA348F455B2EB96B690F0
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #02-19, January 3, 2019'
+  title: 'Adult Education Operational Memorandum #02-19, January 3, 2019'
+  identity_text: 'Adult Education Operational Memorandum #02-19'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of January 3, 2019 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2019-05-31
+  sha256: "4e41f689e8a19dee8a7be28ae010c989e099f66eada268ce318180004d0d5d97"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2018_2019/opmemo319.pdf?rev=8cb27b0cfc9d4078881ca972ba3b4ca4&hash=7C4DFD664DBC170F3A941EC113B5C0DA
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 03-19, May 31, 2019'
+  title: 'Adult Education Operational Memorandum # 03-19, May 31, 2019'
+  identity_text: 'Adult Education Operational Memorandum # 03-19'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of May 31, 2019 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2017-09-08
+  sha256: "a8303730f4645895782bb323e5ac7451bce26817b197ebfd464390fa72e105b7"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2017_2018/op0118.pdf?rev=653959017dcd440480342169c6d22dbb&hash=8B6E298D2E34EC18057B760805949F73
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #01-18, September 8, 2017'
+  title: 'Adult Education Operational Memorandum #01-18, September 8, 2017'
+  identity_text: 'Adult Education Operational Memorandum #01-18'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of September 8, 2017 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2018-01-06
+  sha256: "8975a42b5f2019f06c4846cf908cd730b6d352ddc8f9c299bc72f47d2e934bd5"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2017_2018/op0218.pdf?rev=f9f81efba77a480f9b6ade2fab21d0cf&hash=76D5423CB9F1B7C9AE584C30C6BA3AC4
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #02-18, January 6, 2018'
+  title: 'Adult Education Operational Memorandum #02-18, January 6, 2018'
+  identity_text: 'Adult Education Operational Memorandum #02-18'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of January 6, 2018 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2018-06-01
+  sha256: "e96990a3453cabaa686901d243926f74314c475f8f671f144e775426e0388fd5"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2017_2018/op0318.pdf?rev=f86f3389849c486c80fa9252fd3bbe28&hash=EAB146814EA3560F84CCCC53FCB13B0F
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 03-18, June 1, 2018'
+  title: 'Adult Education Operational Memorandum # 03-18, June 1, 2018'
+  identity_text: 'Adult Education Operational Memorandum # 03-18'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of June 1, 2018 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2016-09-16
+  sha256: "1d34a6880d7ae3efe8b50dd93b4242edd4fd70771c1ae7ffb88ae7f037fef5bf"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2016_2017/op-memo--117.pdf?rev=8eabfa19ce604e0f8382c91059dfbd76&hash=5BD8EEA095EE31B9E8020226D6FC2909
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 01-17, September 16, 2016'
+  title: 'Adult Education Operational Memorandum # 01-17, September 16, 2016'
+  identity_text: 'Adult Education Operational Memorandum # 01-17'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of September 16, 2016 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2017-01-06
+  sha256: "cdb703f3634b49a929aea13cef3cf546f5f0006dc4d76026957c35fe167550f4"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2016_2017/op-memo-2-17.pdf?rev=b7b7a7c2200e4ccf838bbb0f53445d33&hash=754FE2233963F021F1B43BFE4B0C36AD
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum #03-17, January 6, 2017'
+  title: 'Adult Education Operational Memorandum #03-17, January 6, 2017'
+  identity_text: 'Adult Education Operational Memorandum #03-17'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of January 6, 2017 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2017-06-01
+  sha256: "2f391d150f0a377c919fd3ebd56e492b9c19bfc25e0c8b89d5c56c509796b50c"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2016_2017/op-memo-3-17.pdf?rev=9c5732469cb54414b3521d63dc9ccd94&hash=9BEB7F4EF78B86127F5676A1FD0DA1FB
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 04-17, June 1, 2017'
+  title: 'Adult Education Operational Memorandum # 04-17, June 1, 2017'
+  identity_text: 'Adult Education Operational Memorandum # 04-17'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of June 1, 2017 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2015-09-11
+  sha256: "c089956b55267ad0ba056ae4319fb9e9bd3608a66a220473d48f7c148993c18e"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2015_2016/op0116.pdf?rev=7dbc27bcefa74473996bfe1198297310&hash=7572C7DD4AE6E3E5335C9D29A51F5028
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 01-16, September 11, 2015'
+  title: 'Adult Education Operational Memorandum # 01-16, September 11, 2015'
+  identity_text: 'Adult Education Operational Memorandum # 01-16'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of September 11, 2015 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2015-10-07
+  sha256: "647da13dbb9f01b0796b450620acca841fac97d61e20738f49e50e1587b9a1f9"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2015_2016/op0216.pdf?rev=afe9ba366794497b968492e42005393c&hash=41B89F471A909256E9C598EDCA5F055D
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 02-16, October 7, 2015'
+  title: 'Adult Education Operational Memorandum # 02-16, October 7, 2015'
+  identity_text: 'Adult Education Operational Memorandum # 02-16'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of October 7, 2015 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-operational-memo-2016-05-27
+  sha256: "b7f1f34aedf63fd79ecb090051f61b5b6b05f3e5f6abac431656666ee05b2390"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/operational-memos/2015_2016/op-memo-may-2016.pdf?rev=d57f673d3e13423c8a5ba9b9f37c3859&hash=78FAA4D6E80D20B537BE62E307C5F874
+  format: pdf
+  citation: 'Connecticut State Department of Education, Adult Education Operational Memorandum # 04-16, May 27, 2016'
+  title: 'Adult Education Operational Memorandum # 04-16, May 27, 2016'
+  identity_text: 'Adult Education Operational Memorandum # 04-16'
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The Adult Education Unit''s operational memorandum of May 27, 2016 to adult education directors and federally
+    funded grantees: policy forums, training, reports and grant application steps.'
+- id: ct-csde-ccs-assessment-policies-fy27
+  sha256: "bb970e39a435175c56a5a9cebe7e90b14bbe83bbf8a449ed2dfb9dcdf7c7a49d"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/accountability/ccs-assessment-policies-and-guidelines-fy-2026-2027.pdf?rev=06a3c126d7a64ceea597a94d9944706f&hash=F3D8A5A2D350FA3C87F1C211CF22CF0A
+  format: pdf
+  citation: Connecticut State Department of Education, Connecticut Competency System (CCS) Adult Education Assessment Policies
+    and Guidelines, Fiscal Year 2026-2027
+  title: Connecticut Competency System (CCS) Adult Education Assessment Policies and Guidelines, Fiscal Year 2026-2027
+  identity_text: Assessment Policies and Guidelines
+  doc_type: policy
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  - standards-instruction
+  - providers
+  recheck: quarterly
+  why_relevant: 'The assessment policies and guidelines of adult education in Connecticut for fiscal year 2026-2027: CASAS, measurable
+    skill gains, testing and reporting.'
+- id: ct-csde-policy-forum-2018-06
+  sha256: "dbee1a9bf1b93003361ebe640259df8308d59b42e253b64201fdb83c9269e555"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2017-18/june_2018_policyforum.pdf?rev=3c062b4e36ef4db6b94dd6720d71c02a&hash=B03184A41F667C90F4F248211ABAB7B4
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, June 8, 2018
+  title: Adult Education Policy Forum, June 8, 2018
+  identity_text: Adult Education Policy
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the June 2018 statewide policy forum for adult education directors.
+- id: ct-csde-pqcr-process
+  sha256: "864fa6e29e5e5eb4025ef5f51307d53d834ab11aba8a152339a6472c0f7455d2"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/pqcr-process.pdf?rev=8cf38618b9e8440485def8386f5e67d0&hash=EDF1123AC7DE0B64EC27B266E9901C68
+  format: pdf
+  citation: Connecticut State Department of Education, The PQCR Process – Required Documents and Information
+  title: The PQCR Process – Required Documents and Information
+  identity_text: The PQCR Process
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The documents and information a provider sends before the Department's Program Quality and Compliance Review.
+- id: ct-csde-dcp-roles
+  sha256: "2ccaf78f531be27ef0628cc6866596692600aee88d5c004f687466d1f45829d5"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/disability/dcp-roles-and-responsibilities.pdf?rev=fa0d994c7f984bf7a6785c2213d9c308&hash=74E05CE21A03E26A3E021FE7662D811F
+  format: pdf
+  citation: 'Connecticut State Department of Education, Disability Contact Persons for Adults with Disabilities: Role and Responsibilities'
+  title: 'Disability Contact Persons for Adults with Disabilities: Role and Responsibilities'
+  identity_text: Disability Contact Persons for Adults with Disabilities
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The role and responsibilities of a provider's disability contact person.
+- id: ct-csde-dcp-competencies
+  sha256: "e55a521cd16f0d4ba6018daf57db23f1ccfd1344c4a26ca95bebff8c78916cd1"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/disability/dcp-knowledge-competencies.pdf?rev=04eeeb9c8b4f496bac880c54c8a41b4c&hash=1BAB72CDE1D578A3503E844F1690EA43
+  format: pdf
+  citation: Connecticut State Department of Education, Knowledge Competencies for Disability Contact Persons
+  title: Knowledge Competencies for Disability Contact Persons
+  identity_text: Knowledge Competencies for Disability Contact Persons
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The knowledge a disability contact person is expected to have.
+- id: ct-csde-nondiscrimination-statements
+  sha256: "0547fa21847cff8987abfb7b409d5ad34f26023bbd0d8008b5917a06e077df26"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/disability/accommodations-statements.pdf?rev=47f3f69aa41c46bcbe25cb5ab3a0c416&hash=6076C4B1257F058E42B39EA36BFF82BE
+  format: pdf
+  citation: Connecticut State Department of Education, Sample Statements for Adult Education Programs Regarding NonDiscrimination,
+    Accessibility and Accommodation
+  title: Sample Statements for Adult Education Programs Regarding NonDiscrimination, Accessibility and Accommodation
+  identity_text: Sample Statements for Adult Education Programs Regarding
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Department's sample non-discrimination and accommodation statements for provider brochures and handbooks.
+- id: ct-csde-budget-buddy
+  sha256: "ac23980f347392366a61842df69bb16a74aee5b444f4e1590f73b8a0e03c73c0"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/state/budgetbuddy.pdf?rev=6c1573e29c1c411aba8dcf10ef642ba5&hash=C4C53BC40A57F9FA06071A3C70FB97E8
+  format: pdf
+  citation: 'Connecticut State Department of Education, Connecticut Education Budget Buddy: A Budget Guide for Providers of Adult
+    Education'
+  title: 'Connecticut Education Budget Buddy: A Budget Guide for Providers of Adult Education'
+  identity_text: BUDGET BUDDY
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The budget guide for providers: line item codes for state and federal grants (revised March 2026).'
+- id: ct-csde-cee-manual-2021
+  sha256: "2c700b38bad604b5fc5070158686e3862e6504eef96b817d43982e209eb37891"
+  url: https://portal.ct.gov/-/media/sde/adult-ed/state/cee_manual_2021.pdf?rev=0b6bc401a7af416dbad3658e39fa5d38&hash=0ADC4314AD13F7DD1A55DC4E8D8D7825
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Cooperating Eligible Entity (CEE) Information and Guidelines
+    Manual
+  title: Adult Education Cooperating Eligible Entity (CEE) Information and Guidelines Manual
+  identity_text: Cooperating Eligible Entity (CEE)
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - funding
+  - governance
+  recheck: quarterly
+  why_relevant: The manual for cooperating eligible entities, the organizations that provide adult education under a district's
+    grant.
+- id: ct-csde-policy-forum-2019-09
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2019-20/september2019policyforumpdf-final.pdf?rev=c1098f549a224a758f8191598225a919&hash=97A459EF1C2413853FBDCD3C76C4ADC3
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, September 20, 2019
+  title: Adult Education Policy Forum, September 20, 2019
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of September 20, 2019.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 32 and 34); the shared reader refuses it rather than leave
+    the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2020-01
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2019-20/january_2020_policyforum-final.pdf?rev=fbf2837916a84b389289b785f7f79ad5&hash=4C9D1D3FC76D0745E055A31E7FC99B4B
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, January 6, 2020
+  title: Adult Education Policy Forum, January 6, 2020
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of January 6, 2020.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 37); the shared reader refuses it rather than leave the pages
+    out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2020-06
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2019-20/june-2020_policyforum.pdf?rev=e85691ff06c249f188f5577e2e6452a6&hash=DA3537919B7FC57DEFF19DC0173E81EE
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, June 12, 2020
+  title: Adult Education Policy Forum, June 12, 2020
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of June 12, 2020.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 28 and 31); the shared reader refuses it rather than leave
+    the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2018-09
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2018-19/september_2018_policyforum-final.pdf?rev=e841c36d9ae6448d84d14dc5e04ca583&hash=0423EC6FF2C8D2EFAE3B737DB4B330E9
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, September 21, 2018
+  title: Adult Education Policy Forum, September 21, 2018
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of September 21, 2018.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 15 and 16); the shared reader refuses it rather than leave
+    the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2019-01
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2018-19/january_2019_policyforum-final.pdf?rev=a7baac56f2014a7aa6b969b305293d03&hash=A44883F8810810E430E69E5F4063AD6B
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, January 11, 2019
+  title: Adult Education Policy Forum, January 11, 2019
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of January 11, 2019.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 22); the shared reader refuses it rather than leave the pages
+    out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2019-06
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2018-19/final_june_2019_policyforum.pdf?rev=86e56ef239324c3fa185630b0b649a2b&hash=F32A4ACD9B4D27516601F3531E333081
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, June 7, 2019
+  title: Adult Education Policy Forum, June 7, 2019
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of June 7, 2019.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 26, 31, 32 and 33); the shared reader refuses it rather than
+    leave the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2017-09
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2017-18/september_2017_policyforum-final.pdf?rev=546da4d858774f50bbf1d310adec94c5&hash=70F905DC49E177DAF844DB24D470E87A
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, September 22, 2017
+  title: Adult Education Policy Forum, September 22, 2017
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of September 22, 2017.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 11 and 12); the shared reader refuses it rather than leave
+    the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-policy-forum-2018-01
+  url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2017-18/january_2018_policyforum-final.pdf?rev=aee91600dcc942d5b0a3ab9087ca9f67&hash=F17E33AE5CA334DB5CD8D727605C169E
+  format: pdf
+  citation: Connecticut State Department of Education, Adult Education Policy Forum, January 12, 2018
+  title: Adult Education Policy Forum, January 12, 2018
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: The slides of the statewide policy forum of January 12, 2018.
+  stub: true
+  stub_reason: 'The PDF has pages with no text layer (a scan: pages 17); the shared reader refuses it rather than leave the pages
+    out; lifted by OCR the owner approves, or a text copy from the Department.'
+- id: ct-csde-statutory-attestation-form
+  url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/statutory-attestation-form.docx
+  format: docx
+  citation: Connecticut State Department of Education, Adult Education Statutory Attestation
+  title: Adult Education Statutory Attestation
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: A blank attestation form of the Program Quality and Compliance Review.
+  stub: true
+  stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
+- id: ct-csde-pqcr-checklist
+  url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/adult_education_pqcr_checklist.docx
+  format: docx
+  citation: Connecticut State Department of Education, PQCR Checklist
+  title: PQCR Checklist
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: A blank checklist of the Program Quality and Compliance Review.
+  stub: true
+  stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
+- id: ct-csde-pqcr-teacher-certification-form
+  url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/pqcr-teacher-certification-form.xlsx
+  format: xlsx
+  citation: Connecticut State Department of Education, PQCR Teacher Certification Form
+  title: PQCR Teacher Certification Form
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: A blank worksheet of the Program Quality and Compliance Review.
+  stub: true
+  stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
+- id: ct-csde-ged-transcript-request-form
+  url: https://portal.ct.gov/-/media/sde/adult-ed/ged/gedtranscriptrequest.pdf
+  format: pdf
+  citation: Connecticut State Department of Education, GED Transcript Request Form
+  title: GED® Transcript Request Form
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: A blank request form.
+  stub: true
+  stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
+- id: ct-cgs-10-5
+  url: https://www.cga.ct.gov/current/pub/chap_163.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-5
+  title: Sec. 10-5 State high school diploma; "honors diploma". Payment of fees; exceptions.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - hse
+  - adult-diploma
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: Section 10-5 of the General Statutes, which the Department's adult education pages cite (State high school diploma;
+    "honors diploma". Payment of fees; exceptions.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-67
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-67
+  title: Sec. 10-67 Definitions.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: Section 10-67 of the General Statutes, which the Department's adult education pages cite (Definitions.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-69
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-69
+  title: Sec. 10-69 Adult education.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: Section 10-69 of the General Statutes, which the Department's adult education pages cite (Adult education.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-70
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-70
+  title: Sec. 10-70 Rooms and personnel.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - providers
+  recheck: quarterly
+  why_relevant: Section 10-70 of the General Statutes, which the Department's adult education pages cite (Rooms and personnel.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-71
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-71
+  title: Sec. 10-71 State grants for adult education programs
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: Section 10-71 of the General Statutes, which the Department's adult education pages cite (State grants for adult
+    education programs).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-71a
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-71a
+  title: Sec. 10-71a State grants for adult education programs. Eligibility requirements.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: Section 10-71a of the General Statutes, which the Department's adult education pages cite (State grants for adult
+    education programs. Eligibility requirements.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-73a
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-73a
+  title: Sec. 10-73a Adult education fees and charges; waivers. Adult education school activity fund.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - funding
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: Section 10-73a of the General Statutes, which the Department's adult education pages cite (Adult education fees
+    and charges; waivers. Adult education school activity fund.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: ct-cgs-10-73b
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-73b
+  title: Sec. 10-73b Grants for adult education services or programs conforming to state plan.
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly (Connecticut General Statutes, as published on the General Assembly's website)
+  tags:
+  - funding
+  recheck: quarterly
+  why_relevant: Section 10-73b of the General Statutes, which the Department's adult education pages cite (Grants for adult education
+    services or programs conforming to state plan.).
+  stub: true
+  stub_reason: TLS chain incomplete (the host omits its intermediate certificate) and the fetcher refused it; the corpus holds
+    no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
+    chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
+- id: watch-ct-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585206
+  format: html
+  citation: Connecticut PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  title: Connecticut PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
+  watch_only: true
+- id: watch-ct-csde-adult-education
+  url: https://portal.ct.gov/sde/services/adult-education
+  format: html
+  citation: Connecticut State Department of Education, Adult Education (index)
+  title: Connecticut State Department of Education, Adult Education (index)
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The Department''s adult education page: its seven topic pages and the filtered topic list.'
+  watch_only: true
+- id: watch-ct-csde-operational-memos
+  url: https://portal.ct.gov/sde/adult-ed/policies-and-procedures/adult-education-operational-memos
+  format: html
+  citation: Adult Education Operational Memos (index)
+  title: Adult Education Operational Memos (index)
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The list of operational memos by year: 17 held (2015-16 to 2020-21).'
+  watch_only: true
+- id: watch-ct-csde-policy-forums
+  url: https://portal.ct.gov/sde/adult-ed/policies-and-procedures/adult-education-state-policy-forums
+  format: html
+  citation: Adult Education State Policy Forums (index)
+  title: Adult Education State Policy Forums (index)
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: 'The list of statewide policy forum documents by year: 1 held, 8 stubs (scans).'
+  watch_only: true
+- id: watch-ct-csde-program-profiles
+  url: https://portal.ct.gov/sde/adult-ed/program-profiles-2024-25
+  format: html
+  citation: Program Profiles 2024-25 (index)
+  title: Program Profiles 2024-25 (index)
+  doc_type: procedure
+  jurisdiction: connecticut
+  issuing_body: Connecticut State Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The list of statewide, regional and provider program profile reports; a new year would appear here.
+  watch_only: true
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above: https://wioaplans.dol.gov/ (200; the
+    portal home page, fetched once for the five states of this wave; Connecticut''s newest plan is 2026, node 585206, watched
+    above); https://portal.ct.gov/sde/career-and-technical-education/career-and-technical-education (200; an address from corpus
+    1''s Connecticut seed list, fetched only to read its links for an adult education page; none is printed; not held, CTE); https://portal.ct.gov/sde
+    (200; the Department''s home page, which prints the link ''Adult Education'' to https://portal.ct.gov/sde/services/adult-education,
+    watched above; not held, an index); the General Statutes'' chapter 164 page at www.cga.ct.gov, whose address is the one of
+    the stub entries below (the one request made; the Fetcher refused it, ''TLS chain incomplete (server omits its intermediate)'';
+    the remedy the toolkit names is a reviewed chain supplement at _meta/tls-chain/www.cga.ct.gov.pem, which this corpus does
+    not hold and which is the owner''s to approve; every General Statutes section is a stub for that reason); https://eregulations.ct.gov/
+    (not fetched: refused, HTTP 403; an address from corpus 1''s Connecticut seed list; the Regulations of Connecticut State Agencies
+    on adult education, where they exist, are not held; lift: the owner approves another route or the host stops refusing).'
+- text: 'The Department''s adult education page lists seven topic pages and a filtered topic search; all were fetched (200) and
+    are indexes of the task pages, not held: https://portal.ct.gov/sde/services/adult-education/adult-education-programs-and-providers,
+    https://portal.ct.gov/sde/services/adult-education/adult-education-reports, https://portal.ct.gov/sde/services/adult-education/applications-for-people-with-disabilities,
+    https://portal.ct.gov/sde/services/adult-education/ged-testing-information, https://portal.ct.gov/sde/services/adult-education/leadership-and-curriculum-projects,
+    https://portal.ct.gov/sde/services/adult-education/legislation-and-funding, https://portal.ct.gov/sde/services/adult-education/policies-and-procedures,
+    and the ''More Results'' pages https://portal.ct.gov/sde/services/adult-education?showall=true, https://portal.ct.gov/sde/services/adult-education?showall=true&page=1
+    and https://portal.ct.gov/sde/services/adult-education?showall=true&page=2 (the same 15 task pages in each). Of the 15 task
+    pages, 14 were fetched and read; the 15th, the Provider Directory (a PDF, https://portal.ct.gov/-/media/sde/adult-ed/providerdirectory.pdf),
+    is a list of providers with addresses and phone numbers, not fetched, out by scope (lists).'
+- text: 'Task pages and tabs fetched (200) and not held, because the text is a short list of links to documents held or recorded
+    under their own addresses (under 100 words), or an overview of a few lines: https://portal.ct.gov/sde/adult-ed/accountability/adult-education-assessment-and-accountability
+    (75 words), https://portal.ct.gov/sde/adult-ed/accountability/adult-education-assessment-and-accountability/documents (11),
+    https://portal.ct.gov/sde/adult-ed/adult-education-programs-and-services (46), https://portal.ct.gov/sde/adult-ed/policies-and-procedures/teacher-evaluation
+    (58), https://portal.ct.gov/sde/adult-ed/adult-education-program-monitoring/documents (26), https://portal.ct.gov/sde/adult-ed/adult-education-program-monitoring/regulations
+    (30), https://portal.ct.gov/sde/adult-ed/adult-education-teacher-certification/documents (22), https://portal.ct.gov/sde/adult-ed/adult-education-teacher-certification/eligibility
+    (71), https://portal.ct.gov/sde/adult-ed/adult-education-teacher-certification/fees (21), https://portal.ct.gov/sde/adult-ed/adult-education-teacher-certification/types-of-licenses
+    (31), https://portal.ct.gov/sde/adult-ed/disability-guidelines-for-adult-education/documents (20), https://portal.ct.gov/sde/adult-ed/disability-guidelines-for-adult-education/regulations
+    (2), https://portal.ct.gov/sde/adult-ed/federal/federal-legislation-and-grants/documents (48), https://portal.ct.gov/sde/adult-ed/federal/federal-legislation-and-grants/regulations
+    (11), https://portal.ct.gov/sde/adult-ed/state/adult-education-state-grants/documents (87). Lists of resources and data: https://portal.ct.gov/sde/adult-ed/adult-education-incentive-projects/related-resources
+    (247 words, links to other organizations'' literacy sites), https://portal.ct.gov/sde/adult-ed/adult-education-program-profiles
+    (179 words, the index of program profile reports, watched through the 2024-25 page) and the pages watched above. Tabs named
+    Contact (https://portal.ct.gov/sde/adult-ed/<page>/contact for the pages that print one: assessment and accountability, enhancement
+    projects, program monitoring, program profiles, disability guidelines, federal legislation and grants, the GED transcript
+    request, the GED eligibility page, the educator evaluation page, the 2024-25 program profiles and the state grants page) hold
+    staff names and telephone numbers, not instruments: not fetched.'
+- text: 'Documents fetched (200) and not held: https://portal.ct.gov/-/media/sde/adult-ed/federal/federal-adult-education-foia-distribution-list-2026-2027.pdf?rev=c2af41ab263c425b8636f3a731978cdf&hash=95E21039CDFB4EB05142069539B2514B
+    (the Program Enhancement Projects for Adult Education FY2026-2027 list of awarded programs with their addresses, directors
+    and email addresses: a list of awardees, out by scope; it is the record that the 2026-2027 PEP awards were made); https://portal.ct.gov/-/media/sde/certification/guides/obtaining1109aw.pdf?rev=534ee90797eb4a5cafd08896586ba67d&hash=8AB3AF94D1D7FE4B77B5E94A7659E2B5
+    (Obtaining Connecticut Educator Certification, December 2018: the Department''s general educator certification guide, not
+    specific to adult education, linked from the adult education teacher certification page).'
+- text: 'Printed on the pages fetched and not fetched, each by reason: the Department''s data reports, https://portal.ct.gov/sde/adult-ed/program-profiles-2024-25
+    lists 56 program profile PDFs (a statewide report, six regional reports, 43 provider reports and the glossary, https://portal.ct.gov/-/media/sde/adult-ed/program-profiles/program_profile_glossary.pdf):
+    outcome data, out by scope; the Provider Directory above; the Department''s certification knowledge base (https://portal.ct.gov/sdecertification/...,
+    about a dozen articles and the ''Certification Regulations'' PDF, https://portal.ct.gov/-/media/sde/certification/regulations.pdf):
+    the general educator certification rules, out by scope, not specific to adult education; the support percentages report (https://www.csde.state.ct.us/public/dgm/grantreports1/ReimbPercSelect.aspx),
+    a data application, out; Connecticut''s Unified State Plan page of the Governor''s Workforce Council (https://portal.ct.gov/gwc/wioa),
+    another agency''s page, not fetched; the Employer Resource Guide (http://www.ctdol.state.ct.us/employerresourceguide.pdf),
+    the Department of Labor''s directory of employer services, out; CT''s job portal https://www.cthires.com/vosnet/Default.aspx,
+    a service, out; the CASAS pages (www.casas.org), the GED Testing Service pages (www.ged.com), the U.S. Department of Labor
+    pages (www.dol.gov, www.doleta.gov), www.ada.gov, the National College Transition Network, the College Board''s Accuplacer
+    and the mail-security wrapped literacy sites on the enhancement projects page: other organizations'' or federal sites, out
+    (federal law is federal-reference''s); the three blank forms and the transcript request form are stubs.'
+- text: 'Statutes: the Department''s pages cite the General Statutes, chapter 164 (sections 10-67, 10-69, 10-70, 10-71, 10-71a,
+    10-73a and 10-73b, the adult education sections) and 10-5 (the state high school diploma, chapter 163); each is a stub because
+    the General Assembly''s host refuses the Fetcher (see the first item). The titles are as the Department''s Laws/Regulations
+    tab prints them. Printed and left out: sections 10-184 (duties of parents and school attendance age requirements, https://www.cga.ct.gov/current/pub/chap_168.htm)
+    and 10-221d (background checks of employees, https://www.cga.ct.gov/current/pub/chap_170.htm), K-12 and general provisions,
+    and in any case behind the same refusal; sections 10-72 and 10-73 and chapter 164''s other adult education sections are not
+    printed on any page fetched. Corpus 1 holds Connecticut sections of chapters 164 and 163 for CTE; whether the adult education
+    sections should be held beside them is a boundary-register matter for the owner.'
+- text: 'Policy forums: the page lists 9 statewide policy forum documents (September 2017 to June 2020); 1 is held (June 2018)
+    and 8 are stubs: each has pages with no text layer (a scan), so the shared reader refuses it. Their memos are held in full
+    as the operational memos, which announce each forum and its agenda.'
+- text: 'Done-check classes for Connecticut: (a) Title II plan items: held, 11 documents (PYs 2026-2027 (Mod), Unified). (b) Statutes:
+    eight sections of chapters 163 and 164, stubs (the General Assembly''s host refuses the Fetcher). (c) Rules: none held; the
+    Regulations site refuses the Fetcher (403) and no regulation is printed on any page fetched. (d) Agency policy, manuals and
+    other sub-statutory documents: 1 policy (the CCS Assessment Policies and Guidelines, fiscal year 2026-2027), 40 procedures
+    (17 operational memoranda, the Budget Buddy, the CEE manual, disability and monitoring guidance, the GED eligibility and testing
+    pages) held; 12 stubs (blank forms and scanned forum slides). (e) Title II grant competition: the Program Enhancement Project
+    eligibility tab held; no request for proposal for the multi-year PEP grants is printed on any page fetched (plan node 600026
+    says the grants are awarded by request for proposal). Executive orders: none looked for.'

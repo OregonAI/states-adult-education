@@ -1,0 +1,3 @@
+type: Added
+
+Kentucky fill pass: the six regulations of Title 013 Chapter 003, Adult Education and Literacy (13 KAR 3:010, 3:020, 3:030, 3:040, 3:050 and 3:060, all marked Current), as `rule` documents, with the chapter's list watched as `watch-ky-kar-13-3`; the seed list's `left_out` items now say that the adult education regulations are in Title 013, not Title 785 (repealed). `src/states/kentucky.py` reads a regulation page's current text (the hidden pre-engrossment text is not read), checks the regulation number whole and takes the effective date from the history note; tests in `tests/kentucky/test_kentucky_rules.py`.

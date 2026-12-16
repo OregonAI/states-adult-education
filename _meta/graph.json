@@ -1,9 +1,69 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 295,
+ "n_nodes": 488,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
+  {
+   "id": "az-ars-15-1372",
+   "title": "15-1372. Equalization assistance for state educational system for persons in the state department of corrections; fund",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-1372.md"
+  },
+  {
+   "id": "az-ars-15-191",
+   "title": "15-191. Definitions",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-191.md"
+  },
+  {
+   "id": "az-ars-15-217-01",
+   "title": "15-217.01. Community college adult education workforce development program; fund; program schools; annual reports",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-217-01.md"
+  },
+  {
+   "id": "az-ars-15-217-02",
+   "title": "15-217.02. Continuing high school and workforce training program; service providers; program schools; requirements; exemptions",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-217-02.md"
+  },
+  {
+   "id": "az-ars-15-217",
+   "title": "15-217. Performance measures; adult education and workforce development programs",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-217.md"
+  },
+  {
+   "id": "az-ars-15-232",
+   "title": "15-232. Division of adult education; duties",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-232.md"
+  },
+  {
+   "id": "az-ars-15-233",
+   "title": "15-233. Night schools for teaching English",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-233.md"
+  },
+  {
+   "id": "az-ars-15-234",
+   "title": "15-234. Appropriations for adult education; eligibility; supplemental fees; definition",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-234.md"
+  },
+  {
+   "id": "az-ars-15-305",
+   "title": "15-305. Accommodation schools; optional high school equivalency preparation instruction; requirements; definition",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-305.md"
+  },
+  {
+   "id": "az-ars-15-702",
+   "title": "15-702. High school equivalency diploma; fees; rules",
+   "doc_type": "statute",
+   "path": "statutes/arizona/az-ars-15-702.md"
+  },
   {
    "id": "id-idc-33-123",
    "title": "33-123: Education for inmates under jurisdiction of department of correction",
@@ -137,6 +197,102 @@
    "path": "statutes/kansas/ks-ksa-74-32-267.md"
   },
   {
+   "id": "ky-krs-151b-005",
+   "title": "KRS 151B.005 Legislative recognition of need to improve adults' knowledge, skills, and literacy.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-005.md"
+  },
+  {
+   "id": "ky-krs-151b-401",
+   "title": "KRS 151B.401 Legislative findings.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-401.md"
+  },
+  {
+   "id": "ky-krs-151b-402",
+   "title": "KRS 151B.402 Legislative findings relating to need for High School Equivalency Diplomas -- Incentives -- Administrative regulations -- Learning contracts -- Tuition discounts -- Tax credit for employers -- Annual report.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-402.md"
+  },
+  {
+   "id": "ky-krs-151b-403",
+   "title": "KRS 151B.403 Adult education programs aligned with federal college and career readiness standards -- High School Equivalency Diploma -- Programs and examinations -- Previously issued equivalency or external diploma to be considered High School Equivalency Diploma -- Validity of diplomas after changes in test selection.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-403.md"
+  },
+  {
+   "id": "ky-krs-151b-404",
+   "title": "KRS 151B.404 Definitions.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-404.md"
+  },
+  {
+   "id": "ky-krs-151b-406",
+   "title": "KRS 151B.406 Office of Adult Education -- Educational strategy and responsibilities -- Organization -- Sole agency for developing and approving state plans.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-406.md"
+  },
+  {
+   "id": "ky-krs-151b-407",
+   "title": "KRS 151B.407 Foundation for Adult Education.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-407.md"
+  },
+  {
+   "id": "ky-krs-151b-408",
+   "title": "KRS 151B.408 Adult education and literacy system -- Services -- Duties and responsibilities of the Office of Adult Education.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-408.md"
+  },
+  {
+   "id": "ky-krs-151b-409",
+   "title": "KRS 151B.409 Adult education and literacy initiative fund.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-409.md"
+  },
+  {
+   "id": "ky-krs-151b-412",
+   "title": "KRS 151B.412 Use of appropriations by Office of Adult Education.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-412.md"
+  },
+  {
+   "id": "ky-krs-151b-420",
+   "title": "KRS 151B.420 Job placement assistance program.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-151b-420.md"
+  },
+  {
+   "id": "ky-krs-158-143",
+   "title": "KRS 158.143 High school equivalency diploma -- Eligibility -- State agency child -- Student enrolled in district-operated alternative education program.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-143.md"
+  },
+  {
+   "id": "ky-krs-158-360",
+   "title": "KRS 158.360 Family literacy services.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-360.md"
+  },
+  {
+   "id": "ky-krs-164-035",
+   "title": "KRS 164.035 Needs assessment for adult education and workforce development.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-164-035.md"
+  },
+  {
+   "id": "ky-krs-196-167",
+   "title": "KRS 196.167 Transfer of employees, property, and records associated with inmate education from the Kentucky Community and Technical College System to the department -- Employee benefits.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-196-167.md"
+  },
+  {
+   "id": "ky-krs-197-290",
+   "title": "KRS 197.290 Kentucky Community and Technical College System Prison Education Program -- Location -- Program availability to inmates -- Responsibilities of department and KCTCS -- Administrative regulations -- Program requirements.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-197-290.md"
+  },
+  {
    "id": "ma-mgl-c69-s1h",
    "title": "Section 1H: Adult basic education and literacy services system; grants; objectives",
    "doc_type": "statute",
@@ -197,6 +353,30 @@
    "path": "statutes/minnesota/mn-stat-124d-96.md"
   },
   {
+   "id": "oh-orc-3301-80",
+   "title": "Certificate of high school equivalence.",
+   "doc_type": "statute",
+   "path": "statutes/ohio/oh-orc-3301-80.md"
+  },
+  {
+   "id": "oh-orc-3301-81",
+   "title": "Criteria to take high school equivalency test.",
+   "doc_type": "statute",
+   "path": "statutes/ohio/oh-orc-3301-81.md"
+  },
+  {
+   "id": "oh-orc-3313-902",
+   "title": "Competency-based educational program.",
+   "doc_type": "statute",
+   "path": "statutes/ohio/oh-orc-3313-902.md"
+  },
+  {
+   "id": "oh-orc-5145-06",
+   "title": "Ohio central school system.",
+   "doc_type": "statute",
+   "path": "statutes/ohio/oh-orc-5145-06.md"
+  },
+  {
    "id": "or-ors-336-145",
    "title": "ORS 336.145: Adult education classes; fees",
    "doc_type": "statute",
@@ -249,6 +429,48 @@
    "title": "ORS 421.084: Adult basic skills development program; contents",
    "doc_type": "statute",
    "path": "statutes/oregon/or-ors-421-084.md"
+  },
+  {
+   "id": "va-code-22-1-223",
+   "title": "§ 22.1-223. Definitions.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-22-1-223.md"
+  },
+  {
+   "id": "va-code-22-1-224",
+   "title": "§ 22.1-224. Duties of State Board.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-22-1-224.md"
+  },
+  {
+   "id": "va-code-22-1-225-1",
+   "title": "§ 22.1-225.1. Department; Virginia-based nonprofit organizations; schools for adults to earn credentials, college credit, and high school diplomas.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-22-1-225-1.md"
+  },
+  {
+   "id": "va-code-22-1-225",
+   "title": "§ 22.1-225. Authority of school boards.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-22-1-225.md"
+  },
+  {
+   "id": "va-code-22-1-254-2",
+   "title": "§ 22.1-254.2. Testing for high school equivalency; eligibility; guidelines.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-22-1-254-2.md"
+  },
+  {
+   "id": "va-code-23-1-2906-1",
+   "title": "§ 23.1-2906.1. Dual enrollment; high school equivalency; workforce training.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-23-1-2906-1.md"
+  },
+  {
+   "id": "va-code-53-1-10-1",
+   "title": "§ 53.1-10.1. Virginia Prison Education Task Force.",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-53-1-10-1.md"
   },
   {
    "id": "wa-rcw-28a-175-100",
@@ -365,10 +587,52 @@
    "path": "rules/kansas/ks-kar-88-25-5.md"
   },
   {
+   "id": "ky-kar-13-3-010",
+   "title": "13 KAR 3:010 GED® Testing Program.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-010.md"
+  },
+  {
+   "id": "ky-kar-13-3-020",
+   "title": "13 KAR 3:020 Provision of instruction for individuals sentenced by a court to participate in educational programs.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-020.md"
+  },
+  {
+   "id": "ky-kar-13-3-030",
+   "title": "13 KAR 3:030 Qualifications for progressing satisfactorily through a GED® preparation program.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-030.md"
+  },
+  {
+   "id": "ky-kar-13-3-040",
+   "title": "13 KAR 3:040 GED® Incentives Program.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-040.md"
+  },
+  {
+   "id": "ky-kar-13-3-050",
+   "title": "13 KAR 3:050 GED® eligibility requirements.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-050.md"
+  },
+  {
+   "id": "ky-kar-13-3-060",
+   "title": "13 KAR 3:060 High school equivalency diploma awarded for credit hour completion at Kentucky Community and Technical College System institutions.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-13-3-060.md"
+  },
+  {
    "id": "ma-603-cmr-47",
    "title": "603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval",
    "doc_type": "rule",
    "path": "rules/massachusetts/ma-603-cmr-47.md"
+  },
+  {
+   "id": "oh-oac-3301-41-01",
+   "title": "Ohio certificate of high school equivalence.",
+   "doc_type": "rule",
+   "path": "rules/ohio/oh-oac-3301-41-01.md"
   },
   {
    "id": "or-oar-291-113-0005",
@@ -419,6 +683,12 @@
    "path": "rules/oregon/or-oar-589-007-0600.md"
   },
   {
+   "id": "va-8vac20-30",
+   "title": "Regulations Governing Adult High School Programs",
+   "doc_type": "rule",
+   "path": "rules/virginia/va-8vac20-30.md"
+  },
+  {
    "id": "wa-wac-131-48",
    "title": "Chapter 131-48 WAC — HIGH SCHOOL EQUIVALENCY CERTIFICATE",
    "doc_type": "rule",
@@ -441,6 +711,12 @@
    "title": "Chapter 180-96 WAC — GENERAL EDUCATIONAL DEVELOPMENT (GED) TEST",
    "doc_type": "rule",
    "path": "rules/washington/wa-wac-180-96.md"
+  },
+  {
+   "id": "ct-csde-ccs-assessment-policies-fy27",
+   "title": "Connecticut Competency System (CCS) Adult Education Assessment Policies and Guidelines, Fiscal Year 2026-2027",
+   "doc_type": "policy",
+   "path": "policies/connecticut/ct-csde-ccs-assessment-policies-fy27.md"
   },
   {
    "id": "in-dwd-policy-2013-07-change-1",
@@ -575,10 +851,304 @@
    "path": "policies/massachusetts/ma-acls-policy-memo-2025-09.md"
   },
   {
+   "id": "oh-aspire-accessibility-policy-fy27",
+   "title": "Ohio Aspire SFY2027 Accessibility Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-accessibility-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-confidentiality-policy",
+   "title": "Confidentiality of Student Records Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-confidentiality-policy.md"
+  },
+  {
+   "id": "oh-aspire-data-policy-fy27",
+   "title": "Ohio Aspire SFY26 Data Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-data-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-distance-education-policy-fy27",
+   "title": "Ohio Aspire SFY 2027 Distance Education Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-distance-education-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-ielce-policy-fy27",
+   "title": "Aspire SFY27 Integrated English Literacy and Civics Education Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-ielce-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-iet-policy-fy27",
+   "title": "Ohio Aspire SFY27 Integrated Education and Training Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-iet-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-pd-policy-fy27",
+   "title": "Aspire Professional Development Policy and Guidelines",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-pd-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-student-eligibility-policy-fy27",
+   "title": "Ohio Aspire SFY2027 Student Eligibility Policy",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-student-eligibility-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-transportation-childcare-memo",
+   "title": "Use of Adult Education and Family Literacy Act Funds for Participants Child and Dependent Care",
+   "doc_type": "policy",
+   "path": "policies/ohio/oh-aspire-transportation-childcare-memo.md"
+  },
+  {
    "id": "wa-sbctc-policy-4-50",
    "title": "SBCTC Policy Manual 4.50 to 4.50.30: 4.50 Basic Education for Adults; 4.50.10 Certificate of High School Equivalency (HSE); 4.50.20 High school completion; 4.50.30 College issued high school diploma",
    "doc_type": "policy",
    "path": "policies/washington/wa-sbctc-policy-4-50.md"
+  },
+  {
+   "id": "ct-csde-assessment-accountability-how-to",
+   "title": "Adult Education Assessment and Accountability: How To",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-assessment-accountability-how-to.md"
+  },
+  {
+   "id": "ct-csde-budget-buddy",
+   "title": "Connecticut Education Budget Buddy: A Budget Guide for Providers of Adult Education",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-budget-buddy.md"
+  },
+  {
+   "id": "ct-csde-cee-manual-2021",
+   "title": "Adult Education Cooperating Eligible Entity (CEE) Information and Guidelines Manual",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-cee-manual-2021.md"
+  },
+  {
+   "id": "ct-csde-dcp-competencies",
+   "title": "Knowledge Competencies for Disability Contact Persons",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-dcp-competencies.md"
+  },
+  {
+   "id": "ct-csde-dcp-roles",
+   "title": "Disability Contact Persons for Adults with Disabilities: Role and Responsibilities",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-dcp-roles.md"
+  },
+  {
+   "id": "ct-csde-disability-guidelines",
+   "title": "Disability Guidelines for Adult Education",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-disability-guidelines.md"
+  },
+  {
+   "id": "ct-csde-educator-evaluation-documents",
+   "title": "Adult Education Educator Evaluation: Documents/Forms",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-educator-evaluation-documents.md"
+  },
+  {
+   "id": "ct-csde-educator-evaluation-how-to",
+   "title": "Adult Education Educator Evaluation: How To",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-educator-evaluation-how-to.md"
+  },
+  {
+   "id": "ct-csde-enhancement-projects",
+   "title": "Adult Education Enhancement Projects",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-enhancement-projects.md"
+  },
+  {
+   "id": "ct-csde-federal-legislation-and-grants",
+   "title": "Federal Legislation and Grants",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-federal-legislation-and-grants.md"
+  },
+  {
+   "id": "ct-csde-ged-eligibility-and-testing",
+   "title": "Connecticut GED® Eligibility and Testing Information",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-ged-eligibility-and-testing.md"
+  },
+  {
+   "id": "ct-csde-ged-eligibility",
+   "title": "Connecticut GED® Eligibility and Testing Information: Eligibility",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-ged-eligibility.md"
+  },
+  {
+   "id": "ct-csde-ged-registration-and-testing",
+   "title": "Connecticut GED® Eligibility and Testing Information: Registration and Testing",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-ged-registration-and-testing.md"
+  },
+  {
+   "id": "ct-csde-ged-transcript-request",
+   "title": "GED® Transcript Request Form",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-ged-transcript-request.md"
+  },
+  {
+   "id": "ct-csde-nondiscrimination-statements",
+   "title": "Sample Statements for Adult Education Programs Regarding NonDiscrimination, Accessibility and Accommodation",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-nondiscrimination-statements.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2015-09-11",
+   "title": "Adult Education Operational Memorandum # 01-16, September 11, 2015",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2015-09-11.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2015-10-07",
+   "title": "Adult Education Operational Memorandum # 02-16, October 7, 2015",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2015-10-07.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2016-05-27",
+   "title": "Adult Education Operational Memorandum # 04-16, May 27, 2016",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2016-05-27.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2016-09-16",
+   "title": "Adult Education Operational Memorandum # 01-17, September 16, 2016",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2016-09-16.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2017-01-06",
+   "title": "Adult Education Operational Memorandum #03-17, January 6, 2017",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2017-01-06.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2017-06-01",
+   "title": "Adult Education Operational Memorandum # 04-17, June 1, 2017",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2017-06-01.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2017-09-08",
+   "title": "Adult Education Operational Memorandum #01-18, September 8, 2017",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2017-09-08.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2018-01-06",
+   "title": "Adult Education Operational Memorandum #02-18, January 6, 2018",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2018-01-06.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2018-06-01",
+   "title": "Adult Education Operational Memorandum # 03-18, June 1, 2018",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2018-06-01.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2018-09-07",
+   "title": "Adult Education Operational Memorandum # 01-18, September 7, 2018",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2018-09-07.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2019-01-03",
+   "title": "Adult Education Operational Memorandum #02-19, January 3, 2019",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2019-01-03.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2019-05-31",
+   "title": "Adult Education Operational Memorandum # 03-19, May 31, 2019",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2019-05-31.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2019-09-13",
+   "title": "Adult Education Operational Memorandum # 01-20, September 13, 2019",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2019-09-13.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2020-01-02",
+   "title": "Adult Education Operational Memorandum #02-20, January 2, 2020",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2020-01-02.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2020-03-20",
+   "title": "Adult Education Operational Memorandum #03-20, March 20, 2020",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2020-03-20.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2020-06-03",
+   "title": "Adult Education Operational Memorandum #4-20, June 3, 2020",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2020-06-03.md"
+  },
+  {
+   "id": "ct-csde-operational-memo-2020-09-11",
+   "title": "Adult Education Operational Memorandum # 01-21, September 11, 2020",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-operational-memo-2020-09-11.md"
+  },
+  {
+   "id": "ct-csde-policy-forum-2018-06",
+   "title": "Adult Education Policy Forum, June 8, 2018",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-policy-forum-2018-06.md"
+  },
+  {
+   "id": "ct-csde-pqcr-process",
+   "title": "The PQCR Process – Required Documents and Information",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-pqcr-process.md"
+  },
+  {
+   "id": "ct-csde-program-monitoring",
+   "title": "Adult Education Program Monitoring",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-program-monitoring.md"
+  },
+  {
+   "id": "ct-csde-programs-and-services-how-to",
+   "title": "Adult Education Programs and Services: How To",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-programs-and-services-how-to.md"
+  },
+  {
+   "id": "ct-csde-state-grants-laws",
+   "title": "Adult Education State Grants: Laws/Regulations",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-state-grants-laws.md"
+  },
+  {
+   "id": "ct-csde-state-grants",
+   "title": "Adult Education State Grants",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-state-grants.md"
+  },
+  {
+   "id": "ct-csde-teacher-certification-how-to",
+   "title": "Adult Education Teacher Certification: How To",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-teacher-certification-how-to.md"
+  },
+  {
+   "id": "ct-csde-teacher-certification",
+   "title": "Adult Education Teacher Certification",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-csde-teacher-certification.md"
   },
   {
    "id": "id-ae-barriers-guidance",
@@ -923,6 +1493,228 @@
    "path": "procedures/new-mexico/nm-hed-iet-policy-2024.md"
   },
   {
+   "id": "oh-22-application-review-process",
+   "title": "How to Submit the 22+ High School Program and Competency-Based Program Student Application",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-22-application-review-process.md"
+  },
+  {
+   "id": "oh-22-program-manual",
+   "title": "22+ Adult High School Diploma Program Manual",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-22-program-manual.md"
+  },
+  {
+   "id": "oh-22-provider-application-manual",
+   "title": "22+ Provider Application Manual",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-22-provider-application-manual.md"
+  },
+  {
+   "id": "oh-22-student-manual",
+   "title": "22+ Adult High School Diploma Program Student Manual",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-22-student-manual.md"
+  },
+  {
+   "id": "oh-adult-workforce-options",
+   "title": "Ohio’s Adult Workforce Options",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-adult-workforce-options.md"
+  },
+  {
+   "id": "oh-aspire-allowable-cost",
+   "title": "Allowable Cost",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-allowable-cost.md"
+  },
+  {
+   "id": "oh-aspire-assessment-policy-fy27",
+   "title": "Ohio Aspire SFY2027 Assessment Policy",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-assessment-policy-fy27.md"
+  },
+  {
+   "id": "oh-aspire-budget-faq",
+   "title": "Aspire Budget FAQs",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-budget-faq.md"
+  },
+  {
+   "id": "oh-aspire-budgeting-expenses",
+   "title": "Budgeting Expenses and Required Support Documentation",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-budgeting-expenses.md"
+  },
+  {
+   "id": "oh-aspire-career-training-services-reporting",
+   "title": "Career and Training Services Reporting",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-career-training-services-reporting.md"
+  },
+  {
+   "id": "oh-aspire-eguide",
+   "title": "Ohio Aspire eGuide",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-eguide.md"
+  },
+  {
+   "id": "oh-aspire-eoy-financial-reports-memo",
+   "title": "End-of-Year Financial Reports",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-eoy-financial-reports-memo.md"
+  },
+  {
+   "id": "oh-aspire-fiscal-memo-2019",
+   "title": "Aspire Grants Fiscal Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-fiscal-memo-2019.md"
+  },
+  {
+   "id": "oh-aspire-nrs-performance-targets-fy27",
+   "title": "Performance Targets",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-nrs-performance-targets-fy27.md"
+  },
+  {
+   "id": "oh-aspire-object-purpose-codes",
+   "title": "Object and Purpose Codes",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-object-purpose-codes.md"
+  },
+  {
+   "id": "oh-aspire-performance-targets-py26-py27",
+   "title": "PY2026 (SFY27) and PY2027 (SFY28) Approved WIOA Measures",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-performance-targets-py26-py27.md"
+  },
+  {
+   "id": "oh-aspire-picp-process",
+   "title": "Program Improvement Consultation Plan (PICP) Process",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-picp-process.md"
+  },
+  {
+   "id": "oh-aspire-practitioner-standards",
+   "title": "Ohio Aspire Practitioner Standards",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-practitioner-standards.md"
+  },
+  {
+   "id": "oh-aspire-prior-approval-memo-2018",
+   "title": "FY 2019 Budget Change - Prior Approval",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-prior-approval-memo-2018.md"
+  },
+  {
+   "id": "oh-aspire-program-review-instrument",
+   "title": "Local Program Review Instrument",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-program-review-instrument.md"
+  },
+  {
+   "id": "oh-aspire-risk-management",
+   "title": "Risk Management",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-aspire-risk-management.md"
+  },
+  {
+   "id": "oh-awdp-application-webinar-recap",
+   "title": "Adult Workforce Diploma Program Provider Application Webinar Recap",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-awdp-application-webinar-recap.md"
+  },
+  {
+   "id": "oh-awdp-diploma-pathway-user-guide",
+   "title": "Diploma Pathway User Guide",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-awdp-diploma-pathway-user-guide.md"
+  },
+  {
+   "id": "oh-awdp-options-1-and-2",
+   "title": "Demonstration of Competency: Options 1 and 2",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-awdp-options-1-and-2.md"
+  },
+  {
+   "id": "oh-awdp-payment-menu",
+   "title": "Payment Menu Adult Workforce Diploma Program",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-awdp-payment-menu.md"
+  },
+  {
+   "id": "oh-awdp-student-handbook",
+   "title": "The Adult Workforce Diploma Program Student Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-awdp-student-handbook.md"
+  },
+  {
+   "id": "oh-ode-22-district-responsibilities",
+   "title": "Ohio 22+ Adult High School Diploma Program: School District Responsibilities",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-22-district-responsibilities.md"
+  },
+  {
+   "id": "oh-ode-22-program-page",
+   "title": "22+ Adult High School Diploma Program",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-22-program-page.md"
+  },
+  {
+   "id": "oh-ode-22-resources-page",
+   "title": "22+ Adult High School Diploma Program Resources",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-22-resources-page.md"
+  },
+  {
+   "id": "oh-ode-adult-options-page",
+   "title": "Ohio Options for Adult Diploma and Ohio High School Equivalence",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-adult-options-page.md"
+  },
+  {
+   "id": "oh-ode-awdp-page",
+   "title": "Adult Workforce Diploma Program",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-awdp-page.md"
+  },
+  {
+   "id": "oh-ode-hs-continuation-page",
+   "title": "High School Continuation Program",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-hs-continuation-page.md"
+  },
+  {
+   "id": "oh-ode-hse-applying-ged",
+   "title": "Applying for the GED® Test",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-hse-applying-ged.md"
+  },
+  {
+   "id": "oh-ode-hse-applying-hiset",
+   "title": "Applying for the HiSET Test",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-hse-applying-hiset.md"
+  },
+  {
+   "id": "oh-ode-hse-faqs",
+   "title": "FAQs",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-hse-faqs.md"
+  },
+  {
+   "id": "oh-ode-hse-page",
+   "title": "Ohio High School Equivalence",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-hse-page.md"
+  },
+  {
+   "id": "oh-ode-hse-transcripts",
+   "title": "Order Official HSE (High School Equivalence) Transcripts and Duplicate Diplomas",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-hse-transcripts.md"
+  },
+  {
    "id": "or-abs-pd-plan-2022-2027",
    "title": "Oregon Adult Basic Skills Professional Development Plan and Framework 2022-2027",
    "doc_type": "procedure",
@@ -1065,6 +1857,138 @@
    "title": "Basic Education for Adults Program Monitoring",
    "doc_type": "procedure",
    "path": "procedures/washington/wa-beda-program-monitoring.md"
+  },
+  {
+   "id": "az-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-a.md"
+  },
+  {
+   "id": "az-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-b.md"
+  },
+  {
+   "id": "az-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "az-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "az-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-c.md"
+  },
+  {
+   "id": "az-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-d.md"
+  },
+  {
+   "id": "az-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-e1.md"
+  },
+  {
+   "id": "az-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-e2.md"
+  },
+  {
+   "id": "az-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-f.md"
+  },
+  {
+   "id": "az-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-forms.md"
+  },
+  {
+   "id": "az-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/arizona/az-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ct-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-a.md"
+  },
+  {
+   "id": "ct-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-b.md"
+  },
+  {
+   "id": "ct-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ct-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ct-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-c.md"
+  },
+  {
+   "id": "ct-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-d.md"
+  },
+  {
+   "id": "ct-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ct-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ct-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-f.md"
+  },
+  {
+   "id": "ct-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ct-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/connecticut/ct-title-ii-plan-indicators.md"
   },
   {
    "id": "id-title-ii-plan-a",
@@ -1331,6 +2255,72 @@
    "path": "title-ii-plans/kansas/ks-title-ii-plan-indicators.md"
   },
   {
+   "id": "ky-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-a.md"
+  },
+  {
+   "id": "ky-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-b.md"
+  },
+  {
+   "id": "ky-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ky-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ky-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-c.md"
+  },
+  {
+   "id": "ky-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-d.md"
+  },
+  {
+   "id": "ky-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ky-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ky-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-f.md"
+  },
+  {
+   "id": "ky-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ky-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/kentucky/ky-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ma-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -1529,6 +2519,72 @@
    "path": "title-ii-plans/new-mexico/nm-title-ii-plan-indicators.md"
   },
   {
+   "id": "oh-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-a.md"
+  },
+  {
+   "id": "oh-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-b.md"
+  },
+  {
+   "id": "oh-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "oh-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "oh-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-c.md"
+  },
+  {
+   "id": "oh-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-d.md"
+  },
+  {
+   "id": "oh-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-e1.md"
+  },
+  {
+   "id": "oh-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-e2.md"
+  },
+  {
+   "id": "oh-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-f.md"
+  },
+  {
+   "id": "oh-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-forms.md"
+  },
+  {
+   "id": "oh-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/ohio/oh-title-ii-plan-indicators.md"
+  },
+  {
    "id": "or-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -1595,6 +2651,72 @@
    "path": "title-ii-plans/oregon/or-title-ii-plan-indicators.md"
   },
   {
+   "id": "va-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-a.md"
+  },
+  {
+   "id": "va-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-b.md"
+  },
+  {
+   "id": "va-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "va-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "va-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-c.md"
+  },
+  {
+   "id": "va-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-d.md"
+  },
+  {
+   "id": "va-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-e1.md"
+  },
+  {
+   "id": "va-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-e2.md"
+  },
+  {
+   "id": "va-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-f.md"
+  },
+  {
+   "id": "va-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provisions Act Section 427 questions",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-forms.md"
+  },
+  {
+   "id": "va-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/virginia/va-title-ii-plan-indicators.md"
+  },
+  {
    "id": "wa-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -1659,6 +2781,12 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/washington/wa-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ct-csde-pep-eligibility",
+   "title": "Federal Legislation and Grants: Eligibility",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/connecticut/ct-csde-pep-eligibility.md"
   },
   {
    "id": "il-iccb-hsdalp-process",
@@ -1755,6 +2883,36 @@
    "title": "Adult Literacy Program Providers Request for Applications, Santa Fe County, February 1, 2027 - June 30, 2028",
    "doc_type": "grant_competition",
    "path": "grant-competitions/new-mexico/nm-hed-literacy-rfa-santa-fe-2027-2028.md"
+  },
+  {
+   "id": "oh-aspire-grant-announcement",
+   "title": "Agency Wide Grant Announcement",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/ohio/oh-aspire-grant-announcement.md"
+  },
+  {
+   "id": "oh-aspire-grant-bidders-conference",
+   "title": "Slide Deck from Bidders' Conference",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/ohio/oh-aspire-grant-bidders-conference.md"
+  },
+  {
+   "id": "oh-aspire-grant-guidance",
+   "title": "Aspire Adult Workforce Readiness Education Request for Proposal: Grant Guidance",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/ohio/oh-aspire-grant-guidance.md"
+  },
+  {
+   "id": "oh-aspire-grant-overview",
+   "title": "Aspire Overview (FY2025 competitive grant)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/ohio/oh-aspire-grant-overview.md"
+  },
+  {
+   "id": "oh-aspire-grants-page",
+   "title": "Grants and Financial Management",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/ohio/oh-aspire-grants-page.md"
   },
   {
    "id": "or-rfa-26-011-title-ii-comprehensive",

@@ -6,25 +6,35 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| title_ii_plan | 99 |
-| procedure | 81 |
-| statute | 52 |
-| policy | 23 |
-| rule | 21 |
-| grant_competition | 19 |
+| procedure | 158 |
+| title_ii_plan | 154 |
+| statute | 89 |
+| policy | 33 |
+| rule | 29 |
+| grant_competition | 25 |
 
-**Total: 295**
+**Total: 488**
 
 ## Source manifest
 
-398 declared source(s) across 9 group(s) in `sources`.
+643 declared source(s) across 14 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-295 of 295 document(s) overdue for re-verification.
+488 of 488 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
+| az-ars-15-1372 | statute | never |
+| az-ars-15-191 | statute | never |
+| az-ars-15-217-01 | statute | never |
+| az-ars-15-217-02 | statute | never |
+| az-ars-15-217 | statute | never |
+| az-ars-15-232 | statute | never |
+| az-ars-15-233 | statute | never |
+| az-ars-15-234 | statute | never |
+| az-ars-15-305 | statute | never |
+| az-ars-15-702 | statute | never |
 | id-idc-33-123 | statute | never |
 | id-idc-33-2202 | statute | never |
 | in-ic-11-10-5 | statute | never |
@@ -47,33 +57,23 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 | ks-ksa-74-32-262 | statute | never |
 | ks-ksa-74-32-263 | statute | never |
 | ks-ksa-74-32-267 | statute | never |
+| ky-krs-151b-005 | statute | never |
+| ky-krs-151b-401 | statute | never |
+| ky-krs-151b-402 | statute | never |
+| ky-krs-151b-403 | statute | never |
+| ky-krs-151b-404 | statute | never |
+| ky-krs-151b-406 | statute | never |
+| ky-krs-151b-407 | statute | never |
+| ky-krs-151b-408 | statute | never |
+| ky-krs-151b-409 | statute | never |
+| ky-krs-151b-412 | statute | never |
+| ky-krs-151b-420 | statute | never |
+| ky-krs-158-143 | statute | never |
+| ky-krs-158-360 | statute | never |
+| ky-krs-164-035 | statute | never |
+| ky-krs-196-167 | statute | never |
+| ky-krs-197-290 | statute | never |
 | ma-mgl-c69-s1h | statute | never |
 | mn-stat-124d-51 | statute | never |
-| mn-stat-124d-518 | statute | never |
-| mn-stat-124d-52 | statute | never |
-| mn-stat-124d-521 | statute | never |
-| mn-stat-124d-522 | statute | never |
-| mn-stat-124d-531 | statute | never |
-| mn-stat-124d-549 | statute | never |
-| mn-stat-124d-55 | statute | never |
-| mn-stat-124d-96 | statute | never |
-| or-ors-336-145 | statute | never |
-| or-ors-341-317 | statute | never |
-| or-ors-341-441 | statute | never |
-| or-ors-344-760-770 | statute | never |
-| or-ors-350-175 | statute | never |
-| or-ors-350-176 | statute | never |
-| or-ors-421-074 | statute | never |
-| or-ors-421-081 | statute | never |
-| or-ors-421-084 | statute | never |
-| wa-rcw-28a-175-100 | statute | never |
-| wa-rcw-28a-305-190 | statute | never |
-| wa-rcw-28b-50-020 | statute | never |
-| wa-rcw-28b-50-091 | statute | never |
-| wa-rcw-28b-50-250 | statute | never |
-| wa-rcw-28b-50-522 | statute | never |
-| wa-rcw-28b-50-535 | statute | never |
-| wa-rcw-28b-50-815 | statute | never |
-| wa-rcw-28b-50-912 | statute | never |
-| … | *245 more* | |
+| … | *438 more* | |
 
