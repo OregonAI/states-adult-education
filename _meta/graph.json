@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 831,
+ "n_nodes": 830,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -2733,12 +2733,6 @@
    "title": "Basic Education for Adults Program Monitoring",
    "doc_type": "procedure",
    "path": "procedures/washington/wa-beda-program-monitoring.md"
-  },
-  {
-   "id": "wy-handbook-ch01",
-   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 1: Introduction and Roles",
-   "doc_type": "procedure",
-   "path": "procedures/wyoming/wy-handbook-ch01.md"
   },
   {
    "id": "wy-handbook-ch02",
