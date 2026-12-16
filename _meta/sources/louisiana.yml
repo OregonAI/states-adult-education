@@ -1,0 +1,436 @@
+# Louisiana seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): Louisiana's plan page and its 17 Title II nodes; the Board's Policies page
+# (an address from corpus 1's seed list) and the files it links for WorkReady U and for correctional facilities; the leads for this pass, each requested once (three WorkReady U
+# landing pages, the Administrative Code's two files and the Legislature's page for R.S. 17:3217.1). Louisiana's newest plan in the portal is PYs 2024-2027, a Combined plan,
+# node 451986. No drift run was made.
+sources:
+- id: la-title-ii-plan-b5b-i
+  sha256: "f38270d34e8c87ddd1b97bebca6f6ade5e0ce6d6192ec74a7f5dca1ccf372b4f"
+  url: https://wioaplans.dol.gov/node/468806
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: la-title-ii-plan-b5b-ii
+  sha256: "98fc1621e51f16a4b162733fffa16e2b0b5559e7ac0efcadab56b4f71abb29e0"
+  url: https://wioaplans.dol.gov/node/469091
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers.
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: la-title-ii-plan-a
+  sha256: "d632dcf68f6dc2f558a0130d6f6dce44dbe083f1c3e89919a90b5c557bbc8333"
+  url: https://wioaplans.dol.gov/node/490181
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: la-title-ii-plan-b
+  sha256: "0f6deb2911ce5681368b689c718d8de52a37e9bc8233178d90367431f49b0a18"
+  url: https://wioaplans.dol.gov/node/490466
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: la-title-ii-plan-c
+  sha256: "705245cbb3bead503852ab54b823d73c66402ed9a85cb0cad3d7e69c6be6a365"
+  url: https://wioaplans.dol.gov/node/490751
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: la-title-ii-plan-d
+  sha256: "42e98c354ee1cbf3b8da6b27bace7492d1f4e3933c35059e951f63197d6b1fda"
+  url: https://wioaplans.dol.gov/node/491036
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: la-title-ii-plan-e1
+  sha256: "fbf0698cb0da4042d18f8ea0c959215c0f9b131bdf8168000601348520b8ff7f"
+  url: https://wioaplans.dol.gov/node/491321
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: la-title-ii-plan-e2
+  sha256: "5da310d0a68bb934c58f26f2490d3975b55e17c8e6565cc3dbf803c208d88a79"
+  url: https://wioaplans.dol.gov/node/491606
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: la-title-ii-plan-f
+  sha256: "9c558464f88fd3347dbc57823ae6d24bb7dfc89e339ac69f76054c68fa9eda5d"
+  url: https://wioaplans.dol.gov/node/491891
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: la-title-ii-plan-forms
+  sha256: "7aa93732d7501df2128f838520742939275ab3526b3b06219e04c7cfa15a253c"
+  url: https://wioaplans.dol.gov/node/492176
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492461
+  - https://wioaplans.dol.gov/node/492746
+  - https://wioaplans.dol.gov/node/493031
+  - https://wioaplans.dol.gov/node/578636
+  - https://wioaplans.dol.gov/node/578921
+  - https://wioaplans.dol.gov/node/579206
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492176, 492461, 492746, 493031, 578636, 578921 and 579206.'
+- id: la-title-ii-plan-indicators
+  sha256: "a2c71e9a9db1667c357e9ad9a990520ab655ce3a9165e899e5c1c8817da0946a"
+  url: https://wioaplans.dol.gov/node/493316
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Louisiana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community & Technical College System, WorkReady U (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: la-rs-17-3217-1
+  sha256: "4ed9726ef40484c5407114ed34a46807212d9e1810ef22c2d62d1c05e56ddce2"
+  url: https://legis.la.gov/legis/Law.aspx?d=80676
+  format: html
+  citation: La. R.S. 17:3217.1
+  title: R.S. 17:3217.1 Louisiana Community and Technical College System
+  identity_text: §3217.1. Louisiana Community and Technical College System
+  doc_type: statute
+  jurisdiction: louisiana
+  issuing_body: Louisiana Legislature
+  tags:
+  - governance
+  - funding
+  - providers
+  - hse
+  recheck: annually
+  why_relevant: The section that names the institutions of the Louisiana Community and Technical College System and, in subsection D,
+    directs its Board of Supervisors to adopt rules for a statewide program of adult education that leads to a Louisiana high school
+    equivalency diploma, to fund it and to allocate funds by a formula with quality indicators and performance-based criteria.
+- id: la-lac-28-cxvii-bulletin-120
+  sha256: "0958da770ab4f72ff13269a4ed73d9501bd1b88bbbdc995888000f224042a6a2"
+  url: https://www.doa.la.gov/media/4lqfti4m/28v117.docx
+  format: docx
+  citation: La. Admin. Code tit. 28, pt. CXVII (Bulletin 120)
+  title: LAC 28:CXVII Bulletin 120, Adult Education Data Quality and Procedures
+  identity_text: Bulletin 120―Adult Education Data Quality and Procedures
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Louisiana Board of Elementary and Secondary Education (Adult Education Services); text from the Louisiana Administrative
+    Code of the Division of Administration
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: annually
+  why_relevant: 'The rule on adult education data quality: assessment and student placement, core measures and data reporting (chapters
+    1 to 7), as the Louisiana Administrative Code prints it. It is printed as promulgated by the Board of Elementary and Secondary Education,
+    Adult Education Services, in 2005 and amended through 2010.'
+- id: la-lctcs-policy-1-101
+  sha256: "c405e645d634191d8cf157d37656e69e16bdff62946edd9b7fc526a2487aa7c5"
+  url: https://www.lctcs.edu/policies/files/documents/1.101%20Legislative%20Authority%20and%20Accountability%20(Revised%2012.9.20).pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.101, WorkReady U - Legislative Authority and Accountability
+  title: Policy 1.101 WorkReady U - Legislative Authority and Accountability
+  identity_text: 'Policy # 1.101'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - governance
+  - accountability
+  recheck: annually
+  why_relevant: The Board's policy on the purpose of adult education in Louisiana under WIOA and the state's authority and accountability
+    for the program.
+- id: la-lctcs-policy-1-102
+  sha256: "b4f533d20e2d2bde36679979ac0f1cf8fcc654ba2bff1535429afd3395611173"
+  url: https://www.lctcs.edu/policies/files/documents/1.102%20Program%20Administration%20(Revised%2012.9.20)%20.pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.102, WorkReady U - Program Administration
+  title: Policy 1.102 WorkReady U - Program Administration
+  identity_text: 'Policy # 1.102'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - governance
+  - funding
+  - providers
+  recheck: annually
+  why_relevant: 'The Board''s policy on how the Adult Education and High School Equivalency Testing Program is administered: state oversight,
+    local program duties, funding and the standing of providers.'
+- id: la-lctcs-policy-1-103
+  sha256: "917c63e580fda385e3f2a39b86914c0617f18380ddd8e1da9e0a991d89715991"
+  url: https://www.lctcs.edu/policies/files/documents/1.103%20Assessment%20(Revised%206.11.25).pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.103, WorkReady U - Assessment
+  title: Policy 1.103 WorkReady U - Assessment
+  identity_text: 'Policy # 1.103'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: annually
+  why_relevant: 'The Board''s assessment policy (last revised June 11, 2025): the National Reporting System requirements, placement
+    tests, pre- and post-testing.'
+- id: la-lctcs-policy-1-104
+  sha256: "408a74ddd409e7aeaa1e9712d610e0c79e85942b8eddd94114a3e772e38b0865"
+  url: https://www.lctcs.edu/policies/files/documents/1.104%20Data%20Clean%20(Revised%2012.9.20).pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.104, WorkReady U - Data
+  title: Policy 1.104 WorkReady U - Data
+  identity_text: 'Policy # 1.104'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - accountability
+  - providers
+  recheck: annually
+  why_relevant: 'The Board''s data policy: the state-approved data system and the standards for entering and certifying program data.'
+- id: la-lctcs-policy-1-105
+  sha256: "f1e0920305da8d18f6118133b1dacee158a98220af8972a592ed5b139dc5844d"
+  url: https://www.lctcs.edu/policies/files/documents/1.105%20High%20School%20Equivalency%20(Revised%204.10.24)%20(1).pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.105, WorkReady U - High School Equivalency
+  title: Policy 1.105 WorkReady U - High School Equivalency
+  identity_text: 'Policy # 1.105'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - hse
+  - learner-eligibility
+  - adult-diploma
+  recheck: annually
+  why_relevant: 'The Board''s policy on the high school equivalency guidelines: age requirements, testing and the awarding of the Louisiana
+    high school equivalency diploma (last revised April 10, 2024).'
+- id: la-lctcs-policy-1-106
+  sha256: "984f0b76dfd4bf758d716c966bd501779825334e174ceb1081a24f2abc0376d3"
+  url: https://www.lctcs.edu/policies/files/documents/1.106%20Curriculum%20and%20Instruction%20(Revised%2012.9.20).pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.106, WorkReady U - Curriculum and Instruction
+  title: Policy 1.106 WorkReady U - Curriculum and Instruction
+  identity_text: 'Policy # 1.106'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - standards-instruction
+  - providers
+  recheck: annually
+  why_relevant: The Board's policy that WorkReady U programs follow a standards-aligned curriculum, with the standards it lists.
+- id: la-lctcs-policy-1-105-hse-procedures
+  sha256: "9caf4b19ff33df942c8f20d4d370322c9fa9b80c7ab09330eafc3e42a22911ed"
+  url: https://www.lctcs.edu/policies/files/documents/1.105%20Operational%20Procedures%20for%20HSE%20AUG%202024%20UPDATE%20APPROVED_Age%20Requirements%20Added.pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Operational Procedures for High School Equivalency (HSE), August 2024
+  title: 'Operational Procedures for High School Equivalency (HSE): Louisiana HSE Attainment Procedures'
+  identity_text: Louisiana HSE Attainment Procedures
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - hse
+  - learner-eligibility
+  - adult-diploma
+  recheck: annually
+  why_relevant: 'The procedures that go with Policy 1.105: the ways a student may attain the Louisiana high school equivalency diploma
+    (college preparation coursework, a college placement assessment and the others) with the age and enrolment conditions.'
+- id: la-lctcs-policy-1-040
+  sha256: "8cc70ebe86074249ee86c7098aaa6ca29e37a86d35b5754fe74fbdde500f2b98"
+  url: https://www.lctcs.edu/files/documents/policies/1040_Delivery-of-Programs-and-Services-to-Residents-of-Correctional-Facilities_12062016.pdf
+  format: pdf
+  citation: Louisiana Community and Technical College System, Policy 1.040, Delivery of Programs and Services to Residents of Correctional
+    Facilities
+  title: Policy 1.040 Delivery of Programs and Services to Residents of Correctional Facilities
+  identity_text: 'Policy # 1.040'
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  tags:
+  - corrections
+  - providers
+  recheck: annually
+  why_relevant: The Board's policy on the colleges' delivery of programs and services to residents of correctional facilities (adopted
+    December 10, 2003), listed under Academic on its Policies page.
+- id: watch-la-lctcs-policies
+  url: https://www.lctcs.edu/policies
+  format: html
+  citation: Louisiana Community and Technical College System, Policies page
+  title: LCTCS Policies
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Board''s page of all current policies: the WorkReady U group 1.101 to 1.106 and the HSE procedures (held), and
+    1.040 on correctional facilities (held). Watched for a revised edition or a new WorkReady U policy.'
+- id: watch-la-wioa-plan-2024
+  url: https://wioaplans.dol.gov/node/451986
+  format: html
+  citation: Louisiana WIOA Combined State Plan PYs 2024-2027
+  title: Louisiana PYs 2024-2027
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System Board of Supervisors (WorkReady U)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - combined-plan
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for
+    a newer plan or modification. The portal shows no 2026 entry for Louisiana.
+left_out:
+- text: 'Requests this state made, besides every address entered above (an entry, a stub or a watch entry): https://wioaplans.dol.gov/
+    (200; the portal home page, fetched once for the five states of this wave and recorded in alabama.yml: its settings JSON maps each
+    jurisdiction and plan year to a plan node; Louisiana''s newest is PYs 2024-2027, node 451986, watched above, with no 2026 entry);
+    the three landing pages of the research leads, https://lctcs.edu/workready-u/about-us, https://lctcs.edu/workready-u/providers and
+    https://lctcs.edu/workready-u/wru-partnerships (each requested once; each failed at once with a name-resolution error, ''No address
+    associated with hostname'', for the host name without ''www'': not retried and not varied; no page of the WorkReady U web site was
+    read, and none of them is a held instrument); https://doa.la.gov/media/wjipng5i/28v117.pdf (a lead, the PDF of LAC 28 Part CXVII:
+    HTTP 404, not retried; the Word file of the same part, a second lead, answered and is held as la-lac-28-cxvii-bulletin-120).'
+- text: 'The Policies page (https://www.lctcs.edu/policies, an address from corpus 1''s seed list; 200, 55,012 bytes) lists the Board''s
+    policies in groups; its WorkReady U group is held row by row: 1.101, 1.102, 1.103, 1.104, 1.105 and 1.106 (held as la-lctcs-policy-1-101
+    to 1-106), and Operational Procedures for High School Equivalency (HSE) (held as la-lctcs-policy-1-105-hse-procedures). The page''s
+    Academic group row 1.040 (Delivery of Programs and Services to Residents of Correctional Facilities, held as la-lctcs-policy-1-040)
+    is the one other row on adult education. Every other row of the page (degrees and diplomas, admission, credit for prior learning,
+    curriculum development, student services, eLearning, facilities, finance and the others) is a policy for the colleges, not for adult
+    education, and is out of scope; none was requested. Each held policy file is the edition the page links as current: for 1.103 the
+    page links the edition revised June 11, 2025, where the lead gave the edition revised December 9, 2020 (https://LCTCS.EDU/policies/files/documents/1.103%20Assessment%20(Revised%2012.9.20).pdf,
+    an older edition, not requested); the leads for 1.101, 1.102 and 1.106 (https://LCTCS.EDU/policies/files/documents/ with the same
+    file names) are the same files the page links, held once, from the page''s address. The October 2020 Board item that revised these
+    policies (https://www.lctcs.edu/board/meetings/files/documents/2020/10/H.3.WRU%20Policy%20Chages.pdf) is a meeting document, not
+    requested.'
+- text: 'Statute and rule. Held: La. R.S. 17:3217.1 (the Legislature''s page, 200, 55,689 bytes; its print view https://www.legis.la.gov/Legis/LawPrint.aspx?d=80676
+    is the same text and was not requested) and LAC 28 Part CXVII, Bulletin 120 (the Word file of the Louisiana Administrative Code).
+    Not held: LAC 28 Part CXXIX, Bulletin 123, Adult Education Content Standards: only a republisher shows it, no official address was
+    found (lift: an address on a state site). Louisiana''s adult education statutes beyond R.S. 17:3217.1 were not searched for (the
+    Board''s own policy 1.101 is the legal authority the Board prints and cites).'
+- text: 'The Title II grant competition is not held. The only address found for ''WIOA TITLE II - ADULT EDUCATION Request for Proposal''
+    is a jotform address, which is not a state host, and no official address was found (the Policies page of the Board prints none;
+    the WorkReady U landing pages, the lead for the Providers page, did not resolve). Lift: an address of the competition on lctcs.edu
+    or another state host, or the owner''s ruling.'
+- text: 'Done-check classes for Louisiana: (a) Title II plan items: held, 11 documents from the Combined State Plan for PYs 2024-2027,
+    node 451986, the newest the portal shows (G9); the forms are merged from 7 nodes (the certifications, the assurances, the authorizing
+    representative and the four numbered GEPA Section 427 nodes) (G4). (b) Statute: held, R.S. 17:3217.1. (c) Rule: held, LAC 28 Part
+    CXVII; not held, Part CXXIX (no official address). (d) Agency policy and procedure: held, the eight LCTCS documents above; no manual
+    or handbook was found on an official page. (e) Title II grant competition: not held (see above).'
