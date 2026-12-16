@@ -182,7 +182,7 @@ sources:
   - combined-plan
   recheck: quarterly
   why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
-    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    and the Section 427 assurance and its pointer. The Authorizing or Certifying Representative item (node 492921) prints no answer and is not held. The portal
     nodes are 492351, 492636, 493206, 578811, 579096 and 579381.'
 - id: wi-title-ii-plan-indicators
   sha256: "55c15003b9e4cef77cd360bd45c439663f48a755ed08db99b741fbad042de537"

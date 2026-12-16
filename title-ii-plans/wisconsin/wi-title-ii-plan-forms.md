@@ -29,7 +29,9 @@ conversion_notes: 'Text taken from the plan-portal node for the item: the plan, 
   the other, a blank line between them, in the order the plan page lists them. source_url is the first
   node''s address, https://wioaplans.dol.gov/node/492351; the others are https://wioaplans.dol.gov/node/492636,
   https://wioaplans.dol.gov/node/493206, https://wioaplans.dol.gov/node/578811, https://wioaplans.dol.gov/node/579096,
-  https://wioaplans.dol.gov/node/579381.'
+  https://wioaplans.dol.gov/node/579381. The portal''s item for the Authorizing or Certifying Representative
+  (https://wioaplans.dol.gov/node/492921) is not part of this document: it printed only the portal''s
+  "Narrative not saved yet.", so there was no answer to mirror.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -50,7 +52,7 @@ tags:
 
 ## At a glance
 
-The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492351, 492636, 493206, 578811, 579096 and 579381.
+The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, and the Section 427 assurance and its pointer. The Authorizing or Certifying Representative item (node 492921) prints no answer and is not held. The portal nodes are 492351, 492636, 493206, 578811, 579096 and 579381.
 
 ## Full text
 
@@ -105,4 +107,4 @@ Recognizing the growing demand for English Language Learner (ELL) services, WTCS
 
 ## Curator notes
 
-Text taken from the plan-portal node for the item: the plan, section and item names the page title prints, the plan-modification label the node prints, the node's heading, then the state's answer (the node's current answer), one line per paragraph, list item and table row (a table row's cells are joined by ' | '; a bullet is written with a dot). The federal Plan Guide prompt that the portal prints above the answer in its own element, the link to the earlier cycle's narrative, the plan navigation and the footer are not read. Nothing the state typed is taken out: wording the state pasted from the prompt stays as it published it (docs/spec.md, Open table, G6). This document merges 6 nodes of the plan that the portal prints as separate items of the group, each read as above and set one after the other, a blank line between them, in the order the plan page lists them. source_url is the first node's address, https://wioaplans.dol.gov/node/492351; the others are https://wioaplans.dol.gov/node/492636, https://wioaplans.dol.gov/node/493206, https://wioaplans.dol.gov/node/578811, https://wioaplans.dol.gov/node/579096, https://wioaplans.dol.gov/node/579381.
+Text taken from the plan-portal node for the item: the plan, section and item names the page title prints, the plan-modification label the node prints, the node's heading, then the state's answer (the node's current answer), one line per paragraph, list item and table row (a table row's cells are joined by ' | '; a bullet is written with a dot). The federal Plan Guide prompt that the portal prints above the answer in its own element, the link to the earlier cycle's narrative, the plan navigation and the footer are not read. Nothing the state typed is taken out: wording the state pasted from the prompt stays as it published it (docs/spec.md, Open table, G6). This document merges 6 nodes of the plan that the portal prints as separate items of the group, each read as above and set one after the other, a blank line between them, in the order the plan page lists them. source_url is the first node's address, https://wioaplans.dol.gov/node/492351; the others are https://wioaplans.dol.gov/node/492636, https://wioaplans.dol.gov/node/493206, https://wioaplans.dol.gov/node/578811, https://wioaplans.dol.gov/node/579096, https://wioaplans.dol.gov/node/579381. The portal's item for the Authorizing or Certifying Representative (https://wioaplans.dol.gov/node/492921) is not part of this document: it printed only the portal's "Narrative not saved yet.", so there was no answer to mirror.

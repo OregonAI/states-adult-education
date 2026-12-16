@@ -111,3 +111,10 @@ def test_a_node_that_prints_narrative_not_saved_yet_is_refused_and_is_not_one_of
     raw = (FIX / "portal-title-ii-representative-not-saved.html").read_bytes()
     with pytest.raises(ValueError, match="no answer"):
         states.to_text(raw, "html", "title_ii_plan", jurisdiction="wisconsin", host="wioaplans.dol.gov")
+
+
+def test_the_forms_documents_notes_name_the_representative_node_that_is_not_held():
+    note = states.hook("wisconsin", "extra_notes")(FORMS_SRC, "html", "", None, None)
+    assert "https://wioaplans.dol.gov/node/492921" in note and "Narrative not saved yet." in note
+    other = dict(FORMS_SRC, id="wi-title-ii-plan-a", bundle_urls=[])
+    assert "492921" not in states.hook("wisconsin", "extra_notes")(other, "html", "", None, None)

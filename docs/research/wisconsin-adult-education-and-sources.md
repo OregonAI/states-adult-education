@@ -54,3 +54,7 @@ Statute chapters (`/document/statutes/38.04(4)(a)`) behave the same.
 ## 7. Notices
 
 The WTCS pages print "(c) 2026 Wisconsin Technical College System. All rights reserved." beside a Legal link that was not requested; ordinary copyright, recorded (owner decision whether it limits mirroring the guidance). The Legislature's code pages print "Published under s. 35.93, Stats." and no copyright or terms statement.
+
+## Left out of the forms document
+
+Node 492921 (Authorizing or Certifying Representative) prints only "Narrative not saved yet." and is not held; the forms document's notes say so. The subjects of the Wisconsin high school equivalency (HSED/GED) and re-entry pages, which the rulings of 2026-12-14 put in scope, were left out (dpi.wi.gov answered HTTP 403): an owner decision to revisit.

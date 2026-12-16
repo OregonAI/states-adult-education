@@ -78,7 +78,11 @@ def source_version(text, doc_type, fmt):
 
 
 def extra_notes(src, fmt, text, eff, version):
-    return t2.bundle_note(src)
+    note = t2.bundle_note(src)
+    if src.get("id") == "wi-title-ii-plan-forms":
+        note += (" The portal's item for the Authorizing or Certifying Representative (https://wioaplans.dol.gov/node/492921) is not part of "
+                 "this document: it printed only the portal's \"Narrative not saved yet.\", so there was no answer to mirror.")
+    return note
 
 
 def notes(src, fmt, text):
