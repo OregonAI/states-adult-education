@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 925,
+ "n_nodes": 963,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -719,6 +719,18 @@
    "path": "statutes/washington/wa-rcw-72-09-460.md"
   },
   {
+   "id": "wv-code-18b-2b-2",
+   "title": "Definitions",
+   "doc_type": "statute",
+   "path": "statutes/west-virginia/wv-code-18b-2b-2.md"
+  },
+  {
+   "id": "dc-dcmr-5a-84",
+   "title": "General Educational Development (GED®) Testing",
+   "doc_type": "rule",
+   "path": "rules/district-of-columbia/dc-dcmr-5a-84.md"
+  },
+  {
    "id": "il-rule-23-1506",
    "title": "23 Ill. Adm. Code 1506: High School Diploma for Adult Learners",
    "doc_type": "rule",
@@ -1095,6 +1107,36 @@
    "title": "Connecticut Competency System (CCS) Adult Education Assessment Policies and Guidelines, Fiscal Year 2026-2027",
    "doc_type": "policy",
    "path": "policies/connecticut/ct-csde-ccs-assessment-policies-fy27.md"
+  },
+  {
+   "id": "dc-osse-afe-data-collection-policy",
+   "title": "DC Data Collection and Reporting Policy for Workforce Innovation and Opportunity Act (WIOA), Title II Providers",
+   "doc_type": "policy",
+   "path": "policies/district-of-columbia/dc-osse-afe-data-collection-policy.md"
+  },
+  {
+   "id": "dc-osse-ged-age-waiver-page",
+   "title": "Updated GED Age Waiver Policy",
+   "doc_type": "policy",
+   "path": "policies/district-of-columbia/dc-osse-ged-age-waiver-page.md"
+  },
+  {
+   "id": "dc-osse-ged-exceptions-guidance",
+   "title": "Guidance for Exceptions to 5-A DCMR § 8402.1(d), General Education Development (GED) Testing Eligibility Requirements",
+   "doc_type": "policy",
+   "path": "policies/district-of-columbia/dc-osse-ged-exceptions-guidance.md"
+  },
+  {
+   "id": "dc-osse-ged-scoring-changes",
+   "title": "GED Scoring Changes",
+   "doc_type": "policy",
+   "path": "policies/district-of-columbia/dc-osse-ged-scoring-changes.md"
+  },
+  {
+   "id": "dc-osse-ogl-afe-1-20",
+   "title": "OGL-AFE 1-20 CASAS Remote Testing: Guidance for CASAS eTest Administration Remotely",
+   "doc_type": "policy",
+   "path": "policies/district-of-columbia/dc-osse-ogl-afe-1-20.md"
   },
   {
    "id": "ga-oae-dependent-care-transportation-policy",
@@ -2085,6 +2127,48 @@
    "title": "Adult Education Teacher Certification",
    "doc_type": "procedure",
    "path": "procedures/connecticut/ct-csde-teacher-certification.md"
+  },
+  {
+   "id": "dc-osse-digital-literacy-correlation-chart",
+   "title": "DC Digital Literacy Skill Levels and Correlation Chart for Recommended Instructional Hours for Academic Intervention",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-digital-literacy-correlation-chart.md"
+  },
+  {
+   "id": "dc-osse-ged-online-proctored-memo",
+   "title": "Online Proctored (OP) GED Testing Availability and Price",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-ged-online-proctored-memo.md"
+  },
+  {
+   "id": "dc-osse-ged-registration-checklist",
+   "title": "GED Testing Registration Checklist",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-ged-registration-checklist.md"
+  },
+  {
+   "id": "dc-osse-ged-tests",
+   "title": "The GED Tests",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-ged-tests.md"
+  },
+  {
+   "id": "dc-osse-iet-core-areas",
+   "title": "Core Areas of Student Learning in Integrated Education and Training (IET) Programs",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-iet-core-areas.md"
+  },
+  {
+   "id": "dc-osse-iet-instructor-standards",
+   "title": "Standards for Instructors in Integrated Education and Training (IET) Programs",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-iet-instructor-standards.md"
+  },
+  {
+   "id": "dc-osse-iet-provider-standards",
+   "title": "Standards for Integrated Education and Training (IET) Providers",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-iet-provider-standards.md"
   },
   {
    "id": "ga-oae-assessment-policies-manual",
@@ -3399,6 +3483,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/connecticut/ct-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "dc-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-a.md"
+  },
+  {
+   "id": "dc-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-b.md"
+  },
+  {
+   "id": "dc-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "dc-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "dc-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-c.md"
+  },
+  {
+   "id": "dc-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-d.md"
+  },
+  {
+   "id": "dc-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-e1.md"
+  },
+  {
+   "id": "dc-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-e2.md"
+  },
+  {
+   "id": "dc-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-f.md"
+  },
+  {
+   "id": "dc-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-forms.md"
+  },
+  {
+   "id": "dc-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/district-of-columbia/dc-title-ii-plan-indicators.md"
   },
   {
    "id": "fl-title-ii-plan-a",
@@ -5183,6 +5333,72 @@
    "path": "title-ii-plans/washington/wa-title-ii-plan-indicators.md"
   },
   {
+   "id": "wv-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-a.md"
+  },
+  {
+   "id": "wv-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-b.md"
+  },
+  {
+   "id": "wv-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "wv-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "wv-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-c.md"
+  },
+  {
+   "id": "wv-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-d.md"
+  },
+  {
+   "id": "wv-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-e1.md"
+  },
+  {
+   "id": "wv-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-e2.md"
+  },
+  {
+   "id": "wv-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-f.md"
+  },
+  {
+   "id": "wv-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-forms.md"
+  },
+  {
+   "id": "wv-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/west-virginia/wv-title-ii-plan-indicators.md"
+  },
+  {
    "id": "wi-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -5265,6 +5481,18 @@
    "title": "Federal Legislation and Grants: Eligibility",
    "doc_type": "grant_competition",
    "path": "grant-competitions/connecticut/ct-csde-pep-eligibility.md"
+  },
+  {
+   "id": "dc-osse-afe-fy26-rfa",
+   "title": "Adult and Family Education Consolidated Competitive Grant, Request for Applications",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/district-of-columbia/dc-osse-afe-fy26-rfa.md"
+  },
+  {
+   "id": "dc-osse-afe-grant-reference-guide-v2",
+   "title": "OSSE AFE Grant Competition Reference Guide v. 2.0",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/district-of-columbia/dc-osse-afe-grant-reference-guide-v2.md"
   },
   {
    "id": "ga-oae-grant-competition-page",
