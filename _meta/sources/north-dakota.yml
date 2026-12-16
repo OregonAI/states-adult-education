@@ -1,0 +1,306 @@
+# North Dakota seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 8, 2026-12-16 UTC): the plan is the newest the portal's home page maps for North Dakota (PYs 2026-2027 (Mod), plan node 585351); the plan page printed the Title II node addresses. The Department of Public Instruction's
+# and the Legislature's addresses were the brief's starting addresses (leads); every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-16 UTC. The Department's host printed a
+# noncommercial-use notice, so its instruments are stubs (see left_out). No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: nd-title-ii-plan-b5b-i
+  sha256: "26c00e6f96b6ab15aa157f553ef2852ed5305be3bc2d5b46b12bde1f8b8b6ac3"
+  url: https://wioaplans.dol.gov/node/600171
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. North Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-b5b-ii
+  sha256: "0d9b583bc10bd07ba985deddb9abd1a703562d049c9d10fbe1e6d20b567d437e"
+  url: https://wioaplans.dol.gov/node/600456
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). North
+    Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-a
+  sha256: "6a1a304962fe42241bc8117cb5586b9e4320cbd3800d7764c034c2589c6fdb04"
+  url: https://wioaplans.dol.gov/node/614706
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). North Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-b
+  sha256: "392019f07de6f257173c2ad019122009430481907655bd95c25d4cffa4e986e6"
+  url: https://wioaplans.dol.gov/node/614991
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). North Dakota's is a Unified
+    State Plan.
+- id: nd-title-ii-plan-c
+  sha256: "e9272f80339fba036557e7bd80e74f77f4093c61063d3ab07b7cef4d167bea86"
+  url: https://wioaplans.dol.gov/node/615276
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). North Dakota's
+    is a Unified State Plan.
+- id: nd-title-ii-plan-d
+  sha256: "e4508b4347d98ed5524d4c13725317efc895ed5551a8081e8f00c839c21444b8"
+  url: https://wioaplans.dol.gov/node/615561
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). North Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-e1
+  sha256: "b816b8821adbd0c7b4f1ac95347d6642db843c226af663d5a43b69b02ea1b525"
+  url: https://wioaplans.dol.gov/node/615846
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). North Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-e2
+  sha256: "1f925a2ccc25dce18bc2beb7b2f506ed07a0e99bccd8a5eaf81852ffad5be66b"
+  url: https://wioaplans.dol.gov/node/616131
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). North Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-f
+  sha256: "803c3f3c0bed5621cf487aea2ec6ed5a47e34bd1a93aba105b7fd97741563f49"
+  url: https://wioaplans.dol.gov/node/616416
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). North Dakota's is a Unified State Plan.
+- id: nd-title-ii-plan-forms
+  sha256: "f4e98692eb7e51b7847c19e9d2281d69443d490bfb79dea41c5135cd2b61d038"
+  url: https://wioaplans.dol.gov/node/616701
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616986
+  - https://wioaplans.dol.gov/node/617271
+  - https://wioaplans.dol.gov/node/617556
+  - https://wioaplans.dol.gov/node/617841
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616701, 616986,
+    617271, 617556 and 617841. North Dakota''s is a Unified State Plan.'
+- id: nd-title-ii-plan-indicators
+  sha256: "e1f522a0035f368f289769fe6b6faf821d3a6185fe8be691d465e6427bc55040"
+  url: https://wioaplans.dol.gov/node/618126
+  format: html
+  citation: North Dakota WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: North Dakota PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. North Dakota's is a Unified State Plan.
+- id: nd-ndcc-15-1-26
+  sha256: "dc6c2e55ec61a9aba3721ad9bf5b45cf0f7620d3e34dc52125d458e2dd043ce9"
+  url: https://ndlegis.gov/cencode/t15-1c26.pdf
+  format: pdf
+  citation: North Dakota Century Code chapter 15.1-26
+  title: North Dakota Century Code chapter 15.1-26, Adult Education
+  identity_text: CHAPTER 15.1-26 ADULT EDUCATION
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (North Dakota Century Code, published by the Legislative Council)
+  tags:
+  - governance
+  - funding
+  - providers
+  - learner-eligibility
+  - hse
+  recheck: monthly
+  why_relevant: The chapter on adult education (the whole chapter is in scope) - the definitions of adult and of adult basic and secondary education, the Superintendent of Public Instruction's duty to coordinate the programs and administer their funding, school district programs and fees, the general equivalency diploma and the confidentiality of general educational development test results, and the adult basic and secondary education fund.
+- id: nd-ndac-67-17-01
+  sha256: "50ac0d3f1abfa0aedf5fc5d8d5c15b82dbdbb43958ec889fe57f4cc57488fedd"
+  url: https://ndlegis.gov/prod/acdata/pdf/67-17-01.pdf
+  format: pdf
+  citation: North Dakota Administrative Code chapter 67-17-01
+  title: North Dakota Administrative Code chapter 67-17-01, Adult Education Programs
+  identity_text: CHAPTER 67-17-01 ADULT EDUCATION PROGRAMS
+  doc_type: rule
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Superintendent of Public Instruction (North Dakota Administrative Code, published by the Legislative Council)
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: The Superintendent's rules for adult education programs (purpose, plan, federal approval and funding, local applicants, review of applications, funding, charge for services and reporting); the whole chapter is in scope.
+- id: nd-dpi-road-to-success-2025
+  url: https://www.nd.gov/dpi/sites/www/files/documents/Adult%20Ed/Final2025RoadtoSuccess.pdf
+  format: pdf
+  citation: North Dakota Department of Public Instruction, Adult Education, Road to Success (2025)
+  title: Road to Success (North Dakota Adult Education, 2025)
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Not requested. The Department''s website, www.nd.gov/dpi, prints this notice on its "Copyright - Website Use and Disclaimer" page (https://www.nd.gov/dpi/copyright-website-use-and-disclaimer, linked as "Copyright" in the footer of every page): "All web pages and other files on the North Dakota Department of Public Instruction (NDDPI) website are copyrighted by NDDPI. The material is for the noncommercial use of the education communities and general public. The fair use guidelines of the U.S. copyright statutes apply to all material on the NDDPI website." Under the corpus''s notices rule nothing from that host is held. The address is a lead from a web search, not printed by a page this build read. Lift - the owner rules that the notice does not bar a public mirror, or the Department gives permission.'
+  why_relevant: The Department's adult education manual (the search result is titled "Adult Ed - Road to Success (6-Jan-2025)"); its policies for local programs would be a procedure.
+- id: nd-dpi-ged-testing-page
+  url: https://www.nd.gov/dpi/education-programs/adult-education-ged/ged-testing
+  format: html
+  citation: 'North Dakota Department of Public Instruction, web page: GED testing'
+  title: GED testing
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  stub: true
+  stub_reason: 'Not requested. Same notice as nd-dpi-road-to-success-2025: the Department''s "Copyright - Website Use and Disclaimer" page says "The material is for the noncommercial use of the education communities and general public", so nothing from www.nd.gov/dpi is held. The address is a lead from a web search. Lift - the owner rules that the notice does not bar a public mirror, or the Department gives permission.'
+  why_relevant: 'The Department''s page on GED testing (the high school equivalency program: who may test, fees, testing centers).'
+- id: watch-nd-plan-page
+  url: https://wioaplans.dol.gov/node/585351
+  format: html
+  citation: North Dakota 2026 plan page on the DOL State Plan Portal
+  title: North Dakota PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
+- id: watch-nd-century-code
+  url: https://ndlegis.gov/general-information/north-dakota-century-code/index.html
+  format: html
+  citation: North Dakota Century Code, table of contents
+  title: North Dakota Century Code, table of contents (every title, chapter and section)
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Council
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches (about 9.5 MB): a new, renamed or repealed chapter here is a changed instrument. It prints chapter 15.1-26 (Adult Education) and the repealed chapter 15-46.'
+- id: watch-nd-admin-code
+  url: https://ndlegis.gov/agency-rules/north-dakota-administrative-code/index.html
+  format: html
+  citation: North Dakota Administrative Code, table of contents
+  title: North Dakota Administrative Code, table of contents (every title, article and chapter)
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Council
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches (about 1 MB): a new or renamed article or chapter here is a changed instrument. It prints article 67-17 (Adult Education Programs) with chapter 67-17-01.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for North Dakota is PYs 2026-2027 (Mod), a Unified Plan (plan node 585351); the portal''s home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for North Dakota, so this is the newest the portal shows and the cycle each document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 600171, 600456, 614706, 614991, 615276, 615561, 615846, 616131, 616416 and 618126 one document each, and the five nodes of the forms (616701 certifications, 616986 assurances, 617271 authorizing or certifying representative, 617556 the Section 427 assurance, 617841 its pointer) merged into nd-title-ii-plan-forms. The one Title II heading not held is the plan''s "C. Vocational Rehabilitation Program" (600741), which is the Vocational Rehabilitation program. The portal''s home page was requested once for wave 8 and is counted in the Montana seed; the plan page https://wioaplans.dol.gov/node/585351 once, it is the watched page.'
+- text: 'The eligible agency: the plan names the Department of Public Instruction (item b: "The North Dakota Department of Public Instruction (NDDPI) serves as the administrative/fiscal agent for Title II Adult Education and Family Literacy Act (AEFLA)"). The plan''s authorizing representative node (617271) holds only the federal lobbying certification text and no organization (research note 06 found the same), so the Title II plan documents carry the Department as issuing body on the strength of item b.'
+- text: 'Hosts and requests (North Dakota), 23 in all: wioaplans.dol.gov 16 (plan page, 15 nodes), www.nd.gov 2 (the Department''s Adult Education Resources/Links page and its Copyright - Website Use and Disclaimer page), ndlegis.gov 5 (the Century Code table of contents, the Legislature''s Disclaimer page, chapter 15.1-26, chapter 67-17-01 and the Administrative Code table of contents), all HTTP 200. NOTICE: the first page fetched from www.nd.gov/dpi (https://www.nd.gov/dpi/education-programs/adult-education-ged/adult-education-resourceslinks) printed in its footer "Copyright © 2026 North Dakota Department of Public Instruction" and the links "Copyright" and "Disclaimer"; the "Copyright" link (https://www.nd.gov/dpi/copyright-website-use-and-disclaimer) was fetched next, before any other request to the host, and prints: "All web pages and other files on the North Dakota Department of Public Instruction (NDDPI) website are copyrighted by NDDPI. The material is for the noncommercial use of the education communities and general public. The fair use guidelines of the U.S. copyright statutes apply to all material on the NDDPI website." That is a noncommercial-use statement for the text itself, so the build stopped on that host at once: nothing from www.nd.gov/dpi is held, no snapshot of its two pages is committed, and the Department''s instruments are stubs (owner decision 1 in the research note). The "Disclaimer" link goes to the state portal''s page (https://www.nd.gov/content.htm?id=Disclaimer), not requested after the stop. The Legislature''s Disclaimer page (https://ndlegis.gov/disclaimer) says only that the Council does not warrant the accuracy of the site and that outside links are not its responsibility; it asks for nothing, and the footers of the other ndlegis.gov pages print links only.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, North Dakota Century Code chapter 15.1-26 (Adult Education, whole chapter, 2 pages; the Century Code table of contents prints it with sections 15.1-26-01 to 15.1-26-08, and prints chapter 15-46, Adult Education, as [Repealed]). The chapter prints section 15.1-26-08 as "Expired under S.L. 2023, ch. 188", kept as printed. Not held: any chapter outside 15.1-26; the table of contents was read for chapters titled adult, equivalency, GED or literacy and the only one is 15.1-26 (plus 15-46, repealed). NDCC 14-06.01 (displaced homemakers), which the Department''s resources page cites, was not requested: displaced homemaker services are not adult education by subject.'
+- text: 'Class (c), rules: held, North Dakota Administrative Code chapter 67-17-01, Adult Education Programs (the whole chapter, 3 pages; article 67-17 holds that one chapter). The address held is the lead''s (the url of the entry nd-ndac-67-17-01, HTTP 200); the Administrative Code table of contents prints the chapter at https://ndlegis.gov/information/acdata/pdf/67-17-01.pdf, which was not requested. Not held: article 67-16 (Alternative Education, chapter 67-16-01 Alternative High Schools: rules for school-age students; the lead for its DPI-hosted copy was not requested, the host being stopped), 67-18-01 (Displaced Homemaker Program), and the lead https://ndlegis.gov/api/admcode/arc201410354.pdf (a 2014 filing whose subject the search did not confirm, not requested). No rule on GED testing is printed in the table of contents.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: stubbed under the notice, not requested: the Road to Success manual (lead address: the url of the entry nd-dpi-road-to-success-2025; a second lead for the same title is https://www.nd.gov/dpi/sites/www/files/documents/Adult%20Ed/Adult%20Ed%20-%20Road%20to%20Success%20(6-Jan-2025).pdf) and the GED testing page. Fetched and not held: the Department''s Adult Education Resources/Links page (HTTP 200; its text is a directory of the adult learning centers by region, an association and standards links, so it is out by type, and the notice above bars it in any case). Leads not requested because the host was stopped: https://www.nd.gov/dpi/education-programs, https://www.nd.gov/dpi/agency-resources-and-adult-service-providers (a provider directory), https://www.nd.gov/dpi/node/173, /node/352 and /node/353, and the DPI-hosted alternative high school rules. The state dashboard https://insights.nd.gov/Education/State/AdultEd is a data dashboard (not an instrument) and was not requested. The assessment policy the resources page is said to link has no printed address on a page read here.'
+- text: 'Class (e), the Title II grant competition: none held. No lead gave an address, and the Department''s grant system (WebGrants) is an application site. The plan''s item b says the last competition ran February to June 2023/2024 and the four-year cycle began July 1, 2024; no document of it was found on a host that is not stopped.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item c (node 615276) shares runs of 8, 23, 18, 8 and 11 words with its prompt, item d (node 615561) runs of 8, 15, 19, 10, 13 and 18, the authorizing or certifying representative node (617271) one run of 509 words (the state''s answer is the federal lobbying certification text itself, with no organization entered), and the Section 427 assurance node (617556) one of 8. Items a, b and f, the performance indicators and the other forms nodes share no run of 8 words; the four nodes that print no prompt apart from the heading (600171, 600456, 615846, 616131) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The two Legislature PDFs read whole by the shared PDF reader; their running page numbers stay in the text.'
