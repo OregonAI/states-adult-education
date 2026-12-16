@@ -1,0 +1,3 @@
+type: Added
+
+Georgia: the seed list (`_meta/sources/georgia.yml`: 46 entries, 34 documents, 6 stubs, 6 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) combined plan (15 nodes, the forms merged), the Office of Adult Education's manuals, assessment policy, monitoring guide, financial and time-and-effort procedures, the 16 and 17 year old testing requirements and seven pages on high school equivalency and IET, and the FY26-FY29 grant competition. The Official Code and the State Board's rules were not reachable. `src/states/georgia.py` is new (`docs/research/georgia-adult-education-and-sources.md`).

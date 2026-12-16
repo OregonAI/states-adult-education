@@ -1,0 +1,455 @@
+# Iowa seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 4, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Iowa (PYs 2026-2027 (Mod), plan node 585256); the plan page printed the Title II node addresses. The
+# Department of Workforce Development's three starting pages and the Department of Education's HSED page were the brief's starting addresses; every other address below was printed by a page the Fetcher
+# (src/ingest.py make_fetcher) returned on 2026-12-15 UTC, except the brief's own legislature addresses (the dated 281-32 PDF and Iowa Code 84A.19, whose address is the brief's dated one, /docs/code/2026/84A.19.pdf; see the lapse recorded under the rules and Code hosts). No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ia-title-ii-plan-b5b-i
+  sha256: "2bb034e2fe687eb8cb2934a03c4ed49bff086f1b83d9af11728dacf4b2ff51fe"
+  url: https://wioaplans.dol.gov/node/600076
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition. Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-b5b-ii
+  sha256: "7ecf2817534ed3ab2041d91a8f9fb5956d2706ed467b5e456ec002ea57762e3a"
+  url: https://wioaplans.dol.gov/node/600361
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-a
+  sha256: "1da8cb814fc172e549e363aa0cfbebc329642eeebbecc472ca069dbb25117bcf"
+  url: https://wioaplans.dol.gov/node/614611
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-b
+  sha256: "1431db6c66dfbb8b86d743d7b4793217e00e08ff02c2d921c5c2b5fd7b76849b"
+  url: https://wioaplans.dol.gov/node/614896
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Iowa's is a Unified
+    State Plan.
+- id: ia-title-ii-plan-c
+  sha256: "3ad3ca5d30fdf3828eb8953d70ce22f2e76dfeccb253d9467e6b1c7bd22fbf2e"
+  url: https://wioaplans.dol.gov/node/615181
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Iowa's
+    is a Unified State Plan.
+- id: ia-title-ii-plan-d
+  sha256: "03eec2ea0c0bd63a4a88b0aa42356323053d4a5fa36042e1d65f19e1ad7585c5"
+  url: https://wioaplans.dol.gov/node/615466
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-e1
+  sha256: "e700856c9f89999af7ea24c66d2083b08648a7a69434ee52bafc2684a83a1f78"
+  url: https://wioaplans.dol.gov/node/615751
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-e2
+  sha256: "45020ee90646fa41afe1028ecb697f63fb430066be710fdc416bf5c1956ec7aa"
+  url: https://wioaplans.dol.gov/node/616036
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-f
+  sha256: "bd92ba699066d92b0d5edeab8ea9c19badd878742819e9bb2006add87376df85"
+  url: https://wioaplans.dol.gov/node/616321
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Iowa's is a Unified State Plan.
+- id: ia-title-ii-plan-forms
+  sha256: "f95e76f5c83f8d924c631ad26d365846b74ac63e6a9d8955f6ae36d5ccdd3e3c"
+  url: https://wioaplans.dol.gov/node/616606
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616891
+  - https://wioaplans.dol.gov/node/617176
+  - https://wioaplans.dol.gov/node/617461
+  - https://wioaplans.dol.gov/node/617746
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616606, 616891, 617176, 617461 and 617746. Iowa''s is a Unified State Plan.'
+- id: ia-title-ii-plan-indicators
+  sha256: "ba068ec1b1fb3144543f8b69e02806acf122b15f5e98696be3342452a0bbebae"
+  url: https://wioaplans.dol.gov/node/618031
+  format: html
+  citation: Iowa WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Iowa PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Iowa's is a Unified State Plan.
+- id: ia-code-259a
+  sha256: "75df0225007074cca4d9deaca57a631c0f699012ba8791db386a6cf59cbd1062"
+  url: https://www.legis.iowa.gov/docs/ico/chapter/259A.pdf
+  format: pdf
+  citation: Iowa Code chapter 259A
+  title: Iowa Code chapter 259A, High School Equivalency Diplomas
+  identity_text: CHAPTER 259A HIGH SCHOOL EQUIVALENCY DIPLOMAS
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa General Assembly (Iowa Code)
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  - funding
+  recheck: monthly
+  why_relevant: 'The statute that governs the high school equivalency diploma: assessment of competency, application requirements, fees,
+    the State Board''s rules and duties, and the residents of juvenile institutions (the 16 and 17 year old and custody provisions are
+    in it).'
+- id: ia-code-84a-19
+  sha256: "3bb6c9385746083f5838abd36d7b1f79cdedea11ceb5d13eca2376df705c0b50"
+  url: https://www.legis.iowa.gov/docs/code/2026/84A.19.pdf
+  format: pdf
+  citation: Iowa Code 84A.19
+  title: Iowa Code 84A.19, Adult education and literacy programs
+  identity_text: 84A.19 Adult education and literacy programs
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa General Assembly (Iowa Code)
+  tags:
+  - governance
+  - providers
+  - english-language
+  - funding
+  recheck: monthly
+  why_relevant: The statute that makes Iowa Workforce Development and the community colleges jointly responsible for adult education
+    and literacy programs for people 16 and older who are not in school.
+- id: ia-iac-871-76
+  sha256: "71e12c94ac9807c19704a38efd7775fa740ff9f6022e5b449ce134ba94c0dd9e"
+  url: https://www.legis.iowa.gov/docs/iac/chapter/05-14-2025.871.76.pdf
+  format: pdf
+  citation: Iowa Administrative Code 871-76
+  title: Iowa Administrative Code chapter 871-76, Adult Education and Literacy Programs
+  identity_text: CHAPTER 76 ADULT EDUCATION AND LITERACY PROGRAMS
+  doc_type: rule
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (Iowa Administrative Code, published by the Iowa Legislature)
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  - standards-instruction
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The Department's rules for adult education and literacy programs (program administration, eligible providers, program
+    components, intake, assessment, staff, professional development). Held as the chapter the Department's Professional Development
+    page links; it replaced 877-32 on 5/14/25 (the chapter says so under its title).
+- id: ia-iac-281-32
+  sha256: "7fd3cfb3fc60de15e5222b6252d1ed0a915245496567543bc712af9f030f4936"
+  url: https://www.legis.iowa.gov/docs/iac/chapter/281.32.pdf
+  format: pdf
+  citation: Iowa Administrative Code 281-32
+  title: Iowa Administrative Code chapter 281-32, High School Equivalency Diploma
+  identity_text: CHAPTER 32 HIGH SCHOOL EQUIVALENCY DIPLOMA
+  doc_type: rule
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education (Iowa Administrative Code, published by the Iowa Legislature)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  - youth-16-17
+  - providers
+  recheck: monthly
+  why_relevant: The Department of Education's rules for the high school equivalency diploma, including the alternative pathways that
+    approved entities may offer (281-32.3). The address is the one the Workforce Department's AEL Program Information page prints.
+- id: ia-iwd-ael-programs
+  sha256: "b6b48ccd641eeec169a4e9dc2be7006c2cbcdca58ed27f645f5fc67ad10086a5"
+  url: https://workforce.iowa.gov/opportunities/adult-education-and-literacy
+  format: html
+  citation: 'Iowa Workforce Development, web page: Adult Education and Literacy Programs'
+  title: Adult Education and Literacy Programs
+  identity_text: Adult Education and Literacy Programs
+  doc_type: policy
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development
+  tags:
+  - governance
+  - learner-eligibility
+  - providers
+  recheck: monthly
+  why_relevant: 'The Department''s page for Iowa''s adult education and literacy programs: that the programs moved to Iowa Workforce
+    Development on July 1, 2023, who may enrol (16 or older, not enrolled in secondary school, lacking basic skills or a diploma or
+    English), the services and the community colleges that provide them.'
+- id: ia-iwd-ael-program-information
+  sha256: "2b2008ed322927b23c41a3733ff2b55cf6be5f4b6d95ba39b562f7c42b737f31"
+  url: https://workforce.iowa.gov/opportunities/adult-education-and-literacy/program-information
+  format: html
+  citation: 'Iowa Workforce Development, web page: AEL Program Information'
+  title: AEL Program Information
+  identity_text: AEL Program Information
+  doc_type: policy
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development
+  tags:
+  - governance
+  - accountability
+  - funding
+  recheck: monthly
+  why_relevant: The Department's statement of the laws, standards, state plan, assessment policy and grant fiscal guidance that govern
+    funded programs, with the effective dates of the two administrative code chapters it names.
+- id: ia-iwd-hsed-program
+  sha256: "03505a95bd53a941b0764ec1874d5e8f25f2c5411f01b35cc4ffdb401a5061b6"
+  url: https://workforce.iowa.gov/opportunities/adult-education-and-literacy/hsed-program
+  format: html
+  citation: 'Iowa Workforce Development, web page: High School Equivalency Diploma (HSED) Program'
+  title: High School Equivalency Diploma (HSED) Program
+  identity_text: High School Equivalency Diploma (HSED) Program
+  doc_type: policy
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The Department''s page on the HSED program: the HiSET, the eligibility requirements to take it (17 or older unless
+    granted an exception, enrolment in an adult education program, a CASAS pre-assessment, the practice test), its cost and passing
+    scores, and transcripts.'
+- id: ia-de-hsed
+  sha256: "20a948498e2f89739859d6078d6b0830fc64d56ffeae59da7995cd6647e157b4"
+  url: https://educate.iowa.gov/higher-ed/hsed
+  format: html
+  citation: 'Iowa Department of Education, web page: High School Equivalency Diploma'
+  title: High School Equivalency Diploma
+  identity_text: High School Equivalency Diploma
+  doc_type: policy
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - hse
+  - adult-diploma
+  - providers
+  recheck: monthly
+  why_relevant: 'The Department of Education''s page on the HSED: the HiSET pathway and the alternative pathways to an HSED that an
+    approved entity may offer under 281-32.3, and that the Department issues diplomas.'
+- id: ia-de-hsed-alternative-pathways-guide
+  sha256: "70260bfacff742961cded5f183d012c5d13d0855431d031c7c976cba8a1f37bd"
+  url: https://educate.iowa.gov/media/4301/download?inline
+  format: pdf
+  citation: 'Iowa Department of Education, Implementation Guide: Alternative Pathways to a High School Equivalency Diploma'
+  title: 'Implementation Guide: Alternative Pathways to a High School Equivalency Diploma'
+  identity_text: Alternative Pathways To A High School Equivalency Diploma
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - hse
+  - adult-diploma
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's guide to the four alternative pathways to an HSED (Department-approved test, high school credits, a
+    postsecondary degree, a foreign postsecondary degree) for program administrators, linked from its HSED page.
+- id: ia-iwd-aefla-grants
+  sha256: "e058b7be0c335e200ed7ed8f934c420272d8a424a29e420846eaecb5a889e1ee"
+  url: https://workforce.iowa.gov/opportunities/adult-education-and-literacy/ael-grants
+  format: html
+  citation: 'Iowa Workforce Development, web page: Adult Education and Family Literacy Grants'
+  title: Adult Education and Family Literacy Grants
+  identity_text: Adult Education and Family Literacy Grants
+  doc_type: grant_competition
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Department's page on how it distributes Title II funds through a competitive grant, with the competition now open
+    for July 1, 2025 to June 30, 2027 (the FY 2026 AEFLA Grant Opportunity).
+- id: ia-iwd-aefla-grant-fy2026
+  sha256: "aca263a7ee5efdabfa70aa24837a5b23a749a69935ea835ff1e46072a0b13e3f"
+  url: https://workforce.iowa.gov/opportunities/adult-education-and-literacy/ael-grants/fy-2026
+  format: html
+  citation: 'Iowa Workforce Development, web page: FY 2026 Adult Education And Family Literacy Act (AEFLA) Grant'
+  title: FY 2026 Adult Education And Family Literacy Act (AEFLA) Grant
+  identity_text: FY 2026 Adult Education And Family Literacy Act (AEFLA) Grant
+  doc_type: grant_competition
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: 'The FY 2026 competition (sections 231, 225 and 243) that governs the grant period July 1, 2025 to June 30, 2027: its
+    timeline and where applications are made. The Notice of Funding Opportunity itself is on the Employment and Training Hub, which
+    no fetched page links (see left_out, class (e)).'
+- id: watch-ia-plan-page
+  url: https://wioaplans.dol.gov/node/585256
+  format: html
+  citation: Iowa 2026 plan page on the DOL State Plan Portal
+  title: Iowa PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Workforce Development (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (15) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Iowa is PYs 2026-2027 (Mod), a Unified Plan (plan node 585256); the portal''s
+    home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for Iowa, so this is the newest the portal shows and the cycle each document
+    records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11
+    documents: 600076, 600361, 614611, 614896, 615181, 615466, 615751, 616036, 616321 and 618031 one document each, and the five nodes
+    of the forms (616606 certifications, 616891 assurances, 617176 authorizing or certifying representative, 617461 and 617746 the Section
+    427 assurance and its pointer) merged into ia-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/ (HTTP 200)
+    was requested once for the five states of wave 4 (its bytes are not held; the Georgia seed records it too) and the plan page https://wioaplans.dol.gov/node/585256
+    once.'
+- text: 'Hosts and requests (Iowa): wioaplans.dol.gov 16 (plan page, 10 single nodes, 5 forms nodes; the home page is counted in the
+    Georgia seed), workforce.iowa.gov 8 (3 starting pages, ael-grants, fy-2026, archive, professional-development, distance-education),
+    educate.iowa.gov 2 (the HSED page and the alternative pathways guide), www.legis.iowa.gov 7 (6 in the build, 1 in the fix pass; see the rules item), all HTTP 200.
+    No host refused a request and none printed a notice against copying: the footers of the workforce.iowa.gov and educate.iowa.gov
+    pages were read in the page bytes and print the site''s links only.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, Iowa Code chapter 259A (High School Equivalency Diplomas, whole chapter, printed on the Department
+    of Workforce Development''s HSED page) and 84A.19 (Adult education and literacy programs, from the brief''s address /docs/code/2026/84A.19.pdf). Not held: Iowa
+    Code 259A.1 (a section of the held chapter; its own PDF address is printed on the Department of Education''s page and was not requested).
+    The Education Department''s and Workforce Department''s pages cite other Code sections only in passing (260C.2 community colleges,
+    17A.7); none is an adult education instrument by title and none was requested.'
+- text: 'Class (c), rules: held, 871-76 (Adult Education and Literacy Programs, IAC 5/14/25, printed on the Professional Development
+    page) and 281-32 (High School Equivalency Diploma, IAC 12/10/25, printed on the AEL Program Information page); both chapters are
+    in scope whole. Requested and not held: https://www.legis.iowa.gov/docs/iac/chapter/08-23-2023.877.32.pdf (HTTP 200, "IAC 8/23/23",
+    chapter 877-32 Adult Education and Literacy Programs, the address the AEL Program Information page still prints): the held chapter
+    871-76 prints under its title "[Prior to 5/14/25, see Workforce Development Board, State[877] Ch 32]", so 877-32 was moved and replaced
+    on 5/14/25 and is not in force (the earlier text is kept in the page''s link, not held). https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.281.32.pdf
+    (the brief''s dated address, HTTP 200) is byte for byte the same file as the undated 281.32.pdf (136,373 bytes, "IAC 12/10/25"),
+    so one is held. The legislature''s rule pages for other chapters (for example 281-12.3 on transcripts, which the HSED page prints)
+    were not requested: not adult education by title.'
+- text: 'Hosts for the rules and the Code (www.legis.iowa.gov, 7 requests, all HTTP 200): 877.32 (08-23-2023), 281.32, 281.32 (02-18-2026),
+    Code 84A.19, Code chapter 259A and 871.76 (05-14-2025). Lapse: the first request for 84A.19 went to https://www.legis.iowa.gov/docs/code/84A.19.pdf,
+    an address composed by the builder (no fetched page prints it; the brief prints /docs/code/2026/84A.19.pdf), HTTP 200, 36,762 bytes. In the fix pass the brief''s address
+    (path /docs/code/2026/84A.19.pdf on the same host) was requested once (HTTP 200, 36,762 bytes) and is byte for byte the same file (sha256 55dc4ecf...7dec7), so the
+    held snapshot stands and the entry''s url is the brief''s address. That makes 7 requests to www.legis.iowa.gov.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held: the Department of Workforce Development''s three pages
+    (adult education and literacy programs, program information, HSED program), the Department of Education''s HSED page and its Implementation
+    Guide: Alternative Pathways to a High School Equivalency Diploma (a PDF of 20 pages). Not held, because no fetched page prints an
+    address: the Iowa Assessment Policy, the AEL Coordinator Handbook, the program and instructor standards, the annual reports, the
+    fiscal guidance documents and the approved professional development list; the pages say they are on the Employment and Training
+    Hub or from the AEL team (Lift: the Department prints an address for the policy and the handbook, or the owner supplies them; they
+    are not stubs because no address is known). The Department''s Professional Development page (https://workforce.iowa.gov/opportunities/adult-education-and-literacy/professional-development,
+    HTTP 200, a short page that points to the Hub and to rule 871-76.7) and the Iowa Distance Education Adult Literacy page (https://workforce.iowa.gov/opportunities/adult-education-and-literacy/distance-education-adult-literacy,
+    HTTP 200, describes the IDEAL online initiative) are left out: no rule or requirement is in them that the held chapter does not
+    hold. The alternative pathways forms the Department of Education''s page links (the agency or program application, registration
+    data elements, final transcript evaluation form, program checklist, sample action plan, work site learning assessments, the three
+    assurances of HSED completion, the request for admission to test and age waiver form) are blank forms, stubs by type, not requested;
+    their FAQs are a class R10 does not name (G3) and are not requested.'
+- text: 'Class (e), the Title II grant competition: held, the grants page and the FY 2026 competition page (a two-year grant period,
+    July 1, 2025 to June 30, 2027, so in force by spec G8). The Notice of Funding Opportunity is on the Employment and Training Hub
+    and the application site is www.iowagrants.gov (an application site, not requested); no fetched page prints an address for the notice,
+    so it is not a stub. Lift: the Department prints an address for the notice, or the owner supplies it. The archive page (https://workforce.iowa.gov/opportunities/adult-education-and-literacy/ael-grants/archive,
+    HTTP 200) records the earlier PY2020-2025 cycle (the awards and the terms of those contracts) and is left out: that cycle''s period
+    ended June 30, 2025.'
+- text: 'Not requested: the Department of Workforce Development''s link to the state plan on comment.iowa.gov (the plan is held from
+    the portal), the federal law and regulation addresses on govinfo.gov, gpo.gov, ecfr.gov and www2.ed.gov (federal law, out by host),
+    the community college program pages, the DiplomaSender and HiSET pages, and the Employment and Training Hub (no address is printed).'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item c (node 615181) shares one run of 17 words with its prompt and item d (node 615466) runs of 14, 11 and
+    13 words; one forms node (617461, the Section 427 assurance) shares one run of 8 words. Items a, b and f, the performance indicators
+    and the other forms nodes share no run of 8 words; the four nodes that print no prompt apart from the heading (600076, 600361, 615751,
+    616036) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The legislature''s PDFs and the guide read whole by the shared PDF reader; the running headers (IAC)
+    and footers (Iowa Code) stay in the text, as the notes of the documents say. The Education Department''s HSED page cross-refers
+    to "877-Chapter 32" in the held rule 281-32 (as published).'

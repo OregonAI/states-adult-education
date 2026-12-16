@@ -1,0 +1,3 @@
+type: Added
+
+Iowa: the seed list (`_meta/sources/iowa.yml`: 23 entries, 22 documents, 1 watched page, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) unified plan (15 nodes, the forms merged), Iowa Code chapter 259A and 84A.19, Iowa Administrative Code chapters 871-76 (which replaced 877-32 on 5/14/25) and 281-32, Iowa Workforce Development's and the Department of Education's pages on adult education, the HSED and the AEFLA grant competition, and the alternative pathways Implementation Guide. The assessment policy, Coordinator Handbook and Notice of Funding Opportunity have no printed address. `src/states/iowa.py` is new (`docs/research/iowa-adult-education-and-sources.md`).

@@ -1,0 +1,856 @@
+# Georgia seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 4, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Georgia (PYs 2026-2027 (Mod), plan node 585226); the plan page printed the Title II node addresses. The
+# Technical College System of Georgia's three starting pages and every address held or recorded below were printed by pages the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC;
+# the exceptions are the three Georgia rules and code addresses, which are corpus 1's addresses (leads), each requested once. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order) and no_text_pages (shared PDF reader).
+sources:
+- id: ga-title-ii-plan-b5b-i
+  sha256: "bb2b04b346dcea07f55dad7e1d369dc811b02538a17a6480a426afb10297c55f"
+  url: https://wioaplans.dol.gov/node/600046
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: ga-title-ii-plan-b5b-ii
+  sha256: "59bb937d1b7a29de9d0bab825c97ae08a69f805e758885666729f59b683f9f2a"
+  url: https://wioaplans.dol.gov/node/600331
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: ga-title-ii-plan-a
+  sha256: "4d281b45cac050e70ebcbbd9b201f13a0e98f32ea89a31d38db706d3e49ffb64"
+  url: https://wioaplans.dol.gov/node/614581
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: ga-title-ii-plan-b
+  sha256: "3a5a77054bc17de2e0f48972f1f878c3906ce6f39ef3f2335200da9193082524"
+  url: https://wioaplans.dol.gov/node/614866
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: ga-title-ii-plan-c
+  sha256: "4459821a6379dc4f45d398c0906b790243942c195932a306116201fa2dafde7a"
+  url: https://wioaplans.dol.gov/node/615151
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: ga-title-ii-plan-d
+  sha256: "f092955301d3dba8496434971b3184867f38bd28c4f548c3ce5bc98649ad06dc"
+  url: https://wioaplans.dol.gov/node/615436
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: ga-title-ii-plan-e1
+  sha256: "79df0b26d444519a14edcd7fdfffc65bb3d99bd9d01ce5ef9413dc29a15d4681"
+  url: https://wioaplans.dol.gov/node/615721
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: ga-title-ii-plan-e2
+  sha256: "1aace47d3f62f89f9aef1b5ea4c85f6efa7f68fe08687eb4193017fd650f08af"
+  url: https://wioaplans.dol.gov/node/616006
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: ga-title-ii-plan-f
+  sha256: "4f7c87806791c35ba74a2bca4e6d83bf908c8b7b2fa9574f92cfd5472291e028"
+  url: https://wioaplans.dol.gov/node/616291
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: ga-title-ii-plan-forms
+  sha256: "03111b3bc6b2d6b7820099c928b54d1467d4da50666725a8a4d0e0ae2edffa44"
+  url: https://wioaplans.dol.gov/node/616576
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616861
+  - https://wioaplans.dol.gov/node/617146
+  - https://wioaplans.dol.gov/node/617431
+  - https://wioaplans.dol.gov/node/617716
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616576, 616861, 617146, 617431 and 617716.'
+- id: ga-title-ii-plan-indicators
+  sha256: "7d3ef2eb60dafc17425bfb785aae560573598f1cfb1c57b8950e3b7c522a05b6"
+  url: https://wioaplans.dol.gov/node/618001
+  format: html
+  citation: Georgia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Georgia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: ga-tcsg-hse-information
+  sha256: "91a6ed20601c622316a5eb5a318adf349f71b27cb2ead6a379d9c3f747d87f95"
+  url: https://www.tcsg.edu/adult-education/hsetest/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: High School Equivalency Options'
+  title: High School Equivalency Options
+  identity_text: High School Equivalency Options
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Office of Adult Education''s statement of the state''s high school equivalency program: the GED test and HiSET
+    exam are the recognized tests, the HOPE grant pays the fees for eligible residents.'
+- id: ga-tcsg-ged-test
+  sha256: "1e874fb61b4d6c293eb7a96aa71999a2580eba1dc4bc3f651bc5faea62cbc7f0"
+  url: https://www.tcsg.edu/adult-education/hsetest/ged/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: GED Test in Georgia'
+  title: GED Test in Georgia
+  identity_text: GED Test in Georgia
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The GED test in Georgia: fees, the test-taker''s eligibility (at least 16; 16 and 17 year olds must enrol in a state-approved
+    adult education program and receive approval to test), scores and diplomas.'
+- id: ga-tcsg-hiset-exam
+  sha256: "f225a00e1646711c4caff23eadc702d5c4a16293a6a276d1eda5b6418d51647e"
+  url: https://www.tcsg.edu/adult-education/hsetest/hiset/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: HiSET Exam in Georgia'
+  title: HiSET Exam in Georgia
+  identity_text: HiSET Exam in Georgia
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The HiSET exam in Georgia: fees, eligibility and the approval a 16 or 17 year old needs, as the Office prints them.'
+- id: ga-tcsg-hope-hse-grant
+  sha256: "025f67c2e4c67612890153bdbd87032cf781d285d01c57de660e97d7b188d269"
+  url: https://www.tcsg.edu/adult-education/hsetest4free/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: HOPE High School Equivalency (HSE) Examination
+    Grant Program'
+  title: HOPE High School Equivalency (HSE) Examination Grant Program
+  identity_text: HOPE High School Equivalency (HSE) Examination Grant Program
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - hse
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The state grant that pays the GED and HiSET fees: who qualifies (residency, no degree or diploma, Selective Service
+    registration) and the policies the page prints.'
+- id: ga-tcsg-hse-transcripts
+  sha256: "fc2944ac591e5749600b48ab55365de4ad33f6e39686a20f294ebc62f0a537c5"
+  url: https://www.tcsg.edu/adult-education/hsetest/transcripts/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: High School Equivalency Transcripts and Diplomas'
+  title: High School Equivalency Transcripts and Diplomas
+  identity_text: High School Equivalency Transcripts and Diplomas
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: How the state issues high school equivalency transcripts and diplomas (the exclusive provider, the fees the page prints
+    and the first free set).
+- id: ga-tcsg-career-plus-diploma
+  sha256: "de609240f56d53642b8b8cb6090458b108afe85578f0894c537659074b1752d4"
+  url: https://www.tcsg.edu/adult-education/adult-education-high-school-equivalency-hse/career-plus-hse/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: TCSG Career Plus High School Diploma Program'
+  title: TCSG Career Plus High School Diploma Program
+  identity_text: TCSG Career Plus High School Diploma Program
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  - hse
+  recheck: monthly
+  why_relevant: 'The state''s adult high school diploma program: who is eligible (18 or older, withdrawn from high school, enrolled
+    in an adult education program), the nine credits required and the participating colleges.'
+- id: ga-tcsg-iet-workplace-literacy
+  sha256: "c93701a4fd25a5197c19ad385bf83416485096c0a259977b33565c029334fb53"
+  url: https://www.tcsg.edu/adult-education/integrated-education-and-training-iet/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: Training on the GO and Workplace Literacy'
+  title: Training on the GO and Workplace Literacy
+  identity_text: Training on the GO and Workplace Literacy
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: monthly
+  why_relevant: 'The Office''s statement of integrated education and training and workplace literacy: providers receiving Title II funds
+    must offer training opportunities in every quarter of the fiscal year, and the page prints what the Office requires and approves.'
+- id: ga-oae-grant-competition-page
+  sha256: "4dd99fc008b109dc07e2cfb80fca145a6427d716d0e33a43f3bff5f1d86b2f82"
+  url: https://www.tcsg.edu/adult-education/grant-opportunities/
+  format: html
+  citation: 'Technical College System of Georgia, Office of Adult Education, web page: Adult Education and Family Literacy Act Grant
+    Competition'
+  title: Adult Education and Family Literacy Act Grant Competition
+  identity_text: Adult Education and Family Literacy Act Grant Competition
+  doc_type: grant_competition
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: 'The Title II grant competition page: the FY26-FY29 competition (application period closed), the grants available (general,
+    IELCE, family literacy, corrections education) and applicant eligibility.'
+- id: ga-oae-grant-guidelines-regional
+  sha256: "acf694031ee0c6c536f27fa132bb216a12d3a10e13cdde8044d055a4a95a94e2"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/03/TCSG_Adult_Education_Grant_Guidelines_Regional_Competition.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Adult Education Regional Grant Application Guidelines, Fiscal
+    Years 2026-2029 (updated March 2025)
+  title: Adult Education Regional Grant Application Guidelines, Fiscal Years 2026 - 2029
+  identity_text: Adult Education Regional Grant Application Guidelines
+  doc_type: grant_competition
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The competition''s guidelines for the regional grant (FY2026-2029): who may apply, what is funded, scoring and award
+    terms, as the Office published them.'
+- id: ga-oae-grant-guidelines-statewide
+  sha256: "314cd6b1e62d29f9f144be01176ee9b93ed493959ece2ce90724a0c69ff515a4"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/03/TCSG_Adult_Education_Grant_Competition_Grant_Guidelines_Statewide_Competition.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Adult Education Grant Application Guidelines, Fiscal Years
+    2026-2029 (statewide competition)
+  title: Adult Education Grant Application Guidelines, Fiscal Years 2026 - 2029
+  identity_text: Adult Education Grant Application Guidelines
+  doc_type: grant_competition
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: 'The competition''s guidelines for the statewide grant (FY2026-2029): who may apply, what is funded, scoring and award
+    terms, as the Office published them.'
+- id: ga-oae-policies-operating-procedures
+  sha256: "3f1beda4d9afab1083033782f749d23dd2aac6d20bed0367b99bfd4c091b3000"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/07/FY27_Policies-_Procedures_Manual_FINAL.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Policies & Operating Procedures (updated July 1, 2026)
+  title: Policies & Operating Procedures
+  identity_text: Policies & Operating Procedures
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - governance
+  - providers
+  - accountability
+  - funding
+  recheck: quarterly
+  why_relevant: 'The Office''s manual for the adult education providers it funds: general information, program requirements, fiscal
+    and reporting procedures. The edition the Program Management page links as current, without appendices.'
+- id: ga-oae-assessment-policies-manual
+  sha256: "801634dc45b4df1d139d790687f8e4e5ea0ce352311fd1bfaa660e8285599904"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/FY2027_Assessment_Policy_Rev_8-12-26.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Adult Learner Assessment Policies and Procedures Manual,
+    FY2027 (effective July 1, 2026)
+  title: Adult Learner Assessment Policies and Procedures Manual
+  identity_text: Adult Learner Assessment Policies and Procedures Manual
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - accountability
+  - providers
+  - english-language
+  recheck: quarterly
+  why_relevant: 'The state''s assessment policy: approved assessments, testing, placement and post-testing rules for adult education
+    programs. The edition the Intake and Assessment page links as current (revised 8-12-26).'
+- id: ga-oae-monitoring-guide-fy26
+  sha256: "0baf3f0f6dc8571d32b88c11a7b5257ae376a415a656689541f9b42eef747fd8"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/09/FY26_Local_Program_Monitoring_Guide.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Local Program Monitoring Guide, Fiscal Year 2026 (updated
+    September 2025)
+  title: Local Program Monitoring Guide
+  identity_text: Local Program Monitoring Guide
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  no_text_pages:
+  - 2
+  - 4
+  why_relevant: The standards the Office applies when it monitors its subgrantees, and the process; the guide, not the monitoring records.
+- id: ga-oae-time-effort-policies-procedures
+  sha256: "4ae1b48654633d8fc79195c1c8f19838f070e9176f1e453e932c351bd58ae617"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/09/FY27-TCSG-OAE-Time-Effort-Policies-Procedures_08-31-2026-Final.pdf
+  format: pdf
+  citation: 'Technical College System of Georgia, Office of Adult Education, Time and Effort Reporting System: Policies & Procedures,
+    Employee Handbook (July 1, 2026)'
+  title: 'Time and Effort Reporting System: Policies & Procedures'
+  identity_text: TIME AND EFFORT REPORTING SYSTEM
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The Office's rules for how funded programs document employee time and effort against adult education funds (FY27).
+- id: ga-oae-financial-procedures-fy27
+  sha256: "e78e5e8eb2ebc162f3eb1b85e71eadff66a3d8d3038bea9fcb6f45e2a855f3ea"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Monthly_Quarterly_Financial_Procedures_FY27_updated.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Monthly & Quarterly Financial Procedures (July 1, 2026)
+  title: Monthly & Quarterly Financial Procedures
+  identity_text: FINANCIAL PROCEDURES
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The Office's monthly and quarterly financial reporting procedures for funded programs (FY27).
+- id: ga-oae-grant-closeout-procedures
+  sha256: "b8cca6715d461a01e234f21bdda78e4d6c9ad73b18a1971babaf7e1a3ac2bf30"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/05/FY25_Grant_Closeout_Guidelines.pdf
+  format: pdf
+  citation: 'Technical College System of Georgia, Office of Adult Education, Adult Education & Family Literacy Act: Closeout Procedures
+    (June 2025)'
+  title: 'Adult Education & Family Literacy Act: Closeout Procedures'
+  identity_text: Closeout Procedures
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The procedures for closing out an AEFLA subgrant (financial procedures and final reporting), as the Program Management
+    page links them.
+- id: ga-oae-dependent-care-transportation-policy
+  sha256: "a361044b4d4552f43e68e462b15e98a506b1b226ba8d57445e44ca160d94ba9b"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/08/Dependent_Care_and_Transportation_Policy.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Child/Dependent Care and Transportation Policy, Fiscal Year
+    2026
+  title: Child/Dependent Care and Transportation Policy
+  identity_text: Child/Dependent Care and Transportation
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - funding
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Office's policy on using Title II and state matching funds for child and dependent care and transportation assistance
+    for students (FY2026 edition, the one the page links).
+- id: ga-oae-galis-reports-user-guide
+  sha256: "609e475a92b81551b431bc23ab7df12ac665085c5cbb3472b603301726069a48"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/05/GALIS_Reports_User_Guide_20230327.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, GALIS Reports User Guide (last updated March 27, 2023)
+  title: GALIS Reports User Guide
+  identity_text: GALIS Reports User Guide
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: 'The data manual for the state''s adult education management information system (GALIS): its reports, as the Data Management
+    page links it.'
+- id: ga-oae-ielce-content-competencies
+  sha256: "8e468ffbc89b5cadffe47cde8f585a5fc9487ddecc4cb7576115dee1e956f3cd"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/05/GA_IELCE_Content_Competencies.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Integrated English Literacy and Civics Education (IELCE)
+    Content Competencies
+  title: Integrated English Literacy and Civics Education (IELCE) Content Competencies
+  identity_text: Content Competencies
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - standards-instruction
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's content competencies for IELCE instruction (government and law and the other civics areas), a standards
+    document for funded providers.
+- id: ga-oae-family-literacy-indicators
+  sha256: "0ab7fe22b20126460c935e22acefae7728298f8166acf09925aa7f00a5f46a06"
+  url: https://www.tcsg.edu/wp-content/uploads/2025/01/Georgia-Family-Literacy-Indicators-of-Program-Quality.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Family Literacy Indicators of Program Quality
+  title: Family Literacy Indicators of Program Quality
+  identity_text: Family Literacy Indicators of Program Quality
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - standards-instruction
+  - accountability
+  recheck: quarterly
+  why_relevant: The indicators that guide the state's family literacy programs (named in the competition page as the Georgia family
+    literacy standard).
+- id: ga-oae-underage-testing-requirements-students
+  sha256: "d1483e9136cb92d545c893fba159b6ae0e2bdc0294f896bc5184efbd4616fad3"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Youth_Testing_Requirements_for_Students_07.01.26.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Requirements for 16 & 17 year-olds to Take the GED Test
+    or HiSET Exam (effective July 1, 2026)
+  title: Requirements for 16 & 17 year-olds to Take the GED® Test or HiSET® Exam
+  identity_text: Requirements for 16 & 17 year-olds to Take the
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - youth-16-17
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The steps a 16 or 17 year old must complete to be approved to take the GED test or HiSET exam in Georgia (ruling G1:
+    HSE rules for 16 and 17 year olds are in by subject).'
+- id: ga-oae-underage-testing-requirements-programs
+  sha256: "6b5d922ec932d3bcafd4efbf8269c7a56a059082a3de54f6299024f554c24e72"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Youth_Testing_Requirements_and_Log_Directions_for_Programs_07.01.26.docx
+  format: docx
+  citation: 'Technical College System of Georgia, Office of Adult Education, State-Approved Programs: Underage Youth Testing Requirements
+    and Directions for the Testing Approval Log (effective July 1, 2026)'
+  title: 'State-Approved Programs: Underage Youth Testing Requirements and Directions for the Testing Approval Log'
+  identity_text: Underage Youth Testing Requirements and Directions
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - youth-16-17
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: What a state-approved program must do before a 16 or 17 year old tests, and how it completes the testing approval log
+    (ruling G1).
+- id: ga-oae-underage-application-directions
+  sha256: "7a47cb300153949d5d5147adcb391de1b57b2f48498b05e561ec52fa6548c172"
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Youth_Application_Directions_07.01.26.docx
+  format: docx
+  citation: 'Technical College System of Georgia, Office of Adult Education, Directions: Underage Youth Application for Enrollment in
+    a State-Approved Adult Education Program (effective July 1, 2026)'
+  title: 'Directions: Underage Youth Application for Enrollment in a State-Approved Adult Education Program'
+  identity_text: Underage Youth Application for Enrollment
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The enrollment procedures for an underage youth (16 or 17, withdrawn from school) in a state-approved adult education
+    program (ruling G1).
+- id: ga-oae-policy-procedure-manual-with-appendices
+  url: https://www.tcsg.edu/wp-content/uploads/2026/07/FY27_Policy_Procedure_Manual_With_Attachments.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Policy and Procedure Manual (with appendices), FY27
+  title: Office of Adult Education Policy and Procedure Manual (with Appendices)
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  stub: true
+  stub_reason: 'The file answered HTTP 200 (7,695,943 bytes, 128 pages). The shared PDF reader refuses it: pages 45 to 51 have no text
+    layer (they are scans, one of them a page of federal award requirements printed as an image), and this corpus has no OCR. The manual
+    itself is held, without appendices, as ga-oae-policies-operating-procedures. Lift: an OCR reader in the shared code, or the Office
+    publishes the appendices as text.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The same manual with its appendices (attachments such as the IET approval request form and federal award requirements)
+    appended; the manual without appendices is held.
+- id: ga-oae-underage-youth-application
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Youth_Application_07.01.26.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Underage Youth Application (07.01.26)
+  title: Underage Youth Application 07.01.26
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  stub: true
+  stub_reason: 'A blank form (the application an underage youth completes), out by type; not requested (a blank form stays a stub, spec
+    Corpus rules 6). Its directions are held as ga-oae-underage-application-directions. Lift: none needed; a form is out by type.'
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The application form for an underage youth to enrol; blank form.
+- id: ga-oae-underage-home-school-affidavit
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Enrollment_Affidavit_for_Home_School_Students_07.01.26.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Underage Enrollment Affidavit for Home School Students (07.01.26)
+  title: Underage Enrollment Affidavit for Home School Students 07.01.26
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  stub: true
+  stub_reason: 'A blank affidavit form, out by type; not requested. Lift: none needed; a form is out by type.'
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The affidavit a home school student's parent signs for underage enrolment; blank form.
+- id: ga-oae-underage-testing-approval-log
+  url: https://www.tcsg.edu/wp-content/uploads/2026/08/Request_for_Underage_Youth_Testing_Approval_Log_07.01.26.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Request for Underage Youth Testing Approval Log (07.01.26)
+  title: Request for Underage Youth Testing Approval Log 07.01.26
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  stub: true
+  stub_reason: 'A blank log (a form), out by type; not requested. Its directions are held as ga-oae-underage-testing-requirements-programs.
+    Lift: none needed; a form is out by type.'
+  tags:
+  - youth-16-17
+  - hse
+  recheck: quarterly
+  why_relevant: The log a program completes to request approval for an underage youth to test; blank form.
+- id: ga-oae-student-registration-form
+  url: https://www.tcsg.edu/wp-content/uploads/2023/06/Student-Registration-Form-06.09.2023.docx
+  format: docx
+  citation: Technical College System of Georgia, Office of Adult Education, Student Registration Form (06.09.2023)
+  title: Student Registration Form
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  stub: true
+  stub_reason: 'A blank registration form, out by type; not requested. Lift: none needed; a form is out by type.'
+  tags:
+  - learner-eligibility
+  - providers
+  recheck: quarterly
+  why_relevant: The student registration form programs use at intake; blank form.
+- id: ga-oae-iet-approval-request-form
+  url: https://www.tcsg.edu/wp-content/uploads/2025/04/Integrated_Education_and_Training_IET_Approval_Request_Form.pdf
+  format: pdf
+  citation: Technical College System of Georgia, Office of Adult Education, Integrated Education and Training (IET) Procedures and Approval
+    Form
+  title: IET Procedures and Approval Form (fillable PDF)
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  stub: true
+  stub_reason: 'A fillable approval form, out by type; not requested. Lift: none needed; a form is out by type.'
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: The form a provider completes to request approval of an IET program; blank form.
+- id: watch-ga-tcsg-adult-education
+  url: https://www.tcsg.edu/adult-education/
+  format: html
+  citation: Technical College System of Georgia, Office of Adult Education home page
+  title: Adult Education - TCSG
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Office''s home page: the index of its pages for students, test-takers and local providers. A new or changed link
+    here is a new or changed instrument.'
+- id: watch-ga-tcsg-intake-assessment
+  url: https://www.tcsg.edu/adult-education/intake-and-assessment/
+  format: html
+  citation: Technical College System of Georgia, Office of Adult Education, Intake and Assessment page
+  title: Intake and Assessment
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - accountability
+  - learner-eligibility
+  why_relevant: The page that links the current assessment manual (held), the registration forms (stubs) and the underage youth documents
+    (held or stubbed).
+- id: watch-ga-tcsg-program-management
+  url: https://www.tcsg.edu/adult-ed-new/program-management/
+  format: html
+  citation: Technical College System of Georgia, Office of Adult Education, Program Management page
+  title: Program Management
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - funding
+  why_relevant: The page that links the Office's policy and procedure manual, budget and time-and-effort procedures, guidance letters,
+    memoranda and monitoring guide.
+- id: watch-ga-tcsg-data-management
+  url: https://www.tcsg.edu/adult-ed-new/data-management/
+  format: html
+  citation: Technical College System of Georgia, Office of Adult Education, Data Management and Research page
+  title: Data Management and Research
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - accountability
+  why_relevant: The page that links the GALIS reports guide (held) and the data entry forms (stubs, left out).
+- id: watch-ga-tcsg-instructional-support
+  url: https://www.tcsg.edu/adult-ed-new/instructional-support/
+  format: html
+  citation: Technical College System of Georgia, Office of Adult Education, Instructional Support page
+  title: Instructional Support
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - standards-instruction
+  why_relevant: The page that links the federal content standards, the Georgia IELCE content competencies (held) and test preparation
+    resources.
+- id: watch-ga-plan-page
+  url: https://wioaplans.dol.gov/node/585226
+  format: html
+  citation: Georgia 2026 plan page on the DOL State Plan Portal
+  title: Georgia PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (15) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Georgia is PYs 2026-2027 (Mod), a Combined Plan (plan node 585226); the portal''s
+    home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for Georgia, so this is the newest the portal shows and the cycle each document
+    records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11
+    documents: 600046, 600331, 614581, 614866, 615151, 615436, 615721, 616006, 616291 and 618001 one document each, and the five nodes
+    of the forms (616576 certifications, 616861 assurances, 617146 authorizing or certifying representative, 617431 and 617716 the Section
+    427 assurance and its pointer) merged into ga-title-ii-plan-forms. The portal''s home page https://wioaplans.dol.gov/ (HTTP 200)
+    was requested once for the five states of wave 4 (its bytes are not held) and the plan page https://wioaplans.dol.gov/node/585226
+    once.'
+- text: 'Hosts and requests (Georgia): www.tcsg.edu 30 requests, all HTTP 200 (the three starting pages, 11 pages and 16 files); wioaplans.dol.gov
+    17 (home page, plan page, 10 single nodes, 5 forms nodes), all 200; rules.sos.ga.gov 2 (HTTP 200 each); www.lexisnexis.com 1 (HTTP
+    200, a script page). No host refused a request and none printed a notice against copying: the tcsg.edu footer prints "Website Terms"
+    as a link (https://www.tcsg.edu/terms/ was not requested: no seed entry names it and the footer text asks nothing), and rules.sos.ga.gov
+    prints "Copyright (c) 2026 Fastcase, Inc - All rights reserved", an ordinary copyright footer recorded here.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: none held. The Official Code of Georgia Annotated is the LexisNexis public site; its address http://www.lexisnexis.com/hottopics/gacode
+    (corpus 1''s address, a lead) answered HTTP 200 with a 3.7 KB script page (a cookie test) and no code text, as corpus 1 recorded
+    on 2026-12-04; the General Assembly''s site is a script application (corpus 1''s record). No fetched page printed the address of
+    a code section, so no section is named and none was composed. The Office''s Program Management and Assessment texts cite state law
+    (the held manual cites O.C.G.A. § 20-4-15(c), under which the Office is established, and O.C.G.A. 36-1-50, on verification of eligibility
+    for public benefits); none is requestable. Lift: the owner names an official text source for the code, or a reader that runs the
+    LexisNexis application.'
+- text: 'Class (c), rules: none held. Corpus 1''s address https://rules.sos.ga.gov/gac/668 (HTTP 200) lists Department 668, the Department
+    of Technical and Adult Education''s grant rules, one chapter, 668-1 Grant Programs (its administrative history ends 2004); https://rules.sos.ga.gov/gac/160-4
+    (HTTP 200) lists the State Board of Education''s Chapter 160-4 subjects: 160-4-2 General Instruction, 160-4-3 Secondary Vocational
+    Education, 160-4-4 Instructional Media/Resources, 160-4-5 Compensatory Education, 160-4-7 Special Education, 160-4-8 Student Support,
+    160-4-9 Innovative Projects and 160-4-10 Vocational Evaluation. None is an adult education or high school equivalency rule by title,
+    so none is held (corpus 1 holds the CTE ones); the subjects'' own pages were not requested, so a rule inside one that names adult
+    education (160-4-2 or 160-4-5) is not excluded by this note. Whether the State Board of the Technical College System of Georgia
+    files its adult education rules in a department the Secretary of State lists was not shown by any fetched page. The owner may name
+    the department.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, from the Office''s pages: the Policies & Operating Procedures
+    manual (the edition Program Management links without appendices), the Adult Learner Assessment Policies and Procedures Manual (FY2027,
+    the edition the Intake and Assessment page links), the Local Program Monitoring Guide, the Time and Effort policies and procedures,
+    the Monthly and Quarterly Financial Procedures, the AEFLA closeout procedures, the child/dependent care and transportation policy,
+    the GALIS Reports User Guide, the IELCE content competencies, the Family Literacy Indicators of Program Quality, the three underage
+    youth documents, and seven pages (HSE options, GED, HiSET, the HOPE grant, transcripts and diplomas, the Career Plus diploma, IET
+    and workplace literacy). The manual with appendices is a stub (scans). The TCSG Policy Manual (a Confluence application, corpus
+    1''s record of 2026-12-04: a script page with no policy text) was not requested.'
+- text: 'Left out of class (d), by the spec''s Open table row G3 (a class R10 does not name is left out with its reason): the OAE guidance
+    letters (Adult Education Assessment Waiver, 2025-09-22; Temporary Grant Award Notification Waivers, 2025-07-24; https://www.tcsg.edu/wp-content/uploads/2025/09/Adult_Education_Assessment_Waiver_September_2025.pdf
+    and https://www.tcsg.edu/wp-content/uploads/2025/08/Temporary_Grant_Award_Notification_Waivers_July_24_2025.pdf), the OAE guidance
+    on outreach activities (https://www.tcsg.edu/wp-content/uploads/2024/02/Allowable-Outreach-Activities.pdf), the OAE memoranda of
+    2020 and 2024 (https://www.tcsg.edu/wp-content/uploads/2024/09/OAE_Memo_24.9.12_Inventory_Management_and_Understanding_Pilferable_Items.pdf,
+    https://www.tcsg.edu/wp-content/uploads/2020/05/OAE-Memo-20.5.7_State-Budget-Reduction-FAQs.pdf, https://www.tcsg.edu/wp-content/uploads/2020/04/OAE-Memo-20.4.20_One-Stop-Guidance-MOU-Guidance.pdf),
+    the Out of State Travel Authority protocol (https://www.tcsg.edu/wp-content/uploads/2026/02/Out-of-State-Travel-Authority_02.10.26.pdf),
+    the time and effort FAQs and training (https://www.tcsg.edu/wp-content/uploads/2026/09/FY27-Time-and-Effort-FAQs_08-11-2026-Final.pdf,
+    https://www.tcsg.edu/wp-content/uploads/2026/09/FY27-Time-and-Effort-Training_08-31-2026-Final.pdf), the financial procedures webinar
+    (https://www.tcsg.edu/wp-content/uploads/2026/09/Monthly_Quarterly_Financial_Procedures_Webinar_FY27_updated-08.31.26.pdf), the
+    GPAER research plan and variables (https://www.tcsg.edu/wp-content/uploads/2020/04/GPAER-Research-Plan-for-Website.pdf, https://www.tcsg.edu/wp-content/uploads/2020/03/Variables-handout_Final_20190917.pdf),
+    the IET guidance and survey resources, the Workplace Literacy guidance, the ESL Instruction Comparison (https://www.tcsg.edu/wp-content/uploads/2025/05/ESL_Instruction_Comparison_Linguistic_and_Civics.docx),
+    the Verification of Eligibility for Public Benefit affidavit and its directions (https://www.tcsg.edu/wp-content/uploads/2024/08/Verification_of_Eligibility_for_Public_Benefit_Affidavit.docx,
+    https://www.tcsg.edu/wp-content/uploads/2025/08/Verification_of_Eligibility_for_Public_Benefit_Affidavit_Directions_12.10.24.pdf),
+    and the Re-Entry page (https://www.tcsg.edu/adult-education/reentry/, HTTP 200, a guide for people released from custody to finish
+    a GED, with no rule in it). None of these was requested except the Re-Entry page.'
+- text: 'Blank forms and templates (stubs by type, not requested, listed so every printed row is accounted for): the student goals and
+    signatures pages (ABE and ESL, Word and fillable PDF), the Notice Regarding Protections Against Religious Discrimination (fillable),
+    the VOEPB affidavit, the Dependent Care and Transportation affidavit and waiver, the Child Care Market Rate Calculator, the budget
+    amendment forms, budget trackers, funds requisition request, mid-year and end-of-year financial reports and attestation, the administrative
+    cost limit negotiation form, the time and effort certifications and work activity report, the monitoring tool template, the professional
+    development event forms, the GALIS data entry forms, the IET, SSLO, rubric and Workplace Literacy forms and checklists, the approved
+    IET classes list (a list), the competition''s application questions (general, family literacy, corrections supplemental, corrections,
+    IELCE), its budget templates, demonstrated effectiveness tables and course plan template. Their addresses are those printed on the
+    Intake and Assessment, Program Management, Data Management and Research, Integrated Education and Training and Grant Opportunities
+    pages (held or watched above); the forms most tied to held documents are stubs (five entries).'
+- text: 'Class (e), the Title II grant competition: held, the competition page and the two guideline files for the FY26-FY29 competition
+    (the period it governs; the page says the application period is closed and the files are retained for information, so they are held
+    as the competition that governs the current grant period, spec Open table G8). The competition''s application question files and
+    templates are blank forms (stubs by type, left out above).'
+- text: 'Pages fetched and not held (requested once each, HTTP 200): https://www.tcsg.edu/adult-education/ (the Office''s home page),
+    https://www.tcsg.edu/adult-education/intake-and-assessment/, https://www.tcsg.edu/adult-ed-new/program-management/, https://www.tcsg.edu/adult-ed-new/data-management/
+    and https://www.tcsg.edu/adult-ed-new/instructional-support/ are indexes (watched above); https://www.tcsg.edu/adult-education/reentry/
+    is the Re-Entry guide named above. Not requested: the HOPE grant''s application site https://www.hsetest4free.com, the student and
+    test-taker directory pages, the GED.com and HiSET.org pages, the federal LINCS standards on lincs.ed.gov (federal documents, out
+    by host) and the Georgia Student Finance Commission regulations the HOPE page links.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item c (node 615151) shares one run of 14 words with its prompt and item d (node 615436) one run of 13 words;
+    one forms node (617431, the Section 427 assurance) shares one run of 8 words. Items a, b and f, the performance indicators and the
+    other forms nodes share no run of 8 words; the four nodes that print no prompt apart from the heading (600046, 600331, 615721, 616006)
+    have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: the Local Program Monitoring Guide PDF has two blank pages (2 and 4, rendered and found empty), listed in no_text_pages;
+    the manual with appendices has seven scanned pages (a stub). Word files print table alt text run together (corpus-toolkit #266):
+    the documents'' conversion notes say so.'
