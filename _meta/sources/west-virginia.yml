@@ -1,0 +1,376 @@
+# West Virginia seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): the portal's home page, West Virginia's plan page and its 15 Title II nodes; the leads for
+# this pass (the Department of Education's pages, the Legislature's code pages), each requested once. West Virginia's newest plan in the portal is PYs 2026-2027 (Mod), a Combined
+# plan, node 585441. The Department of Education's Terms of Use put its text under a non-commercial limit (see the first left_out item): nothing from wvde.us is held. No drift run was made.
+sources:
+- id: wv-title-ii-plan-b5b-i
+  sha256: "8d65d18ec75c5da05843cc644aa2a563b608b7e07bbc0192b7526d5f1c8860a7"
+  url: https://wioaplans.dol.gov/node/600261
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. West Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-b5b-ii
+  sha256: "d17f7c17f74b0b1dc2b70f2742cc9fc07e2765073c838cf27b9011f5721c501e"
+  url: https://wioaplans.dol.gov/node/600546
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). West
+    Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-a
+  sha256: "99485fe63060ebb9daf4e8b34833367dda18e7e2c77b896f26724866a8c30a87"
+  url: https://wioaplans.dol.gov/node/614796
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). West Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-b
+  sha256: "2edc595dd1e077561fd8c33aaa91393a1298ea55e665da19433b8c8e0eacf888"
+  url: https://wioaplans.dol.gov/node/615081
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). West Virginia's is a Combined
+    State Plan.
+- id: wv-title-ii-plan-c
+  sha256: "102e75d2c09986c98cbafb359be8988b6a1e24a10c1ee0b53e6f20e18653a7d3"
+  url: https://wioaplans.dol.gov/node/615366
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). West Virginia's
+    is a Combined State Plan.
+- id: wv-title-ii-plan-d
+  sha256: "a175529822d61821325fbcd3660d1b4961bb5cfc1ca6df5c7820d4f958804291"
+  url: https://wioaplans.dol.gov/node/615651
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). West Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-e1
+  sha256: "75b5bb0e12d28cc749566bf6f36d2c8f6d3e1b79f50141f7a3a604b0261006d7"
+  url: https://wioaplans.dol.gov/node/615936
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). West Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-e2
+  sha256: "8decc48e346e39c0f48221b1c05ec1808eee7e174d970c0e3b3f25d67bc404ed"
+  url: https://wioaplans.dol.gov/node/616221
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). West Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-f
+  sha256: "1a4833ece703937562eabf4b71ec2b74acc5f23ed50a58377de10425c13fb088"
+  url: https://wioaplans.dol.gov/node/616506
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). West Virginia's is a Combined State Plan.
+- id: wv-title-ii-plan-forms
+  sha256: "a1df4f39f261ac12200b23a2935a7f78a9afc28afd868c71f519c0c2f38f92f0"
+  url: https://wioaplans.dol.gov/node/616791
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617076
+  - https://wioaplans.dol.gov/node/617361
+  - https://wioaplans.dol.gov/node/617646
+  - https://wioaplans.dol.gov/node/617931
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616791, 617076,
+    617361, 617646 and 617931. West Virginia''s is a Combined State Plan.'
+- id: wv-title-ii-plan-indicators
+  sha256: "6e864ec125525617d76ddccab8ddfbcb684c3bff1d25aa6acf240afe1104c254"
+  url: https://wioaplans.dol.gov/node/618216
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: West Virginia PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. West Virginia's is a Combined State Plan.
+- id: watch-wv-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585441
+  format: html
+  citation: West Virginia WIOA Combined State Plan PYs 2026-2027 (Mod)
+  title: West Virginia PYs 2026-2027 (Mod)
+  doc_type: procedure
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - combined-plan
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for a newer plan
+    or modification.
+- id: wv-code-18b-2b-2
+  sha256: "fef1499df9f871cae81b3fabab6b102e80809abedd92d52b9c3ccc77c45e0d03"
+  url: https://code.wvlegislature.gov/18B-2B-2/
+  format: html
+  citation: W. Va. Code §18B-2B-2
+  title: Definitions
+  doc_type: statute
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Legislature
+  tags:
+  - governance
+  - hse
+  recheck: annually
+  why_relevant: The definitions of article 2B (the West Virginia Council for Community and Technical College Education). Subsection (a) defines
+    "Adult basic education" as adult basic skills education leading to a high school equivalency diploma under the jurisdiction of the state Board
+    of Education; the section is held whole because it is one section of the code site and the other subsections define the article's other terms.
+- id: wv-ae-ged-exam
+  url: https://wvde.us/academics/adult-education/adult-education-student-information/ged-exam
+  format: html
+  citation: 'West Virginia Department of Education, Adult Education: Earn Your GED (web page)'
+  title: Earn Your GED®
+  doc_type: procedure
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held and not requested: the address is printed on the Adult Education Student Information page (fetched), and the host was
+    stopped at its Terms of Use. The Department of Education''s Terms of Use (https://wvde.us/terms-of-use, the footer link ''Terms of Use'' of
+    every page of wvde.us) print: ''You may download material displayed on this site for non-commercial purposes only, provided you also retain
+    all copyright and other proprietary notices contained on the materials. You may not use the contents of this site for commercial purposes,
+    without written permission from the West Virginia Department of Education.'' (a non-commercial limit on the text itself). Lift: the Department''s
+    written permission or the owner''s ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - hse
+  recheck: annually
+  why_relevant: 'The Department''s page on the GED exam, linked from its Student Information page as ''Earn Your GED®: Learn more about the GED®
+    exam.'' Stubbed under the notices rule.'
+- id: wv-ae-hse-diploma
+  url: https://wvde.us/academics/adult-education/adult-education-student-information/west-virginia-high-school-equivalency-diploma
+  format: html
+  citation: 'West Virginia Department of Education, Adult Education: West Virginia High School Equivalency Diploma (web page)'
+  title: West Virginia High School Equivalency Diploma
+  doc_type: procedure
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held and not requested: the address is printed on the Adult Education Student Information page (fetched), and the host was
+    stopped at its Terms of Use. The Department of Education''s Terms of Use (https://wvde.us/terms-of-use, the footer link ''Terms of Use'' of
+    every page of wvde.us) print: ''You may download material displayed on this site for non-commercial purposes only, provided you also retain
+    all copyright and other proprietary notices contained on the materials. You may not use the contents of this site for commercial purposes,
+    without written permission from the West Virginia Department of Education.'' (a non-commercial limit on the text itself). Lift: the Department''s
+    written permission or the owner''s ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: annually
+  why_relevant: The Department's page on the West Virginia high school equivalency diploma, linked from its Student Information page. Stubbed
+    under the notices rule.
+- id: wv-ae-hse-diploma-copy
+  url: https://wvde.us/academics/adult-education/request-high-school-equivalency-diploma-copy
+  format: html
+  citation: 'West Virginia Department of Education, Adult Education: Request a High School Equivalency Diploma Copy (web page)'
+  title: Request a High School Equivalency Diploma Copy
+  doc_type: procedure
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held and not requested: the address is printed on the Adult Education page (fetched), and the host was stopped at its Terms
+    of Use. The Department of Education''s Terms of Use (https://wvde.us/terms-of-use, the footer link ''Terms of Use'' of every page of wvde.us)
+    print: ''You may download material displayed on this site for non-commercial purposes only, provided you also retain all copyright and other
+    proprietary notices contained on the materials. You may not use the contents of this site for commercial purposes, without written permission
+    from the West Virginia Department of Education.'' (a non-commercial limit on the text itself). Lift: the Department''s written permission
+    or the owner''s ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - hse
+  recheck: annually
+  why_relevant: The Department's page that tells how to order a high school equivalency diploma or transcript (linked from its Adult Education
+    page as 'Download instructions for how to order your HSE diploma or transcript from DiplomaSender.com'). Stubbed under the notices rule.
+- id: wv-ae-performance-measures-py25
+  url: https://wvde.us/media/1604/wv-measures-py-25pdf
+  format: pdf
+  citation: 'West Virginia Department of Education, Adult Education: WV Expected Performance Measures (PY 2025)'
+  title: WV Expected Performance Measures
+  doc_type: procedure
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held and not requested: the address is printed on the Adult Education Staff Information page (fetched), and the host was stopped
+    at its Terms of Use. The Department of Education''s Terms of Use (https://wvde.us/terms-of-use, the footer link ''Terms of Use'' of every
+    page of wvde.us) print: ''You may download material displayed on this site for non-commercial purposes only, provided you also retain all
+    copyright and other proprietary notices contained on the materials. You may not use the contents of this site for commercial purposes, without
+    written permission from the West Virginia Department of Education.'' (a non-commercial limit on the text itself). Lift: the Department''s
+    written permission or the owner''s ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - accountability
+  recheck: annually
+  why_relevant: The state's expected performance measures for the program year, linked from the Staff Information page as 'WV Expected Performance
+    Measures' (its file name says PY 25). Stubbed under the notices rule.
+left_out:
+- text: 'NOTICE. One host of West Virginia prints a notice that stops this corpus from holding its text, and no document from it is held and no
+    snapshot of it is committed (the instruments are the stubs above, with the printed words quoted). The West Virginia Department of Education
+    (wvde.us): The Department of Education''s Terms of Use (https://wvde.us/terms-of-use, the footer link ''Terms of Use'' of every page of wvde.us)
+    print: ''You may download material displayed on this site for non-commercial purposes only, provided you also retain all copyright and other
+    proprietary notices contained on the materials. You may not use the contents of this site for commercial purposes, without written permission
+    from the West Virginia Department of Education.'' (a non-commercial limit on the text itself). Under the notices rule: stop, hold nothing,
+    stub. Lift: the Department''s written permission or the owner''s ruling that a state agency''s public policy documents are held despite the
+    notice. The order of events is disclosed: the first page of the host printed no notice itself, only the footer link text ''Terms of Use''
+    and an ordinary copyright line (''© 2026 Copyright West Virginia Department of Education''); this pass then requested the Terms page, the
+    Staff Information page and the Student Information page in one call, so two requests (the last two) were made before the Terms text had been
+    read. Four requests were made to wvde.us in all, and the fetched bytes were kept outside the repository. Owner decision: whether a state agency''s
+    public policy documents are held despite such a notice (the notices rule, as written, says no).'
+- text: 'Requests this state made, besides every address entered above (an entry, a stub or a watch entry), with HTTP status; every one answered
+    200 and none was refused or challenged: https://wioaplans.dol.gov/ (the portal home page, fetched once for the two states of this wave and
+    recorded in this file: its settings JSON maps each jurisdiction and plan year to a plan node; West Virginia''s newest is PYs 2026-2027 (Mod),
+    node 585441, watched above); https://wvde.us/adult-education/ (a lead: the Department''s Adult Education landing page, which redirected to
+    https://wvde.us/academics/adult-education; a menu of four sections and a hotline, no instrument; its footer is the first page of the host,
+    read for the notice); https://wvde.us/terms-of-use (the footer link of the Department''s pages, read for the notice); https://wvde.us/academics/adult-education/staff-information
+    (printed on the landing page: the staff resources list, whose rows are listed next; fetched in the same call as the Terms page, before its
+    text had been read; not held, see the notice); https://wvde.us/academics/adult-education/adult-education-student-information (printed on the
+    landing page: the student information page, which links the pages stubbed above; likewise fetched before the Terms were read; not held); https://code.wvlegislature.gov/18B-2B/
+    (a lead: the table of contents of article 2B of chapter 18B of the code; its section list loads by script, so the page prints each section''s
+    address and no text; its footer prints only ''Copyright © 2026 West Virginia Code'' and a note that the sections are updated regularly; no
+    notice); https://code.wvlegislature.gov/pdf/18B-2B/ (a lead: the whole article as a PDF, 28 pages, 117,913 bytes; not held, see the next item);
+    https://code.wvlegislature.gov/pdf/18B-2B-2/ (a lead: section 18B-2B-2 as a PDF; not held: the same section is held from its own page (the
+    entry above), whose address the article''s page prints, and the PDF''s text layer carries the Legislature''s watermark ''WV Legislature''
+    in 108-point letters at 10 percent opacity, which the shared PDF reader writes as stray one- and two-letter lines among the section''s lines;
+    a document from it would hold letters the statute does not print).'
+- text: 'Article 2B of chapter 18B (https://code.wvlegislature.gov/18B-2B/, fetched; its section pages /18B-2B-1/ and /18B-2B-3/ to /18B-2B-9/
+    are printed on the article''s page and not requested): the West Virginia Council for Community and Technical College Education''s article.
+    Only section 2 is held, for its definition of adult basic education. The rest names adult education in passing: the council''s membership
+    includes the ''assistant superintendent for technical and adult education of the state Department of Education'' and appointed members must
+    understand ''the goals for secondary and post-secondary vocational-technical-occupational and adult basic education in the state'' (section
+    4, as the article''s PDF prints it), and a planning duty in section 6 includes ''Increasing the percentage of functionally literate adults
+    in every region of the state'' and a plan ''for raising education attainment, increasing adult literacy''. Those sections govern the Council,
+    whose subject is community and technical colleges; they are not seeded and none was requested. Owner decision: whether section 6 (powers and
+    duties of the council) is in scope.'
+- text: 'The staff resources list (the Staff Information page, https://wvde.us/academics/adult-education/staff-information, fetched, not held,
+    see the notice) prints these rows, none requested: State and Regional Staff Directory (/academics/adult-education/staff-information/adult-education-staff-listing,
+    a lead; a staff list, out by type); Management Information System, LACES (https://laces.literacypro.com/laces/, a vendor login); Professional
+    Development System (http://wvadultedpd.org/login.php, a login); Handbook, Forms, Teacher Group on Schoology (https://app.schoology.com/login,
+    a login: the handbook the page names is not at a public address); WV Expected Performance Measures (/media/1604/wv-measures-py-25pdf, stubbed
+    above); WV Adult Education Federal Reports (https://nrs.ed.gov/rt/wv, a federal host); Adult Education Regions (/academics/adult-education/staff-information/west-virginia-adult-education-regions,
+    a list of regions and programs: a provider list, out by type); and the partner links (Advanced Career Education, the West Virginia Adult Education
+    Association, Workforce West Virginia, the Department of Health and Human Services, COABE, the Division of Rehabilitation Services, Jobs and
+    Hope, the Schools of Diversion and Transition, The Healing House), organisations and not instruments.'
+- text: 'Leads of this pass that were not requested, because the host had been stopped at its Terms of Use before they were reached or because
+    they duplicate a page fetched: https://wvde.us/academics/adult-education/staff-information/adult-education-staff-listing (a staff list, out
+    by type); https://wvde.us/adult-education/student-information/ (the Student Information page, requested at the address the landing page prints,
+    https://wvde.us/academics/adult-education/adult-education-student-information); https://wvde.us/?p=91697, https://wvde.us/?p=91399 and https://wvde.us/?p=91428
+    (three pages of wvde.us that a search returned as ''What does Adult Education offer?'', a page about distance education software, and a page
+    about the kinds of training adult education offers; contents unknown, not requested); https://wvde.us/node/1886 (a lead, ''The GED Exam'';
+    the same subject as the stubbed GED page; not requested); https://wvde.us/wv-department-of-education-announces-adult-education-funding-opportunities/,
+    https://wvde.us/articles/west-virginia-department-education-announces-grant-opportunity-adult-education-programs and https://wvde.us/articles/funding-available-adult-education-programs
+    (three press releases announcing adult education funding; announcements, not competition documents; not requested); https://code.wvlegislature.gov/18-2B/
+    (a lead: article 2B of chapter 18, the older area vocational program; not adult education per the search; not requested); https://wvctcs.edu/
+    addresses of corpus 1 (the Council for Community and Technical College Education''s Perkins page, its Series 1 rule on career and technical
+    education, its Workforce Pell page and rules page; career and technical education and degree rules, which corpus 1 holds; no adult education
+    instrument among them; not requested).'
+- text: 'Instruments the research and the leads name that no fetched page prints an address for, so none was requested and none is seeded: the
+    State Board of Education''s rule 126 CSR 57 (the lead returned only a republisher''s addresses for sections 57-1 and 57-4, and the rules of
+    the Code of State Rules are not on any page this pass fetched; a republisher is never used); the code''s chapter 18 provisions on adult education
+    (the code site''s chapter list is a drop-down menu, not a printed address, and an address built from a pattern is a guess); the Department''s
+    distance education policy, assessment policy and the Adult Education Policies and Procedures Handbook (no fetched page prints an address for
+    any; the Staff Information page says the handbook is on Schoology behind a login); the grant competition for Title II funds (the press releases
+    announce it; no fetched page prints an address for the request for applications).'
+- text: 'Done-check classes for West Virginia: (a) Title II plan items: held, 11 documents from 15 Title II nodes of the Combined State Plan for
+    PYs 2026-2027 (Mod), node 585441, the newest the portal shows (G9); the forms are merged from 5 nodes (G4). (b) Statute: held, W. Va. Code
+    §18B-2B-2 (the definition of adult basic education); the article''s other sections and chapter 18 are in the left_out items above. (c) Rules:
+    none held; rule 126 CSR 57 has no official address among the pages fetched (left_out). (d) Agency policy, manuals and other sub-statutory
+    documents: stubbed, the GED page, the high school equivalency diploma page, the diploma copy page and the performance measures PDF (notice);
+    the distance education and assessment policies and the handbook were not found at an address. (e) Grant competition: none held; the announcements
+    are left out and no request for applications has an address (left_out).'
