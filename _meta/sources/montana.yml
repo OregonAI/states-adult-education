@@ -1,0 +1,544 @@
+# Montana seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 8, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Montana (PYs 2024-2027, plan node 452026); the plan page printed the Title II node addresses. The Office of Public Instruction's
+# and Department of Labor and Industry's addresses were the brief's starting addresses (leads); every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-16 UTC.
+# No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: mt-title-ii-plan-b5b-i
+  sha256: "5be87b9ea07b169dd346dc00fed8f9bc4b56ca853bd528c9a420594f683ef078"
+  url: https://wioaplans.dol.gov/node/468846
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Montana's is a Combined State Plan.
+- id: mt-title-ii-plan-b5b-ii
+  sha256: "bbbd9c9103f1c1e6bed9e1969d88d08b5d02a1393c35f792d9cacecc592ca73b"
+  url: https://wioaplans.dol.gov/node/469131
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers.
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Montana's
+    is a Combined State Plan.
+- id: mt-title-ii-plan-a
+  sha256: "b20065a3ddc1ac0ab7ff9fd20acca67f269039f7ae2a7180e5c431464e7c6f5f"
+  url: https://wioaplans.dol.gov/node/490221
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Montana's is a Combined State Plan.
+- id: mt-title-ii-plan-b
+  sha256: "85ff819d31d9f261da8295f9b4792347f1753b724307f495a3481fb93dd5ad7b"
+  url: https://wioaplans.dol.gov/node/490506
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Montana's is a Combined State
+    Plan.
+- id: mt-title-ii-plan-c
+  sha256: "95587108d678ad1f1bf31cac0250eb4966c4be48cf4e95637c28185c4d20bf23"
+  url: https://wioaplans.dol.gov/node/490791
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Montana's is
+    a Combined State Plan.
+- id: mt-title-ii-plan-d
+  sha256: "52ab64daac59d7945f9a46676754465aa5525e7bfa2f5954a914ce5613f09336"
+  url: https://wioaplans.dol.gov/node/491076
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Montana's is a Combined State Plan.
+- id: mt-title-ii-plan-e1
+  sha256: "750da61ee0e27eb29dae8219bbe8bfff2f1022f2abc0d83887087434377bb936"
+  url: https://wioaplans.dol.gov/node/491361
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Montana's is a Combined State Plan.
+- id: mt-title-ii-plan-e2
+  sha256: "e4dcc8c233dc8877878551e907adca6f46523b5ca3a5b322fe335f0167d7a211"
+  url: https://wioaplans.dol.gov/node/491646
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Montana's is a Combined State Plan.
+- id: mt-title-ii-plan-f
+  sha256: "d3dcea3df17f39dae5bad90a18ad2e5a7753880a7cb235659553f560c404ac71"
+  url: https://wioaplans.dol.gov/node/491931
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Montana's is a Combined State Plan.
+- id: mt-title-ii-plan-forms
+  sha256: "4667d2838f57145781f4466bc0b55be60df4685b363ba5faf20dc39ac6a6514b"
+  url: https://wioaplans.dol.gov/node/492216
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492501
+  - https://wioaplans.dol.gov/node/492786
+  - https://wioaplans.dol.gov/node/493071
+  - https://wioaplans.dol.gov/node/578676
+  - https://wioaplans.dol.gov/node/578961
+  - https://wioaplans.dol.gov/node/579246
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 492216, 492501,
+    492786, 493071, 578676, 578961 and 579246. Montana''s is a Combined State Plan.'
+- id: mt-title-ii-plan-indicators
+  sha256: "3562c44df21e4bc9f5084b0fd061bca76b366fca211e2de66c51791d33f941c9"
+  url: https://wioaplans.dol.gov/node/493356
+  format: html
+  citation: Montana WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Montana PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Montana's is a Combined State Plan.
+- id: mt-mca-20-7-701
+  sha256: "079d65611cd4f55933905c1059653bdfd6e8edd496ba03619cef22c2b7edd828"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0010/0200-0070-0070-0010.html
+  format: html
+  citation: Montana Code Annotated 20-7-701
+  title: MCA 20-7-701, Definition of adult basic education and adult education
+  identity_text: 20-7-701. Definition of adult basic education and adult education
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - learner-eligibility
+  - providers
+  recheck: monthly
+  why_relevant: The definitions of adult basic education and adult education (persons 16 or older who are not regularly enrolled, full-time pupils), the subject of part 7.
+- id: mt-mca-20-7-702
+  sha256: "7e98aeb705a4610603bb7b0ba453171dac4c6f8b5a5b912a2d1d9a967a6eab15"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0020/0200-0070-0070-0020.html
+  format: html
+  citation: Montana Code Annotated 20-7-702
+  title: MCA 20-7-702, Authorization to establish adult education programs
+  identity_text: 20-7-702. Authorization to establish adult education programs
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - governance
+  - providers
+  - english-language
+  recheck: monthly
+  why_relevant: Who may establish an adult education program (district trustees and community college districts) and what it may offer, including English language courses.
+- id: mt-mca-20-7-703
+  sha256: "13d7180cb1017d8ddf641d3fbe92c87fe89c42adc6b7cfa0dcd7a802976bf610"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0030/0200-0070-0070-0030.html
+  format: html
+  citation: Montana Code Annotated 20-7-703
+  title: MCA 20-7-703, Trustees' policies for adult education
+  identity_text: 20-7-703. Trustees' policies for adult education
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The duty of district trustees to adopt policies for the supervision and administration of an adult education program.
+- id: mt-mca-20-7-704
+  sha256: "5ff5099800a3bc055453c9dfee25bb8bb9a422e7cf23f8f63f6b89ebce792bf2"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0040/0200-0070-0070-0040.html
+  format: html
+  citation: Montana Code Annotated 20-7-704
+  title: MCA 20-7-704, Adult education tuition and fees
+  identity_text: 20-7-704. Adult education tuition and fees
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Tuition and fees an adult education program may charge, and where the proceeds go.
+- id: mt-mca-20-7-705
+  sha256: "1d10594db8dfbc7557a95fd0b3f5f1910cc9dfe6d0315c9340f0a9ce0577fc09"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0050/0200-0070-0070-0050.html
+  format: html
+  citation: Montana Code Annotated 20-7-705
+  title: MCA 20-7-705, Adult education fund
+  identity_text: 20-7-705. Adult education fund
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: The separate adult education fund, the tax levy for it, and where federal and state adult education money is deposited.
+- id: mt-mca-20-7-711
+  sha256: "947b2d9bc7d5cb33d1ee75ee2d2b59b6f2763a1ce94b2b668d6feaebf5a4a29b"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0110/0200-0070-0070-0110.html
+  format: html
+  citation: Montana Code Annotated 20-7-711
+  title: MCA 20-7-711, State policy for adult basic education
+  identity_text: 20-7-711. State policy for adult basic education
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The Legislature's declaration of the state's continuing policy to encourage adult basic education programs.
+- id: mt-mca-20-7-713
+  sha256: "e53ec0006417cc7216abe28b99e8632d97bb760f1ec07e7156bf788c50bd8acc"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0130/0200-0070-0070-0130.html
+  format: html
+  citation: Montana Code Annotated 20-7-713
+  title: MCA 20-7-713, Adult education fund operating reserve
+  identity_text: 20-7-713. Adult education fund operating reserve
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: The operating reserve a district may set aside from the adult education fund balance.
+- id: mt-mca-20-7-714
+  sha256: "dbdf4f7d2ded1679b76c6bb5b4c6e0454244d25da2aea38fe492803298755159"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/section_0140/0200-0070-0070-0140.html
+  format: html
+  citation: Montana Code Annotated 20-7-714
+  title: MCA 20-7-714, County adult literacy programs -- authorization to levy tax and establish fund
+  identity_text: 20-7-714. County adult literacy programs
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: A county's authority to levy a tax for adult literacy programs and to appoint a county adult literacy board.
+- id: mt-mca-20-7-131
+  sha256: "365b215275733028cfd3ea5f3cd89964f89bf60180ad32c7c5c78ad3031644db"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0010/section_0310/0200-0070-0010-0310.html
+  format: html
+  citation: Montana Code Annotated 20-7-131
+  title: MCA 20-7-131, Equivalency of completion of secondary education
+  identity_text: 20-7-131. Equivalency of completion of secondary education
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: The statute under which the Superintendent of Public Instruction issues the high school equivalency documentation (a testing program or external diploma program the Board of Public Education approves); the OPI handbook cites it as the HSE diploma statute.
+- id: mt-opi-hse-handbook-2026-27
+  sha256: "87a9d11206629c7f66c64481e9fd0f04c5233b99b98f2cb18c42544247550c12"
+  url: https://opifiles.mt.gov/portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/High%20School%20Equivalency%20Program%20Handbook%20Montana%20Policies%20and%20Procedures%202026.2027.pdf
+  format: pdf
+  citation: 'Montana Office of Public Instruction, High School Equivalency Program Handbook: Montana Policies and Procedures 2026-2027'
+  title: High School Equivalency Program Handbook, Montana Policies and Procedures 2026-2027
+  identity_text: Montana Policies and Procedures 2026-2027
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  - providers
+  recheck: quarterly
+  why_relevant: 'The Office of Public Instruction''s handbook for the high school equivalency program (19 pages, September 2026): the statutory roles, candidate eligibility under the Administrative Rules of Montana (including 16 year olds and 17 and 18 year olds), identification and residency, online proctored testing, registration, fees, test centers and the HSE diploma. The page lists it under Examiner Information.'
+- id: mt-opi-hse-options-guidelines-2026-27
+  sha256: "909fd93d7cf48858472a4e333a7a903a18fd268e9ca8814096b761878d6813c7"
+  url: https://opifiles.mt.gov/portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/High%20School%20Equivalency%20Program%20Handbook%20Montana%20Options%20Program%20Guidelines%202026.2027.pdf
+  format: pdf
+  citation: 'Montana Office of Public Instruction, High School Equivalency Program Handbook: Montana Options Guidelines 2026-2027'
+  title: High School Equivalency Program Handbook, Montana Options Guidelines 2026-2027
+  identity_text: Montana Options Guidelines
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  - providers
+  recheck: quarterly
+  why_relevant: The Office of Public Instruction's guidelines for the Montana Options Program (16 pages, September 2026), under which a high school student behind on credits may take the HiSET while in school (school district expectations, coordinator duties, student eligibility).
+- id: mt-opi-hse-test-center-establishment
+  sha256: "0d6812eadf83bf1ade8efca514a39e2c01abd77e6c98fee74e9378ba524ed9b4"
+  url: https://opifiles.mt.gov/portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/Establish%20a%20Public%20GED%20or%20HiSET%20Testing%20Center%20in%20Montana.pdf
+  format: pdf
+  citation: Montana Office of Public Instruction, Establish a Public GED or HiSET Testing Center in Montana
+  title: Establish a Public GED or HiSET Testing Center in Montana
+  identity_text: Establish a Public GED or HiSET Testing Center in Montana
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: The steps and examiner qualifications for approval of a public HSE testing center (one page), listed on the page under Examiner Information.
+- id: mt-opi-hiset-ged-comparison
+  sha256: "930c417ad6ee1b99b90bba8fdfd1adfc923f7b26d2af7198a17194edd1956bbc"
+  url: https://opifiles.mt.gov/Portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/HiSET.GED%20Comparison.pdf
+  format: pdf
+  citation: Montana Office of Public Instruction, HiSET/GED Comparison
+  title: HiSET/GED Comparison
+  identity_text: HiSET/GED Comparison
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Office's one-page comparison for test takers of the two approved tests in Montana (subtests, passing scores, fees and retakes, online proctored testing), listed on the page under Test Taker Information.
+- id: mt-opi-options-program-description
+  sha256: "c76e4b29150acb14562b47e90322532a945b19741995a02c5fc546ead3d9641b"
+  url: https://opifiles.mt.gov/Portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/Options/HiSET%20Option%20Document.pdf
+  format: pdf
+  citation: Montana Office of Public Instruction, What the Montana HiSET Option Program is and is not
+  title: What the Montana HiSET Option Program is and is not
+  identity_text: What the Montana HiSET Option Program is and is not
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The Office's two-page statement of what the Montana Options Program is and is not (a voluntary, screened-entry pathway for full-time high school students), linked from the page as "What is the Montana Options Program?".
+- id: mt-opi-hse-ace-page
+  sha256: "2560344cf9b3683569162bb2e0a49a4af286c0d830ab70c17db21fed8d2d369f"
+  url: https://opi.mt.gov/Educators/Teaching-Learning/High-School-Equivalency-GED-and-HiSET-and-Adult-Community-Education-ACE
+  format: html
+  citation: 'Montana Office of Public Instruction, web page: High School Equivalency (GED and HiSET) and Adult Community Education (ACE)'
+  title: High School Equivalency (GED and HiSET) and Adult Community Education (ACE)
+  identity_text: High School Equivalency (GED and HiSET) and Adult Community Education (ACE)
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The Office's page for the high school equivalency program, the index of the test-taker and examiner documents (the handbook, the 16, 17 and 18 year old documents, the rule, the test centers) and of the Options Program, with the Office's HSE contacts. The address is the Office's old path; the server sends it on to https://opi.mt.gov/Innovative-Learning/CTAE/Adult-Community-Education.
+- id: mt-dli-assessment-standards-2025-26
+  sha256: "67e4580d5e3b6ad26d8412869ad4ca0f625c336c074356c60aa4fd821fb19733"
+  url: https://swib.mt.gov/_docs/competitive-grants/MT-Assessment-Standards-and-Guidelines-2025-2026.pdf
+  format: pdf
+  citation: Montana Department of Labor and Industry, AEFLA/WIOA Assessment Standards and Guidelines 2025-2026
+  title: Assessment Standards and Guidelines 2025-2026
+  identity_text: Assessment Standards and Guidelines
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Department of Labor and Industry
+  tags:
+  - accountability
+  - english-language
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: The Department of Labor and Industry's assessment standards for Title II programs (42 pages, updated April 2025), with the attendance records, goal setting, TABE and BEST assessment, accommodations, client follow-up, and the IET and distance learning policies. The 2024 plan names the Office of Public Instruction as the eligible agency; this Department's logo is on the file and on the 2026 competition (see left_out).
+- id: mt-dli-title-ii-nofo-2026
+  sha256: "1dfbfdee29e6bbdc9cb41558527743e1915a3e0b127c525d46d0e7d2c8089bf4"
+  url: https://swib.mt.gov/_docs/competitive-grants/Competitive-Notice-of-Funding-Opportunity-to-deliver-WIOA-Title-II-Adult-Education-Family-Literacy-Act-Services.pdf
+  format: pdf
+  citation: Montana Department of Labor and Industry, Competitive Notice of Funding Opportunity to deliver Title II - Adult Education & Family Literacy Act Services (May 7, 2026)
+  title: Competitive Notice of Funding Opportunity to deliver Title II - Adult Education & Family Literacy Act Services
+  identity_text: Competitive Notice of Funding Opportunity
+  doc_type: grant_competition
+  jurisdiction: montana
+  issuing_body: Montana Department of Labor and Industry
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The 2026 competition for Montana's Title II services (41 pages, issued May 7, 2026, responses due June 8, 2026, awards anticipated July 1, 2026).
+- id: mt-dli-title-ii-nofo-rerelease-2026
+  sha256: "b57a46f071fd3814b48a7b62fd7bc7e3f1b37b79f9af2ecf00cf8836155ed162"
+  url: https://swib.mt.gov/_docs/competitive-grants/re-release-Competitive-Notice-of-Funding-Opportunity-to-deliver-WIOA-Title-II-Adult-Education-Family-Literacy-Act-Services.pdf
+  format: pdf
+  citation: Montana Department of Labor and Industry, re-release of the Competitive Notice of Funding Opportunity to deliver Title II - Adult Education & Family Literacy Act Services (August 12, 2026)
+  title: Competitive Notice of Funding Opportunity to deliver Title II - Adult Education & Family Literacy Act Services (re-release)
+  identity_text: Competitive Notice of Funding Opportunity
+  doc_type: grant_competition
+  jurisdiction: montana
+  issuing_body: Montana Department of Labor and Industry
+  tags:
+  - funding
+  - corrections
+  recheck: monthly
+  why_relevant: The re-release of the competition for Corrections Education and Other Education of Institutionalized Individuals only (38 pages, updated 8/12/2026, because no offeror applied for that funding in the May 2026 competition; responses due September 10, 2026, awards anticipated October 1, 2026).
+- id: mt-arm-hse-testing
+  url: https://rules.mt.gov/browse/collections/aec52c46-128e-4279-9068-8af5d5432d74/sections/74cc70b4-59e5-4eab-834e-c42e1f263267
+  format: html
+  citation: Administrative Rules of Montana, High School Equivalency testing (the rules the OPI handbook cites as ARM 10.66.111 to 10.66.114)
+  title: Administrative Rules of Montana - HSE Testing
+  doc_type: rule
+  jurisdiction: montana
+  issuing_body: Montana Secretary of State (Administrative Rules of Montana); rules of the Board of Public Education and the Office of Public Instruction
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  stub: true
+  stub_reason: The address the OPI page prints for the rule answered HTTP 200 with 894 bytes, a page titled "Montana SOS" that holds no rule text (a script shell). Lift - the Secretary of State prints a text or PDF address for the rule, or the owner supplies one. The rule text the OPI handbook prints inside itself (ARM 10.66.111 to 10.66.114) is held in mt-opi-hse-handbook-2026-27.
+  why_relevant: The administrative rules on HSE candidate qualifications, the 17 and 18 year old exceptions, the age waiver and testing requirements.
+- id: mt-opi-hiset-vs-options
+  url: https://opifiles.mt.gov/Portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/HiSET%20vs%20HiSET%20Options.pdf
+  format: pdf
+  citation: Montana Office of Public Instruction, HiSET Exam vs. HiSET Options
+  title: HiSET Exam vs. HiSET Options
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  stub: true
+  stub_reason: The one-page PDF (311,374 bytes) is a picture; its text layer holds 16 symbol characters and no words, and this corpus has no OCR. Lift - the Office publishes a text version, or OCR is added to the corpus and the owner rules the page in.
+  why_relevant: The Office's comparison of the HiSET exam and the Options program, linked from the page next to the Options schools.
+- id: watch-mt-plan-page
+  url: https://wioaplans.dol.gov/node/452026
+  format: html
+  citation: Montana 2024 plan page on the DOL State Plan Portal
+  title: Montana PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Office of Public Instruction (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (17) held as 11 documents.'
+- id: watch-mt-mca-20-7-7
+  url: https://archive.legmt.gov/bills/MCA/title_0200/chapter_0070/part_0070/sections_index.html
+  format: html
+  citation: Montana Code Annotated, Title 20, chapter 7, part 7 (Adult Education), table of contents
+  title: MCA part 7, Adult Education, table of contents (Montana Code Annotated 2025)
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Montana Legislature (Montana Code Annotated)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed row here is a new or changed section. It lists 20-7-701 to 20-7-714; the address is the lead''s old path, which the server sends on to https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0070/sections_index.html.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Montana is PYs 2024-2027, a Combined State Plan (plan node 452026); the portal''s home page maps 2016, 2018, 2020, 2022 and 2024 for Montana and no 2026 entry, so this is the newest the portal shows and the cycle each document records is "PYs 2024-2027". Its 17 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 468846, 469131, 490221, 490506, 490791, 491076, 491361, 491646, 491931 and 493356 one document each, and the seven nodes of the forms (492216 certifications, 492501 assurances, 492786 authorizing or certifying representative, and the four numbered questions of the Section 427 statement 493071, 578676, 578961 and 579246) merged into mt-title-ii-plan-forms. The one Title II heading not held is the plan''s "C. Vocational Rehabilitation Program" (469416), which sits under the Title II block on the page but is the Vocational Rehabilitation program. The portal''s home page https://wioaplans.dol.gov/ (HTTP 200) was requested once for the five states of wave 8 and is counted here; the plan page https://wioaplans.dol.gov/node/452026 once.'
+- text: 'The eligible agency: the plan names the Office of Public Instruction (the representative node reads "Montana State Office of Public Instruction"; the representative is titled "Adult Education State Director"), so the Title II plan documents carry that as issuing body. The 2025-2026 assessment standards and the 2026 competition notices that the lead search returned are issued by the Montana Department of Labor and Industry (the notice reads "Data and Operations Bureau (DO) of Workforce Services Division (WSD) within Montana Department of Labor & Industry (MTDLI)"), and the Office''s own HSE page still runs the high school equivalency program. No fetched page says in so many words that Title II moved; the 2024 plan has no 2026 modification in the portal. The two agencies are therefore both recorded, each on its own documents.'
+- text: 'Hosts and requests (Montana), 46 in all: wioaplans.dol.gov 19 (home page, plan page, 17 nodes), opi.mt.gov 4 (3 pages, HTTP 200; one lead, https://opi.mt.gov/Families-Students/Student-Resources/HiSET-Resources, HTTP 404, not retried), opifiles.mt.gov 7 (PDFs, 200), mca.legmt.gov 11 and archive.legmt.gov 1 (200), rules.mt.gov 1 (200, a script shell), swib.mt.gov 3 (PDFs, 200). No host refused a request. The first page of opi.mt.gov that was read (the HSE page) and the pages of mca.legmt.gov print no notice against copying: the Legislature''s pages print only a disclaimer that the Internet version is a research tool and the printed Code prevails, and the Office''s footer prints its address and menus. The PDFs of opifiles.mt.gov and swib.mt.gov print none.'
+- text: 'Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, MCA 20-7-701, 702, 703, 704, 705, 711, 713 and 714 (all of part 7, Adult Education, that is in force; the part''s table of contents is https://archive.legmt.gov/bills/MCA/title_0200/chapter_0070/part_0070/sections_index.html (HTTP 200, the lead''s address, watched) and prints each section''s address) and 20-7-131 (Equivalency of completion of secondary education, the statute the OPI handbook cites for the HSE diploma; its address is printed by https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0010/sections_index.html (200, part 1) which https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/parts_index.html (200, the chapter''s parts) printed). Not held: 20-7-706 to 20-7-710 (printed "reserved") and 20-7-712 (printed "Repealed" in the 2025 Code; the lead pointed at the old edition of that section, https://archive.legmt.gov/bills/MCA/title_0200/chapter_0070/part_0070/section_0120/0200-0070-0070-0120.html, which was not requested because the current table of contents says the section is repealed); the lead that moves 20-7-712''s duties to the Department of Labor and Industry names a 2025 bill with no official address, and bills not enacted are out. The lead https://archive.legmt.gov/bills/MCA_toc/20_7_7.htm is the 2015 edition and was not requested. The leads for 20-7-701 and 20-7-702 at archive.legmt.gov were not requested: the current table of contents prints the mca.legmt.gov address of each, which was requested instead.'
+- text: 'Class (c), rules: stub, the Administrative Rules of Montana on HSE testing (ARM 10.66.111 to 10.66.114 as the OPI handbook cites them): the address the OPI page prints (the url of the stub entry mt-arm-hse-testing) answered 200 with an 894-byte page titled "Montana SOS" that holds no rule text. The text of ARM 10.66.111, .112, .113 and .114 is printed inside the held handbook. No other address for an adult education rule was printed by any fetched page, and none was tried.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, the Office''s HSE and ACE page (the page itself), the HSE Program Handbook 2026-2027 and the Montana Options Guidelines 2026-2027, the instructions to establish a public testing center, the HiSET/GED comparison, the Options Program statement, and the Department of Labor and Industry''s Assessment Standards and Guidelines 2025-2026. Stubbed: the picture-only comparison of the HiSET exam and HiSET Options. Fetched and not held: https://opi.mt.gov/Families-Students/Student-Resources/High-School-Equivalency-GED-and-HiSET (HTTP 200, redirected to the same page, byte for byte the held page, sha256 3b7afc89...d2e51), https://opi.mt.gov/Innovative-Learning/CTAE/HSE/index (200, "MT HSE Website": the Health Science Education teacher site, not high school equivalency) and https://opifiles.mt.gov/Portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/High%20School%20Equivalency%2017%20&%2018%20Year%20Old%20Information.pdf (200, one page: "17 & 18 Year Old Eligibility Information for In-Person HSE Testing", whose lower half is a form with blanks for the test taker and the test center and says "this completed form"; a blank form is out by type, and the rule it quotes, ARM 10.66.112, is held in the handbook). Printed on the HSE page and not requested: blank forms and templates (the 16 year old waiver application, the testing recommendation form, the public and home school withdrawal letter templates, the 17 and 18 year old and the 19 and older online proctored application forms, the testing center staff appointment form, the Options school application, the narrative for Options programs, the Options student contract, roster and attendance letter template: out by type, R11), the lists of testing centers and of preparation providers (out, R11), the Options Program brochure packet and "Montana Options Resources for High Schools" (promotional or resource lists, out), and the vendors'' own pages and manuals (GED.com, its Policy Manual and accommodations page, HiSET.org, its Program Manual, Test Center Requirements and accommodations page, and the HiSET test taker site at test-takers.psiexams.com: not an official state host, and test content and vendor pages are out, spec Open question 3). DiplomaSender (diplomasender.com) is the Office''s contractor for transcripts and is not an official state host. The lead for the Board of Public Education''s HiSET report of September 2023 is an old edition and was not requested.'
+- text: 'Class (e), the Title II grant competition: held, the Competitive Notice of Funding Opportunity of May 7, 2026 and its re-release of August 12, 2026 for Corrections Education and Other Education of Institutionalized Individuals (the notice that no offeror applied for that funding in the first round). The Notices'' questions-and-answers and the Submittable application pages are not printed by any fetched page as addresses and were not requested. The notices are in force for the grant periods they announce (awards anticipated July 1 and October 1, 2026).'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item c (node 490791) shares one run of 11 words with its prompt and item d (node 491076) runs of 8, 26, 10 and 19 words; one forms node (493071, the first Section 427 question) one run of 8 words, and the performance indicators (493356) one of 8. Items a, b and f and the other forms nodes share no run of 8 words; the four nodes that print no prompt apart from the heading (468846, 469131, 491361, 491646) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The PDFs read whole by the shared reader; the picture-only PDF is a stub because it holds no text, not because the reader refused it. The Code''s section pages and the Office''s page are read by the state module (src/states/montana.py).'

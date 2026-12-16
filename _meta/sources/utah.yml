@@ -1,0 +1,607 @@
+# Utah seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 8, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Utah (PYs 2026-2027 (Mod), plan node 585416); the plan page printed the Title II node addresses. The
+# Board's and the Legislature's starting addresses came from the brief (leads); every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-16 UTC.
+# No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ut-title-ii-plan-b5b-i
+  sha256: "90ecc6911caf2d040093d23b3803bfa1cce7580ab6b4daa05b08c587333a20e9"
+  url: https://wioaplans.dol.gov/node/600236
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Utah's is a Combined State Plan.
+- id: ut-title-ii-plan-b5b-ii
+  sha256: "835185079c40b2440007673b7292e820708be6ab5cc310ed4cfdd684f82f93d8"
+  url: https://wioaplans.dol.gov/node/600521
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Utah's
+    is a Combined State Plan.
+- id: ut-title-ii-plan-a
+  sha256: "8361af68be556903f119890887a59977e11d7f4ffb265d3e4e4a227c578cb3a6"
+  url: https://wioaplans.dol.gov/node/614771
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Utah's is a Combined State Plan.
+- id: ut-title-ii-plan-b
+  sha256: "05c26b312b05139ab857c238aa2714b1a8a4a384b4607e43a44007db0d3fda07"
+  url: https://wioaplans.dol.gov/node/615056
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Utah's is a Combined State
+    Plan.
+- id: ut-title-ii-plan-c
+  sha256: "e1084144412506d57bfd594ea43b8ded33e82a3733d89ee3a843d32ed1a12a28"
+  url: https://wioaplans.dol.gov/node/615341
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Utah's is a
+    Combined State Plan.
+- id: ut-title-ii-plan-d
+  sha256: "6071a577b682afc62d6ce7138cc6ef51456ff44aa59fcee984091fbfaae6b9c3"
+  url: https://wioaplans.dol.gov/node/615626
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Utah's is a Combined State Plan.
+- id: ut-title-ii-plan-e1
+  sha256: "124ddb9b603cf62f94673e81d8bcd40d099e37780c5a959216959d6ad29adece"
+  url: https://wioaplans.dol.gov/node/615911
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Utah's is a Combined State Plan.
+- id: ut-title-ii-plan-e2
+  sha256: "e2081c026055f431f95321a33c1bbd7457f0eb8ff62d087b543c291545f5ffda"
+  url: https://wioaplans.dol.gov/node/616196
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Utah's is a Combined State Plan.
+- id: ut-title-ii-plan-f
+  sha256: "4b76782dbc6b7e7b75842debab68f09de0be29bf5337cc76b5354f4c79ec8d3d"
+  url: https://wioaplans.dol.gov/node/616481
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Utah's is a Combined State Plan.
+- id: ut-title-ii-plan-forms
+  sha256: "9bf14c512435a4af3e4acbbcc73cb15c29543680910d9cb705ea56096f4835fd"
+  url: https://wioaplans.dol.gov/node/616766
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617051
+  - https://wioaplans.dol.gov/node/617336
+  - https://wioaplans.dol.gov/node/617621
+  - https://wioaplans.dol.gov/node/617906
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616766, 617051,
+    617336, 617621 and 617906. Utah''s is a Combined State Plan.'
+- id: ut-title-ii-plan-indicators
+  sha256: "09995a0c71739eaafae5db6d7fddef50155b9d279a9299ca81b70c5d201a0369"
+  url: https://wioaplans.dol.gov/node/618191
+  format: html
+  citation: Utah WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Utah PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State
+    Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Utah's is a Combined State Plan.
+- id: ut-ae-overview-page
+  sha256: "3609810d75955b2399981a1e77ceda11b8a9d98e59368f8ec7ae9c104be13233"
+  url: https://schools.utah.gov/adulteducation
+  format: html
+  citation: 'Utah State Board of Education, web page: Adult Education'
+  title: Adult Education (Utah State Board of Education)
+  identity_text: Utah Adult Education provides transformative
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  - providers
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The Board's page on Utah Adult Education - the program's purpose, the services, who may enroll and the frequently asked questions it repeats.
+- id: ut-ae-hse-page
+  sha256: "7b315017f5c648ae74887fc02235ceade93980c073ec9f723c988d6e8cc80f84"
+  url: https://schools.utah.gov/adulteducation/hseged.php
+  format: html
+  citation: 'Utah State Board of Education, web page: High School Equivalency (HSE) GED'
+  title: High School Equivalency (HSE) GED (Utah State Board of Education)
+  identity_text: High School Equivalency (HSE) GED
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The Board's page on the GED as Utah's high school equivalency - eligibility (including test-takers under 18), registration, fees, testing and the diploma exchange.
+- id: ut-ae-faqs-page
+  sha256: "f4458be06455a71179497e264c20b6a070da96f71c6f1800a9647478ce41c288"
+  url: https://schools.utah.gov/adulteducation/FAQs.php
+  format: html
+  citation: 'Utah State Board of Education, web page: Adult Education Frequently Asked Questions'
+  title: Frequently Asked Questions (Adult Education) (Utah State Board of Education)
+  identity_text: Frequently Asked Questions
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - learner-eligibility
+  - providers
+  - hse
+  recheck: monthly
+  why_relevant: The Board's answers on enrolment, eligibility, fees, the GED and attendance letters.
+- id: ut-ae-focused-graduation-page
+  sha256: "3b3581bcef7e0a2a27d86e03da9f586880c44f521eb9f25b8e3c039fae428f0f"
+  url: https://schools.utah.gov/adulteducation/focusedgraduationpathway.php
+  format: html
+  citation: 'Utah State Board of Education, web page: Focused Graduation Pathway'
+  title: Focused Graduation Pathway (Utah State Board of Education)
+  identity_text: Focused Graduation Pathway Application
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - adult-diploma
+  - youth-16-17
+  - hse
+  recheck: monthly
+  why_relevant: The Board's page on the Focused Graduation Pathway, a route to a high school diploma through the GED for students 16 to 19 who are far behind in credits.
+- id: ut-ae-competition-page
+  sha256: "b3628ae370fa056e9218c568a9417d8d92a6b9d835c0e436653c6b17856051c4"
+  url: https://schools.utah.gov/adulteducation/aeflawioa_competition.php
+  format: html
+  citation: 'Utah State Board of Education, web page: AEFLA/WIOA Competition'
+  title: AEFLA/WIOA Competition (Utah State Board of Education)
+  identity_text: Workforce Innovation and Opportunity Act (WIOA) Competition
+  doc_type: grant_competition
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Board's page for the 2026 Title II competition - the three types of funds, the timeline and the documents.
+- id: ut-r277-733
+  sha256: "c61faff17543f9ba95f8f0dd7f06473536407d2ff73cebd7449f1c194a6a7842"
+  url: https://schools.utah.gov/adminrules/R277-733
+  format: html
+  citation: Utah Administrative Code R277-733
+  title: R277-733. Adult Education Programs (Utah Administrative Code, Utah State Board of Education)
+  identity_text: R277-733. Adult Education Programs.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  - funding
+  - providers
+  - corrections
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The Board's rule on adult education programs (authority, the incorporated Policies and Procedures Guide, definitions, program standards, funding and the education of adults in custody), as the Board's rule page prints its text (the page names the PDF effective December 2026).
+- id: ut-r277-722
+  sha256: "f827ee2a2b8f9df04314c239d07b2978a181bcbf53c671e13b52d3f2eecd257a"
+  url: https://www.schools.utah.gov/adminrules/R277-722.php
+  format: html
+  citation: Utah Administrative Code R277-722
+  title: R277-722. Procedures for the Focused Graduation Pathway (Utah Administrative Code, Utah State Board of Education)
+  identity_text: R277-722. Procedures for the Focused Graduation Pathway.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - adult-diploma
+  - youth-16-17
+  - hse
+  recheck: monthly
+  why_relevant: The Board's rule on the Focused Graduation Pathway for students 16 to 19 who earn a diploma by passing the GED, as the Board's rule page prints its text (the page names the PDF effective February 2025).
+- id: ut-policies-procedures-guide-2025
+  sha256: "fa8afbe007a878b523b8dcfd71813b875f428a72938c30a5dae53dcf85cb91bc"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/directors_coordinatorspage/PoliciesProceduresGuide.pdf
+  format: pdf
+  citation: Utah State Board of Education, Utah Adult Education Policies and Procedures Guide (June 2025)
+  title: 'Utah Adult Education Policies and Procedures: A Utah State Board of Education Technical Assistance Guide (June 2025)'
+  identity_text: A UTAH STATE BOARD OF EDUCATION TECHNICAL
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  - providers
+  - learner-eligibility
+  - accountability
+  - hse
+  recheck: monthly
+  why_relevant: The Board's guide for adult education programs (eligibility, program design, assessment, data, funding), as the Directors and Coordinators page links it (its footers read June 2025); the rule incorporates the guide by reference.
+- id: ut-guide-recent-changes-2025
+  sha256: "5e5d5700688021eabe981ed3342761ceae1c65ec54a428e5591ef89f9c1b4c33"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/directors_coordinatorspage/AttendingDocumentRecentChanges.pdf
+  format: pdf
+  citation: Utah State Board of Education, Policies and Procedures Guide's Attending Document of Recent Changes (May 2024 to June 2025)
+  title: Policies and Procedures Guide's Attending Document of Recent Changes (old version May 2024, new version June 2025)
+  identity_text: Attending Document of Recent Changes
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  why_relevant: The list of changes between the May 2024 and June 2025 versions of the Policies and Procedures Guide.
+- id: ut-allowable-expenditures-guide
+  sha256: "f7e9d82f1e8ea9aab289da456c775b6ce4bf0e4677cacd45eec15e065044b654"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/directors_coordinatorspage/AdultEducationAllowableExpenditureProgramGuide.pdf
+  format: pdf
+  citation: Utah State Board of Education, Adult Education Allowable Expenditures Program Guide
+  title: Adult Education Allowable Expenditures Program Guide (Utah State Board of Education)
+  identity_text: Allowable Expenditures Program Guide
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: What adult education grant funds may be spent on (allowable and unallowable expenditures).
+- id: ut-fees-tuition-collected
+  sha256: "aa3995704e114434eda273bd3190dd7a0386716b56d4853a55f544553e49705b"
+  url: https://www.schools.utah.gov/adulteducation/_adult_education_/directors_coordinatorspage/FeesTuitionCollected.pdf
+  format: pdf
+  citation: Utah State Board of Education, Fees and Tuition Collected in Support of Adult Education Programs (revised 07.07.22)
+  title: Fees and Tuition Collected in Support of Adult Education Programs (revised 07.07.22)
+  identity_text: Fees and Tuition Collected
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Board's policy on fees and tuition that adult education programs may collect (effective 12.17.08, revised 07.07.22).
+- id: ut-serving-16-to-18
+  sha256: "10b73171b728fff670a811a73080c3930a8091c3e0ef53384b689ba362dfefb7"
+  url: https://www.schools.utah.gov/adulteducation/_adult_education_/educatorresourcespage/2025Serving%2016to18YearOldStudents%20in%20Adult%20Education%20Program.pdf
+  format: pdf
+  citation: Utah State Board of Education, Serving 16 to 18 Year Old Students in Adult Education Programs (2025)
+  title: Serving 16 to 18 Year Old Students in Adult Education Programs (2025)
+  identity_text: SERVING 16 TO 18 YEAR OLD
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: How adult education programs may enroll and serve students aged 16 to 18 (the conditions, the school's release and the documentation).
+- id: ut-coordination-students-with-disabilities
+  sha256: "92d34575bc39ad83c28be3d175977e511fa9efac9cf3f491fea3d7a8eadeb137"
+  url: https://www.schools.utah.gov/adulteducation/_adult_education_/educatorresourcespage/2024%20USBE%20Coordination%20of%20Services%20for%20Students%20with%20Disabilities%20Seeking%20Adult%20Education%20Services.pdf
+  format: pdf
+  citation: Utah State Board of Education, Coordination of Services for Students with Disabilities Seeking Adult Education Services (December 2024)
+  title: 'Coordination of Services for Students with Disabilities Seeking Adult Education Services: A Technical Assistance Document (December 2024)'
+  identity_text: COORDINATION OF SERVICES FOR
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - learner-eligibility
+  - providers
+  recheck: monthly
+  why_relevant: The Board's technical assistance on how adult education programs coordinate services for students with disabilities.
+- id: ut-fgp-example-policy
+  sha256: "9dd5c04afbcc29d0780b3d7826d62a720f39c32d0a1221fe42b620d663db7282"
+  url: https://www.schools.utah.gov/adulteducation/_adult_education_/_focusedgraduationpolicy/Focused%20Graduation%20Pathway%20Example%20Policy.pdf
+  format: pdf
+  citation: Utah State Board of Education, Focused Graduation Pathway Example Policy
+  title: Focused Graduation Pathway Example Policy (Utah State Board of Education)
+  identity_text: Focused Graduation Pathway Example Policy
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - adult-diploma
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The Board's example local policy for the Focused Graduation Pathway.
+- id: ut-fgp-faq
+  sha256: "936654306cd6ea9fa9a5ab79d55b5db7f6a84ac5e9db57538eebf866898dbbe1"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/_focusedgraduationpolicy/FocusedGraduationPathwayFAQ.pdf
+  format: pdf
+  citation: Utah State Board of Education, Focused Graduation Pathway Frequently Asked Questions
+  title: Frequently Asked Questions (FAQ) about the Focused Graduation Pathway (Utah State Board of Education)
+  identity_text: Frequently Asked Questions (FAQ) about the Focused Graduation Pathway
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - adult-diploma
+  - youth-16-17
+  - hse
+  recheck: monthly
+  why_relevant: The Board's answers on who may use the Focused Graduation Pathway and how the GED counts.
+- id: ut-competition-faq-2026
+  sha256: "a34c44c5702ce5e27dcaf794b76154f53a3277feb363bb562170d34e967f36fd"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/FAQ.pdf
+  format: pdf
+  citation: Utah State Board of Education, 2026 AEFLA/WIOA Competition Frequently Asked Questions
+  title: '2026 AEFLA/WIOA Competition: Frequently Asked Questions (Utah State Board of Education)'
+  identity_text: Frequently Asked Questions
+  doc_type: grant_competition
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Board's answers to applicants' questions on the 2026 Title II competition.
+- id: ut-competition-question6-2026
+  sha256: "d80ce7c6ca417b3113aa37bda5aa7c0cf7f536f7dfff94880c5f08c0ad24d023"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/Question6.pdf
+  format: pdf
+  citation: 'Utah State Board of Education, Clarification: Supplemental Data Scoring and Template for Demonstrated Effectiveness (2026 WIOA/AEFLA Competition)'
+  title: 'Clarification: Supplemental Data Scoring and Template for Demonstrated Effectiveness (2026 WIOA/AEFLA Competition)'
+  identity_text: 'CLARIFICATION: Supplemental Data Scoring'
+  doc_type: grant_competition
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - accountability
+  recheck: monthly
+  why_relevant: The Board's clarification of question 6 of the demonstrated effectiveness application (supplemental data and its scoring).
+- id: ut-competition-technical-assistance-guide-2026
+  sha256: "47575ab3f43c20433e266b4af2162caec8e3505a9562ff70ebd36c62aded7e5a"
+  url: https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/GuideScoringRubrics.pdf
+  format: pdf
+  citation: Utah State Board of Education, Completing the Demonstrated Effectiveness Application (technical assistance guide and scoring rubrics, 2026)
+  title: 'Completing the Demonstrated Effectiveness Application to Determine Program Eligibility to Apply for Federal AEFLA Funds: A Technical Assistance Guide for Local Programs (2026)'
+  identity_text: Completing the Demonstrated Effectiveness Application
+  doc_type: grant_competition
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - accountability
+  recheck: monthly
+  why_relevant: How applicants complete the 2026 demonstrated effectiveness application and how it is scored (the rubrics).
+- id: ut-code-53e-10-part2
+  url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-P2.html?v=C53E-10-P2_2018012420180124
+  format: html
+  citation: Utah Code Title 53E, Chapter 10, Part 2, Adult Education
+  title: Utah Code Title 53E, Chapter 10, Part 2, Adult Education
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature (Utah Code, published by the Office of Legislative Research and General Counsel)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  stub: true
+  stub_reason: 'Not requested after the notice on the Legislature''s site was read. The first page fetched from le.utah.gov (the address of this entry''s Part, which answered 200 with a script shell holding no code text) printed a "Terms of Use" link in its footer; the page it leads to (https://le.utah.gov/documents/disclaimer.htm, fetched next, before any other request to the host) says: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." That limits the information to personal use and bars commercial use or publication for gain without attribution, which is not the open re-publication this corpus relies on, so the build stopped on the host and nothing from it is held. Lift - the owner rules that the terms (attribution given in every document''s source url) do not bar a public mirror, or the Legislature gives permission. Addresses are as the Board''s rule page printed them.'
+  why_relevant: Part 2 of the Utah Code's chapter on adult education (the Board's general control and supervision, the adult education program), the part the rule names. The address returned a script shell; the page printed the Terms of Use link.
+- id: ut-code-53e-10-202
+  url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S202.html?v=C53E-10-S202_2019051420190514
+  format: html
+  citation: Utah Code 53E-10-202
+  title: Utah Code 53E-10-202 (the Board's general control and supervision over adult education)
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature (Utah Code, published by the Office of Legislative Research and General Counsel)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  stub: true
+  stub_reason: 'Not requested after the notice on the Legislature''s site was read. The first page fetched from le.utah.gov (the address of this entry''s Part, which answered 200 with a script shell holding no code text) printed a "Terms of Use" link in its footer; the page it leads to (https://le.utah.gov/documents/disclaimer.htm, fetched next, before any other request to the host) says: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." That limits the information to personal use and bars commercial use or publication for gain without attribution, which is not the open re-publication this corpus relies on, so the build stopped on the host and nothing from it is held. Lift - the owner rules that the terms (attribution given in every document''s source url) do not bar a public mirror, or the Legislature gives permission. Addresses are as the Board''s rule page printed them.'
+  why_relevant: The section the rule R277-733 cites for the Board's control and supervision over adult education.
+- id: ut-code-53e-10-205
+  url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S205.html?v=C53E-10-S205_2019051420190514
+  format: html
+  citation: Utah Code 53E-10-205
+  title: Utah Code 53E-10-205
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature (Utah Code, published by the Office of Legislative Research and General Counsel)
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  stub: true
+  stub_reason: 'Not requested after the notice on the Legislature''s site was read. The first page fetched from le.utah.gov (the address of this entry''s Part, which answered 200 with a script shell holding no code text) printed a "Terms of Use" link in its footer; the page it leads to (https://le.utah.gov/documents/disclaimer.htm, fetched next, before any other request to the host) says: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." That limits the information to personal use and bars commercial use or publication for gain without attribution, which is not the open re-publication this corpus relies on, so the build stopped on the host and nothing from it is held. Lift - the owner rules that the terms (attribution given in every document''s source url) do not bar a public mirror, or the Legislature gives permission. Addresses are as the Board''s rule page printed them.'
+  why_relevant: A section of the adult education part of Title 53E that the rule R277-733 page prints.
+- id: ut-code-53f-2-401
+  url: https://le.utah.gov/xcode/Title53F/Chapter2/53F-2-S401.html?v=C53F-2-S401_2019051420190514
+  format: html
+  citation: Utah Code 53F-2-401
+  title: Utah Code 53F-2-401 (education of persons in the custody of the Department of Corrections)
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature (Utah Code, published by the Office of Legislative Research and General Counsel)
+  tags:
+  - governance
+  - corrections
+  recheck: monthly
+  stub: true
+  stub_reason: 'Not requested after the notice on the Legislature''s site was read. The first page fetched from le.utah.gov (the address of this entry''s Part, which answered 200 with a script shell holding no code text) printed a "Terms of Use" link in its footer; the page it leads to (https://le.utah.gov/documents/disclaimer.htm, fetched next, before any other request to the host) says: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." That limits the information to personal use and bars commercial use or publication for gain without attribution, which is not the open re-publication this corpus relies on, so the build stopped on the host and nothing from it is held. Lift - the owner rules that the terms (attribution given in every document''s source url) do not bar a public mirror, or the Legislature gives permission. Addresses are as the Board''s rule page printed them.'
+  why_relevant: The section the rule R277-733 cites for the Board's responsibility to provide education to persons in the custody of the Department of Corrections.
+- id: ut-rfp-notice-2026
+  url: https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/Notice.pdf
+  format: pdf
+  citation: Utah State Board of Education, Notice of Request for Proposals, Adult Education and Family Literacy Act (2026)
+  title: Notice of Request for Proposals Funded Under the Adult Education and Family Literacy Act (Workforce Innovation and Opportunity Act, Title II), 2026
+  doc_type: grant_competition
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  stub: true
+  stub_reason: 'The shared PDF reader refuses the one-page file: "poppler''s pdftohtml or pdftotext -bbox cannot read the PDF (Command ''[''pdftohtml'', ''-xml'', ''-i'', ''-zoom'', ''1'', ''-stdout'', ...]'' returned non-zero exit status 1.)", so a doubled-text check cannot be made and the text cannot be mirrored. Lift - the toolkit''s reader falls back when pdftohtml cannot read a file (issue text in the research note), or the Board posts a clean file.'
+  why_relevant: The notice of the 2026 Title II competition (eligible applicants, the three grant types, the technical assistance webinar of 20 January 2026).
+- id: watch-ut-plan-page
+  url: https://wioaplans.dol.gov/node/585416
+  format: html
+  citation: Utah 2026 plan page on the DOL State Plan Portal
+  title: Utah PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
+- id: watch-ut-directors-page
+  url: https://schools.utah.gov/adulteducation/directors_coordinators.php
+  format: html
+  citation: Utah State Board of Education, Directors and Coordinators page
+  title: Adult Education Directors and Coordinators (the Board's page of the guide, the allowable expenditures guide and the forms)
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it links the Policies and Procedures Guide, its recent changes, the allowable expenditures guide and the program forms; a new version here is a changed instrument.'
+- id: watch-ut-educator-resources-page
+  url: https://schools.utah.gov/adulteducation/educatorresources.php
+  format: html
+  citation: Utah State Board of Education, Educator Resources page
+  title: Adult Education Educator Resources (the Board's page of guidance documents)
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it links the guidance documents on serving 16 to 18 year olds, students with disabilities and students with interrupted education; a new document here is a new instrument.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Utah is PYs 2026-2027 (Mod), a Combined Plan (plan node 585416; the portal''s home page maps 2016 to 2026), so the cycle each document records is "PYs 2026-2027 (Mod)" and each carries the combined-plan tag. Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 600236, 600521, 614771, 615056, 615341, 615626, 615911, 616196, 616481 and 618191 one document each, and the five nodes of the forms (616766 certifications, 617051 assurances, 617336 authorizing or certifying representative, 617621 the Section 427 assurance, 617906 its pointer) merged into ut-title-ii-plan-forms. The plan page https://wioaplans.dol.gov/node/585416 was requested once and is the watched page; the portal''s home page was requested once for wave 8 and is counted in the Montana seed. The authorizing representative node names the organization as the Utah State Board of Education, the eligible agency.'
+- text: 'Hosts and requests (Utah), 45 in all: wioaplans.dol.gov 16 (plan page, 15 nodes), schools.utah.gov 21 and www.schools.utah.gov 6 (the Board''s site: nine pages and 18 PDFs), le.utah.gov 2, all HTTP 200, no refusal. NOTICES read: the first page of schools.utah.gov printed "© 2016-2026 Utah State Board of Education" and the sentence that the Board "does not endorse and is not responsible for content on external websites"; an ordinary copyright footer and no terms link, so the host was not stopped. The first page fetched from le.utah.gov (the Part of the Utah Code the rule page prints, a script shell with no code text) printed a footer link "Terms of Use"; that page (https://le.utah.gov/documents/disclaimer.htm) was fetched next, before any other request to the host, and says "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." That is a personal-use grant with a bar on commercial use or publication for gain without attribution, so the build stopped on le.utah.gov at once: nothing from the host is held, no snapshot of its two pages is committed, and the four statutes the Board''s rule page prints are stubs quoting the words (owner decision 1 in the research note).'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: stubbed under the notice, not held and not requested after the notice was read: Utah Code Title 53E chapter 10 part 2 (Adult Education), 53E-10-202, 53E-10-205 and 53F-2-401 (the addresses the rule R277-733 page prints). The leads named 53E-10-2, 53E-10-205 and 53F-2-401 and gave no address; no address on the Legislature''s site was composed. 53E-3-501 and 53E-3-401 (the Board''s general rulemaking authority, printed on the rule page) are not adult education by subject.'
+- text: 'Class (c), rules: held, R277-733, Adult Education Programs, and R277-722, Procedures for the Focused Graduation Pathway (16 to 19 year olds earning a diploma through the GED; in scope by subject, owner decision 3 to 6 with the 2026-12-14 rulings), each from the Board''s rule page (the Rule Text tab, whole; the tabs History and About are not the rule). The rule pages print their effective PDF files; both PDFs were requested once: the R277-733 file named effective December 2026 (https://schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_effective_rules/R277733EffectiveDecember2026.pdf, 9 pages) is refused by the shared PDF reader ("PDF page(s) 9 have no text layer (a scan): needs OCR"), and the R277-722 file named effective February 2025 (https://www.schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_effective_rules/R277722EffectiveFebruary2025.pdf, 4 pages) reads whole but repeats the held page, so both rules are held from their pages, whose text is the rule text. Not held: R277-735, corrections adult education (the lead is the April 2020 PDF of an old edition, and no page read here printed the rule''s address, so it was not requested), the seven earlier effective versions of R277-733 the page lists (old editions), the lead https://www.utah.gov/pmn/files/1482195.pdf, 1482199.pdf and 1304963.pdf (state public notice files of an unconfirmed subject, filings of earlier years) and https://rules.utah.gov/publicat/bulletin/2017/20170701/41791.htm (a 2017 bulletin entry, an old edition), not requested.'
+- text: 'Class (d), policy, manuals and other documents: held, five pages of the Board''s Adult Education site (the overview, the high school equivalency page, the frequently asked questions, the Focused Graduation Pathway page and, as grant documents, the competition page), the Policies and Procedures Guide (June 2025; its footers print the date; the Directors and Coordinators page links this file) with its list of recent changes, the Allowable Expenditures Program Guide, the Fees and Tuition Collected policy, Serving 16 to 18 Year Old Students in Adult Education Programs (2025), the Coordination of Services for Students with Disabilities technical assistance document (December 2024), and the Focused Graduation Pathway example policy and FAQ. Fetched and not held: the Directors and Coordinators page and the Educator Resources page (HTTP 200; the index pages, watched); the incorporated copy of the Guide https://schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_documents_incorporated/R277733PoliciesProceduresGuide.pdf (HTTP 200; its footers read March 2023: an old edition, the June 2025 file is the newest the Directors page links); the form Career and Training Services Expenditures (https://schools.utah.gov/adulteducation/_adult_education_/directors_coordinatorspage/CareerTrainingServicesExpenditures.pdf, HTTP 200; a blank fill-in form for program name, director and amounts, out by type). Not requested, by type: the other Directors and Coordinators documents that are forms (the Indirect Cost Increase Request), the HSE diploma exchange form, the 2026-2027 Professional Learning Menu, the program directory, the poster, the Theory of Action and the college and career readiness standards copy, the guide on students with limited or interrupted formal education, and the lead https://schools.utah.gov/adulteducation/FAQs (the page prints its address with the .php suffix, which was requested). Old editions the leads gave and no page read here linked as current were not requested: the 2024-25 program directory, the Allowable Expenditure guide under another file name, the Guide file under a capitalized host.'
+- text: 'Class (e), the Title II grant competition: held, the competition page and three documents of the 2026 competition (Frequently Asked Questions, the clarification of question 6, and the technical assistance guide with the scoring rubrics); stubbed, the Notice of Request for Proposals (the shared PDF reader refuses the one-page file, see ut-rfp-notice-2026). Fetched and not held: the two 2026 Demonstrated Effectiveness Applications, https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/ApplicationPreviouslyFundedGrantees.pdf (7 pages) and https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/ApplicationNonPreviouslyFundedGrantees.pdf (9 pages), both HTTP 200: the applications are blank forms for applicants to fill in, out by type. The competition page lists its timeline as "Coming in Spring 2026" (final grant awards available July 1).'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item a (node 614771) shares one run of 15 words, item b (615056) runs of 16 and 154 words (the answer opens with the federal prompt''s text), item c (615341) runs of 49, 26 and 10, item d (615626) runs of 65, 8, 32, 8, 36, 10, 44, 12 and 37, item f (616481) runs of 11, 8, 11, 8 and 11, and the Section 427 assurance node (617621) one of 8. The authorizing representative, the performance indicators and the other forms nodes share no run of 8 words; the nodes that print no prompt apart from the heading (600236, 600521, 615911, 616196) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: the shared PDF reader refuses the Notice of Request for Proposals (pdftohtml cannot read it) and the R277-733 effective-December-2026 PDF (a scan page); the first is a stub, the second is replaced by the rule page. The Board''s pages and rule pages are read by this state''s own page readers (the `main-content` block of a page; the first, active tab of a rule page).'

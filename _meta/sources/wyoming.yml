@@ -1,0 +1,917 @@
+# Wyoming seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 8, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Wyoming (PYs 2026-2027 (Mod), plan node 585451); the plan page printed the Title II node addresses. The
+# Commission's, the Legislature's and the Secretary of State's starting addresses came from the brief (leads); every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned
+# on 2026-12-16 UTC. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: wy-title-ii-plan-b5b-i
+  sha256: "cbf535b65cd38cc2599ade8d3178012299c853f426d67f282025106aca5ddbd5"
+  url: https://wioaplans.dol.gov/node/600271
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition. Wyoming's is a Unified State Plan.
+- id: wy-title-ii-plan-b5b-ii
+  sha256: "a227b1096df2138dbbe6c30e6a32cda13ec10180a05685b099eedd82f6e0772d"
+  url: https://wioaplans.dol.gov/node/600556
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii). Wyoming's
+    is a Unified State Plan.
+- id: wy-title-ii-plan-a
+  sha256: "cf8313e3ce292180af2a3efc89c66467324f4ee81c1c1e2f2d1f6624bfa12c4c"
+  url: https://wioaplans.dol.gov/node/614806
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). Wyoming's is a Unified State Plan.
+- id: wy-title-ii-plan-b
+  sha256: "6cfca660d511b2eb871158f5951b654b3829702bcefac704d8d8fc364f49072c"
+  url: https://wioaplans.dol.gov/node/615091
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). Wyoming's is a Unified State
+    Plan.
+- id: wy-title-ii-plan-c
+  sha256: "f8c30dd36fe9551fab5fc09c3433feecf8b06d079650276344c80391f255e2b7"
+  url: https://wioaplans.dol.gov/node/615376
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). Wyoming's is
+    a Unified State Plan.
+- id: wy-title-ii-plan-d
+  sha256: "c225a82cb44b88ee01bb533b89a95f43b2dc506c9ced54a6898e6e9e6c1eed76"
+  url: https://wioaplans.dol.gov/node/615661
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). Wyoming's is a Unified State Plan.
+- id: wy-title-ii-plan-e1
+  sha256: "e42bc621b243eac2dc96dbb7bb80ce365159f73d1bd94e62e6a44bbfb101844a"
+  url: https://wioaplans.dol.gov/node/615946
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). Wyoming's is a Unified State Plan.
+- id: wy-title-ii-plan-e2
+  sha256: "a5f6443d1ade3e73a72f0ad086b442e0aafe173d80bdf2121845fa8e6d05fd8e"
+  url: https://wioaplans.dol.gov/node/616231
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). Wyoming's is a Unified State Plan.
+- id: wy-title-ii-plan-f
+  sha256: "e0463e277f4fdcf0c412e449fc0c0afee2e8b2545a0f98d650afb19000f248e9"
+  url: https://wioaplans.dol.gov/node/616516
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). Wyoming's is a Unified State Plan.
+- id: wy-title-ii-plan-forms
+  sha256: "e803a94a9236ab760f5732b4ef55ed575f07628ccb030210d5c0b4389545a252"
+  url: https://wioaplans.dol.gov/node/616801
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617086
+  - https://wioaplans.dol.gov/node/617371
+  - https://wioaplans.dol.gov/node/617656
+  - https://wioaplans.dol.gov/node/617941
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616801, 617086,
+    617371, 617656 and 617941. Wyoming''s is a Unified State Plan.'
+- id: wy-title-ii-plan-indicators
+  sha256: "f7a8f95a0af11ee70737056a4939fb11a47778e04b9ffdd090574302f0fb6544"
+  url: https://wioaplans.dol.gov/node/618226
+  format: html
+  citation: Wyoming WIOA Unified State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Wyoming PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA
+    State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Wyoming's is a Unified State Plan.
+- id: wy-ae-experience-page
+  sha256: "3e7bf692fa14362af0c6bcc2ee1ee0f9935ed90a5105d5bb00724090b00b2184"
+  url: https://communitycolleges.wy.edu/adult-education-experience
+  format: html
+  citation: 'Wyoming Community College Commission, web page: The Adult Education Experience'
+  title: The Adult Education Experience (Wyoming Community College Commission)
+  identity_text: Adult Education centers in Wyoming are open year round
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - learner-eligibility
+  - providers
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The Commission's page for learners - who is eligible for adult education (16 or older, not enrolled in K-12, and below the 12th grade level or lacking a credential) and the outcomes the centers support.
+- id: wy-ae-enrolling-page
+  sha256: "60f6b5fcc1622576eb4f08057f95532da721fbc4ca734119c04ea8a4b1dd396d"
+  url: https://communitycolleges.wy.edu/enrolling-class
+  format: html
+  citation: 'Wyoming Community College Commission, web page: Enrolling In a Class'
+  title: Enrolling In a Class (Wyoming Community College Commission)
+  identity_text: Who can enroll?
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The Commission's enrolment page - who can enroll, the age waiver application for 16 and 17 year olds, the intake form.
+- id: wy-ae-standards-page
+  sha256: "77fab652a8d41f30001b651677b35072c0a0d75008767463262182d7a7cb2b5c"
+  url: https://communitycolleges.wy.edu/adult-education-standards-success
+  format: html
+  citation: 'Wyoming Community College Commission, web page: Adult Education Standards for Success'
+  title: Adult Education Standards for Success (Wyoming Community College Commission)
+  identity_text: College and Career Readiness Standards
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The Commission's page on the standards that guide adult education instruction in Wyoming (the college and career readiness, employability, social capital and English language proficiency standards).
+- id: wy-hsec-page
+  sha256: "266313c92ede9fd649b434c616dbe43c00d41e323852c40ea41ccefda8786a16"
+  url: https://communitycolleges.wy.edu/high-school-equivalency-hsec
+  format: html
+  citation: 'Wyoming Community College Commission, web page: High School Equivalency (HSEC) in Wyoming'
+  title: High School Equivalency (HSEC) in Wyoming (Wyoming Community College Commission)
+  identity_text: What is the High School Equivalency program?
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The Commission's page on the high school equivalency certificate - the approved tests (GED and HiSET), costs, retakes, virtual testing and how to get a copy of the credential.
+- id: wy-policy-contextualized-instruction
+  sha256: "36c2014d006bca69d66f38751d9774761b3e7a505725ad47e5552cb711f19340"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Contextualized-Curriculum.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #10282020, Contextualized Instruction'
+  title: 'Policy #10282020: Contextualized Instruction'
+  identity_text: 'Policy #10282020'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The State's definition of contextualized instruction (policy of 28 October 2020).
+- id: wy-policy-collecting-ssn
+  sha256: "545ee06327fa4503f965591d04787387db328691f219730af30cbac6a6bdf136"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Collection-of-Social-Security-Numbers.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #11162020, Collecting Social Security Numbers'
+  title: 'Policy #11162020: Collecting Social Security Numbers'
+  identity_text: 'Policy #11162020'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: How programs collect and handle participants' Social Security numbers (policy of 16 November 2020).
+- id: wy-policy-credential-attainment
+  sha256: "353c96c41491c660a23f873a27997b5ad7baa3bc8330129f2602411e8b856717"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/credential-attainment.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #09302020, Credential Attainment'
+  title: 'Policy #09302020: Credential Attainment'
+  identity_text: 'Policy # 09302020'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  - hse
+  recheck: monthly
+  why_relevant: How the credential attainment indicator is measured, including the high school equivalency (policy of 30 September 2020).
+- id: wy-policy-data-validation
+  sha256: "a07cba777bb93c4603ddb578b3ab613f3a028476057d7b5d1d1587131dd7483d"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Data-Validation.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #08142020, Data Validation'
+  title: 'Policy #08142020: Data Validation'
+  identity_text: 'Policy #08142020'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  recheck: monthly
+  why_relevant: The State's data validation requirements for programs (policy of 14 August 2020).
+- id: wy-policy-career-services
+  sha256: "0a4afe93a752b6775c6a2bd4e385fd405c0d957c59bb6a1b668dd05d842f973b"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Career-Services-Training-Services.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #03092020, Career Services Course/Training Services'
+  title: 'Policy #03092020: Career Services Course/Training Services'
+  identity_text: 'Policy #03092020'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - providers
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: The rules for career services and training services provided with adult education funds (policy of 9 March 2020).
+- id: wy-policy-eligible-participants
+  sha256: "dd5586b60b8826a249d56e8dd1b06be18c658649d52a17c843562d80b67881ca"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Eligible-Participants-in-Adult-Education-1.pdf
+  format: pdf
+  citation: Wyoming Community College Commission, Eligible Participants in Adult Education (4/17/19)
+  title: Eligible Participants in Adult Education (17 April 2019)
+  identity_text: Eligible Participants in Adult Education
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Who is an eligible individual for Title II adult education in Wyoming (age 16 or older, below postsecondary level).
+- id: wy-policy-essential-components-reading
+  sha256: "3d617a4358670d7d474ef56faf5e8cbbedad395413bbf3e7765159cb5d3ef14b"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Essential-Components-of-Reading.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #05012020, Essential Components of Reading'
+  title: 'Policy #05012020: Essential Components of Reading'
+  identity_text: 'Policy #05012020'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The State's policy on the essential components of reading instruction required by section 203(8) of WIOA (policy of 1 May 2020).
+- id: wy-policy-prwora-lawful-presence
+  sha256: "e9193329f50e604495248471d6b657aabcda8dc3ce92152cb68e5c522555039b"
+  url: https://communitycolleges.wy.edu/sites/default/files/2026-07/prwora-verification_of_lawful_presence_in_the_usa.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #07102026, PRWORA-Verification of Legal Status'
+  title: 'Policy #07102026: PRWORA Verification of Legal Status (10 July 2026)'
+  identity_text: 'Policy: #07102026'
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The newest of the State''s policies: verification of lawful presence in the United States under the federal PRWORA for adult education participants (10 July 2026).'
+- id: wy-scoring-ae-competitive-grants
+  sha256: "ced035e41a405d131c56a24c78660b1ce3eb33da35990c0c6aa71eaabf83a612"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-11/Scoring%20Adult%20Education%20Competitive%20Grant%20Applications.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Policy #032020R, Scoring Adult Education Competitive Grants (27 November 2023)'
+  title: 'Policy #032020R: Scoring Adult Education Competitive Grants (27 November 2023)'
+  identity_text: Scoring Adult Education Competitive Grants
+  doc_type: grant_competition
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: How the Commission scores applications in the section 231 Title II competition (considerations, points and the review process).
+- id: wy-handbook-toc
+  sha256: "9dcd10a3d8252281f0692a798eb6ea51daa95d3c558ca3fef05f362048f8ffdb"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/TOC.docx.pdf
+  format: pdf
+  citation: Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Table of Contents
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Table of Contents (Chapter One: Introduction & Roles, pages 1-205, and the other chapters)'
+  identity_text: 'Chapter One: Introduction & Roles (Pages 1-205)'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: The State's handbook for local adult education directors, as the Commission's page for directors links it (the files sit in the site's 2023-10 folder); its table of contents.
+- id: wy-handbook-ch01
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-1-Introduction-To-Adult-Education-in-Wyoming.pdf
+  format: pdf
+  citation: Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 1
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 1: Introduction and Roles'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  stub: true
+  stub_reason: 'The file was fetched (HTTP 200, 205 pages, 17 MB, read whole by the shared PDF reader as about 75,000 words) and its snapshot was built, but the repository''s placeholder gate (scripts/gates.sh, a grep for double-brace capital-letter placeholders over every file, binary snapshots included) matches a five-byte sequence (two opening braces, the capital letter S, two closing braces) inside the PDF''s compressed data (line 64489 of the 17 MB file), so any commit holding the snapshot fails the gate. The shared script is not this wave''s to change, so the chapter is stubbed and its snapshot, text and document are not committed. Lift - scripts/gates.sh reads files with grep -I (skips binary files) or excludes _meta/snapshots, and the chapter is ingested again.'
+  why_relevant: The first chapter of the State's handbook for local directors, as the Directors/Instructors page links it (Introduction and Roles - mission, vision, legislation and guiding principles, roles); chapters 2 to 16 of the handbook are held.
+- id: wy-handbook-ch02
+  sha256: "f576f67f6bfe5044b10b8e7cdfd2963a8dc61b3add148f196243255e5b8f68a2"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-2-WIOA-Adult-Education.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 2: WIOA and Adult Education'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 2: WIOA and Adult Education'
+  identity_text: 'Chapter 2: WIOA and Adult Education'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 2: WIOA and Adult Education.'
+- id: wy-handbook-ch03
+  sha256: "fd9e43b26a250ea03b69699a96743c6d0af9d29548db067bbcbb58bc5ba772dd"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-3-The-Career-Based-System.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 3: The Career Based System for Adult Education'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 3: The Career Based System for Adult Education'
+  identity_text: 'Chapter 3: The Career Based System for Adult Education'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 3: The Career Based System for Adult Education.'
+- id: wy-handbook-ch04
+  sha256: "e61b01a241fa735dd98c8e42017f19ce6df1b2155d45b7ceb91ace5181c1bf19"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-4-Partnerships.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 4: Partnerships'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 4: Partnerships'
+  identity_text: 'Chapter 4: Partnerships'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 4: Partnerships.'
+- id: wy-handbook-ch05
+  sha256: "0a0878147cdb13f5c2bdf0f66ebe23c7171d2f26a0f01f14e42ae4c1b904d08a"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-5-Program-Quality-Performance-Accountability-completed.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 5: Program Quality, Performance & Accountability'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 5: Program Quality, Performance & Accountability'
+  identity_text: 'Chapter 5: Program Quality, Performance & Accountability'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 5: Program Quality, Performance & Accountability.'
+- id: wy-handbook-ch06
+  sha256: "c9d341f36c6e08a724877b7c404d4215547e318dc38e2f841cd90f6aea27783b"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-6-Data-Data-Data.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 6: Data, Data, Data'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 6: Data, Data, Data'
+  identity_text: 'Chapter 6: Data, Data, Data'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 6: Data, Data, Data.'
+- id: wy-handbook-ch07
+  sha256: "9a02db5a84cbc0b41c58eb1ac0f53913d71a8bef679a4e4e59cd197ee8ed8e2e"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-7-The-AE-Instructor-Professional-Development.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 7: The AE Instructor & Professional Development'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 7: The AE Instructor & Professional Development'
+  identity_text: 'Chapter 7: The AE Instructor & Professional Development'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 7: The AE Instructor & Professional Development.'
+- id: wy-handbook-ch08
+  sha256: "f960da8e47f3172f1787b70235134cd340df91f508bcd8dd3f3d7f69e9af3c01"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-8-The-AE-Classroom-completed.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 8: The AE Classroom'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 8: The AE Classroom'
+  identity_text: 'Chapter 8: The AE Classroom'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 8: The AE Classroom.'
+- id: wy-handbook-ch09
+  sha256: "0211f8e9d01c6c94aff7f8a4fc930f43646909dd359334b95fb77fe9054e6d3e"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-9-Research-Evidence-Based-Instruction.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 9: Research & Evidence Based Instructional Practices for the AE Classroom'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 9: Research & Evidence Based Instructional Practices for the AE Classroom'
+  identity_text: 'Chapter 9: Research & Evidence Based Instructional Practices'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 9: Research & Evidence Based Instructional Practices for the AE Classroom.'
+- id: wy-handbook-ch10
+  sha256: "ad8265a4e903bc78498c6015bcd73b87f4641e06712be4254283c01c3877da59"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-10-Monitoring-Evaluation.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 10: Monitoring & Evaluations'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 10: Monitoring & Evaluations'
+  identity_text: 'Chapter 10: Monitoring & Evaluations'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 10: Monitoring & Evaluations.'
+- id: wy-handbook-ch11
+  sha256: "8ddfe45f3dfa8fd2eb694e08fd9e830283a55b63d317e2a89923039bbd573e7d"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-11-Reporting-the-NRS-Tables.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 11: Reporting & the NRS Tables'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 11: Reporting & the NRS Tables'
+  identity_text: Chapter 11-Reporting & the NRS Tables
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 11: Reporting & the NRS Tables.'
+- id: wy-handbook-ch12
+  sha256: "16b3c7c33ae72d2a09d5eda015966fdc7c56596b71a3d7905849367c060481c3"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-12-Fiscal.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 12: Fiscal'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 12: Fiscal'
+  identity_text: 'Chapter 12: Fiscal'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 12: Fiscal.'
+- id: wy-handbook-ch13
+  sha256: "d79ed188d66fa7c254178cf9b91e1eb9a02e873b1608aff0d6e1c5bb0d265014"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-13-AE-Policies.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 13: Policies for Adult Education Programs in Wyoming'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 13: Policies for Adult Education Programs in Wyoming'
+  identity_text: 'Chapter 13: Policies for Adult Education Program'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 13: Policies for Adult Education Programs in Wyoming.'
+- id: wy-handbook-ch15
+  sha256: "9d48a1e4402d2bf9d700c604159f3a71743235e66638f661e3a5f8cab9e2c146"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-15-AE-Forms-Processes-for-Wyoming-1.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 15: Forms & Processes for AE Programs in Wyoming'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 15: Forms & Processes for AE Programs in Wyoming'
+  identity_text: 'Chapter 15: Forms & Processes for AE Programs in Wyoming'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 15: Forms & Processes for AE Programs in Wyoming.'
+- id: wy-handbook-ch16
+  sha256: "1c8bd14ea363383f1c0b2752ba26746b22fe40cb8f0802565135c0f7d541709e"
+  url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-16-Misc.pdf
+  format: pdf
+  citation: 'Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 16: Miscellaneous'
+  title: 'Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 16: Miscellaneous'
+  identity_text: 'Chapter 16: Miscellaneous'
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 16: Miscellaneous.'
+- id: wy-assessment-policy-2026-27
+  url: https://communitycolleges.wy.edu/sites/default/files/2026-06/assessment_policy_for_2026-27.pdf
+  format: pdf
+  citation: Wyoming Community College Commission, Wyoming Adult Education Assessment Policy for Program Year 2026-2027
+  title: Wyoming Adult Education Assessment Policy for Program Year 2026-2027 (submitted to OCTAE October 2025)
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  recheck: monthly
+  stub: true
+  stub_reason: The shared PDF reader refuses the file (79 pages, about 31,700 words; the refusal reads "the PDF's text layer has a character no font maps (U+FFFD, a lost ligature)" near a "Teacher Verification? Yes No" check box in a form), so the text cannot be mirrored whole. Lift - the toolkit's PDF reader maps or drops the check-box glyph (issue text in the research note), or the Commission posts a text-clean file.
+  why_relevant: The State's assessment policy for program year 2026-2027 - the approved tests, test administration, the placement and post-testing rules and the forms - the newest the Commission's Policies page lists.
+- id: wy-youth-policy
+  url: https://drive.google.com/file/d/1-WX9ywgGT8-Sn7CyNFwUyJj6Jxk_qoCB/view
+  format: pdf
+  citation: Wyoming Community College Commission, Youth Policy
+  title: Youth Policy
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The State's policy for 16 and 17 year old students in adult education.
+- id: wy-hse-retest-policy
+  url: https://drive.google.com/file/d/1dvRJ9BS4wrre6Kb_9Xf33JbTIx-tcw_a/view
+  format: pdf
+  citation: Wyoming Community College Commission, High School Equivalency Retest Policy
+  title: High School Equivalency Retest Policy
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - hse
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The State's policy on retesting for the high school equivalency.
+- id: wy-measurable-skill-gains-policy
+  url: https://drive.google.com/file/d/1hr85yNwbSc5zqwOLTrirzfzgdpngQK--/view
+  format: pdf
+  citation: Wyoming Community College Commission, Measurable Skill Gains policy
+  title: Measurable Skill Gains
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: How the State measures measurable skill gains.
+- id: wy-outcome-measures-policy
+  url: https://drive.google.com/file/d/1XMcNcDpLbnO5lEkER3TMg2_jvaKs3JiB/view
+  format: pdf
+  citation: Wyoming Community College Commission, Outcome Measures policy
+  title: Outcome Measures
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The State's policy on outcome measures.
+- id: wy-income-policies
+  url: https://drive.google.com/file/d/1OHJ1GjclbVtVFasbDfY7GTGMgLfRnPeP/view
+  format: pdf
+  citation: Wyoming Community College Commission, Income Policies
+  title: Income Policies
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - funding
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The State's policies on program income.
+- id: wy-distance-learning-policy-fy2024-25
+  url: https://docs.google.com/document/d/16_HLjQKWAFuHy4bYg29JF6daVMKB0wVR/edit
+  format: docx
+  citation: Wyoming Community College Commission, Distance Learning Policy FY2024-2025
+  title: Distance Learning Policy FY2024-2025
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - providers
+  - accountability
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The State's distance learning policy for fiscal years 2024-2025.
+- id: wy-monitoring-protocols
+  url: https://docs.google.com/document/d/1VUbE7b2PwVRElAaiUiPgDo52lPxBAl7O/edit
+  format: docx
+  citation: Wyoming Community College Commission, Wyoming Adult Ed. Monitoring Protocols
+  title: Wyoming Adult Ed. Monitoring Protocols
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - accountability
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: How the Commission monitors adult education programs.
+- id: wy-grant-2025-application-information
+  url: https://drive.google.com/file/d/1ls6LVnRUDs2DG6EdxEobyTAuAWpUvW2_/view
+  format: pdf
+  citation: Wyoming Community College Commission, AE and Family Literacy 2025 Grant Application and Information
+  title: AE & Family Literacy 2025 Grant Application & Information
+  doc_type: grant_competition
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The request for proposals of the 2025 Title II competition (the plan names 2025-26 as the first year of a five-year cycle).
+- id: wy-grant-2026-reapplication
+  url: https://docs.google.com/document/d/1e2YriEatvw58GckRKaVOGD8ALplfM-As/edit
+  format: docx
+  citation: Wyoming Community College Commission, AE Reapplication for 2026
+  title: AE Reapplication for 2026
+  doc_type: grant_competition
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The reapplication for the second grant year.
+- id: wy-grant-2025-questions-responses
+  url: https://docs.google.com/spreadsheets/d/1-vK-J0AbGIU5EsoMp8vsXxQBSDPf1PgJ/edit
+  format: xlsx
+  citation: Wyoming Community College Commission, AE and Family Literacy 2025 Grant, Submitted Questions and Responses
+  title: AE & Family Literacy 2025 Grant - Submitted Questions and Responses
+  doc_type: grant_competition
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The Commission's answers to bidders' questions on the 2025 competition.
+- id: wy-grant-2025-bidders-presentation
+  url: https://docs.google.com/presentation/d/1F3bJ40yWCcwclQgvaxLdTPcwWfSv9rrj/edit
+  format: pdf
+  citation: Wyoming Community College Commission, AE and Family Literacy 2025 Grant, Bidders Presentation
+  title: AE & Family Literacy 2025 Grant - Bidders Presentation
+  doc_type: grant_competition
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  stub: true
+  stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
+  why_relevant: The presentation to bidders on the 2025 competition.
+- id: wy-rule-ch5-administrative-functions
+  url: https://rules.wyo.gov/search.aspx?RefNum=057.0001.5.12062023
+  format: html
+  citation: 'Wyoming Community College Commission Rules, Chapter 5: Administrative Functions (057.0001.5)'
+  title: 'Wyoming Community College Commission Rules, Chapter 5: Administrative Functions'
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - hse
+  - governance
+  recheck: monthly
+  stub: true
+  stub_reason: 'The Secretary of State''s Administrative Rules Search page the address leads to is a search form (the page fetched answered 200 with the form and ''Results (0) No Results Found''): the rule text is behind the form''s script. Lift - the toolkit reads the rules system''s rule view, or the Commission posts the rule text on its own host.'
+  why_relevant: The Commission's rules chapter that holds the high school equivalency certificate program (the search for the rule citation gave 057-5 Wyo. Code R. 5-8).
+- id: wy-rule-ch1-definitions
+  url: https://rules.wyo.gov/search.aspx?RefNum=057.0001.1.04102025
+  format: html
+  citation: 'Wyoming Community College Commission Rules, Chapter 1: Definitions (057.0001.1)'
+  title: 'Wyoming Community College Commission Rules, Chapter 1: Definitions'
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  recheck: monthly
+  stub: true
+  stub_reason: 'The Secretary of State''s Administrative Rules Search page the address leads to is a search form (the page fetched answered 200 with the form and ''Results (0) No Results Found''): the rule text is behind the form''s script. Not requested: the address belongs to the same rules system as the chapter 5 address, which was fetched and was a shell. Lift - the toolkit reads the rules system''s rule view, or the Commission posts the rule text on its own host.'
+  why_relevant: The Commission's rules chapter of definitions (the search for the rule citation gave 057-1 Wyo. Code R. 1-2).
+- id: wy-statutes-title-21-landing
+  url: http://legisweb.state.wy.us/LSOWEB/wyStatutes.aspx
+  format: html
+  citation: 'Wyoming Statutes, Title 21 (Education), community colleges: W.S. 21-18-101 and following and 21-16-1901 following'
+  title: Wyoming Statutes (Legislature's statutes page)
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  stub: true
+  stub_reason: 'The address the Commission''s page printed for its statutes redirects to the Legislature''s State Statutes page (https://wyoleg.gov/StateStatutes/StatutesConstitution?tab=0), which answered 200 with a script shell (a page of scripts and no statute text). No official address for any statute section was printed by a page read here: the search showed only republishers, which this corpus does not use. Lift - an official page prints a section or title address that returns text, or the toolkit reads the Legislature''s script-built pages.'
+  why_relevant: The statutes of the community college commission and adult education (W.S. 21-18-105 and 21-18-201 to 226 are the sections the search named).
+- id: watch-wy-plan-page
+  url: https://wioaplans.dol.gov/node/585451
+  format: html
+  citation: Wyoming 2026 plan page on the DOL State Plan Portal
+  title: Wyoming PYs 2026-2027 (Mod) Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission (the eligible agency as the plan names it); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
+- id: watch-wy-ae-policies-page
+  url: https://communitycolleges.wy.edu/ae-policies
+  format: html
+  citation: Wyoming Community College Commission, Adult Education Policies page
+  title: Adult Education Policies (the Commission's list of its policies)
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it lists every adult education policy (including the 2026-27 assessment policy and the 2026 lawful presence policy); a new or replaced policy here is a new or changed instrument.'
+- id: watch-wy-directors-page
+  url: https://communitycolleges.wy.edu/adult-education-directors
+  format: html
+  citation: Wyoming Community College Commission, Directors/Instructors page
+  title: Adult Education Directors/Instructors (the handbook, forms and resources page)
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it lists the handbook chapters, the forms and the 2025 grant documents; a new edition of a chapter here is a changed instrument.'
+- id: watch-wy-rules-statutes-page
+  url: https://communitycolleges.wy.edu/commission-rules-statutes
+  format: html
+  citation: Wyoming Community College Commission, Commission Rules and Statutes page
+  title: Commission Rules & Statutes (the Commission's page of its rules, memos and statutes)
+  doc_type: procedure
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'An index page the drift run watches: it lists the Commission''s rule chapters (with the effective date each address names) and statutes.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Wyoming is PYs 2026-2027 (Mod), a Unified Plan (plan node 585451; the portal''s home page maps 2016 to 2026), so the cycle each document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11 documents: 600271, 600556, 614806, 615091, 615376, 615661, 615946, 616231, 616516 and 618226 one document each, and the five nodes of the forms (616801 certifications, 617086 assurances, 617371 authorizing or certifying representative, 617656 the Section 427 assurance, 617941 its pointer) merged into wy-title-ii-plan-forms. The plan page https://wioaplans.dol.gov/node/585451 was requested once and is the watched page; the portal''s home page was requested once for wave 8 and is counted in the Montana seed. The authorizing representative node names the organization as the Wyoming Community College Commission; the plan''s item b and the Commission''s pages name it the eligible agency.'
+- text: 'Hosts and requests (Wyoming), 56 in all: wioaplans.dol.gov 16 (plan page, 15 nodes), communitycolleges.wy.edu 33 (seven pages of the Commission''s site and 26 PDFs), rules.wyo.gov 1, legisweb.state.wy.us 1 (redirected to wyoleg.gov), ae.wyo.gov 1, wyoleg.gov 4 (the four rule-filing PDFs), all HTTP 200, no refusal. NOTICES read: the first page fetched from communitycolleges.wy.edu (the adult education experience page) printed in its footer "Privacy Policy | Terms & Conditions" and "© 2026 Wyoming Community College Commission. All Rights Reserved."; the footer''s "Terms & Conditions" link has the address "#" (it leads nowhere, so no terms text is printed) and the Privacy Policy link goes to a Google Sites page of another State office, which was not requested; an ordinary all-rights-reserved footer is not a notice against copying, so the host was not stopped. The page of the Secretary of State''s rules system (rules.wyo.gov) printed "Wyoming Secretary of State 2016 © All Rights Reserved" and no other terms. ae.wyo.gov printed "© 2008 - 2026 Wyoming Community College Commission". The Legislature''s statutes page is a script shell and printed no terms.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: stubbed, not held. The Commission''s Rules and Statutes page prints one statutes address (the old Legislative Service Office address), which redirects to the Legislature''s State Statutes page; that page is a script shell (see the stub wy-statutes-title-21-landing). The search showed W.S. 21-18-105 and 21-18-201 to 21-18-226 only on republishers (justia, findlaw), which are not official and were not requested.'
+- text: 'Class (c), rules: stubbed, not held. The Commission''s Rules and Statutes page prints one address per chapter of its rules at the Secretary of State''s rules system (rules.wyo.gov, Administrative Rules Search); the address fetched (chapter 5, Administrative Functions, which holds the high school equivalency certificate program) answered 200 with the search form and "No Results Found", the same shell corpus 1 recorded, so chapters 5 and 1 are stubs (wy-rule-ch5-administrative-functions, wy-rule-ch1-definitions; chapter 1 was not requested, the same system) and chapters 2, 3, 4, 6, 7 and 8 and the University of Wyoming Regulation 8-1 are outside adult education by subject. The four rule-filing PDFs the leads gave were requested once each and are not held: https://wyoleg.gov/arules/2012/rules/ARR22-092P.PDF (108 pages, a filing of the Commission''s rules from 14 November 2022 marked with a P), https://wyoleg.gov/arules/2012/rules/ARR20-023.pdf (110 pages, the certification page and rule chapters), https://wyoleg.gov/ARules/2012/Rules/ARR17-052.pdf (123 pages, statement of principal reasons) and https://wyoleg.gov/ARules/2012/Rules/ARR16-047.pdf (96 pages, statement of principal reasons), all HTTP 200 after a redirect to the Legislature''s AgencyRules folder: each is a whole-rulebook filing of the Commission''s rules (all chapters, funding formula, college districts) of an earlier year, not the current adult education rule, so they are old editions and out by subject; the current text is in the rules system.'
+- text: 'Class (d), policy and manuals: held, four pages of the Commission''s site (the adult education experience page, enrolling in a class, the standards for success page and the high school equivalency page), eight policies from the Commission''s Adult Education Policies page (contextualized instruction, collecting Social Security numbers, credential attainment, data validation, career services and training services, eligible participants, essential components of reading, and the newest, the 10 July 2026 PRWORA lawful presence policy), and the Program Administrative Handbook for Local Directors: its table of contents and chapters 2 to 13, 15 and 16 as the Directors/Instructors page links them (files in the site''s 2023-10 folder; the page links no other edition, so this is the newest the page shows). The handbook''s chapter 13 reproduces the policies of the Policies page in one file; both are held, each as its own document. The handbook files are large (the 14 held chapters and the contents come to about 100 MB; chapter 1, a 17 MB PDF, is a stub because its snapshot trips the placeholder gate, see wy-handbook-ch01), see the research note. Stubbed: the Wyoming Assessment Policy for program year 2026-2027 (the url of the stub wy-assessment-policy-2026-27, 79 pages; the shared PDF reader refuses it, "the PDF''s text layer has a character no font maps (U+FFFD, a lost ligature)" near a "Teacher Verification? Yes No" check box; see wy-assessment-policy-2026-27 and the issue text in the research note), and seven policies and procedures the Policies and Directors pages link on Google Drive or Docs (youth policy, high school equivalency retest policy, measurable skill gains, outcome measures, income policies, the distance learning policy FY2024-2025 and the monitoring protocols). Fetched and not held: the Commission''s two index pages (watched), its Rules and Statutes page (watched), and https://ae.wyo.gov (HTTP 200; the Commission''s older drawdown portal landing, a login page with links, out by type). Not requested, by type: the other Policies-page and Directors-page links that are blank forms, templates and data files (the Word and Excel forms and budget templates, the intake form, the checklists and logs, the training modules in PowerPoint, the career pathways templates, the standards and instruction documents the handbook''s resources section reposts from federal sites, the statewide strategic plan and the profile reports), the Directory of contacts (chapter 14, a directory), and the lists of centers and testing centers. Not requested, old editions: the age waiver of April 2023 (the Directors page links a newer Drive file), the Module 9 forms and processes file, and the handbook files if the page linked a newer set (it does not).'
+- text: 'Class (e), the Title II grant competition: held, Policy #032020R, Scoring Adult Education Competitive Grants (27 November 2023), the Commission''s policy for scoring applications. The documents of the 2025 competition (the request for proposals "AE & Family Literacy 2025 Grant Application & Information", the reapplication for 2026, the submitted questions and responses and the bidders presentation) are linked on Google Drive and Docs: stubs (wy-grant-2025-application-information, wy-grant-2026-reapplication, wy-grant-2025-questions-responses, wy-grant-2025-bidders-presentation). The plan''s item b says the 2025-26 year is the first of a five-year grant cycle.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item a (node 614806) shares one run of 12 words, item b (615091) runs of 131, 16, 16, 22, 17, 10, 11, 9 and 8 words (the answer opens with the federal prompt''s text), item c (615376) runs of 27, 17, 10 and 8, item d (615661) runs of 8, 21, 8, 9, 32, 36, 9, 44 and 37, and the Section 427 assurance node (617656) one of 8. Item f, the authorizing representative, the performance indicators and the other forms nodes share no run of 8 words; the nodes that print no prompt apart from the heading (600271, 600556, 615946, 616231) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: the shared PDF reader refuses the 2026-27 assessment policy (above). The Commission''s four pages are read by this state''s own page reader (the `main-content` block of the page).'

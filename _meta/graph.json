@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 1016,
+ "n_nodes": 1150,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -473,6 +473,60 @@
    "path": "statutes/missouri/mo-rsmo-167-275.md"
   },
   {
+   "id": "mt-mca-20-7-131",
+   "title": "MCA 20-7-131, Equivalency of completion of secondary education",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-131.md"
+  },
+  {
+   "id": "mt-mca-20-7-701",
+   "title": "MCA 20-7-701, Definition of adult basic education and adult education",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-701.md"
+  },
+  {
+   "id": "mt-mca-20-7-702",
+   "title": "MCA 20-7-702, Authorization to establish adult education programs",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-702.md"
+  },
+  {
+   "id": "mt-mca-20-7-703",
+   "title": "MCA 20-7-703, Trustees' policies for adult education",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-703.md"
+  },
+  {
+   "id": "mt-mca-20-7-704",
+   "title": "MCA 20-7-704, Adult education tuition and fees",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-704.md"
+  },
+  {
+   "id": "mt-mca-20-7-705",
+   "title": "MCA 20-7-705, Adult education fund",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-705.md"
+  },
+  {
+   "id": "mt-mca-20-7-711",
+   "title": "MCA 20-7-711, State policy for adult basic education",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-711.md"
+  },
+  {
+   "id": "mt-mca-20-7-713",
+   "title": "MCA 20-7-713, Adult education fund operating reserve",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-713.md"
+  },
+  {
+   "id": "mt-mca-20-7-714",
+   "title": "MCA 20-7-714, County adult literacy programs -- authorization to levy tax and establish fund",
+   "doc_type": "statute",
+   "path": "statutes/montana/mt-mca-20-7-714.md"
+  },
+  {
    "id": "ne-rs-79-11-133",
    "title": "Adult Education Program; establishment; purpose.",
    "doc_type": "statute",
@@ -537,6 +591,12 @@
    "title": "RSA 186:62, Establishment of Other Adult Education Programs",
    "doc_type": "statute",
    "path": "statutes/new-hampshire/nh-rsa-186-62.md"
+  },
+  {
+   "id": "nd-ndcc-15-1-26",
+   "title": "North Dakota Century Code chapter 15.1-26, Adult Education",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-1-26.md"
   },
   {
    "id": "oh-orc-3301-80",
@@ -1019,6 +1079,12 @@
    "path": "rules/north-carolina/nc-sbccc-1e-500.md"
   },
   {
+   "id": "nd-ndac-67-17-01",
+   "title": "North Dakota Administrative Code chapter 67-17-01, Adult Education Programs",
+   "doc_type": "rule",
+   "path": "rules/north-dakota/nd-ndac-67-17-01.md"
+  },
+  {
    "id": "oh-oac-3301-41-01",
    "title": "Ohio certificate of high school equivalence.",
    "doc_type": "rule",
@@ -1101,6 +1167,18 @@
    "title": "Chapter 805. Adult Education and Literacy",
    "doc_type": "rule",
    "path": "rules/texas/tx-twc-rule-805.md"
+  },
+  {
+   "id": "ut-r277-722",
+   "title": "R277-722. Procedures for the Focused Graduation Pathway (Utah Administrative Code, Utah State Board of Education)",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-722.md"
+  },
+  {
+   "id": "ut-r277-733",
+   "title": "R277-733. Adult Education Programs (Utah Administrative Code, Utah State Board of Education)",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-733.md"
   },
   {
    "id": "va-8vac20-30",
@@ -1601,6 +1679,12 @@
    "path": "policies/missouri/mo-dese-iet-general-information.md"
   },
   {
+   "id": "mt-opi-hse-ace-page",
+   "title": "High School Equivalency (GED and HiSET) and Adult Community Education (ACE)",
+   "doc_type": "policy",
+   "path": "policies/montana/mt-opi-hse-ace-page.md"
+  },
+  {
    "id": "ne-nde-ged-retake-policy",
    "title": "Nebraska GED Test Retake Policy",
    "doc_type": "policy",
@@ -1865,6 +1949,54 @@
    "path": "policies/pennsylvania/pa-pde-policy-h600.md"
   },
   {
+   "id": "sd-dlr-adult-education-page",
+   "title": "Workforce Services for Individuals: Adult Education (Adult Education and Literacy Program)",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-dlr-adult-education-page.md"
+  },
+  {
+   "id": "sd-doe-ged-fact-sheet-2025",
+   "title": "High School Equivalency: South Dakota Quick Facts, 2025",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-doe-ged-fact-sheet-2025.md"
+  },
+  {
+   "id": "sd-doe-ged-faq-1025",
+   "title": "The GED in South Dakota: Frequently Asked Questions",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-doe-ged-faq-1025.md"
+  },
+  {
+   "id": "sd-doe-ged-page",
+   "title": "High School Equivalency (GED), South Dakota Department of Education",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-doe-ged-page.md"
+  },
+  {
+   "id": "sd-doe-harnessing-ged",
+   "title": "Harnessing the Possibilities with the GED Credential (for students at risk of not graduating)",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-doe-harnessing-ged.md"
+  },
+  {
+   "id": "sd-doe-path-to-ged-26",
+   "title": "16 or 17 Year Olds' Path to Earning the GED Credential (flyer)",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-doe-path-to-ged-26.md"
+  },
+  {
+   "id": "sd-title-ii-annual-narrative-py21",
+   "title": "WIOA Title II Annual Narrative, program year 2021 (State Leadership funds and activities)",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-title-ii-annual-narrative-py21.md"
+  },
+  {
+   "id": "sd-title-ii-annual-narrative-py22",
+   "title": "WIOA Title II Annual Narrative, program year 2022 (State Leadership funds and activities)",
+   "doc_type": "policy",
+   "path": "policies/south-dakota/sd-title-ii-annual-narrative-py22.md"
+  },
+  {
    "id": "tn-ae-distance-education-policy",
    "title": "Distance Education Policy",
    "doc_type": "policy",
@@ -1907,6 +2039,60 @@
    "path": "policies/texas/tx-twc-ael-distance-learning-policy.md"
   },
   {
+   "id": "ut-ae-faqs-page",
+   "title": "Frequently Asked Questions (Adult Education) (Utah State Board of Education)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-ae-faqs-page.md"
+  },
+  {
+   "id": "ut-ae-focused-graduation-page",
+   "title": "Focused Graduation Pathway (Utah State Board of Education)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-ae-focused-graduation-page.md"
+  },
+  {
+   "id": "ut-ae-hse-page",
+   "title": "High School Equivalency (HSE) GED (Utah State Board of Education)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-ae-hse-page.md"
+  },
+  {
+   "id": "ut-ae-overview-page",
+   "title": "Adult Education (Utah State Board of Education)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-ae-overview-page.md"
+  },
+  {
+   "id": "ut-coordination-students-with-disabilities",
+   "title": "Coordination of Services for Students with Disabilities Seeking Adult Education Services: A Technical Assistance Document (December 2024)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-coordination-students-with-disabilities.md"
+  },
+  {
+   "id": "ut-fees-tuition-collected",
+   "title": "Fees and Tuition Collected in Support of Adult Education Programs (revised 07.07.22)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-fees-tuition-collected.md"
+  },
+  {
+   "id": "ut-fgp-example-policy",
+   "title": "Focused Graduation Pathway Example Policy (Utah State Board of Education)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-fgp-example-policy.md"
+  },
+  {
+   "id": "ut-fgp-faq",
+   "title": "Frequently Asked Questions (FAQ) about the Focused Graduation Pathway (Utah State Board of Education)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-fgp-faq.md"
+  },
+  {
+   "id": "ut-serving-16-to-18",
+   "title": "Serving 16 to 18 Year Old Students in Adult Education Programs (2025)",
+   "doc_type": "policy",
+   "path": "policies/utah/ut-serving-16-to-18.md"
+  },
+  {
    "id": "wa-sbctc-policy-4-50",
    "title": "SBCTC Policy Manual 4.50 to 4.50.30: 4.50 Basic Education for Adults; 4.50.10 Certificate of High School Equivalency (HSE); 4.50.20 High school completion; 4.50.30 College issued high school diploma",
    "doc_type": "policy",
@@ -1923,6 +2109,78 @@
    "title": "Wisconsin Integrated Education & Training Development Guide",
    "doc_type": "policy",
    "path": "policies/wisconsin/wi-wtcs-iet-development-guide.md"
+  },
+  {
+   "id": "wy-ae-enrolling-page",
+   "title": "Enrolling In a Class (Wyoming Community College Commission)",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-ae-enrolling-page.md"
+  },
+  {
+   "id": "wy-ae-experience-page",
+   "title": "The Adult Education Experience (Wyoming Community College Commission)",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-ae-experience-page.md"
+  },
+  {
+   "id": "wy-ae-standards-page",
+   "title": "Adult Education Standards for Success (Wyoming Community College Commission)",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-ae-standards-page.md"
+  },
+  {
+   "id": "wy-hsec-page",
+   "title": "High School Equivalency (HSEC) in Wyoming (Wyoming Community College Commission)",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-hsec-page.md"
+  },
+  {
+   "id": "wy-policy-career-services",
+   "title": "Policy #03092020: Career Services Course/Training Services",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-career-services.md"
+  },
+  {
+   "id": "wy-policy-collecting-ssn",
+   "title": "Policy #11162020: Collecting Social Security Numbers",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-collecting-ssn.md"
+  },
+  {
+   "id": "wy-policy-contextualized-instruction",
+   "title": "Policy #10282020: Contextualized Instruction",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-contextualized-instruction.md"
+  },
+  {
+   "id": "wy-policy-credential-attainment",
+   "title": "Policy #09302020: Credential Attainment",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-credential-attainment.md"
+  },
+  {
+   "id": "wy-policy-data-validation",
+   "title": "Policy #08142020: Data Validation",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-data-validation.md"
+  },
+  {
+   "id": "wy-policy-eligible-participants",
+   "title": "Eligible Participants in Adult Education (17 April 2019)",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-eligible-participants.md"
+  },
+  {
+   "id": "wy-policy-essential-components-reading",
+   "title": "Policy #05012020: Essential Components of Reading",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-essential-components-reading.md"
+  },
+  {
+   "id": "wy-policy-prwora-lawful-presence",
+   "title": "Policy #07102026: PRWORA Verification of Legal Status (10 July 2026)",
+   "doc_type": "policy",
+   "path": "policies/wyoming/wy-policy-prwora-lawful-presence.md"
   },
   {
    "id": "al-accs-ae-assessment-policy-py26-27",
@@ -2687,6 +2945,42 @@
    "path": "procedures/mississippi/ms-oae-program-guidelines-2026-27.md"
   },
   {
+   "id": "mt-dli-assessment-standards-2025-26",
+   "title": "Assessment Standards and Guidelines 2025-2026",
+   "doc_type": "procedure",
+   "path": "procedures/montana/mt-dli-assessment-standards-2025-26.md"
+  },
+  {
+   "id": "mt-opi-hiset-ged-comparison",
+   "title": "HiSET/GED Comparison",
+   "doc_type": "procedure",
+   "path": "procedures/montana/mt-opi-hiset-ged-comparison.md"
+  },
+  {
+   "id": "mt-opi-hse-handbook-2026-27",
+   "title": "High School Equivalency Program Handbook, Montana Policies and Procedures 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/montana/mt-opi-hse-handbook-2026-27.md"
+  },
+  {
+   "id": "mt-opi-hse-options-guidelines-2026-27",
+   "title": "High School Equivalency Program Handbook, Montana Options Guidelines 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/montana/mt-opi-hse-options-guidelines-2026-27.md"
+  },
+  {
+   "id": "mt-opi-hse-test-center-establishment",
+   "title": "Establish a Public GED or HiSET Testing Center in Montana",
+   "doc_type": "procedure",
+   "path": "procedures/montana/mt-opi-hse-test-center-establishment.md"
+  },
+  {
+   "id": "mt-opi-options-program-description",
+   "title": "What the Montana HiSET Option Program is and is not",
+   "doc_type": "procedure",
+   "path": "procedures/montana/mt-opi-options-program-description.md"
+  },
+  {
    "id": "ne-nde-youve-passed-all-the-tests",
    "title": "You’ve Passed All the Tests!",
    "doc_type": "procedure",
@@ -3065,6 +3359,18 @@
    "path": "procedures/pennsylvania/pa-pde-monitoring-tool.md"
   },
   {
+   "id": "sd-doe-ordering-duplicate-after-2014",
+   "title": "Ordering Duplicate GED Transcripts and Diplomas (credential earned after 2014)",
+   "doc_type": "procedure",
+   "path": "procedures/south-dakota/sd-doe-ordering-duplicate-after-2014.md"
+  },
+  {
+   "id": "sd-doe-ordering-duplicate-before-2014",
+   "title": "Ordering Duplicate GED Transcripts and Diplomas (credential earned before 2014)",
+   "doc_type": "procedure",
+   "path": "procedures/south-dakota/sd-doe-ordering-duplicate-before-2014.md"
+  },
+  {
    "id": "tn-ae-hiset-ged-eligibility",
    "title": "HiSET and GED Eligibility Requirements",
    "doc_type": "procedure",
@@ -3153,6 +3459,24 @@
    "title": "Adult Education and Literacy Testing Guide",
    "doc_type": "procedure",
    "path": "procedures/texas/tx-twc-ael-testing-guide.md"
+  },
+  {
+   "id": "ut-allowable-expenditures-guide",
+   "title": "Adult Education Allowable Expenditures Program Guide (Utah State Board of Education)",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-allowable-expenditures-guide.md"
+  },
+  {
+   "id": "ut-guide-recent-changes-2025",
+   "title": "Policies and Procedures Guide's Attending Document of Recent Changes (old version May 2024, new version June 2025)",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-guide-recent-changes-2025.md"
+  },
+  {
+   "id": "ut-policies-procedures-guide-2025",
+   "title": "Utah Adult Education Policies and Procedures: A Utah State Board of Education Technical Assistance Guide (June 2025)",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-policies-procedures-guide-2025.md"
   },
   {
    "id": "vt-aoe-adp-pilot-policy-manual",
@@ -3279,6 +3603,96 @@
    "title": "Tests Determined To Be Suitable for Use in the National Reporting System for Adult Education: Approval Periods and Sunset Dates",
    "doc_type": "procedure",
    "path": "procedures/wisconsin/wi-wtcs-nrs-test-approval-periods.md"
+  },
+  {
+   "id": "wy-handbook-ch02",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 2: WIOA and Adult Education",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch02.md"
+  },
+  {
+   "id": "wy-handbook-ch03",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 3: The Career Based System for Adult Education",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch03.md"
+  },
+  {
+   "id": "wy-handbook-ch04",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 4: Partnerships",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch04.md"
+  },
+  {
+   "id": "wy-handbook-ch05",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 5: Program Quality, Performance & Accountability",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch05.md"
+  },
+  {
+   "id": "wy-handbook-ch06",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 6: Data, Data, Data",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch06.md"
+  },
+  {
+   "id": "wy-handbook-ch07",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 7: The AE Instructor & Professional Development",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch07.md"
+  },
+  {
+   "id": "wy-handbook-ch08",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 8: The AE Classroom",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch08.md"
+  },
+  {
+   "id": "wy-handbook-ch09",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 9: Research & Evidence Based Instructional Practices for the AE Classroom",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch09.md"
+  },
+  {
+   "id": "wy-handbook-ch10",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 10: Monitoring & Evaluations",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch10.md"
+  },
+  {
+   "id": "wy-handbook-ch11",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 11: Reporting & the NRS Tables",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch11.md"
+  },
+  {
+   "id": "wy-handbook-ch12",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 12: Fiscal",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch12.md"
+  },
+  {
+   "id": "wy-handbook-ch13",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 13: Policies for Adult Education Programs in Wyoming",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch13.md"
+  },
+  {
+   "id": "wy-handbook-ch15",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 15: Forms & Processes for AE Programs in Wyoming",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch15.md"
+  },
+  {
+   "id": "wy-handbook-ch16",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Chapter 16: Miscellaneous",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-ch16.md"
+  },
+  {
+   "id": "wy-handbook-toc",
+   "title": "Program Administrative Handbook for Local Directors, Adult Education Wyoming: Table of Contents (Chapter One: Introduction & Roles, pages 1-205, and the other chapters)",
+   "doc_type": "procedure",
+   "path": "procedures/wyoming/wy-handbook-toc.md"
   },
   {
    "id": "al-title-ii-plan-a",
@@ -4667,6 +5081,72 @@
    "path": "title-ii-plans/missouri/mo-title-ii-plan-indicators.md"
   },
   {
+   "id": "mt-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-a.md"
+  },
+  {
+   "id": "mt-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-b.md"
+  },
+  {
+   "id": "mt-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "mt-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "mt-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-c.md"
+  },
+  {
+   "id": "mt-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-d.md"
+  },
+  {
+   "id": "mt-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-e1.md"
+  },
+  {
+   "id": "mt-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-e2.md"
+  },
+  {
+   "id": "mt-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-f.md"
+  },
+  {
+   "id": "mt-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-forms.md"
+  },
+  {
+   "id": "mt-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/montana/mt-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ne-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -5063,6 +5543,72 @@
    "path": "title-ii-plans/north-carolina/nc-title-ii-plan-indicators.md"
   },
   {
+   "id": "nd-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-a.md"
+  },
+  {
+   "id": "nd-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-b.md"
+  },
+  {
+   "id": "nd-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "nd-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "nd-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-c.md"
+  },
+  {
+   "id": "nd-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-d.md"
+  },
+  {
+   "id": "nd-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-e1.md"
+  },
+  {
+   "id": "nd-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-e2.md"
+  },
+  {
+   "id": "nd-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-f.md"
+  },
+  {
+   "id": "nd-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-forms.md"
+  },
+  {
+   "id": "nd-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/north-dakota/nd-title-ii-plan-indicators.md"
+  },
+  {
    "id": "oh-title-ii-plan-a",
    "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
    "doc_type": "title_ii_plan",
@@ -5393,6 +5939,72 @@
    "path": "title-ii-plans/south-carolina/sc-title-ii-plan-indicators.md"
   },
   {
+   "id": "sd-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-a.md"
+  },
+  {
+   "id": "sd-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-b.md"
+  },
+  {
+   "id": "sd-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "sd-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "sd-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-c.md"
+  },
+  {
+   "id": "sd-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-d.md"
+  },
+  {
+   "id": "sd-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-e1.md"
+  },
+  {
+   "id": "sd-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-e2.md"
+  },
+  {
+   "id": "sd-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-f.md"
+  },
+  {
+   "id": "sd-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-forms.md"
+  },
+  {
+   "id": "sd-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/south-dakota/sd-title-ii-plan-indicators.md"
+  },
+  {
    "id": "tn-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -5523,6 +6135,72 @@
    "title": "Adult Education and Literacy Program Performance Indicators",
    "doc_type": "title_ii_plan",
    "path": "title-ii-plans/texas/tx-title-ii-plan-indicators.md"
+  },
+  {
+   "id": "ut-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-a.md"
+  },
+  {
+   "id": "ut-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-b.md"
+  },
+  {
+   "id": "ut-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "ut-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "ut-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-c.md"
+  },
+  {
+   "id": "ut-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-d.md"
+  },
+  {
+   "id": "ut-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-e1.md"
+  },
+  {
+   "id": "ut-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-e2.md"
+  },
+  {
+   "id": "ut-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-f.md"
+  },
+  {
+   "id": "ut-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-forms.md"
+  },
+  {
+   "id": "ut-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/utah/ut-title-ii-plan-indicators.md"
   },
   {
    "id": "vt-title-ii-plan-a",
@@ -5789,6 +6467,72 @@
    "path": "title-ii-plans/wisconsin/wi-title-ii-plan-indicators.md"
   },
   {
+   "id": "wy-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-a.md"
+  },
+  {
+   "id": "wy-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-b.md"
+  },
+  {
+   "id": "wy-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "wy-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "wy-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-c.md"
+  },
+  {
+   "id": "wy-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-d.md"
+  },
+  {
+   "id": "wy-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-e1.md"
+  },
+  {
+   "id": "wy-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-e2.md"
+  },
+  {
+   "id": "wy-title-ii-plan-f",
+   "title": "f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-f.md"
+  },
+  {
+   "id": "wy-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provision Act Section 427 Assurance",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-forms.md"
+  },
+  {
+   "id": "wy-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/wyoming/wy-title-ii-plan-indicators.md"
+  },
+  {
    "id": "al-accs-ae-rfp-guidelines-fy2024-28",
    "title": "Guidelines and General Instructions for the Adult Education Request for Funding Proposal (RFP), FY 2024-FY 2028",
    "doc_type": "grant_competition",
@@ -5913,6 +6657,18 @@
    "title": "FY2027: High School Equivalency",
    "doc_type": "grant_competition",
    "path": "grant-competitions/massachusetts/ma-fy27-0850-hse.md"
+  },
+  {
+   "id": "mt-dli-title-ii-nofo-2026",
+   "title": "Competitive Notice of Funding Opportunity to deliver Title II - Adult Education & Family Literacy Act Services",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/montana/mt-dli-title-ii-nofo-2026.md"
+  },
+  {
+   "id": "mt-dli-title-ii-nofo-rerelease-2026",
+   "title": "Competitive Notice of Funding Opportunity to deliver Title II - Adult Education & Family Literacy Act Services (re-release)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/montana/mt-dli-title-ii-nofo-rerelease-2026.md"
   },
   {
    "id": "nj-njdol-ngo-fy26-questions-answers",
@@ -6071,6 +6827,48 @@
    "path": "grant-competitions/pennsylvania/pa-pde-grant-tutoring-rga.md"
   },
   {
+   "id": "sd-rfp-26rfp19640-responses",
+   "title": "Responses to Written Inquiries for RFP 26RFP19640 (16 April 2026)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/south-dakota/sd-rfp-26rfp19640-responses.md"
+  },
+  {
+   "id": "sd-rfp-26rfp19640-rubric",
+   "title": "Application Rubric for RFP 26RFP19640, Provision of Adult Education and Literacy Services in South Dakota",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/south-dakota/sd-rfp-26rfp19640-rubric.md"
+  },
+  {
+   "id": "sd-rfp-26rfp19640",
+   "title": "Request for Proposal 26RFP19640, Provision of Adult Education and Literacy Services in South Dakota (WIOA Title II, 2026)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/south-dakota/sd-rfp-26rfp19640.md"
+  },
+  {
+   "id": "ut-ae-competition-page",
+   "title": "AEFLA/WIOA Competition (Utah State Board of Education)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/utah/ut-ae-competition-page.md"
+  },
+  {
+   "id": "ut-competition-faq-2026",
+   "title": "2026 AEFLA/WIOA Competition: Frequently Asked Questions (Utah State Board of Education)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/utah/ut-competition-faq-2026.md"
+  },
+  {
+   "id": "ut-competition-question6-2026",
+   "title": "Clarification: Supplemental Data Scoring and Template for Demonstrated Effectiveness (2026 WIOA/AEFLA Competition)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/utah/ut-competition-question6-2026.md"
+  },
+  {
+   "id": "ut-competition-technical-assistance-guide-2026",
+   "title": "Completing the Demonstrated Effectiveness Application to Determine Program Eligibility to Apply for Federal AEFLA Funds: A Technical Assistance Guide for Local Programs (2026)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/utah/ut-competition-technical-assistance-guide-2026.md"
+  },
+  {
    "id": "wi-wtcs-aefla-application-guide-fy2027-28",
    "title": "FY2027-2028 AEFLA Grant Continuation Instruction Guide",
    "doc_type": "grant_competition",
@@ -6099,6 +6897,12 @@
    "title": "Grant Guidelines: Adult Education and Family Literacy Act, July 1, 2025 - June 30, 2029",
    "doc_type": "grant_competition",
    "path": "grant-competitions/wisconsin/wi-wtcs-aefla-grant-guidelines-2026-29.md"
+  },
+  {
+   "id": "wy-scoring-ae-competitive-grants",
+   "title": "Policy #032020R: Scoring Adult Education Competitive Grants (27 November 2023)",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/wyoming/wy-scoring-ae-competitive-grants.md"
   }
  ],
  "edges": []

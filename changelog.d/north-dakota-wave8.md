@@ -1,0 +1,3 @@
+type: Added
+
+North Dakota: the seed list (`_meta/sources/north-dakota.yml`: 18 entries, 13 documents, 2 stubs, 3 watched pages, and a `left_out` list that records every fetched address), the 11 Title II items of the 2026-2027 (Mod) unified plan (15 nodes, the forms merged), North Dakota Century Code chapter 15.1-26 (Adult Education) and Administrative Code chapter 67-17-01 (Adult Education Programs). The Department of Public Instruction's website prints a noncommercial-use notice, so its Road to Success manual and GED testing page are stubs with the words quoted and nothing from that host is held. `src/states/north-dakota.py` is new (`docs/research/north-dakota-adult-education-and-sources.md`).
