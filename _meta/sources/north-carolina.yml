@@ -1,0 +1,585 @@
+# North Carolina seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 4, 2026-12-15 UTC): the plan is the newest the portal's home page maps for North Carolina (PYs 2024-2027, plan node 452061); the plan page printed the Title II node addresses. The System Office's home
+# page and the numbered memo were the brief's starting addresses; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order); slice (two rules cut from the one PDF of the whole Code).
+sources:
+- id: nc-title-ii-plan-b5b-i
+  url: https://wioaplans.dol.gov/node/468881
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: 'The NC Community College System (NCCCS), College and Career Readiness (CCR) office will allocate AEFLA funds for multiyear
+    awards for four years with a re-application process for continued funding in year two, three, and four for grantees. The NCCCS,
+    CCR office will compete for funds separately for sections 231, 225, and 243. NCCCS office has a formal Request for Proposal (RFP)
+    process that ensures all eligible providers have direct and equitable access to apply for grant and contract (section 231(c)(1)
+    of WIOA 34 CFR. All three applications will use the same review process. The RFP process includes screening for program’s demonstrated
+    effectiveness and past effectiveness. Additionally, the RFP includes a process for Local Workforce Development Boards to determine
+    whether programs are consistent with the approved local workforce development plan (section 107(d)(11)(B)(i)(I) of WIOA and 34 CFR.
+    An eligible provider must demonstrate past effectiveness by providing performance data on its record in improving the skills of
+    eligible individuals who are basic skills deficient in the content domains of reading, mathematics, and English language acquisition.
+    An eligible provider must also provide information regarding its outcomes for participants related to employment, attainment of
+    secondary school diploma or its recognized equivalent, and transition to postsecondary education and training, per federal regulations
+    34 CFR 463.24. An eligible provider must demonstrate past effectiveness in two ways:'
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition. North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-b5b-ii
+  url: https://wioaplans.dol.gov/node/469166
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: 'The NCCCS will require all eligible providers’ use the same application process for sections 231, 225, and 243. All three
+    programs will use the same grant application and process. The RFP process standardizes the announcement of requests for proposal
+    (RFP), application and review process so that the same process is used for all eligible providers. Funds will be allocated through
+    a competitive Request for Proposal (RFP) to eligible providers who may be the following but not limited to:'
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+    North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-a
+  url: https://wioaplans.dol.gov/node/490256
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item a
+  title: The state of North Carolina adopted the North Carolina Community College System College and Career Readiness Adult Education
+    Standards in 2010. In April 2013, when the Office of Career, Technical, and Adult Education (OCTAE) introduced the College and Career
+    Readiness Standards for Adult Education, the NCCCS College and Career Readiness Adult Education Standards were reviewed and aligned
+    to reflect the new OCTAE standards. At that time, the standards were renamed, “The NCCC Adult Education Content Standards” (NCCCAECS).
+    NC requires that all adult education instruction be aligned to the NCCC Adult Education Content Standards. NC requires that English
+    language instruction be aligned to the OCTAE English Language Proficiency Standards for Adult Education (ELPS). The ELPS outline
+    language demands across academic areas that must be developed for success in postsecondary and occupational training.
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a). North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-b
+  url: https://wioaplans.dol.gov/node/490541
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item b
+  title: 'The North Carolina Community College System Office''s College and Career Readiness Department will run all competitions (231,
+    225, and 243), in accordance with 34 CFR 463 subpart C. Requests for Proposals (RFP) for the following sections will be released
+    on a 4-year grant cycle: Adult Education and Family Literacy (231), Integrated English Literacy and Civics Education (243), and
+    Corrections and Other Institutionalized Individuals (225). The current awards were competed in the 2021-2025 release. The next competition
+    for funds will be released in Spring 2025 for the 2025-2029 grant cycle.'
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b). North Carolina's
+    is a Unified State Plan.
+- id: nc-title-ii-plan-c
+  url: https://wioaplans.dol.gov/node/490826
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item c
+  title: The North Carolina Community College System Office’s College and Career Readiness Department (CCR) releases Requests for Proposals
+    (RFP) for Section 225 Corrections and Other Institutionalized Individuals using the same timeline and guidelines as Section 231
+    and Section 243. The current awards were competed in the 2021-2025 grant cycle. The next competition for all sections will be released
+    in Spring 2025 for the 2025-2029 grant cycle.
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - corrections
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c). North
+    Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-d
+  url: https://wioaplans.dol.gov/node/491111
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item d
+  title: Describe how the eligible agency will, using the considerations specified in section 231(e) of WIOA and in accordance with
+    34 CFR 463 subpart C, fund eligible providers to establish or operate Integrated English Literacy and Civics Education (IELCE) programs
+    under section 243 of WIOA. Describe how adult English language learners, including professionals with degrees and credentials in
+    their native countries, are served in IELCE programs.
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - english-language
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d). North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-e1
+  url: https://wioaplans.dol.gov/node/491396
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.1
+  title: 'The North Carolina Community College’s College and Career Readiness program (CCR) will use state leadership funds to carry
+    out the following required state leadership activities under section 223 of WIOA:'
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1). North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-e2
+  url: https://wioaplans.dol.gov/node/491681
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item e.2
+  title: College and Career Readiness (CCR) will use funds to carry out permissible state leaderships activities to support statewide
+    initiatives to promote the purpose of this title to include the development and implementation of technology applications, translation
+    technology, and distance education, including professional development to support the use of instructional technology.
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2). North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-f
+  url: https://wioaplans.dol.gov/node/491966
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, item f
+  title: North Carolina will use the following strategies to assess the quality of providers and programs.
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f). North Carolina's is a Unified State Plan.
+- id: nc-title-ii-plan-forms
+  url: https://wioaplans.dol.gov/node/492251
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492536
+  - https://wioaplans.dol.gov/node/492821
+  - https://wioaplans.dol.gov/node/493106
+  - https://wioaplans.dol.gov/node/578711
+  - https://wioaplans.dol.gov/node/578996
+  - https://wioaplans.dol.gov/node/579281
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492251, 492536, 492821, 493106, 578711, 578996 and 579281. North Carolina''s is a Unified State Plan.'
+- id: nc-title-ii-plan-indicators
+  url: https://wioaplans.dol.gov/node/493391
+  format: html
+  citation: North Carolina WIOA Unified State Plan PYs 2024-2027, Title II, performance indicators
+  title: Performance indicators table
+  identity_text: North Carolina PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. North Carolina's is a Unified
+    State Plan.
+- id: nc-sbccc-1d-200
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/ENTIRE-CODE-01NOV26-2.pdf
+  format: pdf
+  citation: State Board of Community Colleges Code, 1D SBCCC subchapter 200 (Basic Skills)
+  title: State Board of Community Colleges Code, Title 1 Chapter D, Subchapter 200, Basic Skills
+  identity_text: 1D SBCCC 200.99 Drivers' Eligibility Certificate
+  doc_type: rule
+  jurisdiction: north-carolina
+  issuing_body: North Carolina State Board of Community Colleges
+  tags:
+  - governance
+  - learner-eligibility
+  - hse
+  - adult-diploma
+  - youth-16-17
+  - providers
+  recheck: monthly
+  slice:
+    section_start: SUBCHAPTER 200. BASIC SKILLS
+    section_end_before: SUBCHAPTER 300. CONTINUING EDUCATION
+  why_relevant: 'The State Board''s rules for the basic skills program of the community colleges (the program Title II funds): definitions,
+    enrolment and eligibility, program classification, faculty, the basic skills plan, education services for minors, assessment, program
+    monitoring, basic skills plus and the driver''s eligibility certificate.'
+- id: nc-sbccc-1e-500
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/ENTIRE-CODE-01NOV26-2.pdf
+  format: pdf
+  citation: State Board of Community Colleges Code, 1E SBCCC subchapter 500 (Adult High School Equivalency Test Fees)
+  title: State Board of Community Colleges Code, Title 1 Chapter E, Subchapter 500, Adult High School Equivalency Test Fees
+  identity_text: 1E SBCCC 500.1 Adult High School Equivalency Test Fees
+  doc_type: rule
+  jurisdiction: north-carolina
+  issuing_body: North Carolina State Board of Community Colleges
+  tags:
+  - hse
+  - funding
+  - learner-eligibility
+  recheck: monthly
+  slice:
+    section_start: SUBCHAPTER 500. ADULT HIGH SCHOOL EQUIVALENCY
+    section_end_before: SUBCHAPTER 600. SELF-SUPPORTING COURSE SECTIONS
+  why_relevant: The State Board's rule on the uniform fee a student pays for an adult high school equivalency test given at a community
+    college, and how colleges deposit it.
+- id: nc-aefla-providers-guide
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/10/2026-27-North-Carolina-AEFLA-Providers-Guide.docx
+  format: docx
+  citation: North Carolina Community College System (System Office), 2026-2027 Adult Education Providers' Guide (October 2026)
+  title: 2026-2027 Adult Education Providers' Guide
+  identity_text: 2026–2027 Adult Education Providers’ Guide
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - governance
+  - providers
+  - funding
+  - accountability
+  - learner-eligibility
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The System Office''s guide to running a funded adult education program for 2026-27: WIOA overview, the program''s structure,
+    funding, the instructional programs, data and reporting, monitoring and the policies providers follow.'
+- id: nc-assessment-manual
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/08/2026-2027-Adult-Education-Assessment-Manual.pdf
+  format: pdf
+  citation: North Carolina Community College System (System Office), North Carolina Adult Education Assessment Manual 2026-2027
+  title: North Carolina Adult Education Assessment Manual 2026-2027
+  identity_text: North Carolina Adult Education Assessment Manual
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: quarterly
+  no_text_pages:
+  - 3
+  why_relevant: 'The state''s assessment policy for adult education: which NRS-approved assessments are used, pre-testing and post-testing,
+    placement and the reporting the federal measures rest on.'
+- id: nc-guidance-release-memo
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/10/2026-27-AEFLA-Guidance-Documents-Release-Memo.pdf
+  format: pdf
+  citation: North Carolina Community College System (System Office), memorandum of October 15, 2026, Updated Adult Education Guidance
+    Documents
+  title: 2026-27 AEFLA Guidance Documents Release Memo (October 15, 2026)
+  identity_text: Updated Adult Education Guidance Documents
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The System Office's memorandum that releases the revised 2026-27 guidance documents and the date they take effect.
+- id: nc-ahs-implementation-guide
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/06/2024-AHS-Implementation-Guide.pdf
+  format: pdf
+  citation: North Carolina Community College System (System Office), Adult High School Implementation Guide 2024
+  title: Adult High School Implementation Guide 2024
+  identity_text: ADULT HIGH SCHOOL IMPLEMENTATION GUIDE
+  doc_type: procedure
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - adult-diploma
+  - providers
+  - learner-eligibility
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The policies and procedures that govern an Adult High School program, the diploma issued with a local public school
+    unit.
+- id: nc-mphse-operating-guidelines
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/12/MPHSE-Diploma-Program-Operating-Guidelines_corrected-11.18.2026.docx
+  format: docx
+  citation: North Carolina Community College System (System Office), Multiple Pathways to High School Equivalency (MPHSE) Diploma Program
+    Operating Guidelines (September 2026)
+  title: Multiple Pathways to High School Equivalency (MPHSE) Diploma Program Operating Guidelines
+  identity_text: Multiple Pathways to High School Equivalency (MPHSE) Diploma Program Operating Guidelines
+  doc_type: procedure
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - hse
+  - adult-diploma
+  - providers
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: 'The operating guidelines for the alternative route to a high school equivalency diploma the State Board approved: eligible
+    students, content areas, credit determination and management documents.'
+- id: nc-transition-to-success-manual
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/06/Transition_Manual_Updated_2025.pdf
+  format: pdf
+  citation: North Carolina Community College System (System Office), Transition to Success Implementation Manual (updated 2025)
+  title: Transition to Success Implementation Manual
+  identity_text: Transition to Success Implementation Manual
+  doc_type: procedure
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - providers
+  - standards-instruction
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The manual for the Transition English and Math courses colleges offer through College and Career Readiness to prepare
+    students for curriculum and continuing education programs.
+- id: nc-federal-programs-monitoring-guide
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/Federal_Monitoring_Guide_2026_27_Numbered_Evidence-3.docx
+  format: docx
+  citation: North Carolina Community College System (System Office), Federal Programs Monitoring and Compliance Guide, Program Year
+    2026-27
+  title: Federal Programs Monitoring and Compliance Guide, Program Year 2026-27
+  identity_text: Federal Programs Monitoring and Compliance Guide
+  doc_type: procedure
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  tags:
+  - accountability
+  - providers
+  - governance
+  recheck: quarterly
+  why_relevant: 'The System Office''s guide to how it monitors federal programs, including Title II: the process, module structure,
+    documentation to submit and the interview questions that may be used.'
+- id: nc-iet-playbook-2026
+  url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/10/IET_Playbook_2026.pdf
+  format: pdf
+  citation: North Carolina Community College System (System Office), Integrated Education and Training (IET) Playbook 2026
+  title: Integrated Education and Training (IET) Playbook 2026
+  doc_type: procedure
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The file answered HTTP 200 (9,380,996 bytes, 41 pages). The shared PDF reader refuses it: the text layer has a character
+    no font maps (U+FFFD, a lost ligature, near ''The IET has curren''), and what it stands for is not proven. A reader gap in the shared
+    PDF reader (not edited, wave 4 rule). Lift: the shared reader maps the glyph, or the System publishes the Playbook as a Word file.'
+  tags:
+  - providers
+  - standards-instruction
+  - iet-career-pathways
+  recheck: quarterly
+  why_relevant: The System Office's playbook for Integrated Education and Training programs under Title II.
+- id: nc-page-title-ii
+  url: https://www.nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii/
+  format: html
+  citation: 'North Carolina Community College System (System Office), web page: Title II'
+  title: Title II
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The page answered HTTP 200 but the System''s site puts the body of each accordion on the page only in a block of JSON
+    embedded in the page''s bytes and draws it in the browser, so the page''s rendered text leaves the accordion bodies out; mirroring
+    it would hold part of the page without saying so. No reader exists for the embedded block in this corpus. Lift: the shared reader
+    (or a corpus-toolkit reader) reads the embedded accordion bodies, or the System publishes the page''s content as a file. A reader
+    gap, issue text for corpus 1 is in the build report.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: 'The System Office''s WIOA Title II page: the program''s connection to WIOA, state leadership funds, the NCWorks Commission,
+    and the 2025-2029 providers and instructional program areas.'
+- id: nc-page-providers-hub
+  url: https://www.nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii-providershub
+  format: html
+  citation: 'North Carolina Community College System (System Office), web page: Title II Providers'' Hub'
+  title: Title II Providers' Hub
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The page answered HTTP 200 but the System''s site puts the body of each accordion on the page only in a block of JSON
+    embedded in the page''s bytes and draws it in the browser, so the page''s rendered text leaves the accordion bodies out; mirroring
+    it would hold part of the page without saying so. No reader exists for the embedded block in this corpus. Lift: the shared reader
+    (or a corpus-toolkit reader) reads the embedded accordion bodies, or the System publishes the page''s content as a file. A reader
+    gap, issue text for corpus 1 is in the build report.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The hub page that lists the guides, grant management resources (budget documents, compliance, infrastructure funding
+    agreements, requests for reimbursement) and instructional program resources providers use; the guides it links are held.
+- id: nc-page-adult-secondary-education
+  url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/finishing-hs
+  format: html
+  citation: 'North Carolina Community College System (System Office), web page: Adult Secondary Education'
+  title: Adult Secondary Education
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The page answered HTTP 200 but the System''s site puts the body of each accordion on the page only in a block of JSON
+    embedded in the page''s bytes and draws it in the browser, so the page''s rendered text leaves the accordion bodies out; mirroring
+    it would hold part of the page without saying so. No reader exists for the embedded block in this corpus. Lift: the shared reader
+    (or a corpus-toolkit reader) reads the embedded accordion bodies, or the System publishes the page''s content as a file. A reader
+    gap, issue text for corpus 1 is in the build report.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The page on the Adult High School program and the High School Equivalency program, including that students 16-17 must
+    request drop-release paperwork to test.
+- id: nc-page-performance-accountability
+  url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii-performance
+  format: html
+  citation: 'North Carolina Community College System (System Office), web page: Title II Performance and Accountability'
+  title: Title II Performance and Accountability
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The page answered HTTP 200 but the System''s site puts the body of each accordion on the page only in a block of JSON
+    embedded in the page''s bytes and draws it in the browser, so the page''s rendered text leaves the accordion bodies out; mirroring
+    it would hold part of the page without saying so. No reader exists for the embedded block in this corpus. Lift: the shared reader
+    (or a corpus-toolkit reader) reads the embedded accordion bodies, or the System publishes the page''s content as a file. A reader
+    gap, issue text for corpus 1 is in the build report.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The page on performance data, assessment and measurable skill gains, including the state's post-testing goal.
+- id: nc-page-professional-development
+  url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii-pd
+  format: html
+  citation: 'North Carolina Community College System (System Office), web page: Title II Professional Development'
+  title: Title II Professional Development
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The page answered HTTP 200 but the System''s site puts the body of each accordion on the page only in a block of JSON
+    embedded in the page''s bytes and draws it in the browser, so the page''s rendered text leaves the accordion bodies out; mirroring
+    it would hold part of the page without saying so. No reader exists for the embedded block in this corpus. Lift: the shared reader
+    (or a corpus-toolkit reader) reads the embedded accordion bodies, or the System publishes the page''s content as a file. A reader
+    gap, issue text for corpus 1 is in the build report.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The page on professional development for Title II staff.
+- id: nc-page-federal-programs-monitoring
+  url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/federal-programs-monitoring
+  format: html
+  citation: 'North Carolina Community College System (System Office), web page: Federal Programs Monitoring'
+  title: Federal Programs Monitoring
+  doc_type: policy
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office)
+  stub: true
+  stub_reason: 'The page answered HTTP 200 but the System''s site puts the body of each accordion on the page only in a block of JSON
+    embedded in the page''s bytes and draws it in the browser, so the page''s rendered text leaves the accordion bodies out; mirroring
+    it would hold part of the page without saying so. No reader exists for the embedded block in this corpus. Lift: the shared reader
+    (or a corpus-toolkit reader) reads the embedded accordion bodies, or the System publishes the page''s content as a file. A reader
+    gap, issue text for corpus 1 is in the build report.'
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: The page on federal programs monitoring that links the Monitoring and Compliance Guide (held).
+- id: watch-nc-plan-page
+  url: https://wioaplans.dol.gov/node/452061
+  format: html
+  citation: North Carolina 2024 plan page on the DOL State Plan Portal
+  title: North Carolina PYs 2024-2027 Unified Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: north-carolina
+  issuing_body: North Carolina Community College System (System Office) (the eligible agency); published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (17) held as 11 documents.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for North Carolina is PYs 2024-2027, a Unified Plan (plan node 452061; the portal
+    maps 2016, 2018, 2020, 2022 and 2024 for North Carolina, the 2026 plan is not there for this state), so the cycle each document
+    records is "PYs 2024-2027". The plan page printed 17 Title II nodes (none was computed): b5b-i (468881) and b5b-ii (469166), items
+    a, b, c, d, e1, e2, f (490256, 490541, 490826, 491111, 491396, 491681, 491966) and the performance indicators (493391) one document
+    each, and the seven nodes of the forms (492251 certifications, 492536 assurances, 492821 authorizing or certifying representative,
+    and the four questions of the Section 427 statement, 493106, 578711, 578996, 579281) merged into nc-title-ii-plan-forms. North Carolina''s
+    plan has no separate compliance pointer node. The portal''s home page https://wioaplans.dol.gov/ (HTTP 200) was requested once for
+    the five states of wave 4 (the Georgia seed records it) and the plan page https://wioaplans.dol.gov/node/452061 once.'
+- text: 'Hosts and requests (North Carolina), all HTTP 200: wioaplans.dol.gov 18 (the plan page and 17 nodes), www.nccommunitycolleges.edu
+    6 (home page, numbered memo CC25-080 page, Academics page, State Board Code page, Title II page, Providers'' Hub), nccommunitycolleges.edu
+    4 (adult secondary education, performance and accountability, professional development and federal programs monitoring pages), wordpress.nccommunitycolleges.edu
+    10 (the Code, the numbered memo''s PDF and the eight guides the Providers'' Hub and monitoring page link). No host refused a request
+    and none printed a notice against copying; the site''s footer prints addresses and links (privacy policy, accessibility statement)
+    only.'
+- text: 'Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: none held. The System''s pages cite G.S. Chapter 115D and 20 U.S.C. in passing and the Code''s history
+    notes cite G.S. 115D-5 and 115D-39; the General Assembly''s host was not requested (no fetched page links a chapter by address)
+    and no statute is adult education by title: Chapter 115D (Community Colleges) is the system''s whole statute.'
+- text: 'Class (c), rules: held, the State Board of Community Colleges Code subchapters 1D SBCCC 200 (Basic Skills) and 1E SBCCC 500
+    (Adult High School Equivalency Test Fees), cut by section range from the System''s one PDF of the whole Code (https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/11/ENTIRE-CODE-01NOV26-2.pdf,
+    546 pages, printed on the State Board Code page). 1D SBCCC 200.1 to 200.99 and 1E SBCCC 500.1 are the Code''s adult education rules
+    by title. Not held: 1A SBCCC subchapter 400 (appeal process for award of the Title II competitive grants of fiscal years 2018 to
+    2021), which the Code prints as REPEALED eff. May 1, 2025; 1D SBCCC 300.96 (Continuing Education Program Management) and 1D SBCCC
+    400.99 (Career and College Promise), whose subject is continuing education and dual enrolment, not adult education; the rest of
+    the Code (curriculum, personnel, finance, facilities). Numbered memo CC25-080 (page https://www.nccommunitycolleges.edu/about-us/numbered-memos/cc25-080-amendment-of-1d-sbccc-200-99-drivers-eligibility-certificate/
+    and its PDF https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2025/10/CC25-080-Amendment-of-1D-SBCCC-200.99-Drivers-Eligibility-Certificate.pdf,
+    both HTTP 200) announces the October 17, 2025 amendment of 1D SBCCC 200.99 effective November 1, 2025 and attaches the rule; the
+    amended rule is held in the Code, so the memo (a notice of a change already in the held text) is left out under G3. The Code''s
+    PDF prints no edition or date of its own; the file name carries 01NOV26. The administrative rules of the Office of Administrative
+    Hearings (NC Administrative Code) were not requested: the community colleges'' rules are the State Board''s Code.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: held, the 2026-2027 Adult Education Providers'' Guide (Word),
+    the 2026-2027 Assessment Manual (PDF; its page 3 is blank), the memorandum releasing the 2026-27 guidance documents, the Adult High
+    School Implementation Guide 2024, the MPHSE Operating Guidelines (Word), the Transition to Success Implementation Manual and the
+    Federal Programs Monitoring and Compliance Guide (Word). Stubs: the IET Playbook (a reader gap in the shared PDF reader, see the
+    entry) and six pages of the System''s site (an accordion reader gap, see the entries), the Title II page, the Providers'' Hub, Adult
+    Secondary Education, Performance and Accountability, Professional Development and Federal Programs Monitoring. Left out: the System''s
+    home page, its Academics page (https://www.nccommunitycolleges.edu/college-faculty-staff/academics/, HTTP 200, a menu to program
+    areas) and the State Board Code page (https://www.nccommunitycolleges.edu/about-us/state-board/state-board-code/, HTTP 200, a link
+    to the Code PDF), all navigation. The Hub also names, without an address a fetched page printed as a file, the Grant Representatives
+    List, budget documents, the Negotiated Memorandum of Understanding, requests for reimbursement, XDBR reports, the Literacy Education
+    Information System form and the instructional program resources (content standards, Basic Skills Plus, corrections education, distance
+    education, ELA, IELCE, IET): the Hub''s page is a stub and its accordion bodies are not readable, so those are named here and not
+    requested. The Google spreadsheets the Adult Secondary Education page links (the HSE chief examiners and the provider contact list)
+    are contact lists, not instruments, and are on a host that is not an official one.'
+- text: 'Class (e), the Title II grant competition: not held. The 2025-2029 Title II providers are named on the Title II page (its accordion
+    is not readable, see the stub), and no fetched page prints the 2025-2029 request for proposals or its award notice by address; the
+    Code prints the appeal process for the 2018-2021 competition as repealed (above). Not in force and not held. Lift: the System prints
+    an address for the 2025-2029 request for proposals, or the owner supplies it.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item b (490541) shares runs of 9 and 8 words with its prompt, item c (490826) one of 15 words, item d (491111)
+    runs of 65, 32, 36, 44 and 37 words, the first Section 427 question (493106) one of 8 words, and the performance indicators (493391)
+    one of 8 words. Items a (490256) and f (491966), the other forms nodes and the nodes that print no prompt apart from the heading
+    (468881, 469166, 491396, 491681) share no run of 8 words. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects met: (1) the System''s pages keep the body of each accordion only in embedded JSON (six pages stubbed); (2)
+    the shared PDF reader refuses the IET Playbook for a character no font maps (U+FFFD); (3) Word files print table alt text run together
+    (corpus-toolkit #266), which the notes of the Word documents say. The Assessment Manual''s page 3 is blank and is listed in no_text_pages.'
+- text: 'Not requested: the federal law and regulation addresses (govinfo.gov, ecfr.gov, fsapartners.ed.gov, coabe.org), the Moodle
+    host of the monitoring trainings (learn.cord.org, a login page), the DiplomaSender, GED and HiSET test provider sites, and the community
+    colleges'' own sites.'
