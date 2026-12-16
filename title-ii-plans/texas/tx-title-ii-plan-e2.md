@@ -3,8 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: texas
 id: tx-title-ii-plan-e2
-title: 'The Commission may designate other activities of statewide significance that promote the purpose
-  of WIOA, including, but not limited to, the following:'
+title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities
+  under section 223 of WIOA, if applicable
 doc_type: title_ii_plan
 citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
 authority_level: ''
@@ -41,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# The Commission may designate other activities of statewide significance that promote the purpose of WIOA, including, but not limited to, the following: (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2)
+# e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2)
 
 ## At a glance
 

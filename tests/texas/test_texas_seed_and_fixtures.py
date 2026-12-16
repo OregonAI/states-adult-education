@@ -80,3 +80,14 @@ def test_no_word_file_of_texas_prints_a_tables_alt_text_so_no_note_about_it_is_n
     for snap in SNAP.glob("tx-*.docx"):
         xml = zipfile.ZipFile(snap).read("word/document.xml").decode("utf-8")
         assert not re.search(r'<w:tbl(?:Caption|Description) w:val="[^"]+"', xml), snap.name
+
+
+def test_each_plan_documents_title_is_the_heading_line_of_its_node_not_the_first_line_of_the_answer():
+    from src import title_ii_plan as t2
+    for e in seed()["sources"]:
+        if e["doc_type"] != "title_ii_plan" or e.get("watch_only") or e.get("bundle_urls"):
+            continue
+        raw = (SNAP / f"{e['id']}.html").read_bytes()
+        lines = t2.node_to_text(raw).splitlines()
+        heading = lines[2 if b'class="plan-mod-year"' in raw else 1]
+        assert e["title"] == heading, e["id"]

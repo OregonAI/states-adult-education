@@ -9,11 +9,7 @@ sources:
   url: https://wioaplans.dol.gov/node/600231
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
-  title: WIOA Title II §§211, 225, and 231, provide the methodology for awarding state grants for AEL activities and state how funds
-    are to be used for corrections. In accordance with the methodology and pursuant to Title 40, TAC §800.68, as outlined below, AEL
-    allocations are made available to each workforce area through a county-level allocation methodology. In November 2022, TWC revised
-    the language on the deobligation and reallocation of funds to provide greater flexibility to recapture unused funds and redistribute
-    funds to providers that are meeting or exceeding expenditure and performance benchmarks.
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -31,9 +27,9 @@ sources:
   url: https://wioaplans.dol.gov/node/600516
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
-  title: 'TWC’s AEL department will hold a full and open competition consistent with the standards of 2 CFR §200.319. All eligible applicants
-    will be granted direct and equitable access to apply and compete for grants and contracts. The following steps will be initiated
-    to ensure direct and equitable access:'
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -50,11 +46,7 @@ sources:
   url: https://wioaplans.dol.gov/node/614766
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
-  title: A standards-based approach helps students learn the most relevant skills, rather than allowing textbooks to dictate classroom
-    practice. Multiple standards and expectations are integrated in instructional activities to promote college and career readiness
-    and the development of a skilled workforce. The use of technology in the classroom prepares adult education students for the demands
-    of a digital work environment. State efforts support an ongoing commitment to ensure that content standards are relevant and meet
-    the needs of today’s students.
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -70,9 +62,7 @@ sources:
   url: https://wioaplans.dol.gov/node/615051
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
-  title: Texas state law establishes adult education as a department within TWC, and TWC serves as the administrative entity for AEL
-    programs (Title 4, Texas Labor Code, §315). Under the Workforce Innovation and Opportunity Act (WIOA), TWC is the eligible agency
-    with sole responsibility for administering and supervising policy for AEL activities in the state.
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -91,8 +81,7 @@ sources:
   url: https://wioaplans.dol.gov/node/615336
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
-  title: 'TWC’s AEL grant recipients use funds, as allowable, to provide educational programs for individuals in correctional institutions
-    and other institutionalized individuals. Academic programs include the following:'
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -108,14 +97,7 @@ sources:
   url: https://wioaplans.dol.gov/node/615621
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
-  title: 'Note: Due to OCTAE’s July 2022 review of TWC unpublished RFA, Texas made changes to the statewide AEL competition that was
-    published fall 2023. Until 2023, TWC required the implementation of IEL/CE programs into all of its statewide grants. TWC AEL believes
-    that by requiring applicants to be prepared and responsive to how they will leverage resources and coenroll ELLs across funding
-    streams, programs will be better able to support the vast number of internationally trained professionals in Texas. OCTAE’s interpretation
-    of WIOA federal statutory language on fair and equitable access requires applicants to be able to apply for funds separately. As
-    such, TWC AEL revised rule language to support a more robust and targeted approach to serving ELLs, especially internationally trained
-    professionals, based on applicants that demonstrated a need for funding instead of a county-level allocation methodology, as applied
-    to WIOA §231 funds and outlined in this combined state plan.'
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -131,9 +113,8 @@ sources:
   url: https://wioaplans.dol.gov/node/615906
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
-  title: TWC continues to use State Leadership funds to support activities that put the statewide system in a strategic position for
-    continuous improvement across program outcomes and for innovation in new directions related to full system integration with core
-    programs and postsecondary education and training.
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -149,8 +130,8 @@ sources:
   url: https://wioaplans.dol.gov/node/616191
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
-  title: 'The Commission may designate other activities of statewide significance that promote the purpose of WIOA, including, but not
-    limited to, the following:'
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -166,7 +147,7 @@ sources:
   url: https://wioaplans.dol.gov/node/616476
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
-  title: Ongoing Program Monitoring and Oversight
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas
@@ -206,7 +187,7 @@ sources:
   url: https://wioaplans.dol.gov/node/618186
   format: html
   citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
-  title: Performance indicators table
+  title: Adult Education and Literacy Program Performance Indicators
   identity_text: Texas PYs 2026-2027 (Mod)
   doc_type: title_ii_plan
   jurisdiction: texas

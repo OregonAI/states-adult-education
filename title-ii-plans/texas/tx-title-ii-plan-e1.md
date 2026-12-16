@@ -3,9 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: texas
 id: tx-title-ii-plan-e1
-title: TWC continues to use State Leadership funds to support activities that put the statewide system
-  in a strategic position for continuous improvement across program outcomes and for innovation in new
-  directions related to full system integration with core programs and postsecondary education and training.
+title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities
+  under section 223 of WIOA
 doc_type: title_ii_plan
 citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
 authority_level: ''
@@ -42,7 +41,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# TWC continues to use State Leadership funds to support activities that put the statewide system in a strategic position for continuous improvement across program outcomes and for innovation in new directions related to full system integration with core programs and postsecondary education and training. (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1)
+# e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1)
 
 ## At a glance
 

@@ -3,12 +3,8 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: texas
 id: tx-title-ii-plan-b5b-i
-title: WIOA Title II §§211, 225, and 231, provide the methodology for awarding state grants for AEL activities
-  and state how funds are to be used for corrections. In accordance with the methodology and pursuant
-  to Title 40, TAC §800.68, as outlined below, AEL allocations are made available to each workforce area
-  through a county-level allocation methodology. In November 2022, TWC revised the language on the deobligation
-  and reallocation of funds to provide greater flexibility to recapture unused funds and redistribute
-  funds to providers that are meeting or exceeding expenditure and performance benchmarks.
+title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title
+  II funds.
 doc_type: title_ii_plan
 citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
 authority_level: ''
@@ -46,7 +42,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# WIOA Title II §§211, 225, and 231, provide the methodology for awarding state grants for AEL activities and state how funds are to be used for corrections. In accordance with the methodology and pursuant to Title 40, TAC §800.68, as outlined below, AEL allocations are made available to each workforce area through a county-level allocation methodology. In November 2022, TWC revised the language on the deobligation and reallocation of funds to provide greater flexibility to recapture unused funds and redistribute funds to providers that are meeting or exceeding expenditure and performance benchmarks. (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i)
+# III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds. (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i)
 
 ## At a glance
 

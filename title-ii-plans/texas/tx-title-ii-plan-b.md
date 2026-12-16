@@ -3,10 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: texas
 id: tx-title-ii-plan-b
-title: Texas state law establishes adult education as a department within TWC, and TWC serves as the administrative
-  entity for AEL programs (Title 4, Texas Labor Code, §315). Under the Workforce Innovation and Opportunity
-  Act (WIOA), TWC is the eligible agency with sole responsibility for administering and supervising policy
-  for AEL activities in the state.
+title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
 doc_type: title_ii_plan
 citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
 authority_level: ''
@@ -46,7 +43,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Texas state law establishes adult education as a department within TWC, and TWC serves as the administrative entity for AEL programs (Title 4, Texas Labor Code, §315). Under the Workforce Innovation and Opportunity Act (WIOA), TWC is the eligible agency with sole responsibility for administering and supervising policy for AEL activities in the state. (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b)
+# b. Adult Education and Literacy Activities (Section 203 of WIOA) (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b)
 
 ## At a glance
 

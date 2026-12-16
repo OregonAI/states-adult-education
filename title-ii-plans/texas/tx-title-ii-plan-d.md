@@ -3,16 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: texas
 id: tx-title-ii-plan-d
-title: 'Note: Due to OCTAE’s July 2022 review of TWC unpublished RFA, Texas made changes to the statewide
-  AEL competition that was published fall 2023. Until 2023, TWC required the implementation of IEL/CE
-  programs into all of its statewide grants. TWC AEL believes that by requiring applicants to be prepared
-  and responsive to how they will leverage resources and coenroll ELLs across funding streams, programs
-  will be better able to support the vast number of internationally trained professionals in Texas. OCTAE’s
-  interpretation of WIOA federal statutory language on fair and equitable access requires applicants to
-  be able to apply for funds separately. As such, TWC AEL revised rule language to support a more robust
-  and targeted approach to serving ELLs, especially internationally trained professionals, based on applicants
-  that demonstrated a need for funding instead of a county-level allocation methodology, as applied to
-  WIOA §231 funds and outlined in this combined state plan.'
+title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
 doc_type: title_ii_plan
 citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
 authority_level: ''
@@ -49,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Note: Due to OCTAE’s July 2022 review of TWC unpublished RFA, Texas made changes to the statewide AEL competition that was published fall 2023. Until 2023, TWC required the implementation of IEL/CE programs into all of its statewide grants. TWC AEL believes that by requiring applicants to be prepared and responsive to how they will leverage resources and coenroll ELLs across funding streams, programs will be better able to support the vast number of internationally trained professionals in Texas. OCTAE’s interpretation of WIOA federal statutory language on fair and equitable access requires applicants to be able to apply for funds separately. As such, TWC AEL revised rule language to support a more robust and targeted approach to serving ELLs, especially internationally trained professionals, based on applicants that demonstrated a need for funding instead of a county-level allocation methodology, as applied to WIOA §231 funds and outlined in this combined state plan. (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d)
+# d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc)) (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d)
 
 ## At a glance
 

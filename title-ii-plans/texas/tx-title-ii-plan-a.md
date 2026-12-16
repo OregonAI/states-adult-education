@@ -3,12 +3,7 @@ schema_version: 1
 corpus: states-adult-education
 jurisdiction: texas
 id: tx-title-ii-plan-a
-title: A standards-based approach helps students learn the most relevant skills, rather than allowing
-  textbooks to dictate classroom practice. Multiple standards and expectations are integrated in instructional
-  activities to promote college and career readiness and the development of a skilled workforce. The use
-  of technology in the classroom prepares adult education students for the demands of a digital work environment.
-  State efforts support an ongoing commitment to ensure that content standards are relevant and meet the
-  needs of today’s students.
+title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
 doc_type: title_ii_plan
 citation: Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
 authority_level: ''
@@ -45,7 +40,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# A standards-based approach helps students learn the most relevant skills, rather than allowing textbooks to dictate classroom practice. Multiple standards and expectations are integrated in instructional activities to promote college and career readiness and the development of a skilled workforce. The use of technology in the classroom prepares adult education students for the demands of a digital work environment. State efforts support an ongoing commitment to ensure that content standards are relevant and meet the needs of today’s students. (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a)
+# a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I)) (Texas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a)
 
 ## At a glance
 
