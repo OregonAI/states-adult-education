@@ -6,22 +6,22 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| title_ii_plan | 253 |
-| procedure | 173 |
-| statute | 107 |
-| policy | 87 |
-| grant_competition | 42 |
-| rule | 34 |
+| title_ii_plan | 308 |
+| procedure | 200 |
+| statute | 117 |
+| policy | 117 |
+| grant_competition | 52 |
+| rule | 37 |
 
-**Total: 696**
+**Total: 831**
 
 ## Source manifest
 
-912 declared source(s) across 23 group(s) in `sources`.
+1089 declared source(s) across 28 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-696 of 696 document(s) overdue for re-verification.
+831 of 831 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 | ky-krs-151b-403 | statute | never |
 | ky-krs-151b-404 | statute | never |
 | ky-krs-151b-406 | statute | never |
-| … | *646 more* | |
+| … | *781 more* | |
 
