@@ -1,0 +1,751 @@
+# Wisconsin seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 5, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Wisconsin (PYs 2024-2027, plan node 452161); the plan page printed the Title II node addresses. The
+# Technical College System's publication page, its two program pages, its 2025-26 assessment policy, the grant guidelines and five Administrative Code pages were leads of the brief, requested once; every other address
+# below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: wi-title-ii-plan-b5b-i
+  sha256: "de12be94fc048fde2412615bb2bfbbf9d4f27d94d782d0f3521daf62ef16a925"
+  url: https://wioaplans.dol.gov/node/468981
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: wi-title-ii-plan-b5b-ii
+  sha256: "3702dd07ed7b98656ca7f7dd00278e9a126b3228a8458f286e26aecc83e1e3a8"
+  url: https://wioaplans.dol.gov/node/469266
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers.
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: wi-title-ii-plan-a
+  sha256: "810e6f6b2e433d0d21e7656b1b59894aa286fe5cf9dfb6483ef59445cf90a09d"
+  url: https://wioaplans.dol.gov/node/490356
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: wi-title-ii-plan-b
+  sha256: "316deccae47a778bfdca4d82a6d6061bac804fc057cd1dda5315bbb25c2c64da"
+  url: https://wioaplans.dol.gov/node/490641
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: wi-title-ii-plan-c
+  sha256: "8bec76e2048a1b0e4f7d409c698b45ddb850e22fea2e0c2a8606d902489607d4"
+  url: https://wioaplans.dol.gov/node/490926
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: wi-title-ii-plan-d
+  sha256: "777d534bc28c52d8fa70420d2302c8ba4757df1ff3c0512d7082c27ab72f1ecf"
+  url: https://wioaplans.dol.gov/node/491211
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: wi-title-ii-plan-e1
+  sha256: "69b1c1d417dc8cb8e2beba1c982c05182fbcc1ccde7af2afcf62631c89f5f151"
+  url: https://wioaplans.dol.gov/node/491496
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: wi-title-ii-plan-e2
+  sha256: "b8d61868df44f658a962b458c0c26f49446c9800c46ed11cdbb9b3d3965bdd75"
+  url: https://wioaplans.dol.gov/node/491781
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: wi-title-ii-plan-f
+  sha256: "8e66b57eb3dd1773f53a573da3758b5f105847d1fd2391772cf52c86220b95ab"
+  url: https://wioaplans.dol.gov/node/492066
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: wi-title-ii-plan-forms
+  sha256: "d45b385579611721b06aae8e8c437ea09a5cb301e05fc6f066b538770d1ea871"
+  url: https://wioaplans.dol.gov/node/492351
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492636
+  - https://wioaplans.dol.gov/node/493206
+  - https://wioaplans.dol.gov/node/578811
+  - https://wioaplans.dol.gov/node/579096
+  - https://wioaplans.dol.gov/node/579381
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492351, 492636, 493206, 578811, 579096 and 579381.'
+- id: wi-title-ii-plan-indicators
+  sha256: "55c15003b9e4cef77cd360bd45c439663f48a755ed08db99b741fbad042de537"
+  url: https://wioaplans.dol.gov/node/493491
+  format: html
+  citation: Wisconsin WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Wisconsin PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: wi-wtcs-assessment-policy-2026-27
+  sha256: "c1149f5e1a694db68a71fe11b6d5e7b02e8204f4ca5f7b9e4324265ffbc273b1"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/09/2026-WI-Assessment-Policy-Updated.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, 2026-2027 Pre and Post
+    Test Policy Guidelines (AEFLA assessment policy), last update April 13, 2026
+  title: 2026-2027 Pre and Post Test Policy Guidelines
+  identity_text: 2026-2027 Pre and Post Test Policy Guidelines
+  doc_type: policy
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - standards-instruction
+  - accountability
+  - english-language
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The WTCS policy on which assessments Wisconsin AEFLA programs use to pre- and post-test learners, when and how, the
+    alternative placement and the rules for learners under 18 (last updated April 13, 2026).
+- id: wi-wtcs-aefla-grant-guidelines-2026-29
+  sha256: "b225f9d20e964eeacd2dcbd7a2292b00b5092a7c124cf58e8b936d07515c30cc"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/07/AEFLA-Grant-Guidelines-2026-2029.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Grant Guidelines, Adult
+    Education and Family Literacy Act, July 1, 2025 - June 30, 2029
+  title: 'Grant Guidelines: Adult Education and Family Literacy Act, July 1, 2025 - June 30, 2029'
+  identity_text: Grant Guidelines
+  doc_type: grant_competition
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - funding
+  - providers
+  - governance
+  recheck: monthly
+  why_relevant: 'The guidelines of the Title II grant competition for July 1, 2025 to June 30, 2029 (applications were due January 9,
+    2025): who may apply, the grant''s terms and requirements, the application and its scoring.'
+- id: wi-wtcs-aefla-application-guide-fy2027-28
+  sha256: "a5abfa83bed343a123b5e2689aaa76d57cb594e6bfdb0ca750700808303c3de1"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/09/FY-2027-2028-AEFLA-Application-Guide.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, FY2027-2028 AEFLA Grant
+    Continuation Instruction Guide
+  title: FY2027-2028 AEFLA Grant Continuation Instruction Guide
+  identity_text: FY2027-2028 AEFLA Grant Continuation Instruction Guide
+  doc_type: grant_competition
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The instructions for a funded Title II grantee's continuation application for FY2027-2028, due January 7, 2027.
+- id: wi-wtcs-aefla-funding-chart-231
+  sha256: "0761768f1884439146674f6c941df13a9fe2a48eda841085428d75b2f4f76a8d"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/09/Adult-Education-and-Literacy-Section-231-Funding-Chart.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, FY 2027-2028 AEFLA Adult
+    Education and Literacy Section 231 Funding Chart
+  title: FY 2027-2028 AEFLA Adult Education and Literacy Section 231 Funding Chart
+  identity_text: Adult Education and Literacy Section 231 Funding Chart
+  doc_type: grant_competition
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The grant and maintenance-of-effort amount of each Section 231 (adult education and literacy) grantee for FY 2027-2028.
+- id: wi-wtcs-aefla-funding-chart-243
+  sha256: "09e02c1dd8a1eebb42510e8da336721907970ae4a42acc7d43f1972ac1ac80c4"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/09/IELCE-Section-243-Funding-Chart.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, FY 2027-2028 AEFLA Integrated
+    English Literacy & Civics Education (IELCE) Section 243 Funding Chart
+  title: FY 2027-2028 AEFLA Integrated English Literacy & Civics Education (IELCE) Section 243 Funding Chart
+  identity_text: (IELCE) Section 243 Funding Chart
+  doc_type: grant_competition
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - funding
+  - providers
+  - english-language
+  recheck: monthly
+  why_relevant: The grant and maintenance-of-effort amount of each Section 243 (IELCE) grantee for FY 2027-2028.
+- id: wi-wtcs-aefla-funding-chart-225
+  sha256: "e03a545cf6b69b1408ea4c7442c046d831c29e94309b856513bf58a4fa231e64"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/09/Programs-for-Corrections-Education-Other-Institutionalized-Individuals-Section-225-Funding-Chart.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, FY 2027-2028 AEFLA Programs
+    for Corrections Education & Other Institutionalized Individuals Section 225 Grant Funding Chart
+  title: FY 2027-2028 AEFLA Programs for Corrections Education & Other Institutionalized Individuals Section 225 Grant Funding Chart
+  identity_text: Section 225 Grant Funding Chart
+  doc_type: grant_competition
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - funding
+  - providers
+  - corrections
+  recheck: monthly
+  why_relevant: The grant and maintenance-of-effort amount of each Section 225 (corrections education) grantee for FY 2027-2028.
+- id: wi-wtcs-aefla-monitoring-protocol
+  sha256: "6917163f94b49a1068369336be7ae068858981f72fae45fb7337f7f794bdfb48"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/01/Wisconsin-AEFLA-Monitoring-Protocol.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin AEFLA Monitoring
+    Protocols
+  title: Wisconsin AEFLA Monitoring Protocols
+  identity_text: Wisconsin AEFLA Monitoring Protocols
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: A one-page summary of the monitoring activities the WTCS Office carries out for Title II grantees and how often.
+- id: wi-wtcs-aefla-reporting-performance-accountability-manual
+  sha256: "3a0f70d152a3a821d80f0a11f768a32e00cfc6a3f29f8d3ec4cb69118700abe2"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/01/Wisconsin-AEFLA-Reporting-and-Performance-Accountability-Manual-Accessible.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin AEFLA Reporting
+    and Performance Accountability Manual
+  title: Wisconsin AEFLA Reporting and Performance Accountability Manual
+  identity_text: Wisconsin AEFLA Reporting and
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: The manual of data collection and management, the reporting schedule and monitoring, and the data quality standards
+    Wisconsin Title II grantees follow.
+- id: wi-wtcs-aefla-nrs-report-guide
+  sha256: "3208d43296008d400854ef79ee31dea4a58b9955e86c2ea740594949d0c8637a"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/01/Wisconsin-AEFLA-National-Reporting-System-Report-Guide-26.09.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin AEFLA National
+    Reporting System Report Guide
+  title: Wisconsin AEFLA National Reporting System Report Guide
+  identity_text: Wisconsin AEFLA National Reporting
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: The guide to the National Reporting System tables Wisconsin Title II grantees pull from the data system and how each
+    is built.
+- id: wi-wtcs-aefla-program-review-guide
+  sha256: "bccbb667ddb07c3f1aa5001af690dcc08e21b8b7c32aaeeb6b4de3d5b7fbd7e8"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/01/Wisconsin-AEFLA-Program-Review-Process-Guide-Accessible.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin AEFLA Program
+    Review Process Guide
+  title: Wisconsin AEFLA Program Review Process Guide
+  identity_text: Wisconsin AEFLA Program Review Process
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: The WTCS Office's program risk assessment and its pre-program, on-site and follow-up review of Title II grantees.
+- id: wi-wtcs-iet-development-guide
+  sha256: "dc1937ea8bea32d205cc944f363e6ee366693fac58460b0e9e14533d3e1a3797"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/Wisconsin-IET-Development-Guide_Accessible_11.17.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin Integrated Education
+    & Training Development Guide
+  title: Wisconsin Integrated Education & Training Development Guide
+  identity_text: Training Development Guide
+  doc_type: policy
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - iet-career-pathways
+  - standards-instruction
+  - providers
+  recheck: monthly
+  why_relevant: 'The guide to developing an integrated education and training program in Wisconsin: the application process, the planning
+    tool process and what the WTCS Office reviews.'
+- id: wi-wtcs-iet-planning-tool-quick-guide
+  sha256: "acb3f9cbfa6b806f52babe53650a4e5a726cdf7071ccdf80ffa7aa98a4f8e658"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/How-to-Complete-the-IET-Planning-Tool_Accessible.pdf
+  format: pdf
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin IET Planning
+    Tool: Quick Guide'
+  title: 'Wisconsin IET Planning Tool: Quick Guide'
+  identity_text: 'Wisconsin IET Planning Tool: Quick'
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: monthly
+  why_relevant: The instructions for completing the planning tool a provider submits for WTCS review and approval of an integrated education
+    and training program.
+- id: wi-wtcs-nrs-test-approval-periods
+  sha256: "5c73c3c5aacaa003d2038edbc77480f797fff8c9ae2199a8309ac9e367046931"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/11/NRS-Test-Approval-Periods-and-Sunset-Dates-May-2025-508.pdf
+  format: pdf
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Tests Determined To Be
+    Suitable for Use in the National Reporting System for Adult Education: Approval Periods and Sunset Dates'
+  title: 'Tests Determined To Be Suitable for Use in the National Reporting System for Adult Education: Approval Periods and Sunset
+    Dates'
+  identity_text: Approval Periods and Sunset Dates
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - standards-instruction
+  - accountability
+  recheck: monthly
+  why_relevant: The table of tests approved for the National Reporting System with their approval expiration and sunset dates (updated
+    May 2025), which the WTCS assessment policy relies on.
+- id: wi-wtcs-client-reporting-manual-table-g
+  sha256: "d89fe406f3b9994b29641309130b37410645670760175bb11f99a833cee835c5"
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/09/TABLE-G-26-27-V3_AcessibilityDraft.pdf
+  format: pdf
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Client Reporting System
+    Manual FY 2026-27, Table G: AEFL Basic Education Testing Level Tables'
+  title: 'Client Reporting System Manual FY 2026-27, Table G: AEFL Basic Education Testing Level Tables'
+  identity_text: TABLE G
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  tags:
+  - accountability
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The table in the WTCS client reporting manual that maps each approved test's scores to adult basic education and English
+    language educational functioning levels.
+- id: wi-pi-5-03
+  sha256: "6510b0cdf720b27a77b602df1bcdb2a68d1df928f471b8efae39696e7f654374"
+  url: https://docs.legis.wisconsin.gov/code/admin_code/pi/5/03?view=section
+  format: html
+  citation: Wisconsin Administrative Code, section PI 5.03 (Eligibility for a high school equivalency diploma)
+  title: PI 5.03 Eligibility
+  identity_text: PI 5.03 Eligibility.
+  doc_type: rule
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Department of Public Instruction (rule); published by the Legislative Reference Bureau on the Legislature's
+    site
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The rule on who may be granted a high school equivalency diploma or certificate of general educational development:
+    residence, age (18 years and 6 months, with the class exception), not being enrolled in high school and the counseling session.'
+- id: wi-tcs-3
+  url: https://docs.legis.wisconsin.gov/code/admin_code/tcs/3
+  format: html
+  citation: Wisconsin Administrative Code, chapter TCS 3 (Certification of personnel requirements and procedures)
+  title: Chapter TCS 3 Certification of Personnel Requirements and Procedures
+  doc_type: rule
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System Board (rule); published by the Legislative Reference Bureau on the Legislature's
+    site
+  stub: true
+  stub_reason: 'The chapter address serves only a window of the chapter: the page''s last printed line is TCS 3.05 (2) and a hidden
+    link, printed in the page, loads the rest (the text of TCS 3.06 is not on the page, only its line in the contents), so no single
+    page of the chapter''s text is complete. The chapter''s PDF, the address the page prints for it, prints two columns of running text
+    with hyphenated line breaks and prints each quotation mark as the letters X and Y ("XEmployed part-timeY"), which the reader would
+    have to repair to be the rule''s words. Lift: a corpus-toolkit reader that joins a chapter from the window and its printed continuation
+    link, or reads the chapter PDF''s columns and its quotation glyphs (issue text in the build report).'
+  tags:
+  - providers
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The chapter on the minimum requirements for the technical colleges' instructors, which applies to instructors teaching
+    courses that apply to a degree or adult basic education (TCS 3.01 (2)).
+- id: wi-wtcs-nrs-assessment-transition
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/11/NRS-Assessment-Transition-10.01-2.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, NRS Assessment Transition
+  title: NRS Assessment Transition
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  stub: true
+  stub_reason: 'Four pages of the PDF have no text layer (a scan): needs OCR, and the reader refuses it rather than hold part of it.
+    Lift: OCR in the toolkit, or the pages listed as no_text_pages if they are figures.'
+  tags:
+  - standards-instruction
+  - accountability
+  recheck: quarterly
+  why_relevant: The WTCS note on the transition between National Reporting System assessments, linked from the Adult Education and English
+    Language Learning page.
+- id: wi-wtcs-iet-planning-tool
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/WTCS-IET-Planning-Tool_Accessible.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin Integrated Education
+    and Training Planning Tool
+  title: Wisconsin Integrated Education and Training Planning Tool
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  stub: true
+  stub_reason: 'A tool the program fills in (a form or a rubric to complete): forms are stubs (spec, Scope). The address is the one
+    the Wisconsin AEFLA pages print; it was not requested. Lift: none.'
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: The tool a provider fills in for WTCS review and approval of an integrated education and training program.
+- id: wi-wtcs-iet-self-assessment-tool
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/Wisconsin-IET-Self-Assessment-Tool_Accessible_draft.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin IET Self-Assessment
+    Tool
+  title: Wisconsin IET Self-Assessment Tool
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  stub: true
+  stub_reason: 'A tool the program fills in (a form or a rubric to complete): forms are stubs (spec, Scope). The address is the one
+    the Wisconsin AEFLA pages print; it was not requested. Lift: none.'
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: The tool a provider fills in to assess an integrated education and training program.
+- id: wi-wtcs-sslo-rubric
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/SSLOs-Rubric-06.01.2026_Accessible.pdf
+  format: pdf
+  citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, SSLO Rubric
+  title: SSLO Rubric
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  stub: true
+  stub_reason: 'A tool the program fills in (a form or a rubric to complete): forms are stubs (spec, Scope). The address is the one
+    the Wisconsin AEFLA pages print; it was not requested. Lift: none.'
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: quarterly
+  why_relevant: The rubric for student skill-level outcomes in integrated education and training programs.
+- id: wi-wtcs-client-combined-manual-fy2026-27
+  url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/11/2026-27-Client-Combined-Manual_Accessible_V4.pdf
+  format: pdf
+  citation: Wisconsin Technical College System, Client Reporting System FY2026-27 Client Combined Manual
+  title: FY2026-27 Client Combined Manual
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (System Office)
+  stub: true
+  stub_reason: 'Size and scope: the manual covers every client the technical colleges report, adult education being one part, and was
+    not requested; its adult education table (Table G) is held. Lift: an owner decision on holding a whole-system data manual.'
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The data reporting manual for all clients of the technical colleges, which defines the fields the AEFLA reporting uses.
+- id: watch-wi-aefla-page
+  url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/
+  format: html
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA grants
+    page (index)'
+  title: AEFLA grants page (index)
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The WTCS page for the Title II grant, which links the documents, guidelines, contacts and performance accountability
+    pages.
+- id: watch-wi-aefla-documents
+  url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/aefla-documents/
+  format: html
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA Documents
+    page (index)'
+  title: AEFLA Documents page (index)
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The index of the AEFLA forms, funding charts, assessment policy and IET tools; a new row is a new instrument.
+- id: watch-wi-aefla-grant-guidelines
+  url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/grant-guidelines/
+  format: html
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA Grant
+    Guidelines page (index)'
+  title: AEFLA Grant Guidelines page (index)
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The page that links the grant guidelines and the continuation application guide; a new competition's guidelines will
+    appear here.
+- id: watch-wi-aefla-performance-accountability
+  url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/wisconsin-aefla-performance-accountability/
+  format: html
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA Performance
+    Accountability page (index)'
+  title: AEFLA Performance Accountability page (index)
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The index of the monitoring, reporting, program review and IET documents.
+- id: watch-wi-ae-ell-hub
+  url: https://mywtcs.wtcsystem.edu/educational-services/adult-education-english-language-learning/
+  format: html
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: Adult Education
+    & English Language Learning page (index)'
+  title: Adult Education & English Language Learning page (index)
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The WTCS hub page for adult education: it links the assessment transition notes, the provider directory and the archived
+    guides.'
+- id: watch-wi-client-reporting-manuals
+  url: https://mywtcs.wtcsystem.edu/grants-data-reporting/data-reporting-manuals/client-reporting-system/
+  format: html
+  citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: Client Reporting
+    System manuals page (index)'
+  title: Client Reporting System manuals page (index)
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The page that links the client combined manual and its tables (Table G is the adult education table).
+- id: watch-wi-plan-page
+  url: https://wioaplans.dol.gov/node/452161
+  format: html
+  citation: Wisconsin 2024 plan page on the DOL State Plan Portal
+  title: Wisconsin PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Technical College System (the eligible agency); published on the U.S. Department of Labor WIOA State Plan
+    Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (17), 16 of them held as 11 documents.'
+left_out:
+- text: 'Fetch reconciliation (2026-12-16 UTC): 56 requests, 56 distinct addresses, 56 recorded. A seeded address is recorded by its
+    entry (held, stub or watched) and is not repeated here. wioaplans.dol.gov 18 requests, every one HTTP 200: the plan page (watched,
+    watch-wi-plan-page) and the 17 Title II nodes: nodes 468981, 469266, 490356, 490641, 490926, 491211, 491496, 491781, 492066 and
+    493491 (one document each), nodes 492351, 492636, 493206, 578811, 579096 and 579381 (merged into wi-title-ii-plan-forms) and node
+    492921 (Authorizing or Certifying Representative), which answered HTTP 200 and prints only the portal''s "Narrative not saved yet.":
+    the shared reader refuses a node with no answer, so it is not in the forms document and not held (its address, https://wioaplans.dol.gov/node/492921,
+    is recorded here). The portal''s home page was requested once for all five states of the wave (counted in texas.yml); it maps Wisconsin
+    plans for 2016, 2018, 2020, 2022 and 2024. mywtcs.wtcsystem.edu 24 requests, 22 HTTP 200 (one HTTP 404, below): 14 PDFs and the
+    assessment policy held (wi-wtcs-*), the six watched pages (watch-wi-*), the 2025-26 assessment policy and the Justice-Involved Education
+    page (below). docs.legis.wisconsin.gov 10 requests, HTTP 200 each: wi-pi-5-03, wi-tcs-3 and eight more recorded below. www.wtcsystem.edu
+    and wtcsystem.edu 3 requests, HTTP 200, below. dpi.wi.gov 1 request, refused (below).'
+- text: 'Refusal, recorded and not worked around: https://dpi.wi.gov/ged (the Department of Public Instruction''s GED and HSED information
+    page, printed on the WTCS Adult Education and English Language Learning page) answered HTTP 403 Forbidden. Nothing was held from
+    dpi.wi.gov, no other address on that host was requested and the request was not retried or varied. Lift: the Department allows the
+    toolkit''s client, or an owner decision on the Fetcher''s curl transport for this host.'
+- text: 'Dead lead: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/09/2026-WI-Assessment-Policy.pdf (the brief''s lead for the
+    2026-27 assessment policy) answered HTTP 404 (Not Found) and was not retried or varied. The AEFLA Documents page prints the 2026-27
+    policy at a different address (the held wi-wtcs-assessment-policy-2026-27); that one was requested.'
+- text: 'Older edition fetched before the current one was found: https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/05/2025-26-WI-Assessment-Policy.docx
+    (the brief''s lead for the 2025-26 assessment policy, HTTP 200, 294,072 bytes, a Word file whose first lines read "2025-2026 Policy
+    Guidelines for Pre- and Post-Testing Students ... Last Update: November 22, 2024"). The AEFLA Documents page lists only the 2026-27
+    policy, so the 2025-26 edition is not held (the newest edition is). The leads for the 2024-25 and 2021 editions were linked from
+    no page fetched and were not requested.'
+- text: 'Plan chosen: the newest plan the portal maps for Wisconsin is PYs 2024-2027, a Combined Plan (printed on the plan page as "Wisconsin
+    PYs 2024-2027 Combined Plan"); it has no modification label, so each node''s heading is its second line. G6, prompt text pasted
+    into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints apart from it): item
+    a (node 490356) is a single run of 38 words, its whole answer; item b (node 490641) a run of 174 of its 208 words; item c a run
+    of 10 words, item d runs of 10 and 12, the third Section 427 question (node 493206, in the forms document) a run of 8 and the performance
+    indicators a run of 8. No other Wisconsin node shares a run of 8 words. All are mirrored as published (docs/spec.md, Open table,
+    G6).'
+- text: 'Notices read before anything was held, on the first fetched page of each host. mywtcs.wtcsystem.edu and www.wtcsystem.edu:
+    the footer prints "© 2026 Wisconsin Technical College System. All rights reserved." (mywtcs) and "© 2026 WTCS" (www) beside a "Legal"
+    or "Legal Information" link that was not requested; an ordinary copyright footer, recorded, not a stop. Owner decision: whether
+    "all rights reserved" on the System Office''s guidance limits mirroring it. docs.legis.wisconsin.gov: each page prints "Published
+    under s. 35.93, Stats. Updated on the first day of each month. Entire code is always current." and no copyright or terms statement;
+    wioaplans.dol.gov: no notice read.'
+- text: 'Class (a), the Title II plan: held, 11 documents from 16 of the 17 nodes (node 492921, above, has no answer). Class (b), statutes:
+    none held. The Legislature''s statute pages are windows of a chapter (the page fetched at https://docs.legis.wisconsin.gov/document/statutes/38.04(4)(a),
+    HTTP 200, 86,694 bytes, opens in Chapter 38 at section 38.01 (8), ends at 38.04 (13) (b) and carries visible links to load the lines
+    above and below), which the Wisconsin reader refuses, and no page fetched prints the address of a whole chapter or of a whole section''s
+    page; Chapter 38 (Technical colleges) is therefore not held. Sections 118.15 and 118.153 (school attendance), cited by the assessment
+    policy, were not requested. Lift: an official page that prints the single-section or the whole-chapter address of Chapter 38.'
+- text: 'Class (c), rules: held, one section: PI 5.03 (eligibility for a high school equivalency diploma), at the single-section address
+    the assessment policy prints. Chapter TCS 3 is a stub (its page is a window of the chapter). Fetched and not held, all HTTP 200,
+    all windows of a chapter that the rule reader refuses: https://docs.legis.wisconsin.gov/code/admin_code/tcs/10/06/3, https://docs.legis.wisconsin.gov/code/admin_code/tcs/10/05,
+    https://docs.legis.wisconsin.gov/code/admin_code/tcs/10/07/2 (the brief''s leads for Chapter TCS 10, which concerns residence, fees
+    and admission priorities of the technical colleges and, in the whole chapter, prints "adult basic education" nowhere), https://docs.legis.wisconsin.gov/scroll/up/26/code/admin_code/tcs/3
+    (a fragment: the top of Chapter TCS 3 as far as TCS 3.02 (8)), https://docs.legis.wisconsin.gov/document/administrativecode/TCS
+    3.04(2) (a window of Chapter TCS 3 around that subsection), https://docs.legis.wisconsin.gov/code/admin_code/tcs/10 (Chapter TCS
+    10 at its chapter address, a window that ends at TCS 10.05 (2) with a link to load the rest) and https://docs.legis.wisconsin.gov/document/administrativecode/ch.%20TCS%203.pdf
+    (the chapter PDF the TCS 3 page prints: two columns of running text, hyphenated line breaks, and each quotation mark printed as
+    the letters X and Y). Chapter TCS 1, and the Department of Public Instruction''s other rules on high school equivalency, were not
+    found at any address a fetched page prints.'
+- text: 'Class (d), agency policy and manuals: held, the 2026-27 assessment policy, four guides and manuals (monitoring protocol, reporting
+    and performance accountability manual, National Reporting System report guide, program review process guide), two integrated education
+    and training documents, the NRS test approval table and Table G of the client reporting manual; stubs for the scanned NRS assessment
+    transition note, three tools (planning tool, self-assessment tool, rubric) and the whole-system client combined manual. Blank forms
+    the AEFLA Documents page lists, printed and not requested (forms are stubs by the spec, listed here by title and address): Applicant
+    Acknowledgement of Compliance (https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/09/Applicant-Acknowledgement-of-Compliance.doc.docx),
+    Example Form 3 - Program Profile (https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Example-Form-3-Program-Profile-AEFLA-FY18-21.docx),
+    Form 1 - WTCS Assurances for AEFLA (https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/09/Form-1-WTCS-Assurances-for-AEFLA.docx),
+    Form 2 - Key Personnel (https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Form-2-Key-Personnel.doc), Form 3 - Program Profile
+    (https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Form-3-Program-Profile.docx), Form 4 - Consortium Member (https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/05/Form-4-Consortium-Member.docx),
+    Form 5 - Documentation of Demonstrated Effectiveness (https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/05/Form-5-Documentation-of-Demonstrated-Effectiveness-1.docx),
+    Form 6 - Notice of Intent to Apply, archived (https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/05/Form-6-Notice-of-Intent-to-Apply.docx),
+    Instructions by Location Form (https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/05/Instruction-by-Location-Template-1.docx),
+    LINCS IELCE Checklist (https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/01/LINCS-IELCE-Checklist.pdf) and LINCS IET Checklist
+    (https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/01/LINCS-IET-Checklist.pdf), two federal checklists of the Department of Education''s
+    LINCS site. Also printed and not requested: the archived Ability to Benefit guides (the Adult Education and English Language Learning
+    page), the AEFLA Provider Directory 2026-27 (a list of providers), the informational session slide decks, the recorded sessions
+    and the technical colleges'' own program pages.'
+- text: 'Class (e), the Title II grant competition: held, the Grant Guidelines for July 1, 2025 to June 30, 2029 (applications were
+    due January 9, 2025), the FY2027-2028 continuation instruction guide (due January 7, 2027) and the three FY 2027-2028 funding charts;
+    the page that links them is watched. The Grant Guidelines were fetched at the address the brief''s lead gave and the Grant Guidelines
+    page prints the same address; the 2026-2029 assessment policy (an assessment document) also prints the address https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/07/WTCS-AEFLA-Grant-Guidelines-July-1-2025-June-30-2029.pdf,
+    which was not requested because the guidelines are held from the address of the Grant Guidelines page.'
+- text: 'Pages fetched and not held (HTTP 200): https://wtcsystem.edu/impact/publications/adult-education/ (the lead: a publication
+    page for the 2024 Adult Education report, whose PDF it links as Adult-Education-2024-AX.pdf; a report on the year''s results, not
+    an instrument, and not requested); https://www.wtcsystem.edu/programs/other-educational-opportunities/hsed-ged/ and https://www.wtcsystem.edu/programs/other-educational-opportunities/re-entry-from-correctional-institutions/
+    (the leads: student-facing overviews of the HSED and GED programs and of re-entry education that print statistics and links and
+    no rule, policy or procedure; owner decision, since the 2026-12-14 rulings put high school equivalency and education in custody
+    in scope by subject); https://mywtcs.wtcsystem.edu/educational-services/justice-involved-students/ (a hub page for justice-involved
+    education that links the same infographic and no instrument). Printed on the fetched pages and not requested: the assessment policy''s
+    links to the Legislature''s statute pages 118.15 (1) (cm) 2, 118.153 (1) (a) and 938.02, the plan''s link to the WIDS curriculum
+    site (https://wtcsystem.wids.org), the vendors'' sites (ACT, CASAS, TABE, CAL) and the technical colleges'' pages.'
