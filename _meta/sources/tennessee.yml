@@ -1,0 +1,523 @@
+# Tennessee seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 5, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Tennessee (PYs 2024-2027, plan node 452121; the portal maps no 2026 plan for Tennessee); the plan page printed the Title II node addresses. The
+# department's adult education page and its policies page were leads of the brief, requested once; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: tn-title-ii-plan-b5b-i
+  sha256: "d8b36b558cecdc0643f4d742fa54fa3e96500924f1364e8e8a91b0bcf3ed1721"
+  url: https://wioaplans.dol.gov/node/468941
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: tn-title-ii-plan-b5b-ii
+  sha256: "0649c4cc0235f2fa4f12ff4648e0c10e0410c5813e8c8688fe509f69b4b18378"
+  url: https://wioaplans.dol.gov/node/469226
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers.
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: tn-title-ii-plan-a
+  sha256: "11a4d6e36c104f72905893a05bef7168491c2caace3f69b06c166355bb613ac6"
+  url: https://wioaplans.dol.gov/node/490316
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: tn-title-ii-plan-b
+  sha256: "2f08948cea1c94a54f9cc340f268799ba5d22c8c5787f04eb92e521f4dfb646c"
+  url: https://wioaplans.dol.gov/node/490601
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: tn-title-ii-plan-c
+  sha256: "7c3b338c7eb7597b984cfd79df2a338eb582ddb4d3971e5a7fea2a754fb6996e"
+  url: https://wioaplans.dol.gov/node/490886
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: tn-title-ii-plan-d
+  sha256: "98942aad3d7e25d8e631de8e76d2afc012794d1dc69e2eed496b910c2d053fa4"
+  url: https://wioaplans.dol.gov/node/491171
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: tn-title-ii-plan-e1
+  sha256: "2adce345772df2b4e890d76867aab55c5aff759551571a8fb683f9e47e68d67d"
+  url: https://wioaplans.dol.gov/node/491456
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: tn-title-ii-plan-e2
+  sha256: "f0bf1360c3542dfcce93e235aeac520175339160e7dd7562a73d1033b43b2839"
+  url: https://wioaplans.dol.gov/node/491741
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: tn-title-ii-plan-f
+  sha256: "42d772f065701e5bf1469589ed1e981f8f03747519267f7908bbea9b6b519790"
+  url: https://wioaplans.dol.gov/node/492026
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: tn-title-ii-plan-forms
+  sha256: "7e868933dc8169805b642e48c0de7a4d1a01cd74eaa00d19e60ab94416b2d6dc"
+  url: https://wioaplans.dol.gov/node/492311
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492596
+  - https://wioaplans.dol.gov/node/492881
+  - https://wioaplans.dol.gov/node/493166
+  - https://wioaplans.dol.gov/node/578771
+  - https://wioaplans.dol.gov/node/579056
+  - https://wioaplans.dol.gov/node/579341
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492311, 492596, 492881, 493166, 578771, 579056 and 579341.'
+- id: tn-title-ii-plan-indicators
+  sha256: "e29be3b54ba053914d05e688ce088065b5993024bb78b1755d6d23de192c7018"
+  url: https://wioaplans.dol.gov/node/493451
+  format: html
+  citation: Tennessee WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Tennessee PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: tn-ae-student-eligibility-policy
+  sha256: "9790cc60df02d42d6421359452387fad7f2398114d9d0e0bf81f38a8c7255a07"
+  url: https://www.tn.gov/content/tn/workforce/jobs-and-education/ae/aer/provider-resources/policies/student-eligibility.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Student Eligibility Policy'
+  title: Student Eligibility Policy
+  identity_text: Student Eligibility Policy
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - learner-eligibility
+  - youth-16-17
+  - english-language
+  recheck: monthly
+  why_relevant: 'The Division''s local program policy on who may enroll in adult education: age 16 and not enrolled in secondary school,
+    basic skills deficient, no diploma or equivalency, or an English language learner, and how a program determines each.'
+- id: tn-ae-distance-education-policy
+  sha256: "5fc6dee50ba8ba2ff07ccbddf0a90c02447136c0bbcef15327b969d340f0c0db"
+  url: https://www.tn.gov/content/tn/workforce/jobs-and-education/ae/aer/provider-resources/policies/distance-education.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Distance Education Policy'
+  title: Distance Education Policy
+  identity_text: Distance Education Policy
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - providers
+  - accountability
+  - standards-instruction
+  recheck: monthly
+  why_relevant: 'The Division''s local program policy on distance education: who may take it, how instructional hours are recorded and
+    the records a program keeps.'
+- id: tn-ae-nondiscrimination-title-vi-policy
+  sha256: "f353176b10301f48d40fd1d57c63f19b770ad76fdc9a30f191ea80a2b88a82e0"
+  url: https://www.tn.gov/content/tn/workforce/jobs-and-education/ae/aer/provider-resources/policies/nondiscrimination.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Nondiscrimination and Title VI Training'
+  title: Nondiscrimination and Title VI Training
+  identity_text: Nondiscrimination and Title VI Training
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - providers
+  - governance
+  recheck: monthly
+  why_relevant: The Division's local program policy on nondiscrimination and the annual Title VI training of program staff.
+- id: tn-ae-student-data-policy
+  sha256: "54b06f43ae34b482b9e58d03fc7173d05925cea99c4563f11ae0e51f58cf68c1"
+  url: https://www.tn.gov/content/tn/workforce/jobs-and-education/ae/aer/provider-resources/policies/student-data-policy.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Student Data Policy'
+  title: Student Data Policy
+  identity_text: Student Data Policy
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: monthly
+  why_relevant: 'The Division''s local program policy on student data: what a program records, verifies and secures, and the quality
+    reviews the Division makes.'
+- id: tn-ae-travel-expenses-policy
+  sha256: "46e6151932a365aa7c0695d48d167cb3562b3c3ddaf86cad8084a8c46bb198f2"
+  url: https://www.tn.gov/content/tn/workforce/jobs-and-education/ae/aer/provider-resources/policies/travel-expenses.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Travel Expenses Policy'
+  title: Travel Expenses Policy
+  identity_text: Travel Expenses Policy
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: The Division's local program policy on which travel expenses a program may pay with adult education funds and how it
+    must document them.
+- id: tn-ae-services-for-minors-policy
+  sha256: "f8c3e0b5d5a1b4e2ff0925d1022e29792ba08c5eccda7eaf1b700cf48fa6e502"
+  url: https://www.tn.gov/content/dam/tn/workforce/documents/ae/Services-for-Minors-Policy-07-18-24.pdf
+  format: pdf
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, Local Program Policy: Services for Minors (effective
+    July 18, 2024)'
+  title: Services for Minors Policy
+  identity_text: SERVICES FOR MINORS
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  - hse
+  recheck: monthly
+  why_relevant: 'The Division''s local program policy on 16 and 17 year olds: compulsory school attendance, enrollment in adult education,
+    notice to the school district and the HSE recommendation form and age waiver a 17 year old needs to test.'
+- id: tn-ae-workforce-development-initiatives
+  sha256: "2ae74a1d0e18eb2021f96621edeb4a860ef5ed1996e916cb6aa0cd8e1be87b9f"
+  url: https://www.tn.gov/workforce/jobs-and-education/ae/aer/provider-resources/workforce-development.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Workforce Development Initiatives'
+  title: Workforce Development Initiatives
+  identity_text: Workforce Development Initiatives
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - iet-career-pathways
+  - providers
+  recheck: monthly
+  why_relevant: The Division's definition and description of the workforce development initiatives local programs may offer as part
+    of career pathways (integrated education and training, workplace adult education, postsecondary pathway and others).
+- id: tn-ae-hiset-ged-eligibility
+  sha256: "51d123ca2a2935442a51b46b43c668badd900c475e949b5d4a3c6047b6452d9a"
+  url: https://www.tn.gov/workforce/jobs-and-education/ae/aer/hiset.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: HiSET and GED Eligibility Requirements'
+  title: HiSET and GED Eligibility Requirements
+  identity_text: HiSET and GED Eligibility Requirements
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: Who may take the HiSET and the GED in Tennessee, the age and readiness requirements (including the age waiver for 17
+    year olds) and the steps to a high school equivalency diploma.
+- id: tn-ae-new-pathways
+  sha256: "c9715de2a464228baea44cc32daad7233606a38077eab7d8e1375931bfc66b85"
+  url: https://www.tn.gov/workforce/jobs-and-education/ae/aer/new-pathways.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: New Pathways'
+  title: New Pathways
+  identity_text: New Pathways
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: The assessments that count toward a Tennessee high school equivalency diploma (TABE, HiSET, GED, ACT WorkKeys and CASAS
+    GOALS), their subtests and how often each may be retaken.
+- id: tn-ae-ordering-your-diploma
+  sha256: "3e10f1edccdb507b957bbd427a99d291632dce0c26d897cfabbc169dd3a6cfd0"
+  url: https://www.tn.gov/workforce/jobs-and-education/ae/aer/diplomainformation.html
+  format: html
+  citation: 'Tennessee Department of Labor and Workforce Development, Adult Education, web page: Ordering Your Diploma'
+  title: Ordering Your Diploma
+  identity_text: Ordering Your Diploma
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: How high school equivalency records are kept and how a diploma or transcript is ordered, as the Division describes it.
+- id: tn-ae-hse-recommendation-form
+  url: https://www.tn.gov/content/dam/tn/workforce/documents/ae/HSE-Recommendation-Form.pdf
+  format: pdf
+  citation: Tennessee Department of Labor and Workforce Development, Adult Education, HSE Recommendation Form
+  title: HSE Recommendation Form
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  stub: true
+  stub_reason: 'A blank form: blank forms are stubs (spec, Scope). The address is the one the HiSET and GED eligibility page prints;
+    it was not requested. Lift: none.'
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The blank form a 17 year old needs, signed by a school or parent, to test for a high school equivalency diploma.
+- id: tn-ae-hiset-test-center-application
+  url: https://www.tn.gov/content/dam/tn/workforce/documents/ae/HiSET-Test-Center-Application.pdf
+  format: pdf
+  citation: Tennessee Department of Labor and Workforce Development, Adult Education, HiSET Test Center Application
+  title: HiSET Test Center Application
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  stub: true
+  stub_reason: 'A blank application form: blank forms are stubs (spec, Scope). The address is the one the HiSET and GED eligibility
+    page prints; it was not requested. Lift: none.'
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: The blank application to become a HiSET test center.
+- id: tn-ae-age-waiver-request-form
+  url: https://lwdsupport.tn.gov/hc/en-us/requests/new?ticket_form_id=1500003373622
+  format: html
+  citation: Tennessee Department of Labor and Workforce Development, Adult Education, Waiver Request Form
+  title: Waiver Request Form
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  stub: true
+  stub_reason: 'A request form of the department''s support desk (a blank form to be filled in online): blank forms are stubs (spec,
+    Scope). The Policies and Forms page prints this address for the Waiver Request Form; it was not requested. Lift: none.'
+  tags:
+  - hse
+  - youth-16-17
+  recheck: quarterly
+  why_relevant: The blank online form for requesting a waiver of a local program policy, which the Policies and Forms page links.
+- id: watch-tn-ae-landing
+  url: https://www.tn.gov/workforce/jobs-and-education/adult-education.html
+  format: html
+  citation: Tennessee Department of Labor and Workforce Development, Adult Education, Adult Education page (index)
+  title: Adult Education (index)
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The program''s landing page: it links the enrollment, HSE, program-finder and provider resources pages; a new or changed
+    link is a new or changed instrument.'
+- id: watch-tn-ae-provider-resources
+  url: https://www.tn.gov/workforce/jobs-and-education/ae/aer/provider-resources.html
+  format: html
+  citation: Tennessee Department of Labor and Workforce Development, Adult Education, Local Provider Resources page (index)
+  title: Local Provider Resources (index)
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - providers
+  why_relevant: 'The index of the Division''s provider resources: its two sub-pages are the policies and forms page and the workforce
+    development initiatives page.'
+- id: watch-tn-ae-policies
+  url: https://tn.gov/workforce/jobs-and-education/ae/aer/provider-resources/policies.html
+  format: html
+  citation: Tennessee Department of Labor and Workforce Development, Adult Education, Policies and Forms page (index)
+  title: Policies and Forms (index)
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - providers
+  why_relevant: The list of the Division's local program policies and its waiver request form; a new policy is a new link here.
+- id: watch-tn-plan-page
+  url: https://wioaplans.dol.gov/node/452121
+  format: html
+  citation: Tennessee 2024 plan page on the DOL State Plan Portal
+  title: Tennessee PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Labor and Workforce Development, Adult Education (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (17) held as 11 documents.'
+left_out:
+- text: 'Fetch reconciliation (2026-12-16 UTC): 33 requests, 31 distinct addresses, 31 recorded (two addresses were requested twice,
+    below). A seeded address is recorded by its entry (held, stub or watched) and is not repeated here. wioaplans.dol.gov 18 requests,
+    every one HTTP 200: the plan page (watched, watch-tn-plan-page) and the 17 Title II nodes (nodes 468941, 469226, 490316, 490601,
+    490886, 491171, 491456, 491741, 492026 and 493451: one document each; nodes 492311, 492596, 492881, 493166, 578771, 579056 and 579341:
+    merged into tn-title-ii-plan-forms). The portal''s home page, https://wioaplans.dol.gov/, was requested once for all five states
+    of the wave (its request is counted in texas.yml); it maps Tennessee plans for 2016, 2018, 2020 and 2024. Tennessee''s own host,
+    15 requests for 13 addresses, all HTTP 200 except two connection resets: the landing page (watched), the apex-host policies address
+    of the brief (watched), the provider resources page (watched), the nine held pages and the Services for Minors PDF (tn-ae-student-eligibility-policy,
+    -distance-education-policy, -nondiscrimination-title-vi-policy, -student-data-policy, -travel-expenses-policy, -services-for-minors-policy,
+    tn-ae-workforce-development-initiatives, tn-ae-hiset-ged-eligibility, tn-ae-new-pathways, tn-ae-ordering-your-diploma).'
+- text: 'Two requests ended in a connection reset ("ConnectError: [Errno 104] Connection reset by peer"), not in a refusal: the provider
+    resources page and the distance education policy page. Each was requested a second time a few minutes later, after other pages of
+    the host had served normally, and answered HTTP 200; both are held or watched from the second answer. Corpus 1 recorded the same
+    resets from this host. Nothing else was done to get the pages, and no other address was requested twice.'
+- text: 'Plan chosen: the newest plan the portal maps for Tennessee is PYs 2024-2027, a Combined Plan (the home page maps 2016, 2018,
+    2020 and 2024 for Tennessee: there is no 2026 plan or modification); that plan is the one held, as the spec directs (Ruling G9),
+    and each document records the cycle in source_version. The 17 Title II nodes the plan page prints are the nine narrative items,
+    the seven form nodes (certifications, assurances, representative and the four numbered Section 427 questions, merged) and the performance
+    indicators; the node numbers in docs/research/06 (492881 for the representative) matched the plan page''s own links.'
+- text: 'Notices read before anything was held, on the first fetched page of the host: www.tn.gov prints in its footer the department''s
+    address and phone, a "Web Policies" link, "Title VI", "Accessibility" and "Help & Contact" links, and no copyright, terms or robots
+    statement on any page fetched; the Web Policies page was not requested. wioaplans.dol.gov: no notice read on the home page.'
+- text: 'Class (a), the Title II plan: held, 11 documents from 17 nodes. G6, prompt text pasted into the state''s answers (measured
+    by 8-word runs of the answer against the federal prompt the portal prints apart from it, as the pilot did): item c (node 490886)
+    shares one run of 22 words with its prompt, item d (node 491171) one of 12 words and the performance indicators node one of 8 words.
+    No other Tennessee node shares a run of 8 words.'
+- text: 'Class (b), statutes: nothing is held and no address is known. No page fetched prints an address of the Tennessee Code or of
+    any official copy of it. The brief''s lead cites Tenn. Code Ann. 49-1-302 as authority only, with no address, and the only addresses
+    that search showed for the Code''s text were republishers, which are not official sources and were not requested. Lift: an official
+    page that prints the Code''s address for the adult education sections.'
+- text: 'Class (c), rules: nothing is held and no address is known. The State Board of Education''s rules 0520-01-02-.05 (adult high
+    schools) and 0520-01-02-.06 (adult education programs) are the rules the brief''s leads name; no page fetched prints an address
+    for them, and the only address a lead gave is a 2019 State Board meeting attachment, https://tn.gov/content/dam/tn/stateboardofeducation/documents/2019-sbe-meetings/november-15%2c-2019-sbe-meeting/11-15-19%20II%20E%20Administrative%20Rules%20and%20Regulations%200520-01-02%20Attachment%20Clean%20Copy.pdf,
+    a clean copy of a text put to the Board in 2019 (an old edition, not the rule in force, and linked from no page fetched): not requested.
+    Lift: an official page that prints the address of the rule chapter at the Secretary of State''s publications host.'
+- text: 'Class (d), agency policy and manuals. Held: the five local program policies the Policies and Forms page lists as pages and
+    its Services for Minors PDF (the edition of July 18, 2024; the lead''s older State Board of Education file ServicesforMinorsPolicy080520.pdf
+    was not requested), and four information pages (workforce development initiatives, HiSET and GED eligibility, new pathways, ordering
+    your diploma). Stubs: the HSE recommendation form, the HiSET test center application and the waiver request form (blank forms).
+    Not found: an assessment policy or a data or program manual: neither the Policies and Forms page nor the provider resources page
+    links one; the lead https://tn.gov/content/dam/tn/workforce/documents/Assessment_Policy_PY_2015-16.pdf (program year 2015-16, an
+    old edition) is linked from no page fetched and was not requested. Printed on the fetched pages and not requested: the pages About
+    Adult Education, En Espanol, Get Enrolled, Find Your Program (a list of programs, out by type) and Workforce, Education and Reentry
+    Tablets (a program description for people held in county jails, not an instrument), the Spanish page, the department''s Forms page
+    and the lead https://www.tn.gov/workforce/jobs-and-education/ae.html (the address the landing page prints for itself as its canonical
+    one; the landing page was requested at its other lead address) and the lead https://TN.GOV/workforce/divisions/adulteducation.html
+    (the Adult Education Division page, printed in the department''s menu).'
+- text: 'Class (e), the Title II grant competition: nothing is held and no address is known. Plan items b, c and e say the Department
+    held a competition in 2023 and will hold another (a request for applications for adult basic education, integrated English literacy
+    and civics and corrections education) in early 2027, announced by request for applications; no page fetched prints an address for
+    a request for applications, a notice or a rubric, and the brief gave no lead. Lift: an official page that prints one.'
+- text: 'Addresses printed by the fetched pages and not requested because they are not Tennessee official instruments or pages: the
+    test vendors'' sites (hiset.ets.org, ged.com), DiplomaSender (diplomasender.com, the vendor that keeps the equivalency records),
+    the General Services Administration''s travel rate pages and the federal student privacy page the policies cite, the department''s
+    support desk (lwdsupport.tn.gov: only its blank request form is recorded, as a stub), and a form builder (stateoftennessee.formstack.com).'

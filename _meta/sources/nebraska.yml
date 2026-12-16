@@ -1,0 +1,541 @@
+# Nebraska seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 5, 2026-12-16 UTC): the plan is the newest the portal's home page maps for Nebraska (PYs 2024-2027, plan node 452031); the plan page printed the Title II node addresses. The
+# department's adult education home page, its assessment policy, its high school equivalency page, the Secretary of State's two rule proposals, the agency directory entry and the Legislature's chapter 79 index and compulsory attendance section were
+# leads of the brief, requested once; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: ne-title-ii-plan-b5b-i
+  sha256: "8467be92be8b0c6fc16881dc8b22c90abf64606ac64d8d665ddcab46d14e2e32"
+  url: https://wioaplans.dol.gov/node/468851
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: ne-title-ii-plan-b5b-ii
+  sha256: "dc7321c8f59490be881c3e1f0f22526aa6ecd4f57710d3ab6673af36cd0517ab"
+  url: https://wioaplans.dol.gov/node/469136
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers.
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: ne-title-ii-plan-a
+  sha256: "fb546202e7765a5074faf65adaaef41c2bc8ff3eb8c779b62da62b360a437b77"
+  url: https://wioaplans.dol.gov/node/490226
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: ne-title-ii-plan-b
+  sha256: "51b5aee8c077e2292762c155a7ece455531cf9ab45a650527fa8a33c66dae268"
+  url: https://wioaplans.dol.gov/node/490511
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: ne-title-ii-plan-c
+  sha256: "cb9895ad8c4884bc4605e7807b11bee3facdf45d3dfdcb6484d315c4561bbd7f"
+  url: https://wioaplans.dol.gov/node/490796
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: ne-title-ii-plan-d
+  sha256: "1f4b5b0a97fee8ae47e6e4e8b648dc013f41a5ea6d5c1e79af3f1ee33b6610ed"
+  url: https://wioaplans.dol.gov/node/491081
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: ne-title-ii-plan-e1
+  sha256: "db7bb03ef32b63f66d4406d7c88e56e2a3a31d8d9f22540866899548196a7562"
+  url: https://wioaplans.dol.gov/node/491366
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: ne-title-ii-plan-e2
+  sha256: "81d98244d5d218f44b76e0cd38387ac4a2561d1aca1b0ac0829d940cbbd0ed72"
+  url: https://wioaplans.dol.gov/node/491651
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: ne-title-ii-plan-f
+  sha256: "8cc616cbd1326b137d9b0ec4f14d36ad0f331c2f78a7623a4473b8774ad569f0"
+  url: https://wioaplans.dol.gov/node/491936
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: ne-title-ii-plan-forms
+  sha256: "67d6e5dd790ecca8dd17c5a82eb57c22b953c87d00f28d008f646f05258df336"
+  url: https://wioaplans.dol.gov/node/492221
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492506
+  - https://wioaplans.dol.gov/node/492791
+  - https://wioaplans.dol.gov/node/493076
+  - https://wioaplans.dol.gov/node/578681
+  - https://wioaplans.dol.gov/node/578966
+  - https://wioaplans.dol.gov/node/579251
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492221, 492506, 492791, 493076, 578681, 578966 and 579251.'
+- id: ne-title-ii-plan-indicators
+  sha256: "24e6b0e4058fdfa11dc5779379b12ccec25c7a9c7d8e4993b44b86bd525b1638"
+  url: https://wioaplans.dol.gov/node/493361
+  format: html
+  citation: Nebraska WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Nebraska PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: ne-nde-youve-passed-all-the-tests
+  sha256: "b17aba30e8d2dca7bf4019cedd05976f38633d77ffd14e7e103783055fc38f35"
+  url: https://www.education.ne.gov/aded/youve-passed-all-the-tests/
+  format: html
+  citation: 'Nebraska Department of Education, Adult Education and GED, web page: You’ve Passed All the Tests!'
+  title: You’ve Passed All the Tests!
+  identity_text: You’ve Passed All the Tests!
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Department''s letter to a GED test taker who has passed all four tests: the diploma fee, the minimum scores (145
+    on each test, 580 in total) and the residence requirement for a State of Nebraska high school diploma.'
+- id: ne-nde-ged-retake-policy
+  sha256: "3090468ffa2db7620813a498e07713e9faf4cb85f8d8dd09816c721fe32926cd"
+  url: https://www.education.ne.gov/aded/nebraska-ged-test-retake-policy/
+  format: html
+  citation: 'Nebraska Department of Education, Adult Education and GED, web page: Nebraska GED Test Retake Policy'
+  title: Nebraska GED Test Retake Policy
+  identity_text: Nebraska GED Test Retake Policy
+  doc_type: policy
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Department''s policy on retaking a failed GED test: the thirty-day waiting period, how a Nebraska resident asks
+    for a waiver and the sixty-day wait after a third attempt.'
+- id: ne-rs-79-202
+  sha256: "08396eeeefbac3b7a693141c7b3c4f4e588cbfe8616205f5880940688cd9d875"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=s7902002000
+  format: html
+  citation: Nebraska Revised Statutes, section 79-202
+  title: Compulsory attendance; withdrawal of child from school; exempt from mandatory attendance; exit interview; withdrawal form;
+    validity; child at least sixteen years of age; other enrollment options; later enrollment; effect; Commissioner of Education; duties.
+  identity_text: 79-202.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - youth-16-17
+  - learner-eligibility
+  - hse
+  recheck: monthly
+  why_relevant: 'The compulsory attendance section the Department''s GED pages link: when a child of 16 or 17 may withdraw from school,
+    the exit interview and the withdrawal form, which is how a 16 or 17 year old comes to adult education.'
+- id: ne-rs-79-730
+  sha256: "208a9c94583fbfcdc14c4b78526eff75a43d467ebae31aa6859888148cb5ecd1"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-730
+  format: html
+  citation: Nebraska Revised Statutes, section 79-730
+  title: Diploma of high school equivalency; issuance by Commissioner of Education; conditions.
+  identity_text: 79-730.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - hse
+  - governance
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Commissioner of Education''s power to issue a diploma of high school equivalency and its conditions: residence,
+    test results and being unable to get a diploma from the last high school.'
+- id: ne-rs-79-731
+  sha256: "d900f47a2b334d5a65b18140a1eb15a74a6e4e493467307c7069269b7da7aa91"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-731
+  format: html
+  citation: Nebraska Revised Statutes, section 79-731
+  title: Diploma of high school equivalency; application; fee; disbursement; duplicate; transcript; fees.
+  identity_text: 79-731.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  why_relevant: The application, fee, disbursement of the fee, duplicate diploma and transcript fees for a diploma of high school equivalency.
+- id: ne-rs-79-732
+  sha256: "582fcdfefd62df10ca2542d2a75c1bfe2594d17947401c7c6ced95adc57bebb7"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-732
+  format: html
+  citation: Nebraska Revised Statutes, section 79-732
+  title: Diploma of high school equivalency; State Board of Education; rules and regulations; adopt.
+  identity_text: 79-732.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - hse
+  - governance
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The State Board of Education's duty to adopt rules for diplomas of high school equivalency, which is the statutory base
+    of the Department's GED rules.
+- id: ne-rs-79-733
+  sha256: "a4e941733ffdaee06dc9786af339016cdc6a56aa506a81ef4e11ca16b97d0821"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-733
+  format: html
+  citation: Nebraska Revised Statutes, section 79-733
+  title: Diplomas of high school equivalency; acceptance by colleges.
+  identity_text: 79-733.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: That colleges must accept a diploma of high school equivalency as they accept a regular diploma.
+- id: ne-rs-79-11-133
+  sha256: "0452775d6c7b47767436fee6a67703ac6998fc62080c30d149bada9b71987f54"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-11,133
+  format: html
+  citation: Nebraska Revised Statutes, section 79-11,133
+  title: Adult Education Program; establishment; purpose.
+  identity_text: 79-11,133.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: The section that establishes the Adult Education Program in the State Department of Education and states its purpose.
+- id: ne-rs-79-11-134
+  sha256: "a7f27136c539f83c3bbbb8a066e46c84f62bd5379db294b4c8fc3ad0fcedc4e0"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-11,134
+  format: html
+  citation: Nebraska Revised Statutes, section 79-11,134
+  title: Adult education; classes; authorized.
+  identity_text: 79-11,134.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - governance
+  - providers
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The classes the Adult Education Program may authorize and who may be taught.
+- id: ne-rs-79-11-135
+  sha256: "9f19ef9c937478c83bf3b21f96205e4d66354f58663ae011d5e8e4152da19e1e"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-11,135
+  format: html
+  citation: Nebraska Revised Statutes, section 79-11,135
+  title: Adult Education Program; expenses; how paid.
+  identity_text: 79-11,135.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - funding
+  - providers
+  recheck: monthly
+  why_relevant: How the expenses of the Adult Education Program are paid.
+- id: ne-rs-79-2308
+  sha256: "ffeeba88c8fb759f7755f0ae91a83a5e3e39e352e42e33fc3e387e797172afee"
+  url: https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-2308
+  format: html
+  citation: Nebraska Revised Statutes, section 79-2308
+  title: Grants; High School Equivalency Grant Fund; created; use; investment.
+  identity_text: 79-2308.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  tags:
+  - funding
+  - hse
+  - providers
+  recheck: monthly
+  why_relevant: The Department's grants to any entity offering a high school equivalency program and the High School Equivalency Grant
+    Fund that pays them.
+- id: ne-nde-duplicate-diploma-request-form
+  url: https://www.education.ne.gov/wp-content/uploads/2026/04/Duplicate-Diploma-Request-Form.pdf
+  format: pdf
+  citation: Nebraska Department of Education, Adult Education and GED, Duplicate Diploma Request Form
+  title: Duplicate Diploma Request Form
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  stub: true
+  stub_reason: 'A blank form: blank forms are stubs (spec, Scope). The address is the one the department''s pages print; it was not
+    requested. Lift: none.'
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: The blank form a person fills in to ask for a duplicate of a Nebraska high school equivalency diploma.
+- id: ne-nde-transcript-request-form
+  url: https://www.education.ne.gov/wp-content/uploads/2026/04/Transcripts-Request-Form-New.pdf
+  format: pdf
+  citation: Nebraska Department of Education, Adult Education and GED, Nebraska GED Transcript Request Form
+  title: Nebraska GED Transcript Request Form
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  stub: true
+  stub_reason: 'A blank form: blank forms are stubs (spec, Scope). The address is the one the department''s pages print; it was not
+    requested. Lift: none.'
+  tags:
+  - hse
+  recheck: quarterly
+  why_relevant: The blank form a person fills in to ask for a Nebraska GED transcript.
+- id: watch-ne-aded-landing
+  url: https://www.education.ne.gov/ADED/
+  format: html
+  citation: Nebraska Department of Education, Adult Education and GED, home page (index)
+  title: Nebraska Adult Education and GED (index)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The program''s home page: its menu links the general information, grant resources, class sites, GED and career pathways
+    pages; a new or changed link is a new or changed instrument.'
+- id: watch-ne-aded-grant-resources
+  url: https://www.education.ne.gov/aded/grant-resources/
+  format: html
+  citation: 'Nebraska Department of Education, Adult Education and GED, web page: Grant Resources (index)'
+  title: Grant Resources (index)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED
+  watch_only: true
+  recheck: monthly
+  tags:
+  - funding
+  why_relevant: 'The page where the Department posts its Title II grant competition: it now says only that it is not accepting applications
+    for grant funding, and links a copy of the WIOA law. A posted request for applications will appear here.'
+- id: watch-ne-aded-career-pathways
+  url: https://www.education.ne.gov/aded/career-pathways-instructional-material/
+  format: html
+  citation: 'Nebraska Department of Education, Adult Education and GED, web page: Career Pathways Instructional Material (index)'
+  title: Career Pathways Instructional Material (index)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED
+  watch_only: true
+  recheck: monthly
+  tags:
+  - iet-career-pathways
+  why_relevant: A placeholder page that prints only "TBD" under its heading; material for career pathways instruction will appear here.
+- id: watch-ne-statutes-chapter-79
+  url: https://www.nebraskalegislature.gov/laws/browse-chapters.php?chapter=79
+  format: html
+  citation: Nebraska Legislature (Nebraska Revised Statutes), Chapter 79 index (index)
+  title: Chapter 79 index (Schools)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Nebraska Revised Statutes)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The Legislature's index of the 1,607 sections of Chapter 79 (Schools), which prints each section's address and heading;
+    a new section about adult education or high school equivalency is a new line here (1.1 MB, so watched, not held).
+- id: watch-ne-plan-page
+  url: https://wioaplans.dol.gov/node/452031
+  format: html
+  citation: Nebraska 2024 plan page on the DOL State Plan Portal
+  title: Nebraska PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Adult Education and GED (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (17) held as 11 documents.'
+left_out:
+- text: 'Fetch reconciliation (2026-12-16 UTC): 39 requests, 39 distinct addresses, 39 recorded. A seeded address is recorded by its
+    entry (held, stub or watched) and is not repeated here. wioaplans.dol.gov 18 requests, every one HTTP 200: the plan page (watched,
+    watch-ne-plan-page) and the 17 Title II nodes (nodes 468851, 469136, 490226, 490511, 490796, 491081, 491366, 491651, 491936 and
+    493361: one document each; nodes 492221, 492506, 492791, 493076, 578681, 578966 and 579251: merged into ne-title-ii-plan-forms).
+    The portal''s home page was requested once for all five states of the wave (its request is counted in texas.yml); its embedded plan
+    list maps Nebraska plans for 2016 and 2024 only. www.education.ne.gov 8 requests: the Adult Education and GED home page (lead address
+    with capitals, /ADED/; watched), the grant resources page (watched), the career pathways page (watched), the two held pages (ne-nde-youve-passed-all-the-tests,
+    ne-nde-ged-retake-policy) and three recorded below (general information, the address ?p=25161 and the 2024-25 assessment policy).
+    www.nebraskalegislature.gov and nebraskalegislature.gov 10 requests, HTTP 200 each: the Chapter 79 index (watched), section 79-202
+    (at the address the department prints) and eight sections at the addresses the index prints (all nine held as ne-rs-*). www.nebraska.gov
+    2 requests and cap.nebraska.gov 1, recorded below.'
+- text: Every request to www.education.ne.gov was challenged on the Python client and completed through the toolkit's curl transport
+    (ADR-0018), with the same User-Agent and rate limit, as corpus 1 recorded; no host refused a request (no 403, 429 or login wall).
+    Nothing else was done to get the pages.
+- text: 'Plan chosen: the newest plan the portal maps for Nebraska is PYs 2024-2027, a Combined Plan (printed on the plan page as "Nebraska
+    PYs 2024-2027 Combined Plan"); the portal maps no 2026 plan or modification for Nebraska, and the 2016 plan is the only older one.
+    It has no modification label, so each node''s heading is its second line.'
+- text: 'Notices read before anything was held, on the first fetched page of each host. www.education.ne.gov: the footer prints the
+    department''s menu, links to Nebraska.gov "Policies" and an "External Link Disclaimer", and no copyright, terms or robots statement;
+    the linked pages were not requested. www.nebraskalegislature.gov: the footer of every section page prints "Copyright © Nebraska
+    Legislature, all rights reserved." beside links to a Privacy Policy and a Disclaimer (not requested). An ordinary copyright footer
+    is recorded, not a stop; whether "all rights reserved" on the text of the statutes limits mirroring it is the owner''s decision.
+    wioaplans.dol.gov: no notice read.'
+- text: 'Class (a), the Title II plan: held, 11 documents from 17 nodes. G6, prompt text pasted into the state''s answers (measured
+    by 8-word runs of the answer against the federal prompt the portal prints apart from it): item b (node 490511) shares runs of 9
+    and 11 words with its prompt, item c (node 490796) runs of 9 and 17, item d (node 491081) runs of 9, 10 and 9, the first Section
+    427 question (node 493076, in the forms document) one run of 22 words, and the performance indicators one run of 8. No other Nebraska
+    node shares a run of 8 words.'
+- text: 'Class (b), statutes: nine sections of Chapter 79 held from the Legislature''s own site: 79-202 (the compulsory attendance section
+    the department''s GED pages link, at the address it prints), 79-730 to 79-733 (diploma of high school equivalency), 79-11,133 to
+    79-11,135 (the Adult Education Program) and 79-2308 (High School Equivalency Grant Fund). The sections beside them in Chapter 79
+    that the Chapter 79 index prints, the compulsory attendance sections 79-201 and 79-203 to 79-210 among them, are school law and
+    are left to the general corpus; they were not requested.'
+- text: 'Class (c), rules: nothing is held. Rules 92 NAC chapters 81 (high school equivalency) and 82 are named by the brief''s leads,
+    and the retake policy says "according to current rule", but no page fetched prints an address for the text of a rule. The brief''s
+    two leads at the Secretary of State''s rules tracker, https://www.nebraska.gov/nesos/rules-and-regs/regtrack/proposals/0000000000001281.pdf
+    and https://www.nebraska.gov/nesos/rules-and-regs/regtrack/proposals/0000000000001372.pdf, each answered HTTP 200 with the same
+    803-byte page of the tracker''s script application (an HTML document, not a PDF, with no text of any rule), so which proposal each
+    is could not be read; the agency-hosted copy https://www.education.ne.gov/wp-content/uploads/2017/10/Rule81_2016.pdf is a 2016 edition,
+    linked from no page fetched, and was not requested. The rules site rules.nebraska.gov is script-loaded (corpus 1). Lift: an official
+    page that prints the address of the current chapter text, or a plain-text address on the Secretary of State''s site.'
+- text: 'Class (d), agency policy. Held: the GED retake policy and the diploma page (a letter to test takers). The lead https://www.education.ne.gov/wp-content/uploads/2024/08/2024-2025-Standards-Assessment-and-Accountability-SAA.docx.pdf,
+    the 2024-25 Standards, Assessment and Accountability policy, answered HTTP 404 (Not Found), is not linked from any page fetched,
+    and was not retried or varied; the older editions the leads name (assessmentpoliciesFINAL1109.pdf of 2017 and the 2019-20 SAA) are
+    linked from no page fetched as current and were not requested. The page https://www.education.ne.gov/aded/general-information/ answered
+    HTTP 200 with a heading, the section''s menu and "Updated January 26, 2022" and no text of its own. The lead https://www.education.ne.gov/?p=25161
+    answered HTTP 200 with a page whose text is identical to the held diploma page (the bytes differ in markup), so it is recorded here
+    and not held twice. Blank forms the pages link (duplicate diploma request, transcript request) are stubs. Lift for the policy: the
+    agency re-posts it at a linked address.'
+- text: 'Class (e), the Title II grant competition: nothing is held. The Grant Resources page (watched) says only "We are not accepting
+    applications for grant funding at this time." and links a 2018 copy of the WIOA law, https://www.education.ne.gov/wp-content/uploads/2018/02/WIOA-Law.pdf,
+    which is federal text, not a Nebraska instrument, and was not requested; the lead https://www.education.ne.gov/wp-content/uploads/2018/02/AEFLA-Grant-Information-Package-Final.pdf
+    is a 2018 package linked from no page fetched and was not requested. The plan (items b and c) says the Department will host a statewide
+    request for applications; no page fetched prints one.'
+- text: 'Also fetched and not held: https://cap.nebraska.gov/agencies/161, the agency directory entry for Adult Education (HTTP 200,
+    11,156 bytes: contact details, counties served and eligibility of the program, not an instrument). Printed on the fetched pages
+    and not requested: the pages Nebraska Communities with Adult Education Class Sites, Student Application Portal, Nebraska Public
+    GED Testing Centers (lists of places or an application form, out by type), Contact Us, the State Plan 2020-2024 PDF (an old edition:
+    the plan held is the portal''s newest) and the lead https://www.education.ne.gov/?p=1498, which the brief describes as the same
+    program page as the home page; the GED Testing Service (ged.com), the student portal at literacypro.com and the community colleges''
+    and corrections department''s own program pages (not state instruments of the Department).'
