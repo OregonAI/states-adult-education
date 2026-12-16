@@ -1,0 +1,803 @@
+# Arkansas seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): Arkansas's plan page and its 15 Title II nodes; the Division of Workforce Services'
+# Adult Education pages (dws.arkansas.gov), starting from the two leads given for this pass and following only links those pages print; the files those pages link, each
+# requested once; the other leads (the Secretary of State's Register file and the Code's address on LexisNexis), each requested once. Arkansas's newest plan in the portal is
+# PYs 2026-2027 (Mod), a Combined plan, node 585191. No drift run was made.
+sources:
+- id: ar-title-ii-plan-b5b-i
+  sha256: "cc88bf2299a9937abfff287a1794f1d1c1eb98201e3cf5987589a857193c5b45"
+  url: https://wioaplans.dol.gov/node/600011
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: ar-title-ii-plan-b5b-ii
+  sha256: "9e1936347dc8e8c5a66cb30c97259b78d5f94f1ca455df24d68cae9117e77721"
+  url: https://wioaplans.dol.gov/node/600296
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: ar-title-ii-plan-a
+  sha256: "b1cdddae08344925f145f84f5ca7d20088aa4fce7c1552911bc6c5ea526f6421"
+  url: https://wioaplans.dol.gov/node/614546
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: ar-title-ii-plan-b
+  sha256: "e6a67925601c171124e5f6bcdc30d2ec4e29d4e3dea512c06b2f0591c24a5173"
+  url: https://wioaplans.dol.gov/node/614831
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: ar-title-ii-plan-c
+  sha256: "e807c186801e541be0a3a3fe2b4547ad48009b3146ae2638d49c98576748d4e5"
+  url: https://wioaplans.dol.gov/node/615116
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: ar-title-ii-plan-d
+  sha256: "3c95268c9591015ec629705b1fa5f92db9ab9d5a664fca7c774bc2325385fc6d"
+  url: https://wioaplans.dol.gov/node/615401
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: ar-title-ii-plan-e1
+  sha256: "31a650a77521b3021a25c337c04af3b6c2121d3025a1b73ab6fa89324af9af1a"
+  url: https://wioaplans.dol.gov/node/615686
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: ar-title-ii-plan-e2
+  sha256: "bf7caf294bc009eb75ca58521d47df0d3eded5c293bb2c577b53f627585d2290"
+  url: https://wioaplans.dol.gov/node/615971
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: ar-title-ii-plan-f
+  sha256: "bab5d996eaeefe911077373f2e470244b6f69e04d3ff8d8334f6a0190815645a"
+  url: https://wioaplans.dol.gov/node/616256
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: ar-title-ii-plan-forms
+  sha256: "affaab78a9b9f1948a7a7d3e46b52d1d5daf6c84c8c85526f584325bfcdd4937"
+  url: https://wioaplans.dol.gov/node/616541
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616826
+  - https://wioaplans.dol.gov/node/617111
+  - https://wioaplans.dol.gov/node/617396
+  - https://wioaplans.dol.gov/node/617681
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616541, 616826, 617111, 617396 and 617681.'
+- id: ar-title-ii-plan-indicators
+  sha256: "4a3ce2ea3ada4c5d9a6f2408a9b1752dd17cddac28b9cd910b376a6185768449"
+  url: https://wioaplans.dol.gov/node/617966
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Arkansas PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: ar-oae-assessment-policy-2026-27
+  sha256: "35a7a7e207783e0b511cd8913b872784a7e5917ed3d939142c88f4d99bae5d54"
+  url: https://dws.arkansas.gov/wp-content/uploads/2026-2027-Arkansas-Adult-Education-Assessment-Policy-and-Distance-Education-Guidelines.docx
+  format: docx
+  citation: Arkansas Workforce Connections, Office of Adult Education, Arkansas Adult Education Assessment Policy and Distance Education
+    Guidelines, July 1, 2026 to June 30, 2027
+  title: 2026-2027 Arkansas Adult Education Assessment Policy and Distance Education Guidelines
+  identity_text: ASSESSMENT POLICY
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - accountability
+  - providers
+  - standards-instruction
+  recheck: quarterly
+  why_relevant: 'The Office''s assessment policy and distance education guidelines for program year 2026-2027, first on the Policies
+    page of the Office''s web site: who is assessed, the tests permitted, testing schedules, distance education approval and reporting.'
+- id: ar-oae-program-policies-2018
+  sha256: "f195ce3f1dd1ceb61f00d73a5f8ff54b5494be616d9607c27be443f26a47ca60"
+  url: https://dws.arkansas.gov/wp-content/uploads/adult-education-policies-and-procedures-final-8_2018-sept.pdf
+  format: pdf
+  citation: Arkansas Department of Career Education, Adult Education Division Policy Manual, Adult Education Program Policies (effective
+    September 1, 2018)
+  title: Arkansas Adult Education Program Policies
+  identity_text: Program Policies
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - governance
+  - funding
+  - providers
+  - learner-eligibility
+  - accountability
+  recheck: annually
+  why_relevant: 'The Division''s program policies as the Policies page links them: the effective and efficient evaluation calculations,
+    service delivery areas, distribution of state funds, direct and equitable access, correctional funding, tuition and fees, enrollment
+    policy (minimum age), standardized testing, reporting of student data and the qualifications of staff. The file is the newest the
+    page links; it carries the name of the Department of Career Education, the Division''s earlier department.'
+- id: ar-oae-advisory-committee-guidelines
+  sha256: "1637c6a09482992d8f80656747d60888d534dfcf73dc84fb02209a6c2f2a0332"
+  url: https://dws.arkansas.gov/wp-content/uploads/Local-Adult-Education-Advisory-Committee-Guidelines.pdf
+  format: pdf
+  citation: Arkansas Adult Education Section, Local Adult Education Advisory Committee Guidelines
+  title: Local Adult Education Advisory Committee Guidelines
+  identity_text: Local Adult Education Advisory Committee Guidelines
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - governance
+  - providers
+  recheck: quarterly
+  why_relevant: 'The Office''s guidelines for the advisory committee of a local adult education and literacy council: its role, by-laws,
+    membership and meetings.'
+- id: ar-oae-funding-packet-instructions-2026-27
+  sha256: "7bb4851a7124cf650cb0432b3802e4597b05eb32a44b2ec755ad483388dd1b08"
+  url: https://dws.arkansas.gov/wp-content/uploads/Funding-Packet-General-Instructions-2026-2027.docx
+  format: docx
+  citation: Arkansas Workforce Connections, Office of Adult Education, Funding Packet General Instructions PY 2026-2027
+  title: Funding Packet General Instructions PY 2026-2027
+  identity_text: Funding Packet General Instructions
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - funding
+  - providers
+  - accountability
+  recheck: quarterly
+  why_relevant: The Office's instructions to administrators of adult education and literacy councils for completing the funding packet
+    of each funding source (adult basic education, general adult education and the others), first of the 2026-2027 budget forms on the
+    Information/Forms page.
+- id: ar-oae-laces-user-roles
+  sha256: "6481a4e749253a6b31d2e6d0d9c22895108f1c20361e02b601e61e3d6bef3b03"
+  url: https://dws.arkansas.gov/wp-content/uploads/LACES-User-Roles.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, LACES Account Creation (user roles)
+  title: LACES User Roles
+  identity_text: permission based-roles
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The permission-based roles a person may be given in LACES, the data management system the Office's programs use, listed
+    under Data Management System on the Information/Forms page.
+- id: ar-oae-manual-outcome-directions
+  sha256: "412143f6c94e616fddfb601639eba9014796fe0548db813bcfd4efcfbd611e29"
+  url: https://dws.arkansas.gov/wp-content/uploads/Manual-Outcome-Directions.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Manual Outcome Directions
+  title: Manual Outcome Directions
+  identity_text: Manual Outcome Directions
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - accountability
+  - providers
+  recheck: quarterly
+  why_relevant: The Office's directions for entering employment and other outcomes of exited students in LACES by hand, listed under
+    Data Management System on the Information/Forms page.
+- id: ar-oae-wioa-barriers-definitions
+  sha256: "73de212b62f1dcca4235d464ac12415989728662ece5cc6a4fe48c3e321db658"
+  url: https://dws.arkansas.gov/wp-content/uploads/wioa-barriers-to-employment-definitions-1.docx
+  format: docx
+  citation: Arkansas Office of Adult Education, WIOA Barriers to Employment (self-reported)
+  title: WIOA Barriers to Employment - Self Reported
+  identity_text: WIOA Barriers to Employment
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - accountability
+  - learner-eligibility
+  recheck: quarterly
+  why_relevant: The Office's table of the WIOA barriers to employment a student may report, each with its definition and the questions
+    or prompts staff use, listed under Data Management System on the Information/Forms page.
+- id: ar-oae-wioa-data-definitions
+  sha256: "6dbbaa4e2eb4104f74b6baa9828994914889de6f44254ba546a080867432cb90"
+  url: https://dws.arkansas.gov/wp-content/uploads/WIOA-Data-Collection-Definitions.xlsx
+  format: xlsx
+  citation: Arkansas Office of Adult Education, WIOA Data Collection Definitions
+  title: WIOA Data Collection Definitions
+  identity_text: Employment Status at Program Entry
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The Office's workbook of the terms and definitions programs use when collecting student data under WIOA (employment
+    status at entry and the others), listed under Data Management System on the Information/Forms page.
+- id: ar-oae-esl-curriculum-guidelines
+  sha256: "f8a4a9f08d2f9dac774c0e6973b98e4a879775cda057dd189ef99620deb5fc98"
+  url: https://dws.arkansas.gov/wp-content/uploads/esl-curriculum-2016.xlsx
+  format: xlsx
+  citation: Arkansas Office of Adult Education, ESL Curriculum Guidelines (2016)
+  title: ESL Curriculum Guidelines
+  identity_text: Beginning Literacy (Level 1)
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - english-language
+  - standards-instruction
+  recheck: annually
+  why_relevant: The Office's English as a Second Language curriculum guidelines by level (Beginning Literacy to the advanced levels,
+    with the NRS level, test score ranges and topics), linked as 'ESL Curriculum Guidelines' on the English Language Learners page.
+- id: ar-oae-ccr-standards
+  sha256: "0a8332c0773e0d6062168cdd3876ade70eeeae6b599d3e1515ae0c02fdf50db0"
+  url: https://dws.arkansas.gov/wp-content/uploads/ccrstandardsadulted.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, College and Career Readiness Standards for Adult Education
+  title: CCR Standards
+  identity_text: College and Career Readiness Standards for Adult Education
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  - repost
+  recheck: annually
+  why_relevant: 'The College and Career Readiness Standards for Adult Education (Susan Pimentel, April 2013, prepared by MPR Associates
+    for the U.S. Department of Education), which the Office posts as ''CCR Standards'' on its Educational Standards page: the standards
+    the state''s adult education instruction is aligned to. The State''s repost of a federal file, held from the State''s address.'
+- id: ar-oae-elp-standards
+  sha256: "50afdeedef358d93adeb1de02fea0bafb9bec98ba0df432885e9dd35d8a2efbc"
+  url: https://dws.arkansas.gov/wp-content/uploads/english-language-proficiency-standards.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, English Language Proficiency Standards for Adult Education
+  title: English Language Proficiency Standards
+  identity_text: English Language Proficiency Standards for Adult Education
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  - english-language
+  - repost
+  recheck: annually
+  no_text_pages:
+  - 96
+  why_relevant: The English Language Proficiency Standards for Adult Education (October 2016, American Institutes for Research for the
+    U.S. Department of Education, a public-domain report), which the Office posts on its Educational Standards page. The State's repost
+    of a federal file, held from the State's address. Page 96, the back cover with the publisher's logo, has no text layer.
+- id: ar-oae-civics-standards
+  sha256: "f36e8810d4090bab435575be3aaeb4f0801d26ae734ddd067c65cd612fd4c210"
+  url: https://dws.arkansas.gov/wp-content/uploads/arkansas-civics-standards-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education Civics Standards (July 1, 2020)
+  title: Arkansas Civics Standards
+  identity_text: CIVICS STANDARDS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  recheck: annually
+  why_relevant: The Office's civics standards for adult education (July 1, 2020), on its Educational Standards page.
+- id: ar-oae-digital-literacy-standards
+  sha256: "c33c7c0da40b28d52a4427764d74f35653a68216735832fd5f1b45d2d9f4c653"
+  url: https://dws.arkansas.gov/wp-content/uploads/arkansas-digital-literacy-standards-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education Digital Literacy Standards (July 1, 2020)
+  title: Arkansas Digital Literacy Standards
+  identity_text: DIGITAL LITERACY STANDARDS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  recheck: annually
+  why_relevant: The Office's digital literacy standards for adult education (July 1, 2020), on its Educational Standards page.
+- id: ar-oae-employability-standards
+  sha256: "b5c5cb01be21f6e32a6c07715dee95cc03cbe2e948704a5cae182dfb0ee10414"
+  url: https://dws.arkansas.gov/wp-content/uploads/arkansas-employability-standards-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education Employability Standards (July 1, 2020)
+  title: Arkansas Employability Standards
+  identity_text: EMPLOYABILITY STANDARDS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  recheck: annually
+  why_relevant: The Office's employability standards for adult education (July 1, 2020), on its Educational Standards page.
+- id: ar-oae-financial-literacy-standards
+  sha256: "c1bffa98bd8e8ffccfc3fd6eac827e9defa8080151eaf398736e332d5a2df1ad"
+  url: https://dws.arkansas.gov/wp-content/uploads/arkansas-financial-literacy-standards-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education Financial Literacy Standards (July 1, 2020)
+  title: Arkansas Financial Literacy Standards
+  identity_text: FINANCIAL LITERACY STANDARDS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  recheck: annually
+  why_relevant: The Office's financial literacy standards for adult education (July 1, 2020), on its Educational Standards page.
+- id: ar-oae-health-literacy-standards
+  sha256: "bbcafce55060e40577c718bfc006120fce25febc9a6b1fcb9158ff5de3094f7a"
+  url: https://dws.arkansas.gov/wp-content/uploads/arkansas-health-literacy-standards-updated-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education Health Literacy Standards (updated June 9, 2020)
+  title: Arkansas Health Literacy Standards
+  identity_text: HEALTH LITERACY STANDARDS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  recheck: annually
+  why_relevant: The Office's health literacy standards for adult education (updated 6/9/2020), on its Educational Standards page.
+- id: ar-oae-teacher-competencies
+  sha256: "ba91073091982b152a53a1141947b02fdebc96b39d6ba6433640cc5a6fecbdbe"
+  url: https://dws.arkansas.gov/wp-content/uploads/arkansas-teacher-competencies-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education Teacher Competencies (July 1, 2020)
+  title: Arkansas Teacher Competencies
+  identity_text: TEACHER COMPETENCIES
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  - providers
+  recheck: annually
+  why_relevant: The content-specific competencies the teacher of adult education shall meet (July 1, 2020), on the Office's Educational
+    Standards page.
+- id: ar-oae-ela-resource-tool
+  sha256: "f8f0603026b42e7fb0ec1057a6efcded7c64bf18d334e329c63fe227a6e59195"
+  url: https://dws.arkansas.gov/wp-content/uploads/ela-ccrs-official-standards-2020.pdf
+  format: pdf
+  citation: Arkansas Office of Adult Education, Arkansas Adult Education ELA Resource Tool for CCR Standards, arranged according to
+    TABE 11/12 levels (July 2020)
+  title: ELA (CCRS) Official Standards
+  identity_text: ELA RESOURCE TOOL FOR CCR STANDARDS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - standards-instruction
+  recheck: annually
+  why_relevant: The English language arts college and career readiness standards arranged by TABE 11/12 level (July 2020), which the
+    Educational Standards page lists as 'ELA (CCRS) Official Standards' (the file's own title is 'ELA Resource Tool for CCR Standards').
+- id: ar-oae-hse-steps-2025
+  sha256: "fb1bae5a0d90e2d398eb1b96b88b31efc1ad467395cb70eb8cb5dc99cb98e005"
+  url: https://dws.arkansas.gov/wp-content/uploads/Steps-to-Earning-your-Arkansas-High-School-Diploma-2025.pdf
+  format: pdf
+  citation: Arkansas Division of Workforce Services, Adult Education, Step by Step Process for Taking the GED Test in Arkansas (Rev.
+    Nov 2025)
+  title: Step by Step Process for Taking the GED Test in Arkansas
+  identity_text: Step by Step Process for Taking the GED
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: annually
+  why_relevant: 'The Office''s step-by-step process for the GED test in Arkansas: the GED Ready practice test requirement, the passing
+    score, the free practice test voucher and the cost, linked as ''Step-by-Step GED Testing Process'' on the GED pages.'
+- id: ar-dws-ged-what-you-need-to-know
+  sha256: "33fc69a88306d20a838ff36371847b5db836132f83e382464941b8a4c3158c19"
+  url: https://dws.arkansas.gov/adult-education/ged/what-you-need-to-know/
+  format: html
+  citation: 'Arkansas Division of Workforce Services, Adult Education web page: GED: What You Need to Know'
+  title: 'GED: What You Need to Know'
+  identity_text: The Arkansas GED® Testing Program serves all Arkansans
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The Office''s GED page ''What You Need to Know'': that the test is computer-based, its four parts and who the state''s
+    GED testing program serves (16 years or older, not enrolled in or graduated from high school, meeting the state''s residency and
+    testing eligibility requirements).'
+- id: ar-dws-ged-before-you-test
+  sha256: "34cb5fadae3ba144bf2c3c636e997683a169694f7a53cefd79f32294a1c62c87"
+  url: https://dws.arkansas.gov/adult-education/ged/before-you-test/
+  format: html
+  citation: 'Arkansas Division of Workforce Services, Adult Education web page: GED: Before You Test'
+  title: 'GED: Before You Test'
+  identity_text: Before taking the GED® test in Arkansas, you must take and pass
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Office''s GED page ''Before You Test'': the GED Ready practice test a person must pass at an approved center before
+    taking the GED test, and free instruction otherwise.'
+- id: ar-dws-ged-accommodations
+  sha256: "7a64a2c3739f4914388fab2fec2894c1872ee70669662a5ab3dc166e3204753b"
+  url: https://dws.arkansas.gov/adult-education/ged/accommodations/
+  format: html
+  citation: 'Arkansas Division of Workforce Services, Adult Education web page: GED: Accommodations'
+  title: 'GED: Accommodations'
+  identity_text: The state GED® Office and the national GED® Testing Service are committed
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The Office''s GED page ''Accommodations'': accommodations for people with documented disabilities and the kinds of
+    disability for which they may be approved.'
+- id: ar-oae-rfp-2024-2028
+  sha256: "eda0f86c7e1576fbae05f5a278742ff5b447756d74b64525d371644ee940b4f2"
+  url: https://dws.arkansas.gov/wp-content/uploads/Adult-Education-2024-2027-RFP-WIOA-Form-FINAL-3.docx
+  format: docx
+  citation: Arkansas Workforce Connections, Office of Adult Education, Adult Education Request for Proposal (RFP) for Competitive Projects,
+    July 1, 2024 to June 30, 2028
+  title: 2024-2027 Arkansas Adult Education Request for Proposal
+  identity_text: Request for Proposal (RFP) for Competitive Projects
+  doc_type: grant_competition
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  tags:
+  - funding
+  - providers
+  - english-language
+  - iet-career-pathways
+  - corrections
+  recheck: annually
+  why_relevant: The request for proposal for the Title II competitive projects (sections 231, 225 and 243) for July 1, 2024 to June
+    30, 2028, posted under Public Review Documents on the Office's web site. In force until the grant period ends (spec, G8).
+- id: ar-oae-early-post-test-waiver-2025-26
+  url: https://dws.arkansas.gov/wp-content/uploads/2025-2026-Early-Post-Test-Waiver.xlsx
+  format: xlsx
+  citation: Arkansas Office of Adult Education, 2025-2026 Early Post-Test Waiver
+  title: 2025-2026 Early Post-Test Waiver
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  stub: true
+  stub_reason: 'A blank waiver form a program completes (the Policies page and the Information/Forms page link it, under two file names);
+    blank forms and templates are out by type (spec, Scope). The address was not requested. Lift: none while it is a blank form; the
+    owner may rule otherwise.'
+  tags:
+  - accountability
+  recheck: quarterly
+  why_relevant: The form a program completes to waive early post-testing, as the Policies page lists it.
+- id: watch-ar-ae-home
+  url: https://dws.arkansas.gov/adult-education/
+  format: html
+  citation: Arkansas Division of Workforce Services, Adult Education page
+  title: Adult Education
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Office''s page on dws.arkansas.gov: enrolment, the GED, the programs and the information pages. Watched for new
+    pages.'
+- id: watch-ar-ae-policies
+  url: https://dws.arkansas.gov/adult-education/policies/
+  format: html
+  citation: Arkansas Division of Workforce Services, Adult Education Policies page
+  title: Adult Education Policies
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - accountability
+  why_relevant: 'The index of the Office''s policies (six rows on 2026-12-16: each held, stubbed or listed in left_out).'
+- id: watch-ar-ae-information-forms
+  url: https://dws.arkansas.gov/adult-education/information-forms/
+  format: html
+  citation: Arkansas Division of Workforce Services, Adult Education Information/Forms page
+  title: Adult Education Information/Forms
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - funding
+  - accountability
+  why_relevant: 'The index of the Office''s forms, instructions and data documents (50 rows on 2026-12-16: five held, the rest in left_out).'
+- id: watch-ar-ae-educational-standards
+  url: https://dws.arkansas.gov/adult-education/educational-standards/
+  format: html
+  citation: Arkansas Division of Workforce Services, Adult Education Educational Standards page
+  title: Adult Education Educational Standards
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - standards-instruction
+  why_relevant: 'The index of the Office''s standards (17 rows on 2026-12-16: nine held, eight in left_out).'
+- id: watch-ar-ae-public-review-documents
+  url: https://dws.arkansas.gov/adult-education/public-review-documents/
+  format: html
+  citation: Arkansas Division of Workforce Services, Adult Education Public Review Documents page
+  title: Adult Education Public Review Documents
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - funding
+  - governance
+  why_relevant: 'The index of documents posted for public review: the request for proposal (held) and the combined state plan''s public
+    notice version (left_out).'
+- id: watch-ar-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585191
+  format: html
+  citation: Arkansas WIOA Combined State Plan PYs 2026-2027 (Mod)
+  title: Arkansas PYs 2026-2027 (Mod)
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Workforce Connections, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - combined-plan
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for
+    a newer plan or modification.
+left_out:
+- text: 'Requests this state made, with HTTP status, besides every address entered above (an entry, a stub or a watch entry): https://wioaplans.dol.gov/
+    (200; the portal home page, fetched once for the five states of this wave and recorded in alabama.yml: its settings JSON maps each
+    of 57 jurisdictions and each plan year to a plan node; Arkansas''s newest is 2026, node 585191, watched above); https://dws.arkansas.gov/adult-education/ged/
+    (200; a lead, the GED landing page: it prints the site''s menu, whose Adult Education branch is reconciled below; not held, a menu
+    page); https://dws.arkansas.gov/?p=503 (200; a lead, the same page as /adult-education/ with the same text under another address;
+    not held); https://dws.arkansas.gov/adult-education/programs/ (200; a directory of locations and a link to a council directory file
+    of 2021-2022 marked directors only: a provider list, out); https://dws.arkansas.gov/adult-education/english-language-learners/ (200;
+    a description of ESL classes with contacts; its one instrument, the ESL Curriculum Guidelines workbook, is held); https://dws.arkansas.gov/adult-education/job-readiness-wage/
+    (200; a description of the WAGE job readiness program and its certificates, not an instrument: the program is not governed by anything
+    this page prints); three GED pages (What You Need to Know, Before You Test and Accommodations) are entries; the pages https://dws.arkansas.gov/adult-education/ged/testing-centers/
+    and https://dws.arkansas.gov/adult-education/ged/for-instructors/ (leads) were not requested (a list of test centers, out; an instructors''
+    page whose one file is a voucher request form, out by type).'
+- text: 'Policies page (https://dws.arkansas.gov/adult-education/policies/), six rows, row by row: 2026-2027 Arkansas Adult Education
+    Assessment Policy and Distance Education Guidelines (held, ar-oae-assessment-policy-2026-27; the page links the 2026-2027 edition,
+    where the leads gave the 2025-2026 and 2024-2025 files, https://dws.arkansas.gov/wp-content/uploads/2025-2026-Arkansas-Adult-Education-Assessment-Policy-and-Distance-Education-Guidelines-FINAL.docx,
+    https://dws.arkansas.gov/wp-content/uploads/2024-2025-Arkansas-Adult-Education-Assessment-Policy-and-Distance-Education-Guidelines.pdf
+    and https://dws.arkansas.gov/wp-content/uploads/2023-2024-Arkansas-Adult-Education-Assessment-Policy-and-Distance-Education-Guidelines.pdf:
+    older editions, not requested); Distance Learning Resources (https://dws.arkansas.gov/wp-content/uploads/Distance-Learning-Resources-PY2024-2025.pdf,
+    200, 545,414 bytes: a list of 40-odd commercial and free instructional products by name and level, for July 1, 2024 to June 30,
+    2025; fetched and read, not held: a list of resources, not a rule); TABE 13/14 Resources (https://tabetest.com/tabe-1314/: a vendor''s
+    page, a host that is not the State''s, not requested); Arkansas Adult Education Program Policies (held, ar-oae-program-policies-2018);
+    2025-2026 Early Post-Test Waiver (stub, ar-oae-early-post-test-waiver-2025-26); Local Adult Education Advisory Committee Guidelines
+    (held, ar-oae-advisory-committee-guidelines).'
+- text: 'Information/Forms page (https://dws.arkansas.gov/adult-education/information-forms/), 50 links, row by row: Administrator Signature
+    Verification 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Administrator-Signature-Verification-2026-2027.docx): a blank
+    form or template, not requested, out by type; Certification Regarding Debarment 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Certification-Regarding-Debarment-2026-2027.doc):
+    a blank form or template, not requested, out by type; Certification Regarding Lobbying 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Certification-Regarding-Lobbying-2026-2027.doc):
+    a blank form or template, not requested, out by type; Disclosure of Lobbying Activities 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Disclosure-of-Lobbying-Activities-2026-2027.doc):
+    a blank form or template, not requested, out by type; General Education Provision Act GEPA 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/General-Education-Provision-Act-GEPA-2026-2027.docx):
+    a blank form or template, not requested, out by type; Personnel Activity Report PAR Acknowledgement Form 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Personnel-Activity-Report-PAR-Acknowledgement-Form-2026-2027.docx):
+    a blank form or template, not requested, out by type; State Assurances 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/State-Assurances-2026-2027.docx):
+    a blank form or template, not requested, out by type; Administration/Maintenance and Operations Cost Waiver Form 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Administration-MO-Cost-Waiver-Form-2026-2027.docx):
+    a blank form or template, not requested, out by type; Funding Packet General Instructions 2026-2027: held as ar-oae-funding-packet-instructions-2026-27;
+    Budget Review Checklist (State) 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Budget-Review-Checklist_State-2026-2027.docx):
+    a review checklist the Office completes, not requested, out by type (form); Budget Review Checklist (Federal) 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Budget-Review-Checklist_Federal-2026-2027.docx):
+    a review checklist the Office completes, not requested, out by type (form); Administrator Signature Verification 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Administrator-Signature-Verification-2025-2026.docx):
+    a blank form or template, not requested, out by type; Certification Regarding Debarment 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Certification-Regarding-Debarment-2025-2026.doc):
+    a blank form or template, not requested, out by type; Certification Regarding Lobbying 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Certification-Regarding-Lobbying-2025-2026.doc):
+    a blank form or template, not requested, out by type; Disclosure of Lobbying Activities 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Disclosure-of-Lobbying-Activities-2025-2026.doc):
+    a blank form or template, not requested, out by type; General Education Provision Act GEPA 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/General-Education-Provision-Act-GEPA-2025-2026.docx):
+    a blank form or template, not requested, out by type; Personnel Activity Report PAR Acknowledgement Form 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Personnel-Activity-Report-PAR-Acknowledgement-Form-2025-2026.docx):
+    a blank form or template, not requested, out by type; State Assurances 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/State-Assurances-2025-2026.docx):
+    a blank form or template, not requested, out by type; Administration Cost Waiver Form 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Administration-Cost-Waiver-Form-2025-2026.docx):
+    a blank form or template, not requested, out by type; Funding Packet General Instructions 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Funding-Packet-General-Instructions-2025-2026.docx):
+    an earlier edition (2025-2026), not requested; the 2026-2027 edition is held; Budget Review Checklist (State) 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Budget-Review-Checklist_State-2025-2026.docx):
+    a review checklist the Office completes, not requested, out by type (form); Budget Review Checklist (Federal) 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Budget-Review-Checklist_Federal-2025-2026.docx):
+    a review checklist the Office completes, not requested, out by type (form); Inventory Transfer Disposal Form (https://dws.arkansas.gov/wp-content/uploads/Inventory-Transfer-Disposal-Form-10.08.24.doc):
+    a blank form or template, not requested, out by type; Inventory Control Form (https://dws.arkansas.gov/wp-content/uploads/Inventory-Control-Form-Revised-10.08.24.doc):
+    a blank form or template, not requested, out by type; Personnel Data Form (https://dws.arkansas.gov/wp-content/uploads/Personnel-Data-Form.pdf):
+    a blank form or template, not requested, out by type; Federal Certification Form (https://dws.arkansas.gov/wp-content/uploads/Office-of-Adult-Education-Federal-Certification-Form-26-27.xlsx):
+    a blank form or template, not requested, out by type; State Certification Form (https://dws.arkansas.gov/wp-content/uploads/Office-of-Adult-Education-State-Certification-Form-26-27.xlsx):
+    a blank form or template, not requested, out by type; Teacher Waiver Form (Initial) (https://dws.arkansas.gov/wp-content/uploads/Adult-Education-Teacher-Waiver-Initial-Form.pdf):
+    a blank form or template, not requested, out by type; Teacher Waiver Form (Renewal) (https://dws.arkansas.gov/wp-content/uploads/Adult-Education-Teacher-Waiver-Renewal-Form.pdf):
+    a blank form or template, not requested, out by type; Salary Waiver Form (https://dws.arkansas.gov/wp-content/uploads/Adult-Education-Salary-Waiver-Form.pdf):
+    a blank form or template, not requested, out by type; Personnel Activity Report 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Personnel-Activity-Report-2025-2026.xlsx):
+    a blank form or template, not requested, out by type; Personnel Activity Report 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Office-of-Adult-Education-PAR-2026-2027-Form.xlsx):
+    a blank form or template, not requested, out by type; Monthly Expenditure Report 2025-2026 (https://dws.arkansas.gov/wp-content/uploads/Monthly-Expenditure-Report-PY-2025-2026-2.xls):
+    a blank form or template, not requested, out by type; Monthly Expenditure Report 2026-2027 (https://dws.arkansas.gov/wp-content/uploads/Monthly-Expenditure-Report-PY-2026-2027-10012026.xlsx):
+    a blank form or template, not requested, out by type; Intake Form (https://dws.arkansas.gov/wp-content/uploads/2026-2027-Intake-Form-Printable.docx):
+    a blank form or template, not requested, out by type; Intake Form (Spanish) (https://dws.arkansas.gov/wp-content/uploads/2026-2027-Intake-Form-Printable-Spanish-Version.docx):
+    a blank form or template, not requested, out by type; Intake Form (Digital Fill-in) (https://dws.arkansas.gov/wp-content/uploads/2025-2026-Intake-Form-Digital-Fill-in-Print.docx):
+    a blank form or template, not requested, out by type; Barrier Assessment (Staff) (https://dws.arkansas.gov/wp-content/uploads/Barrier-Assessment-Staff.docx):
+    a blank form or template, not requested, out by type; Barrier Assessment (Student) (https://dws.arkansas.gov/wp-content/uploads/Barrier-Assessment-Student.docx):
+    a blank form or template, not requested, out by type; Distance Education Curriculum Approval Request Form (https://forms.gle/WKR1Xb4aam7BFVQG8):
+    external sign-on or online form, not requested; LACES Data Dictionary (https://dws.arkansas.gov/wp-content/uploads/LACES-Data-Dictionary.pdf):
+    fetched (HTTP 200, 2,991,915 bytes), not held: the database schema of the vendor''s LACES system (table and column listing, last
+    updated February 7, 2017), not a state instrument; LACES User Roles: held as ar-oae-laces-user-roles; Manual Outcome Directions:
+    held as ar-oae-manual-outcome-directions; WIOA Barriers to Employment: held as ar-oae-wioa-barriers-definitions; WIOA Data Collection
+    Definitions: held as ar-oae-wioa-data-definitions; 2025-2026 Early Post-Test Waiver (https://dws.arkansas.gov/wp-content/uploads/2025-2026-Early-Post-Test-Waiver-1.xlsx):
+    stubbed as ar-oae-early-post-test-waiver-2025-26 (the other file name of the same form), not requested; LACES Sign-on (https://laces.literacypro.com/laces/Account/SignIn):
+    external sign-on or online form, not requested; Connectable Sign-on (https://arkansas.getconnectable.org/): external sign-on or
+    online form, not requested; WAGE™ Scholarship (https://arcareered.formstack.com/forms/wage): external sign-on or online form, not
+    requested; WAGE™ Certificate Request (https://arcareered.formstack.com/forms/wage_certificate_request): external sign-on or online
+    form, not requested.'
+- text: 'Educational Standards page (https://dws.arkansas.gov/adult-education/educational-standards/), 17 links, row by row: CCR Standards:
+    held as ar-oae-ccr-standards; Crosswalk GED Alignment (https://dws.arkansas.gov/wp-content/uploads/crosswalk-ged-alignment.pdf):
+    not requested: an instructional or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class
+    R10 does not name is left out with the reason), not a standard; English Language Proficiency Standards: held as ar-oae-elp-standards;
+    TABE Curriculum Guide (https://dws.arkansas.gov/wp-content/uploads/tabe-booklet-from-essential.pdf): not requested: an instructional
+    or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class R10 does not name is left out
+    with the reason), not a standard; Arkansas Civics Standards: held as ar-oae-civics-standards; Arkansas Digital Literacy Standards:
+    held as ar-oae-digital-literacy-standards; Arkansas Employability Standards: held as ar-oae-employability-standards; Arkansas Financial
+    Literacy Standards: held as ar-oae-financial-literacy-standards; Arkansas Health Literacy Standards: held as ar-oae-health-literacy-standards;
+    Arkansas Teacher Competencies: held as ar-oae-teacher-competencies; Classroom Walk-Through Tool (https://dws.arkansas.gov/wp-content/uploads/classroom-walk-through-tool-2020.pdf):
+    not requested: an instructional or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class
+    R10 does not name is left out with the reason), not a standard; ELA (CCRS) Official Standards: held as ar-oae-ela-resource-tool;
+    ELPS Resource Tool (https://dws.arkansas.gov/wp-content/uploads/elps-resource-tool-2020.pdf): not requested: an instructional or
+    evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class R10 does not name is left out with
+    the reason), not a standard; Math Resource Tool (https://dws.arkansas.gov/wp-content/uploads/math-resource-tool-2020.pdf): not requested:
+    an instructional or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class R10 does not
+    name is left out with the reason), not a standard; Teacher Evaluation Tool (https://dws.arkansas.gov/wp-content/uploads/teacher-evaluation-tool-2020.pdf):
+    not requested: an instructional or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class
+    R10 does not name is left out with the reason), not a standard; Mathematical Reasoning Performance Level Descriptors: Red Zone (https://dws.arkansas.gov/wp-content/uploads/performance_level_descriptors_opt_all_subjects.pdf):
+    not requested: an instructional or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class
+    R10 does not name is left out with the reason), not a standard; Relationships Between the High Impact Indicators and Other Indicators
+    (https://dws.arkansas.gov/wp-content/uploads/relationships_between_HII_and_other_indicators.pdf): not requested: an instructional
+    or evaluation tool, a crosswalk or a test descriptor (spec, Open table, G3 and Question 3: a class R10 does not name is left out
+    with the reason), not a standard.'
+- text: 'Public Review Documents page (https://dws.arkansas.gov/adult-education/public-review-documents/), two rows: 2024-2027 Arkansas
+    Adult Education Request for Proposal (held, ar-oae-rfp-2024-2028); State of Arkansas Workforce Innovation and Opportunity Act (WIOA)
+    Combined State Plan, public notice version (https://dws.arkansas.gov/wp-content/uploads/wioa-state-plan-public-notice-version.pdf,
+    not requested: the whole combined plan for every program, shared sections that only mention Title II (spec, Scope, out); the Title
+    II items are held from the portal).'
+- text: 'Arkansas''s rules and Code are not held. The Code of Arkansas Rules is not searched (no fetched page prints an address of an
+    adult education rule). The Office''s program policies are filed with the Secretary of State as rules in the Arkansas Register (rule
+    numbers given as leads: 172.00.18-003, 172.00.17-004, 172.00.15-001, 172.00.08-004 and 172.00.03-001); the lead address https://www.sos.arkansas.gov/uploads/rulesRegs/Arkansas%20Register/2015/sept2015/172.00.15-001.pdf
+    (200, 170,937 bytes, fetched and read) is the 2015 edition of the Program Policies (dated June 20, 2015, 30 pages): an older edition,
+    not held; the edition the Office''s own Policies page links (September 1, 2018) is held as ar-oae-program-policies-2018, and whether
+    it is the text of rule 172.00.18-003 is not stated on any fetched page. The Arkansas Code (Ark. Code 6-16-309 and 6-23-1001 to 6-23-1008,
+    leads) is published on LexisNexis''s site: the address from corpus 1''s seed list, http://www.lexisnexis.com/hottopics/arcode/ (a
+    lead; 200, 3,696 bytes), is a script and cookie shell with no section text, so no statute is held and none is entered as a stub
+    (no section address is printed). No other host (a republisher or mirror) was used. Lift: the Secretary of State or the Bureau of
+    Legislative Research serves the Code or the rule text as pages or files, or the owner supplies addresses.'
+- text: 'Done-check classes for Arkansas: (a) Title II plan items: held, 11 documents (PYs 2026-2027 (Mod), Combined). (b) Statutes:
+    none held; the Code is a script shell (see above). (c) Rules: none held (see above); the 2018 Program Policies are held as a procedure.
+    (d) Agency policy, manuals and other sub-statutory documents: held, the 2026-2027 assessment policy and distance education guidelines,
+    the Program Policies, the advisory committee guidelines, the funding packet instructions, five data documents, the ESL curriculum
+    guidelines, nine standards (two of them the State''s reposts of federal files), the GED steps document and three GED pages; stub:
+    the early post-test waiver form. (e) Title II grant competition: held, the 2024-2028 request for proposal; its application forms
+    are the forms of the Information/Forms page, out by type.'
