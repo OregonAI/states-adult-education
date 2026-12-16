@@ -1,0 +1,544 @@
+# New Jersey seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 5, 2026-12-16 UTC): the plan is the newest the portal's home page maps for New Jersey (PYs 2026-2027 (Mod), plan node 585331); the plan page printed the Title II node addresses. The
+# Department of Labor's two pages, the Department of Education's home page, the workforce notice, the rule chapter, the commission's statute printout and the grant question-and-answer file were leads of the brief,
+# requested once; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: nj-title-ii-plan-b5b-i
+  sha256: "a6e2e294387387234292f3628f297d2918823f6e47702c93f3eaad83e59b85e0"
+  url: https://wioaplans.dol.gov/node/600151
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: nj-title-ii-plan-b5b-ii
+  sha256: "9114a907da881e3e2ee2a41f15ef2b048c48893e4f904815ffa85399c4af71c8"
+  url: https://wioaplans.dol.gov/node/600436
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: nj-title-ii-plan-a
+  sha256: "c8462958a70f9718dfa523bbc818e22709becc2dcec48cce1c0e01a7fe0174fc"
+  url: https://wioaplans.dol.gov/node/614686
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: nj-title-ii-plan-b
+  sha256: "86182da9d816836b01a83c3ad6241668c15d0677beb2d3576250a3de4712e5ae"
+  url: https://wioaplans.dol.gov/node/614971
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: nj-title-ii-plan-c
+  sha256: "220f921261c48e8b7bd920d1b55ccf163fcd0f7cd95e84146b8c1117d8766e46"
+  url: https://wioaplans.dol.gov/node/615256
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: nj-title-ii-plan-d
+  sha256: "618d353e885aae8afa8b0ff0e605395c3630644ae58bc4663cc71f165f8e630b"
+  url: https://wioaplans.dol.gov/node/615541
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: nj-title-ii-plan-e1
+  sha256: "284a810732d336342e12a5d215d3ccba8bcc657a29845ad24c82610620a4f636"
+  url: https://wioaplans.dol.gov/node/615826
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: nj-title-ii-plan-e2
+  sha256: "2b5d3443d940e49d88f59c126080e72b684f5a8077f693591c2c1ce7116673dc"
+  url: https://wioaplans.dol.gov/node/616111
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: nj-title-ii-plan-f
+  sha256: "e9305d83569f30744821f48ad17ec5305731a03d72efce62f16fe3f05ea047b3"
+  url: https://wioaplans.dol.gov/node/616396
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: nj-title-ii-plan-forms
+  sha256: "3fac9de362df14cf9b6efc9ebe50cd98b0ff0b6b70337e67ffa1b5eb5125028a"
+  url: https://wioaplans.dol.gov/node/616681
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616966
+  - https://wioaplans.dol.gov/node/617251
+  - https://wioaplans.dol.gov/node/617536
+  - https://wioaplans.dol.gov/node/617821
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616681, 616966, 617251, 617536 and 617821.'
+- id: nj-title-ii-plan-indicators
+  sha256: "a52fad2f4016d1aafbeb95298866eb01ccfda648eceffb65520643aa83dcee2c"
+  url: https://wioaplans.dol.gov/node/618106
+  format: html
+  citation: New Jersey WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: New Jersey PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: nj-njdol-assessment-policy-fy27
+  sha256: "ce681cbb28ee5c40421a71e8d52067fde058bf7e02007593881cb024fe0cd73c"
+  url: https://www.nj.gov/labor/assets/PDFs/WIOA/2027-NJ-Assessment-Policy Revised June 2026.docx
+  format: docx
+  citation: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, New Jersey Assessment Policy (Title
+    II adult basic education and English language acquisition), revised June 5, 2026 (the FY27 edition)
+  title: New Jersey Assessment Policy
+  identity_text: New Jersey Assessment Policy
+  doc_type: policy
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy
+  tags:
+  - standards-instruction
+  - accountability
+  - english-language
+  recheck: monthly
+  why_relevant: 'The Department''s Title II assessment policy for state fiscal year 2027: which assessments adult basic education and
+    English language acquisition programs use, when learners are pre- and post-tested and how.'
+- id: nj-njdol-wd-py25-5
+  sha256: "d2dcddde133816bbf4e6de966c96f8ce84ea4f653aa1fd10ac4cbef200238b1f"
+  url: https://www.nj.gov/labor/assets/PDFs/WIOA/documents/resources/WD-PY25-5%20Supporting Basic Education and Literacy Services in
+    New Jersey's One Stop Career Centers.pdf
+  format: pdf
+  citation: New Jersey Department of Labor and Workforce Development, Workforce Innovation Notice WD-PY25-5, Supporting Basic Education
+    and Literacy Services in New Jersey's One Stop Career Centers (September 26, 2025)
+  title: Supporting Basic Education and Literacy Services in New Jersey’s One Stop Career Centers
+  identity_text: WD-PY25-5
+  doc_type: policy
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development, Division of Career Services
+  tags:
+  - providers
+  - governance
+  - iet-career-pathways
+  recheck: monthly
+  why_relevant: The workforce policy notice on how local workforce development areas support basic education and literacy services in
+    the One Stop Career Centers and coordinate with Title II providers (effective immediately on September 26, 2025).
+- id: nj-njac-6a-20
+  sha256: "6ee2e33360168da40228978160f8b71ae3646acbe7fa98b5b77a8fe55b68e73d"
+  url: https://www.nj.gov/education/code/current/title6a/chap20.pdf
+  format: pdf
+  citation: New Jersey Administrative Code, Title 6A, Chapter 20, Adult Education Programs (N.J.A.C. 6A:20)
+  title: N.J.A.C. 6A:20, Adult Education Programs
+  identity_text: N.J.A.C. 6A:20, Adult Education Programs
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (rule); this copy is published by the Department of Education
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  - providers
+  - governance
+  recheck: monthly
+  why_relevant: 'The State Board of Education''s chapter on adult education programs: eligibility for and the application, evaluation,
+    validation and fees of a State-issued high school diploma, adult high schools and the other programs.'
+- id: nj-njdol-ngo-fy26-title-ii
+  sha256: "dda1af284a57ffab231b36a90fc5d66f309935375a9a5955062b78c4b5f5b0e4"
+  url: https://www.nj.gov/labor/assets/PDFs/WIOA/forms_pdfs/R1_FY26_TitleII_NGOFinal.pdf
+  format: pdf
+  citation: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, Notice of Grant Opportunity, WIOA Title
+    II Adult Education and Family Literacy, Consolidated Adult Basic Skills and Integrated English Literacy and Civics Education (state
+    fiscal years 2026 to 2030)
+  title: 'Notice of Grant Opportunity: WIOA Title II Adult Education and Family Literacy, Consolidated Adult Basic Skills and Integrated
+    English Literacy and Civics Education Grant Programs'
+  identity_text: Notice of Grant Opportunity
+  doc_type: grant_competition
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy
+  tags:
+  - funding
+  - providers
+  - governance
+  - english-language
+  recheck: monthly
+  why_relevant: 'The Notice of Grant Opportunity for the five-year Title II competition (state fiscal years 2026 to 2030): who may apply,
+    the grant terms and obligations, the application and its review.'
+- id: nj-njdol-ngo-fy26-questions-answers
+  sha256: "ad1c43633d8bc1564b30a764b7dfb28f576bed7f42e7a2ce59888aa265842ee1"
+  url: https://nj.gov/labor/assets/PDFs/Grants/FY26/NJDOL%20FY26 WIOA Title II Notice of Grant Opportunity TA Meeting Questions and
+    Answers Approved DJ (003).docx
+  format: docx
+  citation: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, State Fiscal Year 2026 WIOA Title II
+    Notice of Grant Opportunity, Questions and Answers for Public Dissemination (technical assistance meeting of March 11, 2025)
+  title: 'State Fiscal Year 2026 NJ Department of Labor WIOA Title II Notice of Grant Opportunity: Questions and Answers for Public
+    Dissemination'
+  identity_text: Questions and Answers for Public Dissemination
+  doc_type: grant_competition
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy
+  tags:
+  - funding
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's answers to applicants' questions at the technical assistance meeting on the Title II Notice of Grant
+    Opportunity.
+- id: nj-njdoe-pathways-overview
+  sha256: "778597dafb7d7b38ce073119d935c63cab9930d0d64fd5e6f31de8d48936dd32"
+  url: https://www.nj.gov/education/adulted/pathways
+  format: html
+  citation: 'New Jersey Department of Education, Adult Education, web page: Pathways to a High School Diploma'
+  title: Pathways to a High School Diploma
+  identity_text: Pathways to a High School Diploma
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  tags:
+  - hse
+  - adult-diploma
+  recheck: monthly
+  why_relevant: 'The overview of the ways an adult earns a New Jersey high school diploma: the approved high school equivalency test,
+    the 30 college credit program and the adult high school program.'
+- id: nj-njdoe-ged
+  sha256: "2343e6b39f17ca4758c299705c40647fa820d704eaa24bff356697d46f43d4d7"
+  url: https://www.nj.gov/education/adulted/pathways/ged
+  format: html
+  citation: 'New Jersey Department of Education, Adult Education, web page: GED'
+  title: GED
+  identity_text: GED
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: 'The page on the GED test: passing scores, the consent form a 16 or 17 year old must have to test, and the passing scores
+    of earlier test editions.'
+- id: nj-njdoe-30-college-credit-program
+  sha256: "ba2c97bfba12f7bb8be568b1b3fdbb813abd942ff74cc6a7a81189924902f259"
+  url: https://www.nj.gov/education/adulted/pathways/tccp
+  format: html
+  citation: 'New Jersey Department of Education, Adult Education, web page: Thirty College Credit Program'
+  title: Thirty College Credit Program
+  identity_text: Thirty College Credit Program
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: The requirements for earning a State-issued diploma through the evaluation of thirty college credits.
+- id: nj-njdoe-diploma-verification
+  sha256: "098d8a138f979b7050b5fc8f61bb8c013db6107b1e2de674e46dc0f754fd906a"
+  url: https://www.nj.gov/education/adulted/verification
+  format: html
+  citation: 'New Jersey Department of Education, Adult Education, web page: Diploma Verification Process'
+  title: Diploma Verification Process
+  identity_text: Diploma Verification Process
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  tags:
+  - hse
+  - adult-diploma
+  recheck: monthly
+  why_relevant: How the Unit of Adult Education verifies a State-issued high school diploma, requests an access code for a duplicate
+    and changes a record.
+- id: nj-njdoe-special-accommodations
+  sha256: "7b32381addbbfac2caf1c8ad4c1d2a54492ec221f45b77fd7077f172e482a5c9"
+  url: https://www.nj.gov/education/adulted/resources/acc
+  format: html
+  citation: 'New Jersey Department of Education, Adult Education, web page: How to Request Special Accommodations'
+  title: How to Request Special Accommodations
+  identity_text: How to Request Special Accommodations
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: How a candidate with a disability requests accommodations on the Adult Education high school equivalency tests.
+- id: nj-njdoe-faqs
+  sha256: "eb79a2a9649421dbeccd0c8231ac904158ca5775b25f6fafa9691b82c3df0723"
+  url: https://www.nj.gov/education/adulted/resources/faqs
+  format: html
+  citation: 'New Jersey Department of Education, Adult Education, web page: FAQs'
+  title: FAQs
+  identity_text: FAQs
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  tags:
+  - hse
+  - learner-eligibility
+  - youth-16-17
+  recheck: monthly
+  why_relevant: 'The Unit of Adult Education''s answers to common questions on the high school equivalency tests: who may test, the
+    languages, retakes, the test centers and diplomas.'
+- id: nj-njsa-34-15c
+  url: https://www.nj.gov/njsetc/about/documents/2.0%20NJSA%2034-15C.pdf
+  format: pdf
+  citation: New Jersey Statutes Annotated, Title 34, Chapter 15C (Workforce Innovation and Opportunity Act State Employment and Training
+    Commission), a LexisNexis printout on the State Employment and Training Commission's site
+  title: N.J.S.A. 34:15C (as printed by LexisNexis on the State Employment and Training Commission's site)
+  doc_type: statute
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Legislature (statute); this copy is a LexisNexis (TM) printout hosted by the State Employment and Training
+    Commission
+  stub: true
+  stub_reason: 'The file (fetched, 42 pages) opens with the notice "LexisNexis (TM) New Jersey Annotated Statutes" and "THIS SECTION
+    IS CURRENT THROUGH NEW JERSEY 214TH LEGISLATURE, 2ND ANNUAL SESSION (P.L. 2011 CHAPTER 46 AND JR 3)": a commercial publisher''s
+    annotated text of 2011, not the State''s own current text,. Lift: the Legislature''s own current text of the sections at an address
+    a State page prints, or an owner decision to hold the 2011 printout.'
+  tags:
+  - governance
+  recheck: quarterly
+  why_relevant: The workforce law of the State Employment and Training Commission (the State workforce board).
+- id: nj-njdoe-test-centers-rfq-2021
+  url: https://www.nj.gov/education/adulted/resources/faqs/RFQ_Test Centers 2021 fillable.pdf
+  format: pdf
+  citation: New Jersey Department of Education, Adult Education, Request for Qualifications for Test Centers (2021, fillable)
+  title: Request for Qualifications for Test Centers (2021, fillable)
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Unit of Adult Education
+  stub: true
+  stub_reason: 'A fillable form of 2021 (a request for qualifications to complete): forms are stubs (spec, Scope). The FAQs page prints
+    the address; it was not requested. Lift: none.'
+  tags:
+  - hse
+  - providers
+  recheck: quarterly
+  why_relevant: The Department's request for qualifications to be a non-public test center, as a fillable form.
+- id: watch-nj-njdol-title-ii-page
+  url: https://www.nj.gov/labor/research-info/wioa/adult_ed.shtml
+  format: html
+  citation: 'New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, web page: Adult Education and Literacy
+    page (WIOA Title II) (index)'
+  title: Adult Education and Literacy page (WIOA Title II) (index)
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Department of Labor''s Title II page: it links the Notice of Grant Opportunity, the assessment policies, the forms
+    and the provider directory; a new link is a new instrument.'
+- id: watch-nj-njdol-learner-page
+  url: https://www.nj.gov/labor/career-services/education-training/adult-education
+  format: html
+  citation: 'New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, web page: Adult Education and Literacy
+    Training page (for learners) (index)'
+  title: Adult Education and Literacy Training page (for learners) (index)
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development, Office of Adult Literacy
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: The Department of Labor's page for learners; it prints only a heading and the State's menus today.
+- id: watch-nj-njdoe-adult-education
+  url: https://www.nj.gov/education/adulted
+  format: html
+  citation: 'New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, web page: New Jersey Adult Education
+    (home page of the Unit of Adult Education) (index)'
+  title: New Jersey Adult Education (home page of the Unit of Adult Education) (index)
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The Unit''s home page: its menu links the pathways, test centers, verification and resources pages; a new link is a
+    new instrument.'
+- id: watch-nj-plan-page
+  url: https://wioaplans.dol.gov/node/585331
+  format: html
+  citation: New Jersey 2026 plan page on the DOL State Plan Portal
+  title: New Jersey PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Labor and Workforce Development (the eligible agency); published on the U.S. Department of
+    Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s
+    Title II nodes (15) held as 11 documents.'
+left_out:
+- text: 'Fetch reconciliation (2026-12-16 UTC): 34 requests, 34 distinct addresses, 34 recorded. A seeded address is recorded by its
+    entry (held, stub or watched) and is not repeated here. wioaplans.dol.gov 16 requests, every one HTTP 200: the plan page (watched,
+    watch-nj-plan-page) and the 15 Title II nodes: nodes 600151, 600436, 614686, 614971, 615256, 615541, 615826, 616111, 616396 and
+    618106 (one document each), nodes 616681, 616966, 617251, 617536 and 617821 (merged into nj-title-ii-plan-forms). The portal''s
+    home page was requested once for all five states of the wave (counted in texas.yml); it maps New Jersey plans for 2016, 2018, 2020,
+    2022, 2024 and 2026. www.nj.gov 17 requests and nj.gov 1, HTTP 200 each: three leads'' landing pages (watched), the assessment policy,
+    the workforce notice, the rule chapter, the grant notice, the grant questions and answers and the commission''s statute printout
+    (held or stubbed), six Department of Education pages (held) and three pages below.'
+- text: 'Plan chosen: the newest plan the portal maps for New Jersey is PYs 2026-2027 (Mod), a Combined Plan (printed on the plan page
+    as "New Jersey PYs 2026-2027 (Mod) Combined Plan", with the line "2 Year Modification" on each node, so a node''s heading is its
+    third line). Its node 617821 (the Section 427 pointer) says compliance is described in the Notice of Grant Opportunity, Section
+    XI, pages 11 and 12, which is held. G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against
+    the federal prompt the portal prints apart from it): item b (node 614971) shares a run of 41 words, item c (node 615256) runs of
+    15 and 10, item d (node 615541) runs of 8 and 21, and the first Section 427 node (617536, in the forms document) a run of 8. No
+    other New Jersey node shares a run of 8 words. All are mirrored as published (docs/spec.md, Open table, G6).'
+- text: 'Notices read before anything was held, on the first fetched page of the host: www.nj.gov prints "Copyright © State of New Jersey,
+    1996-" beside links to "Translation Disclaimer", "Legal Statement & Disclaimers" and an "Accessibility Statement", none of which
+    was requested. An ordinary copyright footer is recorded, not a stop. wioaplans.dol.gov: no notice read.'
+- text: 'Class (a), the Title II plan: held, 11 documents from 15 nodes. Class (b), statutes: none held. N.J.S.A. 34:15C is a stub (a
+    LexisNexis printout of 2011); the adult education sections the brief names, N.J.S.A. 18A:50-12 to 14, were found only at a republisher,
+    and no page fetched prints an address for any section of the New Jersey Statutes, so none is held and no address was composed. Lift:
+    an address of the Legislature''s own text printed on a State page.'
+- text: 'Class (c), rules: held, N.J.A.C. 6A:20, Adult Education Programs, whole (the Department of Education''s own file of the current
+    chapter). The leads for the 2021 readoption notice, https://www.nj.gov/education/code/proposed/past/2021/Notice of adoption N.J.A.C.
+    6A_20 Adult Education.pdf, and the 2021 proposal are old notices linked from no page fetched and were not requested; the chapter
+    file prints the current text.'
+- text: 'Class (d), agency policy and procedure: held, the FY27 assessment policy (revised June 5, 2026), workforce notice WD-PY25-5
+    and six pages of the Unit of Adult Education on the high school equivalency tests, the 30 college credit program, diploma verification,
+    accommodations and the FAQs. The Department of Labor''s Title II page prints the FY26 assessment policy (/labor/assets/PDFs/WIOA/2026-NJ-Assessment-Policy
+    Revised February 2026.docx) beside the FY27 edition; the older edition is not held and was not requested. Blank forms printed on
+    the fetched pages and not requested (forms are stubs by the spec, listed here by title and address): WD-200 Adult Ed Consent of
+    NonEnrollment (https://www.nj.gov/labor/assets/PDFs/WIOA/forms_pdfs/WD-200%20(7-20)%20Adult%20Ed%20Consent%20of%20NonEnrollment.pdf),
+    WD-186 WIOA Adult Ed Intake (https://www.nj.gov/labor/assets/PDFs/WIOA/WD-186 (6-26) WIOA Adult Ed Intake.pdf), WD-110 Consent Share
+    Academic Info (https://www.nj.gov/labor/assets/PDFs/WIOA/forms_pdfs/WD-110 (8-24) Consent Share Academic Info.pdf), WD-195 Adult
+    Ed IET Waiver (https://www.nj.gov/labor/assets/PDFs/WIOA/forms_pdfs/WD-195%20Adult%20Ed%20IET%20Waiver.pdf), the Consent to Participate
+    form for 16 and 17 year olds (https://www.nj.gov/education/adulted/pathways/forms/ConsentParticipate.pdf), the Thirty College Credit
+    Consent to Participate and application forms (https://www.nj.gov/education/adulted/pathways/tccp/Thirty college credit Consent to
+    Participate.pdf and https://www.nj.gov/education/adulted/pathways/tccp/Thirty college credit application .pdf), the access code
+    request form (https://www.nj.gov/education/adulted/verification/Access code request form.pdf) and the Department of Education''s
+    purchasing request for non-public test centers (https://www.nj.gov/education/purchasing/docs/RFQ%20for%20non%20public%20or%20private%20test%20centers%201_15_21_et_v3.pdf,
+    2021).'
+- text: 'Class (e), the Title II grant competition: held, the Notice of Grant Opportunity for state fiscal years 2026 to 2030 and its
+    questions and answers. The lead https://nj.gov/labor/assets/PDFs/Grants/FY26/R1_FY26_TitleII_NGOFinal.pdf was not requested: the
+    Department''s Title II page prints the notice at the address of entry nj-njdol-ngo-fy26-title-ii (the lead''s second path), which
+    was requested. The FY22 notice (https://www.nj.gov/labor/assets/PDFs/WIOA/forms_pdfs/22_FY22_TitleII_NGO.pdf, printed on the page
+    beside the FY26 notice) is an old edition and was not requested; the lead''s copy of it at /labor/assets/PDFs/Grants/22_FY22_TitleII_NGO.pdf
+    was not requested either.'
+- text: 'Pages of the Department of Education''s Adult Education section fetched and not held (HTTP 200): https://www.nj.gov/education/adulted/resources/reports
+    (a table of the numbers of test takers and diplomas by test and year, statistics, not an instrument); https://www.nj.gov/education/adulted/pathways/ahsp
+    (the directory of adult high school programs with names, addresses and contacts: a list); https://www.nj.gov/education/adulted/resources/veterans
+    (a 36-word pointer to another department''s program). Printed on the fetched pages and not requested: the Test Centers page (a list
+    of centers), the WIOA Title II Adult Basic Education Directory (https://www.nj.gov/labor/research-info/wioa/wioadirectory.shtml,
+    a provider list), the Department of Labor''s grants page (https://www.nj.gov/labor/research-info/grants.shtml), the Notice of Grant
+    Opportunity''s application system (njdol.intelligrants.com), the GED Testing Service (ged.com), and the Department of Military and
+    Veterans Affairs. The brief''s other leads, the 2021 State Board agenda item, the 2021 test-center file and the 2021 rule notices,
+    are old files linked from no page fetched as current and were not requested.'
