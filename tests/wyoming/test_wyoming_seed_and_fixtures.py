@@ -42,9 +42,16 @@ def test_the_fifteen_title_ii_nodes_are_all_named_and_held_as_eleven_documents_w
 def test_the_handbook_is_held_as_its_contents_and_every_chapter_the_directors_page_links_except_the_directory():
     docs = {e["id"]: e for e in seed()["sources"] if not e.get("stub") and not e.get("watch_only")}
     chapters = {i for i in docs if i.startswith("wy-handbook-")}
-    assert chapters == {"wy-handbook-toc"} | {f"wy-handbook-ch{n:02d}" for n in (*range(1, 14), 15, 16)}
+    assert chapters == {"wy-handbook-toc"} | {f"wy-handbook-ch{n:02d}" for n in (*range(2, 14), 15, 16)}
     assert all(docs[i]["doc_type"] == "procedure" and "/2023-10/" in docs[i]["url"] for i in chapters)
     assert "Directory" in flat_left_out() or "directory of contacts" in flat_left_out().lower() or "Directory of contacts" in flat_left_out()
+
+
+def test_handbook_chapter_1_is_a_stub_because_its_snapshot_trips_the_placeholder_gate_and_leaves_no_files():
+    ch1 = {e["id"]: e for e in seed()["sources"]}["wy-handbook-ch01"]
+    assert ch1["stub"] is True and ch1["url"].endswith("/Chapter-1-Introduction-To-Adult-Education-in-Wyoming.pdf")
+    assert "two opening braces" in ch1["stub_reason"] and "grep -I" in ch1["stub_reason"] and "Lift" in ch1["stub_reason"]
+    assert not (ROOT / "procedures" / "wyoming" / "wy-handbook-ch01.md").exists() and not list(SNAP.glob("wy-handbook-ch01.*"))
 
 
 def test_the_scoring_policy_is_the_held_grant_document_and_the_2025_competition_files_are_stubs():
