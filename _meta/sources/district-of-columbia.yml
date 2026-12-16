@@ -514,7 +514,7 @@ sources:
     tests, placement, post-testing and educational functioning levels (49 pages). The newest edition the providers'' page lists.'
   stub: true
   stub_reason: 'Not held: the PDF was fetched and read by the shared reader, whose output drops letters of the document''s own words. The shared
-    reader writes `Educa on` for `Education` in two places (the cover note, ''Superintendent of Educa on, Adult and Family Educa on''): a ligature
+    reader writes `Educa on` for `Education` twice (''Superintendent of Educa on, Adult and Family Educa on'') and `Correla on` for `Correlation` once (a table heading), three places in all, a ligature
     glyph with no mapped letters, which the ligature check of the copied reader does not catch (a glyph whose ToUnicode map is empty is not one
     of the letters it tests). A document from it would hold words the policy does not print. Lift: a fix in corpus 1''s reader (issue text in
     the build report), then a re-ingest.'

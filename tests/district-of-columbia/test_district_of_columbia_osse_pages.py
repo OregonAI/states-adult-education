@@ -77,3 +77,12 @@ def test_a_page_with_no_article_or_no_title_is_refused_not_read_as_empty():
 def test_the_notes_say_what_was_read_and_what_was_not_and_name_the_districts_licence():
     notes = states.hook("district-of-columbia", "notes")(SRC, "html", page(WAIVER))
     assert "article" in notes and "Related" in notes and "Creative Commons Attribution 3.0" in notes
+
+
+def test_a_pdf_served_from_osse_names_the_districts_licence_and_a_plan_node_does_not():
+    extra = states.hook("district-of-columbia", "extra_notes")
+    pdf = {**SRC, "id": "dc-osse-ogl-afe-1-20", "format": "pdf", "url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/x.pdf"}
+    assert "Creative Commons Attribution 3.0" in extra(pdf, "pdf", "text", None, None)
+    assert "https://dc.gov/page/terms-and-conditions-use" in extra(pdf, "pdf", "text", None, None)
+    plan = {**SRC, "doc_type": "title_ii_plan", "format": "html", "url": "https://wioaplans.dol.gov/node/585216"}
+    assert "Creative Commons" not in extra(plan, "html", "text", None, None)

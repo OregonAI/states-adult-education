@@ -20,7 +20,9 @@ status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). File served from osse.dc.gov. The District's Terms and Conditions of Use (https://dc.gov/page/terms-and-conditions-use)
+  license the content of its sites under a Creative Commons Attribution 3.0 License, except third-party
+  content and content otherwise noted.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -195,4 +197,4 @@ For additional information, please email OSSE.AFETA@DC.gov.
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). File served from osse.dc.gov. The District's Terms and Conditions of Use (https://dc.gov/page/terms-and-conditions-use) license the content of its sites under a Creative Commons Attribution 3.0 License, except third-party content and content otherwise noted.

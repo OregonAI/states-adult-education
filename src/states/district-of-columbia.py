@@ -78,7 +78,10 @@ def source_version(text, doc_type, fmt):
 
 
 def extra_notes(src, fmt, text, eff, version):
-    return t2.bundle_note(src)
+    note = t2.bundle_note(src)
+    if fmt == "pdf" and urlsplit(src.get("url") or "").hostname == OSSE:
+        note += " File served from osse.dc.gov. " + LICENCE
+    return note
 
 
 def notes(src, fmt, text):
