@@ -1,0 +1,271 @@
+# Mississippi seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): Mississippi's plan page and its 17 Title II nodes, and the leads for this pass, each requested
+# once (the Board's adult education page and four Secretary of State Administrative Code files). Mississippi's newest plan in the portal is PYs 2024-2027, a Combined plan, node 452016.
+# The hosts recorded as refusing corpus 1 were not requested. No drift run was made.
+sources:
+- id: ms-title-ii-plan-b5b-i
+  sha256: "6635faf9c948a19d5d84306e543f75e5e22dc92857e29bc63aa807939d924e24"
+  url: https://wioaplans.dol.gov/node/468836
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: ms-title-ii-plan-b5b-ii
+  sha256: "c33072194bf2dea84e5929cc50d20d38ac7e72c17c4448cb4bb5de6d1a696623"
+  url: https://wioaplans.dol.gov/node/469121
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers.
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: ms-title-ii-plan-a
+  sha256: "7aa34e5fbc98bc84051e7ff6855957002fada417d54fb6ab73fadd8304c9080e"
+  url: https://wioaplans.dol.gov/node/490211
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: ms-title-ii-plan-b
+  sha256: "b60c787ea9c92218ef2b766f1449fd7f2b622003fb4a7ea0365e8ce108e4e199"
+  url: https://wioaplans.dol.gov/node/490496
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: ms-title-ii-plan-c
+  sha256: "9d9d52132a37450c595a503f8e1b102b2673d9cc84727c86313f8f84a0b65ee2"
+  url: https://wioaplans.dol.gov/node/490781
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: ms-title-ii-plan-d
+  sha256: "214ce76ef7d40be9cfe89a68732328418b1d998ed935922a5252c316d2701387"
+  url: https://wioaplans.dol.gov/node/491066
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: ms-title-ii-plan-e1
+  sha256: "aba69ec6cbcab44624df317f03b0fa5d4afa619087f584d064a226b0dfdc6c90"
+  url: https://wioaplans.dol.gov/node/491351
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: ms-title-ii-plan-e2
+  sha256: "f7e9eb4e9711289b5ee6a41e3061ac106749e5504d856c9464b6fe9adee5d5d3"
+  url: https://wioaplans.dol.gov/node/491636
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: ms-title-ii-plan-f
+  sha256: "c40de18327d3f1eac31ae87eef537d443ea3eafe2681f7235ce027326cebf664"
+  url: https://wioaplans.dol.gov/node/491921
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: ms-title-ii-plan-forms
+  sha256: "c3ed36c7c9ae9ae0b6cf740aaeb3e8d6e414264e2a42eb3f2aeaa68e62504dec"
+  url: https://wioaplans.dol.gov/node/492206
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492491
+  - https://wioaplans.dol.gov/node/492776
+  - https://wioaplans.dol.gov/node/493061
+  - https://wioaplans.dol.gov/node/578666
+  - https://wioaplans.dol.gov/node/578951
+  - https://wioaplans.dol.gov/node/579236
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 492206, 492491, 492776, 493061, 578666, 578951 and 579236.'
+- id: ms-title-ii-plan-indicators
+  sha256: "aa1403f6f8f52807405626fe0c1b86a57d1e631212c08cb03ec165a7f6f4bc53"
+  url: https://wioaplans.dol.gov/node/493346
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Mississippi PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: ms-oae-program-guidelines-2026-27
+  sha256: "8772462ab728a5da66c43a69780ae043f47bf381da57bf87fbe7f03e222a295d"
+  url: https://www.sos.ms.gov/adminsearch/ACCode/00000798c.pdf
+  format: pdf
+  citation: Mississippi Community College Board, Office of Adult Education, Program Guidelines, July 1, 2026 to June 30, 2027 (revised
+    March 2026)
+  title: Office of Adult Education Program Guidelines, July 1, 2026 - June 30, 2027
+  identity_text: Program Guidelines
+  doc_type: procedure
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  - learner-eligibility
+  - hse
+  - standards-instruction
+  recheck: annually
+  why_relevant: 'The Office''s manual of policies and procedures for the state and local providers that carry out Title II (AEFLA):
+    program overview, accountability and the National Reporting System, program design, administration of the grant, personnel and professional
+    development, monitoring and technical assistance, and high school equivalency (7 sections, 101 pages). Held from the file the Secretary
+    of State''s Administrative Code site serves.'
+- id: watch-ms-wioa-plan-2024
+  url: https://wioaplans.dol.gov/node/452016
+  format: html
+  citation: Mississippi WIOA Combined State Plan PYs 2024-2027
+  title: Mississippi PYs 2024-2027
+  doc_type: procedure
+  jurisdiction: mississippi
+  issuing_body: Mississippi Community College Board, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - combined-plan
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for
+    a newer plan or modification. The portal shows no 2026 entry for Mississippi.
+left_out:
+- text: 'Requests this state made, besides every address entered above (an entry, a stub or a watch entry), all through the Fetcher,
+    one at a time, with HTTP status: https://wioaplans.dol.gov/ (200; the portal home page, fetched once for the five states of this
+    wave and recorded in alabama.yml: its settings JSON maps each jurisdiction and plan year to a plan node; Mississippi''s newest is
+    PYs 2024-2027, node 452016, watched above, with no 2026 entry); https://www.mccb.edu/offices/adult-education (a lead: the Board''s
+    contact page for adult education; HTTP 404, not retried and not varied; no page of the Board''s web site was read, so no link of
+    the Board''s pages was followed); https://www.sos.ms.gov/adminsearch/ACCode/00000692c.pdf (a lead; 200, 516,507 bytes, fetched and
+    read: the Mississippi Virtual Community College Policies and Procedures Manual of August 2024, a manual for partner colleges'' online
+    courses that does not mention adult education; not held: out of scope); https://www.sos.ms.gov/ACCode/00000117c.pdf and https://www.sos.ms.gov/ACCode/00000303c.pdf
+    (leads; each HTTP 404, not retried and not varied). The three hosts recorded as refusing corpus 1 (www.mdek12.org, www.dol.gov and
+    www2.ed.gov) were not requested: no page this pass read links to an instrument on any of them, and the held guidelines print federal
+    addresses only as references.'
+- text: 'The Office of Adult Education Program Guidelines are held from the Secretary of State''s file (the lead''s address, 200, 1,193,724
+    bytes; 101 pages; the cover prints ''July 1, 2026 - June 30, 2027'' and ''Updated: March 2026''; the next page prints ''Copyright©
+    2017 by Mississippi Community College Board'', an ordinary copyright line, not a request not to copy, and ''Updates will be posted
+    at www.mccb.edu''). The file prints no Administrative Code citation, so whether it is a rule filed under Title 40 of the Mississippi
+    Administrative Code is not stated in the file and is not claimed. No newer edition was looked for on the Board''s site (its adult
+    education page did not resolve).'
+- text: 'Statutes and rules are not held. Mississippi Code Title 37, chapter 35 (adult education, sections 37-35-1 to 37-35-13) and
+    the state policies cited as 9 Miss. Code R. 3-10.1 (High School Equivalency Program State Policy), 3-11.1 (GED Testing Guidelines
+    for Alternative Education Programs) and 3-12.1 (Adult Education Act) are shown only by republishers (law.cornell.edu, justia, findlaw):
+    no official address was found and no republisher was used. Lift: an address on the Legislature''s, the Secretary of State''s or
+    the Board''s site.'
+- text: 'The Title II grant competition is not held: no address was found (the Board''s adult education page did not resolve). Lift:
+    an address of the competition or the Board''s grants page.'
+- text: 'Done-check classes for Mississippi: (a) Title II plan items: held, 11 documents from 17 nodes of the Combined State Plan for
+    PYs 2024-2027, node 452016, the newest the portal shows (G9); the forms are merged from 7 nodes (the certifications, the assurances,
+    the authorizing representative and the four numbered GEPA Section 427 nodes) (G4). (b) Statute: none held (no official address).
+    (c) Rule: none held (no official address). (d) Agency policy, manuals and other sub-statutory documents: held, the Office of Adult
+    Education Program Guidelines (July 1, 2026 to June 30, 2027). (e) Grant competition: not held (no address).'
