@@ -1,0 +1,444 @@
+# South Carolina seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): South Carolina's plan page and its 15 Title II nodes; the leads for this pass, each requested once
+# (the Department's and the Office's pages, the Legislature's Code and Regulations files, the State Board's index, the grant pages) and the two notice pages. South Carolina's newest plan in the portal is
+# PYs 2026-2027 (Mod), a Combined plan, node 585396. Two hosts print notices that stop this corpus holding their text (see the first left_out item): only the plan is held. No drift run was made.
+sources:
+- id: sc-title-ii-plan-b5b-i
+  sha256: "6b1e825bd4e69e920400ee4103229f6e633495dfa866577e03182f5cebea4fc0"
+  url: https://wioaplans.dol.gov/node/600216
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the
+    section 231 competition.
+- id: sc-title-ii-plan-b5b-ii
+  sha256: "4b3a4d9ae00507a87ecd348166eabe997797bfb8ee81a028fee3811e7070d840"
+  url: https://wioaplans.dol.gov/node/600501
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply
+    and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application
+    procedure for all eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: sc-title-ii-plan-a
+  sha256: "7f5067c2321149902ab510d9f1c8203976972996ace8b8d4c3323d4bad601268"
+  url: https://wioaplans.dol.gov/node/614751
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: sc-title-ii-plan-b
+  sha256: "bba59912078b65b74aced83925a15398cc864b4a4474ba85892964a1402b8d37"
+  url: https://wioaplans.dol.gov/node/615036
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: sc-title-ii-plan-c
+  sha256: "bf07847723640689cd53bc0797ba87950ee2cfebc7bd81e35dbdbd27ca66c721"
+  url: https://wioaplans.dol.gov/node/615321
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: sc-title-ii-plan-d
+  sha256: "28a0a069b30b38d02058a5f8f737d5159233e794ef4efcb358fc0768ab59ddf6"
+  url: https://wioaplans.dol.gov/node/615606
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: sc-title-ii-plan-e1
+  sha256: "04d2ceb4767223859099764633aa42b99ab408ed28e2afdedb4c706efe84534c"
+  url: https://wioaplans.dol.gov/node/615891
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of
+    WIOA
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: sc-title-ii-plan-e2
+  sha256: "b75560a2deb5c694dfa64d94f2caab4873cb4b4ca79a72edc7df3f0901203dae"
+  url: https://wioaplans.dol.gov/node/616176
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA,
+    if applicable
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: sc-title-ii-plan-f
+  sha256: "1bf7062a18eda4216f7bcfcb344a59fcec9c628c9a65915c9d9735531f343a81"
+  url: https://wioaplans.dol.gov/node/616461
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: sc-title-ii-plan-forms
+  sha256: "bd5e6fb067d6cc9f05f0ae78229a6db2ef400a2ecad42de06b0ab4f747f73f7b"
+  url: https://wioaplans.dol.gov/node/616746
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/617031
+  - https://wioaplans.dol.gov/node/617316
+  - https://wioaplans.dol.gov/node/617601
+  - https://wioaplans.dol.gov/node/617886
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General
+    Education Provision Act Section 427 Assurance
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances,
+    the authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal
+    nodes are 616746, 617031, 617316, 617601 and 617886.'
+- id: sc-title-ii-plan-indicators
+  sha256: "a0154b59a8bda45247d8fd17aa53c9c1a2279b46b246faa5d1ebe7d0884cb801"
+  url: https://wioaplans.dol.gov/node/618171
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: South Carolina PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education (the eligible agency); published on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: sc-code-59-43
+  url: https://www.scstatehouse.gov/code/t59c043.php
+  format: html
+  citation: S.C. Code Ann. Title 59, Chapter 43 (Adult Education Generally)
+  title: S.C. Code Title 59 Chapter 43, Adult Education Generally
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly
+  stub: true
+  stub_reason: 'Not held: the page was read to see whether it could be held, and its footer links a Disclaimer. The Legislative Services
+    Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer of every page of the site) prints:
+    ''This information is intended for personal, not commercial, uses.'' (a non-commercial limit). Lift: the Agency''s written permission
+    or the owner''s ruling that the Code of Laws and the Code of Regulations, which are public law, are held despite the notice.'
+  tags:
+  - governance
+  - funding
+  - providers
+  - hse
+  recheck: annually
+  why_relevant: 'The chapter of the Code of Laws on adult education: the powers of a district board of trustees, the powers and duties
+    of the State Board of Education over adult education, high school equivalency diploma tests (59-43-25) and funding (59-43-30). Stubbed
+    under the notices rule.'
+- id: sc-reg-43-237-1
+  url: https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf#page=102
+  format: pdf
+  citation: S.C. Code Regs. 43-237.1 (Adult Education Program)
+  title: S.C. Code Regs. 43-237.1 Adult Education Program
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education
+  stub: true
+  stub_reason: 'Not held: the chapter file (174 pages, the State Board of Education''s Chapter 43) was read to see whether it could
+    be held. The Legislative Services Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer
+    of every page of the site) prints: ''This information is intended for personal, not commercial, uses.'' (a non-commercial limit).
+    Lift: the Agency''s written permission or the owner''s ruling that the Code of Laws and the Code of Regulations, which are public
+    law, are held despite the notice.'
+  tags:
+  - governance
+  - providers
+  - learner-eligibility
+  - hse
+  recheck: annually
+  why_relevant: The State Board regulation that sets out the program of adult education (its purpose, who is served and how programs
+    are run), last amended June 27, 2014 per the State Board's index. It is a section of the chapter file, which would have been held
+    as a slice. Stubbed under the notices rule.
+- id: sc-reg-43-259
+  url: https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf#page=132
+  format: pdf
+  citation: S.C. Code Regs. 43-259 (Adult Education)
+  title: S.C. Code Regs. 43-259 Adult Education
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education
+  stub: true
+  stub_reason: 'Not held: the chapter file (174 pages, the State Board of Education''s Chapter 43) was read to see whether it could
+    be held. The Legislative Services Agency''s Disclaimer page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer
+    of every page of the site) prints: ''This information is intended for personal, not commercial, uses.'' (a non-commercial limit).
+    Lift: the Agency''s written permission or the owner''s ruling that the Code of Laws and the Code of Regulations, which are public
+    law, are held despite the notice.'
+  tags:
+  - adult-diploma
+  - hse
+  - learner-eligibility
+  - standards-instruction
+  recheck: annually
+  why_relevant: 'The State Board regulation on adult education: the high school diploma an adult education program may award, its approval
+    by the Department and the credit it grants, and the high school equivalency (GED) program. It is a section of the chapter file,
+    which would have been held as a slice. Stubbed under the notices rule.'
+- id: sc-oae-guidelines-regulations
+  url: https://adulted.ed.sc.gov/about/guidelines-and-regulations
+  format: html
+  citation: 'South Carolina Department of Education, Adult Education: Guidelines and Regulations (web page)'
+  title: Adult Education Guidelines and Regulations
+  doc_type: policy
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held: the page was read, and the Department''s Terms (read after it) forbid copying. The Department of Education''s
+    User Agreement and Terms of Service (https://ed.sc.gov/privacy-legal/, linked from the footer of every page of its sites) prints:
+    ''You may not modify, copy, reproduce, republish, upload, post, transmit or distribute in any way any material from our Site including
+    code and software. Requests for permission to reproduce or distribute materials found on the Site should be sent to: Office of General
+    Counsel''. The Terms also print that ''Materials published on the Site are protected by copyright, trademarks, and other intellectual
+    property laws.'' Lift: the Department''s written permission (the Terms name its Office of General Counsel for requests) or the owner''s
+    ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - governance
+  - funding
+  - providers
+  - accountability
+  recheck: monthly
+  why_relevant: The Office's page on the statutory requirements (regulations 43-237.1, 43-259, 43-234 and 43-229 and the federal subgrantee
+    requirements), program administration, compliance monitoring and the annual Adult Education Assessment Policy submitted to the federal
+    Office of Career, Technical, and Adult Education. Stubbed under the notices rule.
+- id: sc-oae-hsd-approval
+  url: https://adulted.ed.sc.gov/homepage-parts/dashboard/high-school-diploma-hsd/
+  format: html
+  citation: 'South Carolina Department of Education, Adult Education: High School Diploma (HSD), SCDE Approval (web page)'
+  title: 'Adult Education High School Diploma (HSD): SCDE Approval'
+  doc_type: policy
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held: the page was read, and the Department''s Terms (read after it) forbid copying. The Department of Education''s
+    User Agreement and Terms of Service (https://ed.sc.gov/privacy-legal/, linked from the footer of every page of its sites) prints:
+    ''You may not modify, copy, reproduce, republish, upload, post, transmit or distribute in any way any material from our Site including
+    code and software. Requests for permission to reproduce or distribute materials found on the Site should be sent to: Office of General
+    Counsel''. The Terms also print that ''Materials published on the Site are protected by copyright, trademarks, and other intellectual
+    property laws.'' Lift: the Department''s written permission (the Terms name its Office of General Counsel for requests) or the owner''s
+    ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  - standards-instruction
+  recheck: monthly
+  why_relevant: The Office's page on the Department's written approval of an adult education high school diploma program (State Board
+    Regulation 43-259 II(C)), the course content and the approval of Carnegie unit courses. Stubbed under the notices rule.
+- id: sc-oae-ged-page
+  url: https://adulted.ed.sc.gov/homepage-parts/dashboard/ged
+  format: html
+  citation: 'South Carolina Department of Education, Adult Education: GED (web page)'
+  title: Adult Education GED
+  doc_type: policy
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held: the page was read, and the Department''s Terms (read after it) forbid copying. The Department of Education''s
+    User Agreement and Terms of Service (https://ed.sc.gov/privacy-legal/, linked from the footer of every page of its sites) prints:
+    ''You may not modify, copy, reproduce, republish, upload, post, transmit or distribute in any way any material from our Site including
+    code and software. Requests for permission to reproduce or distribute materials found on the Site should be sent to: Office of General
+    Counsel''. The Terms also print that ''Materials published on the Site are protected by copyright, trademarks, and other intellectual
+    property laws.'' Lift: the Department''s written permission (the Terms name its Office of General Counsel for requests) or the owner''s
+    ruling that a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: 'The Office''s page on the high school equivalency diploma: the Department endorses only the GED assessment. Stubbed
+    under the notices rule.'
+- id: sc-aefla-rfp-2025-30
+  url: https://ed.sc.gov/finance/grants/scde-grant-opportunities/corrections-education-program-subgrant/corrections-education-program-subgrant-folder/2025-30-aefla-rfpdocx/
+  format: docx
+  citation: South Carolina Department of Education, 2025-30 AEFLA Request for Proposals (Title II subgrant competition)
+  title: 2025-30 AEFLA Request for Proposals
+  doc_type: grant_competition
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education
+  stub: true
+  stub_reason: 'Not held: the file (a Word file of about 3.9 MB, HTTP 200) was fetched once to see what it was, three seconds after
+    the Department''s Terms page was fetched and before that page''s text had been read (a lapse of the notices rule, disclosed below);
+    the Department''s Terms, read next, forbid copying; no snapshot of it is committed. The Department of Education''s User Agreement and Terms of
+    Service (https://ed.sc.gov/privacy-legal/, linked from the footer of every page of its sites) prints: ''You may not modify, copy,
+    reproduce, republish, upload, post, transmit or distribute in any way any material from our Site including code and software. Requests
+    for permission to reproduce or distribute materials found on the Site should be sent to: Office of General Counsel''. The Terms
+    also print that ''Materials published on the Site are protected by copyright, trademarks, and other intellectual property laws.''
+    Lift: the Department''s written permission (the Terms name its Office of General Counsel for requests) or the owner''s ruling that
+    a state agency''s public policy documents are held despite the notice.'
+  tags:
+  - funding
+  - providers
+  - english-language
+  - corrections
+  - iet-career-pathways
+  recheck: annually
+  why_relevant: The request for proposals for the 2025-30 Title II (AEFLA) subgrants, the competition for the program years the plan
+    covers. Stubbed under the notices rule.
+- id: watch-sc-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585396
+  format: html
+  citation: South Carolina WIOA Combined State Plan PYs 2026-2027 (Mod)
+  title: South Carolina PYs 2026-2027 (Mod)
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Adult Education
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  - combined-plan
+  why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for
+    a newer plan or modification.
+left_out:
+- text: 'NOTICES. Two hosts of South Carolina print a notice that stops this corpus from holding their text, and no document from either
+    is held and no snapshot of either is committed (the instruments are the stubs above, with the printed words quoted). (1) The Department
+    of Education (ed.sc.gov, www.ed.sc.gov, adulted.ed.sc.gov): The Department of Education''s User Agreement and Terms of Service (https://ed.sc.gov/privacy-legal/,
+    linked from the footer of every page of its sites) prints: ''You may not modify, copy, reproduce, republish, upload, post, transmit
+    or distribute in any way any material from our Site including code and software. Requests for permission to reproduce or distribute
+    materials found on the Site should be sent to: Office of General Counsel''. The Terms also print that ''Materials published on the
+    Site are protected by copyright, trademarks, and other intellectual property laws.'' Lift: the Department''s written permission
+    (the Terms name its Office of General Counsel for requests) or the owner''s ruling that a state agency''s public policy documents
+    are held despite the notice. (2) The General Assembly''s site (www.scstatehouse.gov): The Legislative Services Agency''s Disclaimer
+    page (https://www.scstatehouse.gov/disclaimer.php, linked from the footer of every page of the site) prints: ''This information
+    is intended for personal, not commercial, uses.'' (a non-commercial limit). Lift: the Agency''s written permission or the owner''s
+    ruling that the Code of Laws and the Code of Regulations, which are public law, are held despite the notice. The order of events
+    matters and is disclosed: the first page of each host printed no notice itself, only a footer link (''Privacy / Legal'' for the
+    Department; ''Disclaimer * Policies'' for the Agency); this pass requested those pages'' linked documents before it requested the
+    notice pages, so it made more requests to both hosts than a stop on the first sight of a notice would have (34 requests in all this
+    state, 18 of them to the two host groups, ed.sc.gov with adulted.ed.sc.gov (six of the 18 at adulted.ed.sc.gov) and www.scstatehouse.gov; counted below). Two of the 18, the 2025-30 request for proposals and the IELCE subgrant page, were requested after the Department''s Terms page had been fetched (three and seventeen seconds later) but before its text had been read, a lapse of the notices rule; nothing from them is committed. Nothing from them is in the repository except the quoted words and the addresses;
+    the fetched bytes were kept in a scratch folder only and deleted. Owner decision: whether public law and a state agency''s public
+    policy documents are held despite such notices (the notices rule, as written, says no).'
+- text: 'Requests this state made, besides every address entered above (an entry, a stub or a watch entry), with HTTP status; every
+    one answered 200 and none was refused or challenged: https://wioaplans.dol.gov/ (the portal home page, fetched once for the five
+    states of this wave and recorded in alabama.yml: its settings JSON maps each jurisdiction and plan year to a plan node; South Carolina''s
+    newest is PYs 2026-2027 (Mod), node 585396, watched above); https://www.ed.sc.gov/about/ccmr/office-of-adult-education (a lead:
+    the Office of Adult Education''s page on the Department''s site; a menu and a short description, no instrument); https://adulted.ed.sc.gov/about/overview
+    (a lead; the program''s overview: fifty programs serving seventy-nine school districts; a description, no instrument); https://adulted.ed.sc.gov/practitioner/administrative-resources
+    and https://adulted.ed.sc.gov/practitioner (leads; the resource lists on these pages are loaded by script and print no document
+    address in the page''s bytes); https://ed.sc.gov/state-board/state-board-of-education-regulations (a lead: the State Board''s index
+    of regulations, which prints each regulation''s number, title and amendment date and an address in the Legislature''s chapter file
+    for each; its two rows on adult education, 43-237.1 and 43-259, are the rule stubs above); https://www.scstatehouse.gov/coderegs/Chapter%2043.pdf
+    (the chapter file the index''s addresses lead to: 174 pages, 502,164 bytes; not held, see the notice); https://www.scstatehouse.gov/regs/2566.doc,
+    https://www.scstatehouse.gov/regs/2942.DOC and https://www.scstatehouse.gov/regs/2138.DOC (leads: legacy Word files, each a past
+    amendment of Regulation 43-259 Graduation Requirements, effective 2002, 2006 and 1997, as the files'' own headers print; old editions
+    of a regulation that is not the adult education regulation, in a format this corpus does not read; not held); https://www.scstatehouse.gov/disclaimer.php
+    and https://www.scstatehouse.gov/policies.php (the footer links of the Agency''s page, read for the notice); https://ed.sc.gov/privacy-legal/
+    (the footer link of the Department''s pages, read for the notice); https://www.ed.sc.gov/finance/grants/scde-grant-opportunities/ielce-program-subgrant
+    (a lead: the IELCE subgrant page, whose rows are listed next; fetched fifteen seconds after the Terms page was fetched and before its text had been read, a lapse of the notices rule; not held).'
+- text: 'The IELCE subgrant page''s rows (the grant documents of the 2025-30 competition; none requested, and none would be held under
+    the notice): Request for Proposals (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/2025-30-aefla-rfpdocx/);
+    AEFLA FY 2025-26 Budget Planning Form updated (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/aefla-fy-2025-2026-budget-planning-formxlsx/);
+    AEFLA Partners and Partnership Coordination (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/aefla-partners-and-partnership-coordinationdocx/);
+    2025-30 AEFLA Frequently Asked Questions (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/2025-30-aefla-faqdocx/);
+    Partner Identification and Funding Request Form (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/partner-identification-and-funding-request-formdocx/);
+    Past Effectiveness Chart (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/past-effectiveness-chartdocx/);
+    Recruitment and Retention Action Plan (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/recruitment-and-retention-action-plandocx/);
+    Weekly Schedule (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/weekly-scheduledocx/);
+    Reviewer’s Scoring Rubric (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/reviewers-scoring-rubricpdf/);
+    Local Workforce Development Board Scoring Rubric (/finance/grants/scde-grant-opportunities/ielce-program-subgrant/ielce-program-subgrant-folder/local-workforce-development-board-scoring-rubricpdf/).'
+- text: 'Leads and addresses printed on the fetched pages that were not requested: https://survey.ed.sc.gov/upload/surveys/812846/files/21.22%20Combined%20CM%20Documents.pdf
+    (the 2021-22 compliance monitoring documents: an old edition, the page cites the 2022-2023 Compliance Monitoring Tool; and the host
+    is the Department''s); the archived 2020-25 AEFLA request for proposals (https://ed.sc.gov/finance/grants/scde-grant-opportunities/scde-archived-grant-opportunities/wioa-adult-education-and-family-literacy-act-aefla-programs-adult-education-program-subgrant/2020-25-ae-folder/aefla-subgrants-request-for-proposals,
+    an old edition); the Code chapter''s index and archive copies (https://www.scstatehouse.gov/code/statmast.php?chapter=43&title=59
+    and https://www.scstatehouse.gov/Archives/CodeofLaws2025/t59c043.php, the same chapter at other addresses); the Department''s other
+    Adult Education pages (the Learner, Partner and Practitioner sections, Mission and Vision, Locations and Services, Events Calendar,
+    Career Readiness Credentials, Instructional Resources, Professional Development Opportunities), whose addresses the fetched pages
+    print as relative links.'
+- text: 'Regulations 43-229 (Defined Program for the Palmetto Unified School District), 43-234 (Defined Program, Grades 9-12 and Graduation
+    Requirements) and 43-265 (Parenting/Family Literacy) are in the same chapter file and are cited by the adult education pages or
+    concern family literacy; they are regulations of the K-12 program and are not stubbed as adult education instruments (43-234 is
+    cited by Regulation 43-259 for the credit of adult education diploma courses). Owner decision: whether they are in scope.'
+- text: 'Done-check classes for South Carolina: (a) Title II plan items: held, 11 documents from 15 Title II nodes of the Combined State
+    Plan for PYs 2026-2027 (Mod), node 585396, the newest the portal shows (G9); the forms are merged from 5 nodes (G4). (b) Statute:
+    stubbed, Title 59 chapter 43 (notice). (c) Rules: stubbed, 43-237.1 and 43-259 (notice). (d) Agency policy: stubbed, the Guidelines
+    and Regulations page, the HSD approval page and the GED page (notice); the Adult Education Assessment Policy, which the guidelines
+    page says is approved annually by the federal Office of Career, Technical, and Adult Education, was not found at an address (the
+    resource lists load by script). (e) Grant competition: stubbed, the 2025-30 AEFLA request for proposals (notice).'
