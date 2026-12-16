@@ -1,0 +1,401 @@
+# Delaware seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 7, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Delaware (PYs 2026-2027 (Mod), plan node 585211); the plan page printed the Title II node addresses. The brief's starting
+# addresses were leads: the Department of Education's host answered a Cloudflare managed challenge to the one request made to it, so its pages are stubs at the leads' addresses; the Delaware Code's chapter 1
+# subchapter III and the request for proposals were leads, the Code's Title 14 index was printed by that page and the chapter on the prison education program by the index. Every fetched address is recorded here, as an
+# entry, a stub, a watch entry or inside a left_out item. No drift run was made.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: de-title-ii-plan-b5b-i
+  sha256: "ad414790a25a345551fe50aa616d6de00c1afe2eacdf1cc898780ed4ecbc2baf"
+  url: https://wioaplans.dol.gov/node/600031
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section 231
+    competition.
+- id: de-title-ii-plan-b5b-ii
+  sha256: "1cbd26f5a5eb41e518a8eeb4dd0d460b094c0a36af830c3735ab76582cde4dc8"
+  url: https://wioaplans.dol.gov/node/600316
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item III.b.5.B.ii
+  title: III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete
+    for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all
+    eligible providers [(WIOA Title II Section 231(c)(1)-(2)].
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: de-title-ii-plan-a
+  sha256: "d6a5a29a32ba045e0e06538fc5c49176a2a81924f9c3ffd60008c4977fa01123"
+  url: https://wioaplans.dol.gov/node/614566
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item a
+  title: a. Aligning of Content Standards (WIOA section 102(b)(2)(D)(ii)(I))
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: de-title-ii-plan-b
+  sha256: "1d6fd02d677bdc98c6e90de95cd616489dd1d6d321aad64bf939b626db081bb2"
+  url: https://wioaplans.dol.gov/node/614851
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: de-title-ii-plan-c
+  sha256: "1dd6bbe097c31292d79e2bf8d9291beee7829d997ba00b38ec31d02685270462"
+  url: https://wioaplans.dol.gov/node/615136
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals (WIOA section 102(b)(2)(D)(ii)(II)(bb))
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: de-title-ii-plan-d
+  sha256: "e8b21b77bddfc6b5956158556017d6b3d9b3f63a125ba1aea3a666d0b9eb2708"
+  url: https://wioaplans.dol.gov/node/615421
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program (WIOA section 102(b)(2)(D)(ii)(II)(cc))
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: de-title-ii-plan-e1
+  sha256: "c37ff0c1db46ae7589f4f811f5684e804b8d252a95e282ba87010f1e6116d83c"
+  url: https://wioaplans.dol.gov/node/615706
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.1
+  title: e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: de-title-ii-plan-e2
+  sha256: "1683c290d2c9981d5aef23647659528d5d233564f55dd1027e7779ed9df1c082"
+  url: https://wioaplans.dol.gov/node/615991
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item e.2
+  title: e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: de-title-ii-plan-f
+  sha256: "0e0b4f913dbb033088863a2636b7c461b64ee47968483c3bc934f207cfcf50a9"
+  url: https://wioaplans.dol.gov/node/616276
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, item f
+  title: f. Assessing Quality (WIOA section 102(b)(2)(D)(ii)(V))
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: de-title-ii-plan-forms
+  sha256: "0fc53e7b4e0dac04805313ca9cc8ffe2d3226ab92e91f3fda91fbc7d7eb29542"
+  url: https://wioaplans.dol.gov/node/616561
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/616846
+  - https://wioaplans.dol.gov/node/617131
+  - https://wioaplans.dol.gov/node/617416
+  - https://wioaplans.dol.gov/node/617701
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education
+    Provision Act Section 427 Assurance
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the authorizing
+    representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The portal nodes are 616561, 616846,
+    617131, 617416, 617701.'
+- id: de-title-ii-plan-indicators
+  sha256: "174ab44f7dd1b7909d1c4aa3af1b9d14328486f1ee473edf21450a152a14232c"
+  url: https://wioaplans.dol.gov/node/617986
+  format: html
+  citation: Delaware WIOA Combined State Plan PYs 2026-2027 (Mod), Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Delaware PYs 2026-2027 (Mod)
+  doc_type: title_ii_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: de-code-14-ch-24
+  sha256: "1ca7f349a31352408e283d9ca1bdf92fdd74b2d4e20bcd0b571f4612a5aeff6d"
+  url: https://delcode.delaware.gov/title14/c024/index.html
+  format: html
+  citation: 14 Del. C. ch. 24
+  title: 14 Del. C. chapter 24, Prison Educational Unit
+  identity_text: CHAPTER 24. Prison Educational Unit
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code Online)
+  tags:
+  - corrections
+  - governance
+  - providers
+  recheck: monthly
+  why_relevant: The chapter that has the Secretary of Education maintain a Prison Education Program for the Department of Correction, and sets
+    its staffing, qualifications, salaries and training (sections 2400 to 2411). In scope by ruling G2 (statutes on the education of adults in
+    custody).
+- id: de-doe-rfp-doe26008-abe
+  sha256: "55f205700a1a4ecedd397d6f2381ce7a56c11779c6e2dc586e9a43d9cc27c557"
+  url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_RFP.pdf
+  format: pdf
+  citation: Delaware Department of Education, Request for Proposals, Adult Education Services, contract number DOE26008-ABE
+  title: 'Request for Proposals for Professional Services: Adult Education Services (contract number DOE26008-ABE)'
+  identity_text: CONTRACT NUMBER DOE26008-ABE
+  doc_type: grant_competition
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - funding
+  - providers
+  - english-language
+  - iet-career-pathways
+  - corrections
+  recheck: monthly
+  why_relevant: 'The Department''s competition for adult education services (Adult Basic Education, English as a second language and Integrated
+    Education and Training throughout the state): scope of services, required information, administrative information and contract terms. The
+    contract term is July 1, 2026 to June 30, 2030 (four years), so it governs the current grant period (spec G8).'
+- id: de-doe-rfp-doe26008-abe-app-a
+  url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_AppA.pdf
+  format: pdf
+  citation: Delaware Department of Education, DOE26008-ABE Appendix A, Adult Basic Education Subgrant Form
+  title: Appendix A - Adult Basic Education Subgrant Form
+  doc_type: grant_competition
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - funding
+  - providers
+  stub: true
+  stub_reason: 'A blank subgrant form named in the contents of the request for proposals (spec G8: a blank application form is a stub, out by
+    type); its address is the lead''s and it was not requested. Lift: none needed (out by type); the owner may rule it in.'
+  why_relevant: Appendix A of the request for proposals DOE26008-ABE, the adult basic education subgrant form.
+- id: de-doe-rfp-doe26008-abe-app-b
+  url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_AppB.pdf
+  format: pdf
+  citation: Delaware Department of Education, DOE26008-ABE Appendix B, Integrated English Literacy and Civics Education Subgrant Form
+  title: Appendix B - Integrated English Literacy and Civics Education Subgrant Form
+  doc_type: grant_competition
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - funding
+  - english-language
+  stub: true
+  stub_reason: 'A blank subgrant form named in the contents of the request for proposals (spec G8: a blank application form is a stub, out by
+    type); its address is the lead''s and it was not requested. Lift: none needed (out by type); the owner may rule it in.'
+  why_relevant: Appendix B of the request for proposals DOE26008-ABE, the integrated english literacy and civics education subgrant form.
+- id: de-doe-rfp-doe26008-abe-app-c
+  url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_AppC.pdf
+  format: pdf
+  citation: Delaware Department of Education, DOE26008-ABE Appendix C, Adult Basic Education in a Correctional Setting Subgrant Form
+  title: Appendix C - Adult Basic Education in a Correctional Setting Subgrant Form
+  doc_type: grant_competition
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - funding
+  - corrections
+  stub: true
+  stub_reason: 'A blank subgrant form named in the contents of the request for proposals (spec G8: a blank application form is a stub, out by
+    type); its address is the lead''s and it was not requested. Lift: none needed (out by type); the owner may rule it in.'
+  why_relevant: Appendix C of the request for proposals DOE26008-ABE, the adult basic education in a correctional setting subgrant form.
+- id: de-doe-adult-basic-education-ged
+  url: https://education.delaware.gov/families/college-career-life/adult-education/adult-basic-education-abe-ged
+  format: html
+  citation: 'Delaware Department of Education, web page: Adult Basic Education (ABE) and GED'
+  title: Adult Basic Education (ABE) and GED
+  doc_type: policy
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - hse
+  - learner-eligibility
+  stub: true
+  stub_reason: 'The host education.delaware.gov answered this corpus''s fetcher with a Cloudflare managed challenge (HTTP 403): the one request
+    this build made to it (the Adult Education landing page, a lead) was challenged on the Python client and again on the curl transport the fetcher
+    falls back to, on 2026-12-15 UTC; corpus 1 recorded the same challenge on every request to the host. Nothing else was done to get past it,
+    and this address (a search lead, whose title is the lead''s and was not read) was not requested. Lift: the Department confirms how it wants
+    an automated reader to reach its pages, or the owner rules that the host may be fetched another way.'
+  why_relevant: The Department's page on adult basic education and the GED (title as the search lead gave it).
+- id: de-doe-groves-adult-high-school
+  url: https://education.delaware.gov/families/college-career-life/adult-education/high-school-diploma-groves
+  format: html
+  citation: 'Delaware Department of Education, web page: High School Diploma, James H. Groves Adult High School'
+  title: High School Diploma (James H. Groves)
+  doc_type: policy
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  stub: true
+  stub_reason: 'The host education.delaware.gov answered this corpus''s fetcher with a Cloudflare managed challenge (HTTP 403): the one request
+    this build made to it (the Adult Education landing page, a lead) was challenged on the Python client and again on the curl transport the fetcher
+    falls back to, on 2026-12-15 UTC; corpus 1 recorded the same challenge on every request to the host. Nothing else was done to get past it,
+    and this address (a search lead, whose title is the lead''s and was not read) was not requested. Lift: the Department confirms how it wants
+    an automated reader to reach its pages, or the owner rules that the host may be fetched another way.'
+  why_relevant: The Department's page on the adult high school diploma at the James H. Groves High School (title as the search lead gave it).
+- id: de-doe-rule-915
+  url: https://archive.regulations.delaware.gov/AdminCode/title14/900/915.shtml
+  format: html
+  citation: 14 DE Admin. Code 915
+  title: 14 DE Admin. Code 915, James H. Groves High School
+  doc_type: rule
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (Delaware Administrative Code, Title 14)
+  tags:
+  - adult-diploma
+  - providers
+  - learner-eligibility
+  stub: true
+  stub_reason: 'The only address the leads give for this rule is on archive.regulations.delaware.gov, an archive of the Administrative Code whose
+    banner (as the lead records it) says the live rules system started on 2025-05-19; the supervisor''s note for this wave forbids holding anything
+    from the archive as current, and no fetched page prints the rule''s address on the live site (the lead''s archive address was not requested).
+    Lift: an official page prints the live address of rule 915, or the owner rules that the archive copy may be held.'
+  why_relevant: The Department's rule on the James H. Groves High School, the state's adult high school (title as the search lead gave it).
+- id: watch-de-plan-page
+  url: https://wioaplans.dol.gov/node/585211
+  format: html
+  citation: Delaware 2026 plan page on the DOL State Plan Portal
+  title: Delaware PYs 2026-2027 (Mod) Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
+    nodes (15) held as 11 documents.'
+- id: watch-de-code-title-14
+  url: https://delcode.delaware.gov/title14/index.html
+  format: html
+  citation: Delaware Code Online, Title 14 (Education), chapter list
+  title: Title 14 Education, chapters
+  doc_type: procedure
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code Online)
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: 'The General Assembly''s list of the chapters of Title 14, which holds the prison education chapter 24: a new chapter on adult
+    education or high school equivalency shows here.'
+left_out:
+- text: 'Plan chosen: the newest plan the portal maps for Delaware is PYs 2026-2027 (Mod), a Combined Plan (plan node 585211, badge "Combined");
+    the portal''s home page maps 2016, 2018, 2020, 2022, 2024 and 2026 for Delaware, so this is the newest the portal shows and the cycle each
+    document records is "PYs 2026-2027 (Mod)". Its 15 Title II nodes (the plan page printed their addresses; none was computed) are held as 11
+    documents: 600031, 600316, 614566, 614851, 615136, 615421, 615706, 615991, 616276 and 617986 one document each, and the five nodes of the
+    forms (616561 certifications, 616846 assurances, 617131 authorizing or certifying representative, 617416 and 617701 the Section 427 statement
+    and its "Compliance can be found on the following page(s) of the application" pointer) merged into de-title-ii-plan-forms. The portal''s home
+    page https://wioaplans.dol.gov/ was requested once for the five states of wave 7 (it is recorded in the Maine seed; its bytes are not held)
+    and the plan page https://wioaplans.dol.gov/node/585211 once.'
+- text: 'Hosts and requests (Delaware): wioaplans.dol.gov 16 (the plan page and 15 nodes; the home page is counted in the Maine seed), delcode.delaware.gov
+    3 (chapter 1 subchapter III, the Title 14 index and chapter 24), bidcondocs.delaware.gov 1 (the request for proposals), education.delaware.gov
+    1. Every request to the portal, the Code and the bid documents host was made once and answered HTTP 200; the Code''s pages print only a footer
+    of links and the PDF prints no notice against copying. The one request to the Department of Education, https://education.delaware.gov/families/college-career-life/adult-education/
+    (the Adult Education landing page, a lead), was answered with a Cloudflare managed challenge, HTTP 403: the fetcher''s curl transport (the
+    toolkit''s ADR-0018 route for a challenged host) was used as shipped and was challenged too, so the fetcher raised "Challenge". Corpus 1 recorded
+    the same challenge on every request to this host, and the supervisor''s note for this wave allows one request to such a host, so nothing more
+    was requested from education.delaware.gov: the leads for its pages are stubs at the leads'' own addresses, which were not requested and whose
+    titles are the leads'', not read. The body of the 403 is not held.'
+- text: 'Class (a), Title II plan items: held (11 documents from 15 nodes, forms merged); the plan page is watched.'
+- text: 'Class (b), statutes: held, 14 Del. C. chapter 24 (Prison Educational Unit, sections 2400 to 2411, the whole chapter: the Secretary of
+    Education maintains the Prison Education Program for the Department of Correction; in scope by ruling G2), printed by the Title 14 index (fetched),
+    whose other chapters list no adult education or equivalency chapter by title (chapters 26, 32, 33 and 86 are vocational and career and technical
+    education, corpus 1''s). Fetched and not held: chapter 1 subchapter III (State Public Education Assessment and Accountability System, sections
+    151 to 159, the lead for the state diploma requirements in section 152: the K-12 assessment and diploma system, general K-12 credit rules,
+    boundary register row 5.3, left out under G13). No statute names the adult basic education program or the equivalency certificate by title.'
+- text: 'Class (c), rules: none held as in force. 14 DE Admin. Code 915 (James H. Groves High School, the state''s adult high school) is a stub:
+    the only addresses the leads give for it are on archive.regulations.delaware.gov, an archive whose banner (as the lead records it) says the
+    live rules system started on 2025-05-19, and the supervisor''s note for this wave forbids holding anything from the archive as current; no
+    fetched page prints its address on the live site (the Code''s pages and the Department''s host, which refused, are the pages that could).
+    14 DE Admin. Code 505 (graduation requirements and diplomas, archive, an old edition) is general K-12 diploma rule, left out under G13 and
+    not requested. The leads'' archive copy of the 2023 final order on 915 (the Register) was not requested. Lift: an official page prints the
+    live address of rule 915.'
+- text: 'Class (d), policy, manuals and other sub-statutory documents: stubs only, all at the leads'' addresses on the Department''s host that
+    refused: the Adult Basic Education and GED page and the page on the James H. Groves adult high school diploma. Not requested (a lead only,
+    same host): the Department''s Adult Education landing and prison education pages and the FY23 Adult Education Annual Report PDF (a report,
+    not an instrument). Lift: the owner rules that the Department''s host may be fetched another way, or the Department confirms how it wants
+    an automated reader to reach its pages.'
+- text: 'Class (e), the Title II grant competition: held, the request for proposals DOE26008-ABE (Adult Education Services, 78 pages, issued by
+    the Department of Education; the contract term is July 1, 2026 to June 30, 2030, so it governs the current grant period, spec G8). The leads''
+    three appendices (A, the Adult Basic Education subgrant form, B, the Integrated English Literacy and Civics Education subgrant form, C, the
+    Adult Basic Education in a Correctional Setting subgrant form) are blank forms the RFP''s contents list names, stubs by type and not requested.'
+- text: 'G6, prompt text pasted into the state''s answers (measured by 8-word runs of the answer against the federal prompt the portal prints
+    apart from it): item d (node 615421) shares runs of 10, 8 and 8 words with its prompt, and the Section 427 statement (617416) and its pointer
+    (617701) one of 8 each; the other nodes that print a prompt share no run of 8 words, and the four nodes that print no prompt apart from the
+    heading (600031, 600316, 615706, 615991) have nothing to compare. Every answer is mirrored whole; no removal rule was written.'
+- text: 'Reader defects: none met. The Code''s chapter page is read from its title block and code body by the shared HTML reader and the request
+    for proposals by the shared PDF reader.'
