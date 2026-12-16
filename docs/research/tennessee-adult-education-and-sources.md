@@ -46,3 +46,8 @@ By 8-word runs against the portal's federal prompts: item c one run of 22 words,
 ## 6. Notices
 
 The department's footer prints no copyright, terms or robots statement on any page fetched; the Web Policies page was not requested.
+
+## 7. Owner decisions this state raised
+
+1. The distance education policy page (`tn-ae-distance-education-policy`) and the provider resources page were each requested twice, after a connection reset, and are held or watched from the second answer; the spec says one GET per address. The text held is exactly what the second answer printed. If the second request is not allowed to stand, the document becomes a stub and the page is dropped from the watch list.
+2. The index pages that the Tennessee seed addresses were copied from were not kept as snapshots, so "printed on a fetched page" cannot be re-proved offline for them; the same is true of Texas, Wisconsin and New Jersey. Someone with network access should re-check those addresses before merge.

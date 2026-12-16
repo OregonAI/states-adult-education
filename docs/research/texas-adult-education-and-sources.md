@@ -55,6 +55,6 @@ answer is mirrored whole.
 ## 7. Owner decisions this state raised
 
 1. Snapshot size: whether a 30.6 MB PDF may be committed (then `tx-twc-ael-content-standards` becomes a document).
-2. Whether the Commission's copyright assertion in its Linking Policy needs more than the attribution every document carries.
+2. Whether the Commission's copyright assertion in its Linking Policy, and the Texas Education Agency's footer ("© Copyright 2026 Texas Education Agency. All Rights Reserved.", printed on each of the six agency pages held), need more than the attribution every document carries.
 3. Chapter 800 sections 800.71 to 800.77 and 800.81 (deobligation provisions that apply to every program's funds) are left to the corpus that owns the general rule.
 4. The four cuts of chapter 800 each carry a copy of the 505 KB chapter PDF, as North Carolina's two cuts of one code PDF do.

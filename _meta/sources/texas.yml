@@ -918,7 +918,7 @@ left_out:
     home page https://wioaplans.dol.gov/ (read for the plan''s address in its settings JSON, which it shares with the other four states
     of the wave: held nowhere, watched nowhere), the plan page (watched, watch-tx-plan-page) and the 15 Title II nodes (nodes 600231,
     600516, 614766, 615051, 615336, 615621, 615906, 616191, 616476 and 618186: one document each; nodes 616761, 617046, 617331, 617616
-    and 617901: merged into tx-title-ii-plan-forms). www.twc.texas.gov 20 requests, every one HTTP 200: eight pages that are not seeded,
+    and 617901: merged into tx-title-ii-plan-forms). www.twc.texas.gov 20 requests, every one HTTP 200: four pages that are not seeded,
     https://www.twc.texas.gov/agency/laws-rules-policy (read for its rules and statutes links and for the Linking Policy), https://www.twc.texas.gov/agency/laws-rules-policy/rules
     (read for its links), https://www.twc.texas.gov/texas-workforce-diploma-pilot-program (read; left out below) and https://www.twc.texas.gov/agency/funding-opportunities
     (read for its links); and sixteen seeded addresses: the AEL landing page, the providers and teachers page, the current rules page,
@@ -946,8 +946,9 @@ left_out:
     says "TWC asserts its copyright on all content created by TWC and reserves all other rights under relevant copyright statutes" and
     forbids presenting TWC content as one''s own or misrepresenting its origin: an ordinary copyright footer, not a request not to copy
     and no licence limit on re-publication; every document here names the Commission as its source and carries its address, so none
-    is presented as the corpus''s own. Recorded for the owner. tea.texas.gov prints no copyright or terms line in its footer (an address
-    block, links and social media). wioaplans.dol.gov: no notice read on the home page. twc-texas-gov.bonfirehub.com (a vendor-run portal)
+    is presented as the corpus''s own. Recorded for the owner. tea.texas.gov prints "© Copyright 2026 Texas Education Agency. All Rights Reserved." in its footer
+    on each of the six pages held (an ordinary copyright footer, no request not to copy and no licence limit; recorded for the owner
+    on the same terms as the Commission''s, owner decision 2). wioaplans.dol.gov: no notice read on the home page. twc-texas-gov.bonfirehub.com (a vendor-run portal)
     prints links to Terms of Service and Privacy Policy that were not requested; nothing is held from it.'
 - text: 'Class (a), the Title II plan: held, 11 documents from 15 nodes. G6, prompt text pasted into the state''s answers (measured
     by 8-word runs of the answer against the federal prompt the portal prints apart from it, as the pilot did): item b (node 615051)
