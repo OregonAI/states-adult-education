@@ -2,7 +2,7 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
 # Process (2026-12-16 UTC, every request through src/ingest.py make_fetcher, one at a time): the District's plan page and its 15 Title II nodes; the leads for this pass and the pages and files
 # the fetched pages print, each requested once (the Office of the State Superintendent of Education's pages on osse.dc.gov, the District's Terms and Conditions). The District's newest plan in the portal is
-# PYs 2026-2027 (Mod), a Unified plan, node 585216. One host prints a notice that stops this corpus requesting it (code.dccouncil.gov): it was not requested and its section is a stub (see the first left_out item).
+# PYs 2026-2027 (Mod), a Unified plan, node 585216. One host prints a notice that stops this corpus requesting it (code.dccouncil.gov): none of its pages was requested; its section (38-2608) is read from the Council's official bulk XML (github.com/DCCouncil/law-xml-codified, one file, pinned to commit 16f4863fb21ba899769dd630c2f2c3747a599c16 of the branch publication/2026-05-23.2026-12-15), fetched once on 2026-12-16 through the Fetcher, by the owner's ruling of 2026-12-16 (see the first left_out item).
 # No drift run was made.
 sources:
 - id: dc-title-ii-plan-b5b-i
@@ -478,10 +478,12 @@ sources:
   why_relevant: The unit's questions and answers for applicants to the fiscal year 2025-2026 competition (version 2.0, the newest on the grants
     page; version 1.0 of April 4, 2025 is replaced by it).
 - id: dc-code-38-2608
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2608
-  format: html
+  sha256: "6771c9a763e1e5bb50b6eb9bb9657e7a601ae2dd84774a0b50acabeb0a71cc03"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2608.xml
+  format: xml
   citation: D.C. Official Code § 38-2608
-  title: Supervision of adult education (State Education Office Establishment Act)
+  title: Supervision of adult education program
+  identity_text: '§ 38-2608.'
   doc_type: statute
   jurisdiction: district-of-columbia
   issuing_body: Council of the District of Columbia
@@ -490,14 +492,10 @@ sources:
   - funding
   - providers
   recheck: annually
+  unwritten_history:
+  - D.C. Law 21-160, effective 2016-10-08, section 4042
   why_relevant: The District's statute giving OSSE the supervision of adult education, which the Office's pages cite for its grant authority.
-    Stubbed under the notices rule.
-  stub: true
-  stub_reason: 'Not held and not requested: code.dccouncil.gov prints "Please do not scrape. Instead, bulk download the HTML or XML." (recorded
-    in corpus 1''s notes and in the instructions for this pass, from an earlier fetch of the host; no page of the host was requested in this pass,
-    so none was read here). Under the notices rule: stop, hold nothing, stub. The address is the lead for the section (the section number is the
-    lead''s; the section''s text was not read). Lift: the owner''s ruling on using the Council''s bulk download of the Code (HTML or XML), or
-    the Council''s written permission to fetch its pages.'
+    Read from the Council's bulk XML; the file's one History annotation that the shared reader cannot write is named in the curator note.
 - id: dc-osse-afe-assessment-policy-v6
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/OSSE%20AFE%20DC%20Assessment%20Policy%20for%20WIOA%20Providers%20%26%20Core%20Partners%206.0.pdf
   format: pdf
@@ -685,9 +683,14 @@ sources:
   stub_reason: 'A blank form or template (spec, Scope). The address is the one the GED page prints; it was not requested. Lift: none.'
 left_out:
 - text: 'NOTICES. (1) code.dccouncil.gov (the Council''s site for the D.C. Official Code): it prints "Please do not scrape. Instead, bulk download
-    the HTML or XML." (recorded in corpus 1''s notes and in the instructions for this pass; this pass requested no page of the host and read none,
-    so the words are quoted from those records). Under the notices rule the Code section is a stub (above) and the host was not requested; the
-    Council offers a bulk download, which the owner has not ruled on using (owner decision). (2) osse.dc.gov and dc.gov: the Office''s pages print
+    the HTML or XML." (recorded in corpus 1''s notes and in the instructions for this pass; no page of the host was requested by this corpus and none
+    was read, so the words are quoted from those records). By the owner''s ruling of 2026-12-16 no page of the site is requested; the Code section is
+    read from the Council''s XML in the repository github.com/DCCouncil/law-xml-codified (the repository''s codified code; its plain law-xml
+    repository is the 2016 base text, not the code in force), the one file us/dc/council/code/titles/38/sections/38-2608.xml at commit
+    16f4863fb21ba899769dd630c2f2c3747a599c16 (branch publication/2026-05-23.2026-12-15), one request through the Fetcher; the repository holds no
+    licence file at that commit and the site''s notice is the Council''s statement. The file is identical (git blob hash) on that branch. The
+    site''s index pages are not watched: a new section or a changed text is checked for by hand, from the repository''s newest publication branch,
+    because a watch entry is an index page of the official host that the drift run fetches and hashes. (2) osse.dc.gov and dc.gov: the Office''s pages print
     only a footer with links (''Accessibility'', ''Privacy and Security'', ''Terms and Conditions''); the District''s Terms and Conditions of
     Use (https://dc.gov/page/terms-and-conditions-use, fetched and read before any other page of the Office''s was requested beyond the first)
     print: ''Except for third party content that is copyright protected or for content otherwise noted, content on this site is licensed under
@@ -740,8 +743,8 @@ left_out:
     Board of Education''s site (sboe.dc.gov, a host corpus 1 recorded) was not requested: the only fetched page that prints its address is the
     District''s Terms page, in the portal''s menu of agencies.'
 - text: 'Done-check classes for the District of Columbia: (a) Title II plan items: held, 11 documents from 15 Title II nodes of the Unified State
-    Plan for PYs 2026-2027 (Mod), node 585216, the newest the portal shows (G9); the forms are merged from 5 nodes (G4). (b) Statute: stubbed,
-    D.C. Official Code § 38-2608 (notice: do not scrape; the host was not requested). (c) Rules: held, 5-A DCMR chapter 84 (GED testing), the
+    Plan for PYs 2026-2027 (Mod), node 585216, the newest the portal shows (G9); the forms are merged from 5 nodes (G4). (b) Statute: held,
+    D.C. Official Code § 38-2608, held from the Council''s bulk XML (the site was not requested). (c) Rules: held, 5-A DCMR chapter 84 (GED testing), the
     Office''s copy of the 2016 notice of final rulemaking; 5-E DCMR 2203 left out. (d) Agency policy, manuals and other sub-statutory documents:
     held, the data collection and reporting policy, guidance letter OGL-AFE 1-20, the digital literacy chart, the three IET standards, the GED
     exceptions guidance and its page, the GED pages and the memo; stubbed, the assessment policy v. 6.0 and OGL-AFE 1-2025 (reader defect), the

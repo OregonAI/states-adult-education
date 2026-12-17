@@ -31,5 +31,16 @@ def test_the_rule_names_the_cases_this_corpus_holds_and_the_one_it_leaves_a_stub
 def test_the_rule_says_what_it_does_not_decide_and_does_not_present_it_as_decided():
     r = rule_15()
     assert "Not decided" in r and "not touched or written about as if decided" in r
-    for undecided in ("ed.sc.gov", "North Dakota", "Alaska", "West Virginia", "wvde.us", "Maryland", "code.dccouncil.gov"):
-        assert undecided in r.split("Not decided")[1], undecided
+    undecided_part = r.split("Not decided")[1].split("Decided (owner ruling, 2026-12-16)")[0]
+    for undecided in ("ed.sc.gov", "North Dakota", "Alaska", "West Virginia", "wvde.us"):
+        assert undecided in undecided_part, undecided
+    for decided in ("Maryland", "code.dccouncil.gov"):             # ruled on 2026-12-16: read from the official bulk downloads
+        assert decided not in undecided_part, decided
+
+
+def test_the_rule_records_the_ruling_of_2026_12_16_on_sites_that_ask_not_to_be_scraped():
+    r = rule_15()
+    assert "Decided (owner ruling, 2026-12-16)" in r and "no page of the site is requested again" in r
+    for fact in ("github.com/maryland-dsd/law-xml-codified", "github.com/DCCouncil/law-xml-codified", "CC0 1.0 180 days after its publication on 2026-06-19",
+                 "nothing is held from them", "checked by hand", "Still not decided"):
+        assert fact in r, fact

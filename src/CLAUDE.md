@@ -11,10 +11,10 @@ no seed list and no document yet. These rules are corpus 1's and apply to every 
   hooks the state needs (the contract is in `src/states/__init__.py`). It imports from the shared modules and
   the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state or `ingest.py`; cleanup two states need moves to
   a shared module beside `ingest_common.py`. PDFs, Word files and Excel workbooks are shared; there is no OCR, so a scanned PDF is a stub.
-- **Copied from corpus 1, unchanged, with their tests and fixtures** (owner decision 1; ruling G11): `html_reader.py`, `dol_portal.py`,
+- **Copied from corpus 1, unchanged, with their tests and fixtures** (owner decision 1; ruling G11; `open_law_xml.py` added by the ruling of 2026-12-16, at `e71e4d0`): `open_law_xml.py`, `html_reader.py`, `dol_portal.py`,
   `pdf_pages.py`, `pdf_ligatures.py`, `perkins_pdf.py` (imported by `pdf_pages.py` and `states/__init__.py`, so it comes too),
   `ingest_common.py` (accepted ruling) and `states/__init__.py`. Line 1 of each is a header naming the corpus 1 file and commit
-  (`a4bc969`, except `html_reader.py` at `e860b22`); every byte after it is corpus 1's, and `src/COPIED.md` records the sha256 of corpus 1's file, which
+  (`a4bc969`, except `html_reader.py` at `e860b22` and `open_law_xml.py` at `e71e4d0`); every byte after it is corpus 1's, and `src/COPIED.md` records the sha256 of corpus 1's file, which
   `tests/test_copied_readers.py` checks, for these files and for the tests and fixtures copied with them. **Do not change a copied
   file here**: a defect found is an issue on corpus 1 and on the ticketed move into the toolkit (spec, "Ticket for the later move").
   A copied test that needs a document or state module corpus 1 holds and this corpus does not is skipped by name with its reason

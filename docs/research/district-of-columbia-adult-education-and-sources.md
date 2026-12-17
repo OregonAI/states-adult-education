@@ -22,7 +22,7 @@ Hosts and requests: `wioaplans.dol.gov` 16 (the plan page and 15 nodes; the home
 ## 4. Done-check, the five classes
 
 - (a) Title II plan items: held, 11 documents from the Unified State Plan for PYs 2026-2027 (Mod), node 585216 (15 portal nodes, 11 documents; forms merged from 5).
-- (b) Statute: stub, D.C. Official Code § 38-2608 (notice; not requested).
+- (b) Statute: held, D.C. Official Code § 38-2608, from the Council's bulk XML (section 7).
 - (c) Rules: held, 5-A DCMR chapter 84 (GED testing), from the Office's own copy of its 2016 Notice of Final Rulemaking: no fetched page prints the Register's address, and a later amendment would not be in the file. Left out: 5-E DCMR 2203 (K-12 graduation units).
 - (d) Agency policy and manuals: held, the data collection and reporting policy, guidance letter OGL-AFE 1-20, the digital literacy chart, the three IET standards documents (2018), the GED exceptions guidance (PDF and page), the GED pages and the online proctoring memo. Stubbed: the assessment policy v. 6.0 and OGL-AFE 1-2025 (reader defect), the distance education policy (refusal), the blank forms.
 - (e) Grant competition: held, the FY26 request for applications (110 pages) and the reference guide v. 2.0; stubbed, its five blank forms.
@@ -41,3 +41,17 @@ The District pastes the federal prompt into its answers more than the other stat
 ## 7. Dates
 
 The toolkit stamps `retrieved` with the local date of the machine (2026-12-15); the requests were made on 2026-12-16 UTC. The GED exceptions guidance prints "Issued Oct. 1, 2024"; the age waiver page says the guidance "takes effect on this day" without a label the shared reader reads, so its `effective_date` is empty and the date is in its text.
+
+## 7. The ruling of 2026-12-16: § 38-2608 from the Council's bulk download
+
+`code.dccouncil.gov` prints "The codes and laws on this website are in the public domain. Please do not scrape. Instead, bulk download the HTML or XML." (recorded by corpus 1; this corpus
+read no page of the host). The owner ruled that such a site is read from the bulk download it points to. The stub `dc-code-38-2608` is lifted: the section is the file
+`us/dc/council/code/titles/38/sections/38-2608.xml` of github.com/DCCouncil/law-xml-codified at commit 16f4863fb21ba899769dd630c2f2c3747a599c16 (the branch
+`publication/2026-05-23.2026-12-15`; the plain `law-xml` repository is the 2016 base text, not the code in force), one request through the Fetcher, read by `src/open_law_xml.py` (corpus 1's reader,
+unchanged). `code_xml_to_text` and `_check_statute` in `src/states/district-of-columbia.py` are adapted from corpus 1's same file on branch `feat/official-bulk-copies` at `e71e4d0`. The file is identical, by git blob hash, to the branch's; the repository holds no licence file at that commit, so the note quotes the site's notice and says the repository has none.
+
+**A defect of the shared reader, found here.** The file ends its annotations with `<annotation app="2016-10-08" doc="D.C. Law 21-160" eff="2016-10-08" path="§4042" target-path="§7b" type="History"/>`:
+empty, with no `prefix` attribute. The reader (corpus 1's `_annotation`) writes an empty History annotation only when it has a `prefix`, and otherwise returns nothing, silently. So the credit line lacks this
+amendment (the Law Library page printed it as an amendment of 2016 with a register cite the file does not hold). The reader is not forked: the seed entry names the annotation
+(`unwritten_history`), the curator note says the credit line lacks it, and a test finds every such annotation in the file by another path and fails if the seed does not name each. The fix is
+corpus 1's: an empty History annotation with no words and no prefix should be written from its attributes, or refused.
