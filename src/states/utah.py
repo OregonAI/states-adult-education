@@ -1,7 +1,8 @@
 """Utah: the Title II (AEFLA) items of the state's WIOA plan on the DOL State Plan Portal (the shared `src/title_ii_plan.py`) and pages of the Utah State Board of Education's site
 (schools.utah.gov: an Adult Education page, whose content is the page's `<div id="main-content">`, and a rule page of the Utah Administrative Code, whose rule text is the page's first,
 active tab). The Policies and Procedures Guide, the guidance documents and the competition documents are PDFs read whole by the shared reader. The Legislature's site (le.utah.gov)
-prints terms of use that bar commercial use, so the Utah Code sections are stubs. Written for this corpus: corpus 1's Utah module reads other sources. Hooks are described in
+prints terms of use that bar commercial use without attribution; the owner's ruling of 2026-12-15 (docs/spec.md, Corpus rules 15) holds statutes despite such a notice, but the Utah Code
+addresses seeded answer with a script shell that holds no text and prints no address that serves it, so the sections are stubs. Written for this corpus: corpus 1's Utah module reads other sources. Hooks are described in
 src/states/__init__.py."""
 from __future__ import annotations
 

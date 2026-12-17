@@ -1,6 +1,6 @@
 # STATUS — State Adult Education Policy
 
-Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-16. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
@@ -9,11 +9,11 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 | title_ii_plan | 550 |
 | procedure | 261 |
 | policy | 202 |
-| statute | 156 |
+| statute | 157 |
 | grant_competition | 73 |
-| rule | 62 |
+| rule | 65 |
 
-**Total: 1304**
+**Total: 1308**
 
 ## Source manifest
 
@@ -21,7 +21,7 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-1304 of 1304 document(s) overdue for re-verification.
+1308 of 1308 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 | ky-krs-151b-402 | statute | never |
 | ky-krs-151b-403 | statute | never |
 | ky-krs-151b-404 | statute | never |
-| … | *1254 more* | |
+| … | *1258 more* | |
 

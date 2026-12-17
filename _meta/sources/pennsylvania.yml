@@ -2,6 +2,7 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
 # Process (wave 4, 2026-12-15 UTC): the plan is the newest the portal's home page maps for Pennsylvania (PYs 2026-2027 (Mod), plan node 585381); the plan page printed the Title II node addresses. The Department's two pages
 # were the brief's starting addresses and the chapter 4 table of contents of the Pennsylvania Code was corpus 1's lead; every other address below was printed by a page the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-15 UTC. No drift run was made.
+# 2026-12-16: section 4.72 is held (owner ruling of 2026-12-15: statutes and rules are held where the site prints a reuse notice); its page was requested once more that day, through the Fetcher.
 # Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
 sources:
 - id: pa-title-ii-plan-b5b-i
@@ -920,20 +921,15 @@ sources:
     Direct Service Grant Application Content (grant cycle July 1, 2022 - June 30, 2027). The cycle in force is the one the page or the
     document prints.'
 - id: pa-code-22-4-72
+  sha256: "54d9ee599d5b11a92a4f19b572d2334dbcc3ddb69ba2afe919b4b51cfc40ef74"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.72.html&d=reduce
   format: html
   citation: 22 Pa. Code section 4.72, Credentials other than the high school diploma
   title: 22 Pa. Code section 4.72 (Credentials other than the high school diploma)
+  identity_text: 4.72. Credentials other than the high school diploma.
   doc_type: rule
   jurisdiction: pennsylvania
   issuing_body: Pennsylvania Department of Education (Pennsylvania Code, published by the Legislative Reference Bureau)
-  stub: true
-  stub_reason: 'The Pennsylvania Code and Bulletin site prints on every page it served: ''No part of the information on this site may
-    be reproduced for profit or sold for profit.'' A restriction of that kind is a non-commercial restriction, and the wave rule is
-    to stop fetching from the host, hold no document from it, commit no snapshot of its pages, and list it as an owner decision. Two
-    pages were requested before the notice was read (the chapter 4 table of contents and section 4.72, HTTP 200 each, bytes not committed).
-    Lift: the owner decides whether ''for profit'' leaves a free, non-commercial corpus free to hold the text, or the Legislative Reference
-    Bureau grants permission.'
   tags:
   - hse
   - adult-diploma
@@ -941,7 +937,8 @@ sources:
   - learner-eligibility
   recheck: quarterly
   why_relevant: 'The Commonwealth Secondary School Diploma rule the Division''s pages cite (22 Pa. Code section 4.72): who may be issued
-    the diploma and when persons 16 to 18 may take the GED tests.'
+    the diploma and when persons 16 to 18 may take the GED tests. Held under the owner''s ruling of 2026-12-15: the site''s reproduction
+    notice is printed in the document''s curator notes.'
 - id: watch-pa-adult-education-index
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education
   format: html
@@ -1008,17 +1005,20 @@ left_out:
     records it) and the plan page https://wioaplans.dol.gov/node/585381 once.'
 - text: 'Hosts and requests (Pennsylvania), 65 in all, every one HTTP 200: wioaplans.dol.gov 16 (the plan page and 15 nodes), www.pa.gov
     45 (the two starting pages, the Division''s landing page, four of its subpages, four policy and checklist pages and 34 PDFs the
-    Administrative Documents and Grants pages link), www.pacodeandbulletin.gov 2 (the chapter 4 table of contents and section 4.72),
+    Administrative Documents and Grants pages link), www.pacodeandbulletin.gov 2 on 2026-12-15 (the chapter 4 table of contents and section 4.72; section 4.72 once more on 2026-12-16, see the notice below),
     www.legis.state.pa.us 1 (https://www.legis.state.pa.us/cfdocs/Legis/LI/uconsCheck.cfm?txtType=HTM&yr=1986&sessInd=0&smthLwInd=0&act=0143,
     printed on the Regulations page; it answered with the General Assembly''s page for Act 143 of 1986 on www.palegis.us, which is the
     page that printed the address of the Act''s PDF; the page''s own bytes are not held) and www.palegis.us 1 (the Act''s PDF, an entry
     of this seed).'
-- text: 'NOTICE (owner decision): the Pennsylvania Code and Bulletin site, www.pacodeandbulletin.gov, prints on each page: "No part
-    of the information on this site may be reproduced for profit or sold for profit." That is a non-commercial restriction, so no document
-    is held from the host and no snapshot of its pages is committed; 22 Pa. Code section 4.72 is a stub quoting the words (pa-code-22-4-72).
-    I fetched two pages from the host (the chapter 4 table of contents, https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/chap4toc.html&d=reduce,
-    which was corpus 1''s lead, and section 4.72, whose address that page printed) before I had read the footer: my lapse, reported
-    in the build report. Neither page''s bytes are in this repository. No other page of the host was requested.'
+- text: 'NOTICE (owner ruling of 2026-12-15, statutes and rules are held where a site prints a reuse notice, and the notice is printed on the
+    document): the Pennsylvania Code and Bulletin site, www.pacodeandbulletin.gov, prints in the text window of each section page, in its
+    own element (div class "disclaimer-hide"): "No part of the information on this site may be reproduced for profit or sold for profit."
+    (its footer prints the same sentence, and the page''s own words differ from the footer''s only in the footer''s "forprofit"). Section
+    4.72 is held, and its curator notes quote the sentence as the page prints it. In the first build I fetched two pages from the host
+    (the chapter 4 table of contents, https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/chap4toc.html&d=reduce,
+    which was corpus 1''s lead, and section 4.72, whose address that page printed) before I had read the footer, and kept neither page''s
+    bytes. On 2026-12-16 the section 4.72 address was requested once more, through the Fetcher (HTTP 200, 34,538 bytes), and its bytes are
+    the snapshot of this entry. No other page of the host was requested.'
 - text: 'Notices on the other hosts: the Department''s pages on www.pa.gov print an ordinary footer (accessibility, privacy, security
     and social media policy links, the Right-to-Know link) and no notice against copying; those policy pages were not requested. The
     General Assembly''s pages print "Copyright 2026" in a meta tag and a "Legal Notices" link in the footer (not requested), not a restriction
@@ -1028,8 +1028,8 @@ left_out:
     from the General Assembly''s PDF, whose address the page printed. Not held: the Act''s other versions the page offers (HTML and
     Word views of the same text), and the federal Workforce Innovation and Opportunity Act (federal law, out by host). The Public School
     Code and other Pennsylvania statutes the Department''s pages cite are not adult education by title and were not requested.'
-- text: 'Class (c), rules: 22 Pa. Code section 4.72 (credentials other than the high school diploma, the Commonwealth Secondary School
-    Diploma) is a stub because of the notice above. Chapter 4''s other sections and the rest of Title 22 are not adult education by
+- text: 'Class (c), rules: held, 22 Pa. Code section 4.72 (credentials other than the high school diploma, the Commonwealth Secondary School
+    Diploma), under the owner''s ruling of 2026-12-15 (see the notice above). Chapter 4''s other sections and the rest of Title 22 are not adult education by
     title and were not requested.'
 - text: 'Class (d), policy, manuals and other sub-statutory documents: held, the 2026-27 Adult Education and Family Literacy Guidelines,
     the IELCE Content Guide, the Division''s policy manual sections the Administrative Documents page links (C.100, C.130, C.135, C.330,

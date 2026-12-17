@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 1304,
+ "n_nodes": 1308,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -809,6 +809,12 @@
    "path": "statutes/rhode-island/ri-gl-16-63-9.md"
   },
   {
+   "id": "sc-code-59-43",
+   "title": "S.C. Code Title 59 Chapter 43, Adult Education Generally",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-43.md"
+  },
+  {
    "id": "tx-labor-code-315",
    "title": "Chapter 315. Adult Education and Literacy Programs",
    "doc_type": "statute",
@@ -1233,6 +1239,24 @@
    "title": "OAR 589-007-0600: Adult High School Diploma Program",
    "doc_type": "rule",
    "path": "rules/oregon/or-oar-589-007-0600.md"
+  },
+  {
+   "id": "pa-code-22-4-72",
+   "title": "22 Pa. Code section 4.72 (Credentials other than the high school diploma)",
+   "doc_type": "rule",
+   "path": "rules/pennsylvania/pa-code-22-4-72.md"
+  },
+  {
+   "id": "sc-reg-43-237-1",
+   "title": "S.C. Code Regs. 43-237.1 Adult Education Program",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-237-1.md"
+  },
+  {
+   "id": "sc-reg-43-259",
+   "title": "S.C. Code Regs. 43-259 Adult Education",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-259.md"
   },
   {
    "id": "tx-twc-rule-800-68",

@@ -49,11 +49,13 @@ def test_the_two_rules_are_held_from_the_boards_rule_pages_and_the_older_guide_a
     assert "March 2023" in flat and "no text layer (a scan)" in flat and "blank forms" in flat
 
 
-def test_nothing_is_held_from_the_legislatures_site_because_its_terms_bar_commercial_use():
+def test_the_legislatures_site_has_four_stubs_whose_reason_is_the_script_shell_not_the_terms_and_no_snapshot_or_document():
+    """The owner's ruling of 2026-12-15 lifted the terms as a reason (tests/utah/test_utah_code_stubs.py has the rest)."""
     le = [e for e in seed()["sources"] if e["url"].startswith("https://le.utah.gov/")]
     assert {e["id"] for e in le} == {"ut-code-53e-10-part2", "ut-code-53e-10-202", "ut-code-53e-10-205", "ut-code-53f-2-401"}
     for e in le:
         assert e.get("stub") is True and e["doc_type"] == "statute" and TERMS in e["stub_reason"] and "Lift" in e["stub_reason"]
+        assert "script shell" in e["stub_reason"] and "no longer block" in e["stub_reason"]
     assert TERMS in flat_left_out() and "https://le.utah.gov/documents/disclaimer.htm" in flat_left_out()
     assert not list(SNAP.glob("ut-code-*")) and not (ROOT / "statutes" / "utah").exists()
 
