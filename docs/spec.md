@@ -247,8 +247,18 @@ is a file in `_meta/sources/`. [R30; R31; Note 03 §4; Note 09 §2]
     reason: the Legislature's terms of use no longer block them, but the address each entry names answers with a script shell
     that holds no text and prints no address that serves it (Access: no composed address is requested). Not decided, and not
     touched or written about as if decided: agency documents whose terms forbid copying (South Carolina's ed.sc.gov, North
-    Dakota's Department of Public Instruction, Alaska's Department of Labor and Workforce Development, West Virginia's wvde.us),
-    and sites that ask not to be scraped (Maryland's regs.maryland.gov; the District of Columbia's code.dccouncil.gov).
+    Dakota's Department of Public Instruction, Alaska's Department of Labor and Workforce Development, West Virginia's wvde.us).
+    Decided (owner ruling, 2026-12-16): a site that asks not to be scraped is read from the official bulk download it points to,
+    and no page of the site is requested again, by a source or a watch entry. Maryland's COMAR 09.37 regulations (regs.maryland.gov
+    prints a CC BY-NC-SA 4.0 licence and "Please do not scrape.") are read from the Division of State Documents' XML
+    (github.com/maryland-dsd/law-xml-codified) at the one commit whose `license.md` dedicates the content to the public domain under
+    CC0 1.0 180 days after its publication on 2026-06-19, that is from 2026-12-16; later commits are under a licence that does not fit
+    this corpus and nothing is held from them. The District of Columbia's code (code.dccouncil.gov prints "in the public domain. Please do
+    not scrape. Instead, bulk download the HTML or XML.") is read from the Council's XML (github.com/DCCouncil/law-xml-codified), pinned
+    to a commit. Each document's `source_url` is the pinned file and its curator note names the repository, the commit, the licence
+    words (the repository's own words for Maryland, the site's notice for the District) and the official page's address as text. The two
+    sites' index pages are not watched: a new publication is checked by hand (the seed files' `left_out`). The two files are read by
+    `src/open_law_xml.py`, copied unchanged from corpus 1 (`src/COPIED.md`). Still not decided: the agency documents named above.
 
 ## Relationships
 
@@ -291,6 +301,9 @@ the day of the copy; `a4bc969` on 2026-12-13), and with the matching paragraph o
   `tests/pdfsynth.py`, `tests/conftest.py`, `tests/fixtures/pdf-pages/` as needed.
 - Not copied: `plan_guide_prompts.txt` (`dol_portal` reads it only if it exists), the Perkins crosswalk and its check,
   `src/eval_questions.py`, and every other state's module. [R56]
+- `src/open_law_xml.py` (202 lines; the reader of the Open Law XML of the official bulk downloads of Maryland's regulations and the D.C.
+  Code), with its test and the real files the test reads, added by the owner's ruling of 2026-12-16 (Corpus rules 15), at corpus 1's
+  commit `e71e4d0` (branch `feat/official-bulk-copies`).
 - Word and Excel are read by the toolkit (`corpus_toolkit.docx_to_text`, `xlsx_to_text`); nothing is copied for them.
 
 **Copied and adapted (framework files), each change listed.** Any change not in this list is not made. [Ruling G11; R55;

@@ -1,0 +1,1409 @@
+# Maryland seed list: every instrument this state's part of the corpus holds or knows about (corpus 2, adult education and HSE).
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md. Scope: owner decisions 3 to 6 as amended by the rulings of 2026-12-14.
+# Process (wave 3, 2026-12-15 UTC): the newest plan the portal maps for Maryland is PYs 2024-2027 (node 451996; the portal maps no 2026 plan for Maryland); the plan page printed the Title II node addresses.
+# The Department of Labor's adult education pages (the brief's starting points) printed the addresses of its other pages and PDFs, of the Library of Maryland Regulations (regs.maryland.gov) and of the General Assembly's chapter law;
+# the Library's chapter pages printed the regulation numbers. Every url and title below except those of the 28 regulations was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-14 or 2026-12-15 UTC (the first part of the pass was made before a restart of the machine on 2026-12-15, and the fetch log of that part was lost, so those request dates and counts are not proven; the retrieval dates in the documents are the ones that count). No drift run was made.
+# The 28 regulations (COMAR 09.37.01 and 09.37.02) are read from the Division of State Documents' bulk XML (github.com/maryland-dsd/law-xml-codified), the one commit named in each url
+# (24036759808448b5626880d37ff6ab49d16b06e8, published 2026-06-19, whose license.md dedicates the content to the public domain under CC0 1.0 180 days after publication, that is from 2026-12-16), by the
+# owner's ruling of 2026-12-16 that no page of regs.maryland.gov is requested again. Each regulation is a slice of its chapter file: section_start is the regulation's number, section_end_before the number
+# of the regulation that follows it in the file or `<end of file>` (src/states/maryland.py checks it). Fetched once each on 2026-12-16 (local date) through the Fetcher: the two chapter files and license.md.
+# New publications are checked for by hand (see the last left_out item); no page of the repository is watched.
+# Seed keys beyond the shared ones: bundle_urls (the other portal nodes of the merged forms document, in the plan page's order).
+sources:
+- id: md-title-ii-plan-b5b-i
+  sha256: "ebfd530745d9ccb6210f8e1c1c2e030d2f2fde26c7e770faf5f86ac17ff200f0"
+  url: https://wioaplans.dol.gov/node/468816
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.i
+  title: III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state distributes Title II funds (common elements, III.b.5.B.i). The answer is the state's own text for the section
+    231 competition.
+- id: md-title-ii-plan-b5b-ii
+  sha256: "eef12a29231407b12acccb9aa5bd97b18fd8fb942d3fa3eea8d1b1c1b7d940c6"
+  url: https://wioaplans.dol.gov/node/469101
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item III.b.5.B.ii
+  title: >-
+    III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to
+    apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement
+    and application procedure for all eligible providers.
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - providers
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    How the state gives eligible providers direct and equitable access to compete for funds (common elements, III.b.5.B.ii).
+- id: md-title-ii-plan-a
+  sha256: "f95ff941bc3d426d732f17fe8b385e20fdd93235efc6876f984e1c75b0d15cd2"
+  url: https://wioaplans.dol.gov/node/490191
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item a
+  title: a. Aligning of Content Standards
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's alignment of its content standards (item a).
+- id: md-title-ii-plan-b
+  sha256: "54e7365e9fe29a60df7133ae5dc8c591508b82dd7927c44404fd17076c77458d"
+  url: https://wioaplans.dol.gov/node/490476
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item b
+  title: b. Adult Education and Literacy Activities (Section 203 of WIOA)
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - providers
+  - iet-career-pathways
+  - english-language
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's description of its adult education and literacy activities under section 203 (item b).
+- id: md-title-ii-plan-c
+  sha256: "b9508a6a9d244f46724287751fe7cd94bda58badccf447cf7dd74dbdfa56e6be"
+  url: https://wioaplans.dol.gov/node/490761
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item c
+  title: c. Corrections Education and other Education of Institutionalized Individuals
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - corrections
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The state's corrections and institutionalized individuals education plan, the Title II section 225 item (item c).
+- id: md-title-ii-plan-d
+  sha256: "c3b2be5ca605a0b57144e00fd59511fd197b9204ac70991965304dbe83b74234"
+  url: https://wioaplans.dol.gov/node/491046
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item d
+  title: d. Integrated English Literacy and Civics Education Program
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - english-language
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's IELCE program item (item d).
+- id: md-title-ii-plan-e1
+  sha256: "02c613db8ffda91ee4d3b96fc8be7a8b5c8a4bc036bae2eca18da7b885548337"
+  url: https://wioaplans.dol.gov/node/491331
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item e.1
+  title: >-
+    e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223
+    of WIOA
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Required state leadership activities under section 223 (item e.1).
+- id: md-title-ii-plan-e2
+  sha256: "8df236a3dde2b99e1e8a5dbe22426a5fb05ae89ba2fb948280c8f1062cf0db50"
+  url: https://wioaplans.dol.gov/node/491616
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item e.2
+  title: >-
+    e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of
+    WIOA, if applicable
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - standards-instruction
+  - combined-plan
+  recheck: quarterly
+  why_relevant: Permissible state leadership activities under section 223 (item e.2).
+- id: md-title-ii-plan-f
+  sha256: "ab1e9cfd72c073774499bbf99819df036cf4556b1f2907771cf1b1eacfdd4c42"
+  url: https://wioaplans.dol.gov/node/491901
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, item f
+  title: f. Assessing Quality
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: How the state assesses the quality of its providers (item f).
+- id: md-title-ii-plan-forms
+  sha256: "22aeb5f54dd75adc1c5ccac12f7a4607ff5b82476cdda3fae7712cf01cc922d6"
+  url: https://wioaplans.dol.gov/node/492186
+  bundle_urls:
+  - https://wioaplans.dol.gov/node/492471
+  - https://wioaplans.dol.gov/node/492756
+  - https://wioaplans.dol.gov/node/493041
+  - https://wioaplans.dol.gov/node/578646
+  - https://wioaplans.dol.gov/node/578931
+  - https://wioaplans.dol.gov/node/579216
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II forms
+  title: Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provisions Act Section 427 questions
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  why_relevant: >-
+    The Title II forms of the plan merged into one document (spec, Open table, G4): program certifications, assurances, the
+    authorizing representative (name and email kept as published, G5), and the Section 427 assurance and its pointer. The 7
+    portal nodes are 492186, 492471, 492756, 493041, 578646, 578931 and 579216.
+- id: md-title-ii-plan-indicators
+  sha256: "dfcbd62c61c7f945dfda7377d38307ea07f5ca41ec72f3029637c5bb3a1a511d"
+  url: https://wioaplans.dol.gov/node/493326
+  format: html
+  citation: Maryland WIOA Combined State Plan PYs 2024-2027, Title II, performance indicators
+  title: Adult Education and Literacy Program Performance Indicators
+  identity_text: Maryland PYs 2024-2027
+  doc_type: title_ii_plan
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  recheck: quarterly
+  why_relevant: The state's Title II performance indicator levels, as the portal's table prints them.
+- id: md-comar-09-37-01-01
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".01"
+    section_end_before: ".02"
+  citation: COMAR 09.37.01.01
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .01 Definitions.
+  identity_text: .01 Definitions.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .01 Definitions. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination
+    (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates
+    under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-02
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".02"
+    section_end_before: ".03"
+  citation: COMAR 09.37.01.02
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .02 High School by Examination Program Description.
+  identity_text: .02 High School by Examination Program Description.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .02 High School by Examination Program Description. of COMAR 09.37.01, the Department of Labor's rule for the
+    high school diploma by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets
+    who may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-03
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".03"
+    section_end_before: ".04"
+  citation: COMAR 09.37.01.03
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .03 The High School by Examination Tests — Scope and Content.
+  identity_text: .03 The High School by Examination Tests — Scope and Content.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .03 The High School by Examination Tests — Scope and Content. of COMAR 09.37.01, the Department of Labor's rule
+    for the high school diploma by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which
+    sets who may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-04
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".04"
+    section_end_before: ".05"
+  citation: COMAR 09.37.01.04
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .04 Applicant Eligibility.
+  identity_text: .04 Applicant Eligibility.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .04 Applicant Eligibility. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination
+    (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates
+    under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-05
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".05"
+    section_end_before: ".06"
+  citation: COMAR 09.37.01.05
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .05 Scheduling of Testing.
+  identity_text: .05 Scheduling of Testing.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .05 Scheduling of Testing. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination
+    (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates
+    under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-06
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".06"
+    section_end_before: ".07"
+  citation: COMAR 09.37.01.06
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .06 Requirements for Applying to Take the Test.
+  identity_text: .06 Requirements for Applying to Take the Test.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .06 Requirements for Applying to Take the Test. of COMAR 09.37.01, the Department of Labor's rule for the high
+    school diploma by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who
+    may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-07
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".07"
+    section_end_before: ".08"
+  citation: COMAR 09.37.01.07
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .07 Fee Schedule.
+  identity_text: .07 Fee Schedule.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .07 Fee Schedule. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination
+    (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates
+    under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-08
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".08"
+    section_end_before: ".09"
+  citation: COMAR 09.37.01.08
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .08 Admission to the Test Center.
+  identity_text: .08 Admission to the Test Center.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .08 Admission to the Test Center. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma
+    by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including
+    candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-09
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".09"
+    section_end_before: ".10"
+  citation: COMAR 09.37.01.09
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .09 Minimum Score Requirements for Award of Maryland High School Diploma.
+  identity_text: .09 Minimum Score Requirements for Award of Maryland High School Diploma.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .09 Minimum Score Requirements for Award of Maryland High School Diploma. of COMAR 09.37.01, the Department of
+    Labor's rule for the high school diploma by examination (the GED test) and the Maryland Adult External High School Program
+    (NEDP), which sets who may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-10
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".10"
+    section_end_before: ".11"
+  citation: COMAR 09.37.01.10
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .10 Requirements for Retesting.
+  identity_text: .10 Requirements for Retesting.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .10 Requirements for Retesting. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma
+    by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including
+    candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-11
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".11"
+    section_end_before: ".12"
+  citation: COMAR 09.37.01.11
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .11 Permanent Record Changes.
+  identity_text: .11 Permanent Record Changes.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .11 Permanent Record Changes. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by
+    examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including
+    candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-12
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".12"
+    section_end_before: ".13"
+  citation: COMAR 09.37.01.12
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .12 Retention of Scores.
+  identity_text: .12 Retention of Scores.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .12 Retention of Scores. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination
+    (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates
+    under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-13
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".13"
+    section_end_before: ".14"
+  citation: COMAR 09.37.01.13
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .13 Language Options for Test.
+  identity_text: .13 Language Options for Test.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .13 Language Options for Test. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma
+    by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including
+    candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-14
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".14"
+    section_end_before: ".15"
+  citation: COMAR 09.37.01.14
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .14 Accommodations for Individuals with Disabilities.
+  identity_text: .14 Accommodations for Individuals with Disabilities.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .14 Accommodations for Individuals with Disabilities. of COMAR 09.37.01, the Department of Labor's rule for the
+    high school diploma by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets
+    who may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-15
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".15"
+    section_end_before: ".16"
+  citation: COMAR 09.37.01.15
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .15 Tests Taken Out of State.
+  identity_text: .15 Tests Taken Out of State.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .15 Tests Taken Out of State. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by
+    examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including
+    candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-16
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".16"
+    section_end_before: ".17"
+  citation: COMAR 09.37.01.16
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .16 Testing for Individuals Whose High School Records Are Unobtainable.
+  identity_text: .16 Testing for Individuals Whose High School Records Are Unobtainable.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .16 Testing for Individuals Whose High School Records Are Unobtainable. of COMAR 09.37.01, the Department of
+    Labor's rule for the high school diploma by examination (the GED test) and the Maryland Adult External High School Program
+    (NEDP), which sets who may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-17
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".17"
+    section_end_before: ".18"
+  citation: COMAR 09.37.01.17
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .17 Test Security.
+  identity_text: .17 Test Security.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .17 Test Security. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination
+    (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates
+    under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-18
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".18"
+    section_end_before: ".19"
+  citation: COMAR 09.37.01.18
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .18 Waivers.
+  identity_text: .18 Waivers.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .18 Waivers. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination (the
+    GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates under
+    18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-19
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".19"
+    section_end_before: ".20"
+  citation: COMAR 09.37.01.19
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .19 Diplomas.
+  identity_text: .19 Diplomas.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .19 Diplomas. of COMAR 09.37.01, the Department of Labor's rule for the high school diploma by examination (the
+    GED test) and the Maryland Adult External High School Program (NEDP), which sets who may test (including candidates under
+    18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-01-20
+  sha256: "aaae6f417b04e4cd4f3cc53814a88cfdb9ae1b88bc5f50ade594c156c20e7038"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/01.xml
+  format: xml
+  slice:
+    section_start: ".20"
+    section_end_before: "<end of file>"
+  citation: COMAR 09.37.01.20
+  title: >-
+    Alternate Ways to Earn a High School Diploma: .20 Maryland Adult External High School Program.
+  identity_text: .20 Maryland Adult External High School Program.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - hse
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    Regulation .20 Maryland Adult External High School Program. of COMAR 09.37.01, the Department of Labor's rule for the high
+    school diploma by examination (the GED test) and the Maryland Adult External High School Program (NEDP), which sets who
+    may test (including candidates under 18), fees, scores, retesting, accommodations, waivers and diplomas.
+- id: md-comar-09-37-02-01
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".01"
+    section_end_before: ".02"
+  citation: COMAR 09.37.02.01
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .01 Definitions.
+  identity_text: .01 Definitions.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .01 Definitions. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational and workforce
+    skills training program for people in State correctional institutions (education of adults in custody).
+- id: md-comar-09-37-02-02
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".02"
+    section_end_before: ".03"
+  citation: COMAR 09.37.02.02
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .02 Purpose.
+  identity_text: .02 Purpose.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .02 Purpose. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational and workforce skills
+    training program for people in State correctional institutions (education of adults in custody).
+- id: md-comar-09-37-02-03
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".03"
+    section_end_before: ".04"
+  citation: COMAR 09.37.02.03
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .03 Exemption From Participation.
+  identity_text: .03 Exemption From Participation.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .03 Exemption From Participation. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational
+    and workforce skills training program for people in State correctional institutions (education of adults in custody).
+- id: md-comar-09-37-02-04
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".04"
+    section_end_before: ".05"
+  citation: COMAR 09.37.02.04
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .04 Required Participation.
+  identity_text: .04 Required Participation.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .04 Required Participation. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational and
+    workforce skills training program for people in State correctional institutions (education of adults in custody).
+- id: md-comar-09-37-02-05
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".05"
+    section_end_before: ".06"
+  citation: COMAR 09.37.02.05
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .05 Program Participation.
+  identity_text: .05 Program Participation.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .05 Program Participation. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational and
+    workforce skills training program for people in State correctional institutions (education of adults in custody).
+- id: md-comar-09-37-02-06
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".06"
+    section_end_before: ".07"
+  citation: COMAR 09.37.02.06
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .06 Removal from the Mandatory Educational
+    and Workforce Skills Training Program.
+  identity_text: .06 Removal from the Mandatory Educational and Workforce Skills Training Program.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .06 Removal from the Mandatory Educational and Workforce Skills Training Program. of COMAR 09.37.02, the Department
+    of Labor's rule for the mandatory educational and workforce skills training program for people in State correctional institutions
+    (education of adults in custody).
+- id: md-comar-09-37-02-07
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".07"
+    section_end_before: ".08"
+  citation: COMAR 09.37.02.07
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .07 Reporting Requirement.
+  identity_text: .07 Reporting Requirement.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .07 Reporting Requirement. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational and
+    workforce skills training program for people in State correctional institutions (education of adults in custody).
+- id: md-comar-09-37-02-08
+  sha256: "10498ee5dadf9cbc959e02c99500df6c85aa93800c84b8a3ff98b65f871128a1"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/09/37/02.xml
+  format: xml
+  slice:
+    section_start: ".08"
+    section_end_before: "<end of file>"
+  citation: COMAR 09.37.02.08
+  title: >-
+    Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .08 Inmate under an IEP.
+  identity_text: .08 Inmate under an IEP.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Code of Maryland Regulations, Title 09, published by the Division of State Documents)
+  tags:
+  - corrections
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    Regulation .08 Inmate under an IEP. of COMAR 09.37.02, the Department of Labor's rule for the mandatory educational and
+    workforce skills training program for people in State correctional institutions (education of adults in custody).
+- id: md-ael-landing
+  sha256: "5197e158e20259e3f6717764c2baed140ef97dc3156ca1fb374ebc8794983481"
+  url: https://www.labor.maryland.gov/adultliteracy/
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Adult Education and Literacy Services - Workforce Development & Adult Learning
+  title: Adult Education and Literacy Services - Workforce Development & Adult Learning
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - governance
+  - providers
+  - learner-eligibility
+  - adult-diploma
+  - youth-16-17
+  recheck: monthly
+  why_relevant: >-
+    The Department's statement of what adult education offers, who is eligible (16 or older and not enrolled or required to
+    be enrolled in secondary school, with a basic skills, diploma or English need) and the three ways an adult may earn a Maryland
+    high school diploma.
+- id: md-diploma-options
+  sha256: "c0251ebcee12c8e0e1cbb107025ab162e26b0adf4b53efa2282dbbec4f534e10"
+  url: https://labor.maryland.gov/adultliteracy/diploma.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Ways Adults Can Earn a Maryland High School Diploma - Adult Education and Literacy
+    Services
+  title: Ways Adults Can Earn a Maryland High School Diploma - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - adult-diploma
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    The three ways an adult who withdrew from high school may earn a Maryland diploma (GED test, NEDP, adult high school) and
+    who may use each, including testers under 18.
+- id: md-ged-testing
+  sha256: "65ea66d6ac6c0a9ae649e25218e37276073adf3ae3d4ef06eddf5163297f0c18"
+  url: https://labor.maryland.gov/adultliteracy/ged.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: GED® Testing in Maryland - Adult Education and Literacy Services
+  title: GED® Testing in Maryland - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    The Department's GED testing information for Maryland: remote proctoring from 16, the withdrawal proof for those under 18,
+    the subsidy discount and the special education waiver.
+- id: md-ged-underage-homeschool
+  sha256: "e5a39e9d1560a3f4a9b7d00d225c3020e2430915b0ae2c72558dfd814804cbc1"
+  url: https://labor.maryland.gov/adultliteracy/gedformswithdrawal.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Information & Forms for Underage and/or Homeschool Test Takers - Adult Education
+    and Literacy Services
+  title: Information & Forms for Underage and/or Homeschool Test Takers - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  - youth-16-17
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    How a test taker under 18 or a homeschooled test taker proves withdrawal or home instruction (GED for 16 and 17 year olds).
+- id: md-ged-how-to-take
+  sha256: "8e7959c0c8cef2ed9b41095244b70d061e8090a7347f6fa8e02f2adeacc4c353"
+  url: https://labor.maryland.gov/adultliteracy/gedcbttaker.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: How Do I Take the GED® Test? - Adult Education and Literacy Services
+  title: How Do I Take the GED® Test? - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: Steps for taking the GED test in Maryland.
+- id: md-ged-id-residency
+  sha256: "06fcc9a874f41a2ec831052dd7de59fcb32c79b3b90bf5ae85a0fa0a8169e395"
+  url: https://labor.maryland.gov/adultliteracy/gedidresidency.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Identification And Residency Requirements Requirements for Maryland Test Takers -
+    Adult Education and Literacy Services
+  title: >-
+    Identification And Residency Requirements Requirements for Maryland Test Takers - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: Identification and residency requirements for Maryland GED test takers.
+- id: md-ged-accommodations
+  sha256: "6c5060d47ea15daa9a0b7c52892575f98df417eec2e769568aecd218e290fae8"
+  url: https://labor.maryland.gov/adultliteracy/gedspecaccom.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Requesting Testing Accommodations - Adult Education and Literacy Services
+  title: Requesting Testing Accommodations - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: How a test taker requests GED testing accommodations.
+- id: md-ged-transcript-diploma
+  sha256: "a0d7b9be3a8590599670c71a02151be704febefd734d114e4bc3c5f49d93bd0e"
+  url: https://labor.maryland.gov/adultliteracy/gedtranscriptdiploma.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: How do I get a copy of my transcript or diploma? - Adult Education and Literacy Services
+  title: How do I get a copy of my transcript or diploma? - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: How a test taker gets a copy of a GED transcript or Maryland diploma.
+- id: md-ged-prep
+  sha256: "8d055db5800f33388e35195eb698eb07e613bdb3dac86ce29864825f019087f9"
+  url: https://labor.maryland.gov/adultliteracy/gedprep.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: GED® Test Preparation - Adult Education and Literacy Services
+  title: GED® Test Preparation - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  - providers
+  recheck: monthly
+  why_relevant: Preparation classes for the GED test.
+- id: md-ged-on-computer
+  sha256: "66086e2bbc07811bb81726c3933df120a92388bb1e863cb878a75c8d5a314add"
+  url: https://labor.maryland.gov/adultliteracy/gedcbteduc.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: GED® Testing on Computer - Adult Education and Literacy Services
+  title: GED® Testing on Computer - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  recheck: monthly
+  why_relevant: The Department's description of GED testing on computer.
+- id: md-nedp
+  sha256: "ffe5f672aae76704c6a57a76465470722240ed72b2d4e3f95902a94397e4ebbd"
+  url: https://labor.maryland.gov/adultliteracy/nedp.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: National External Diploma Program (NEDP®) - Adult Education and Literacy Services
+  title: National External Diploma Program (NEDP®) - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  recheck: monthly
+  why_relevant: >-
+    The National External Diploma Program: who may enter (Maryland residents 18 or older and not enrolled in school) and how
+    a diploma is earned.
+- id: md-adult-high-school-program
+  sha256: "231177a9911230f110848ce37af3a51c41ca193e4404ba02f64dcc9a3ce3254b"
+  url: https://labor.maryland.gov/adultliteracy/aeadulthsprop.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Adult High School Program - Adult Education and Literacy Services
+  title: Adult High School Program - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - adult-diploma
+  - learner-eligibility
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The Adult High School Program: who is eligible (21 or older) and where it operates.
+- id: md-4th-and-goal
+  sha256: "2fb2495a0bc5c046f9eaa4f69f1191b1e29529f68e81c65c867bfd6fbfd982ae"
+  url: https://labor.maryland.gov/adultliteracy/ae4thgoal.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Maryland’s 4th & Goal Program - Adult Education and Literacy Services
+  title: Maryland’s 4th & Goal Program - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - hse
+  - funding
+  recheck: monthly
+  why_relevant: The 4th & Goal program, short-term help for learners who passed three GED tests.
+- id: md-ael-resources
+  sha256: "f0af36149f86b12d228e2603ddc9107909e5b2366378a26b65dd8ab0e7a0c5c4"
+  url: https://labor.maryland.gov/adultliteracy/resources.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Maryland Adult Education Resources - Adult Education and Literacy Services
+  title: Maryland Adult Education Resources - Adult Education and Literacy Services
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - providers
+  recheck: monthly
+  why_relevant: The Department's resources page for adult education grantees.
+- id: md-continuation-grant
+  sha256: "c91d7991c7f01462148e52c18abfb8efbb9db8a94f18726b30521c41a113cd14"
+  url: https://labor.maryland.gov/adultliteracy/aerfp.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Continuation Grant for Consolidated Adult Education & Family Literacy Services -
+    Adult Education and Literacy Services
+  title: >-
+    Continuation Grant for Consolidated Adult Education & Family Literacy Services - Adult Education and Literacy Services
+  doc_type: grant_competition
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - funding
+  recheck: monthly
+  why_relevant: >-
+    The Department's notice about the continuation grant for consolidated adult education and family literacy services (the
+    Title II grant), including when the next application is released.
+- id: md-adult-high-school-solicitation-page
+  sha256: "ae8d138ea61b428f2ae8f31334044cc45c1887a21c86afe0a78c839cf3e25895"
+  url: https://labor.maryland.gov/adultliteracy/aeadulthsproposals.shtml
+  format: html
+  citation: >-
+    Maryland Department of Labor web page: Adult High School Program - Solicitation for Proposals - Adult Education and Literacy
+    Services
+  title: Adult High School Program - Solicitation for Proposals - Adult Education and Literacy Services
+  doc_type: grant_competition
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - funding
+  - adult-diploma
+  recheck: monthly
+  why_relevant: >-
+    The solicitation page for Adult High School pilot operators: eligibility, funding, key dates and the documents.
+- id: md-adult-high-school-solicitation-2026
+  sha256: "e85c69e700d595b809e3f6abb38ea61c57d999bf2e0548e0d66465dccf65b5e0"
+  url: https://labor.maryland.gov/adultliteracy/aeadulthsprop2026.pdf
+  format: pdf
+  citation: Adult High School Pilot Program Solicitation for Proposals (Sixth Release, January 20, 2026)
+  title: Adult High School Pilot Program Solicitation for Proposals
+  identity_text: Solicitation for Proposals
+  doc_type: grant_competition
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - funding
+  - adult-diploma
+  - providers
+  recheck: monthly
+  why_relevant: >-
+    The solicitation for proposals to operate an Adult High School pilot: eligibility, funding, review and the proposal contents.
+- id: md-assessment-practices-manual-fy26
+  sha256: "b0da9c030e701cad4dfd2c854ade39ea5c5301cee7673a20d1f11ca1869a24b0"
+  url: https://labor.maryland.gov/adultliteracy/wdal-mdassessmentpracticesmanualfy26.pdf
+  format: pdf
+  citation: >-
+    Maryland Procedural Manual: Basic Skills and English Language Acquisition Assessment Practices (last update August 4, 2025)
+  title: >-
+    Maryland Procedural Manual: Basic Skills and English Language Acquisition Assessment Practices
+  identity_text: MARYLAND PROCEDURAL MANUAL
+  doc_type: procedure
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - accountability
+  - providers
+  - english-language
+  - standards-instruction
+  recheck: monthly
+  why_relevant: >-
+    The Department's procedures for assessing learners in the adult education program (the manual its resources page lists).
+- id: md-diploma-options-brochure
+  sha256: "77c8833557f33944b37492fb740159bd5ab0ba5788ee2ee8d764b664aa08d010"
+  url: https://labor.maryland.gov/adultliteracy/geddiplomaoptions.pdf
+  format: pdf
+  citation: Maryland Adult Education High School Diploma Options brochure
+  title: Maryland Adult Education High School Diploma Options
+  identity_text: ADULT EDUCATION AND LITERACY
+  doc_type: policy
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  tags:
+  - adult-diploma
+  - hse
+  recheck: monthly
+  why_relevant: The Department's brochure on the ways an adult may earn a Maryland high school diploma.
+- id: md-ch-608-2017-adult-high-school-pilot
+  sha256: "5c011011df8afa20892b734c67db0dcd4ae2666a70c4c324ebf87e2bdb3790b9"
+  url: https://mgaleg.maryland.gov/2017RS/chapters_noln/Ch_608_hb1381E.pdf
+  format: pdf
+  citation: Chapter 608, Acts of 2017 (House Bill 1381)
+  title: Adult High School Pilot Program
+  identity_text: Adult High School Pilot Program
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Laws of Maryland)
+  tags:
+  - adult-diploma
+  - providers
+  - governance
+  recheck: monthly
+  why_relevant: >-
+    The law that establishes the Adult High School Pilot Program under the State Department of Education and the Department
+    of Labor.
+- id: md-form-ged-school-withdrawal
+  url: https://labor.maryland.gov/forms/gedschoolwithdrawal.pdf
+  format: pdf
+  citation: >-
+    Maryland Department of Labor form: School Withdrawal/Exemption Form
+  title: School Withdrawal/Exemption Form
+  doc_type: procedure
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  stub: true
+  stub_reason: >-
+    A blank form (the page that prints it calls it a form to complete). A blank form stays a stub (out by type); its address
+    is printed on a page this pass fetched and was not requested. Lift: the owner decides to hold blank forms.
+  tags:
+  - hse
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The form a school official completes to show a GED test taker under 18 has withdrawn.
+- id: md-form-home-instruction-verification
+  url: https://labor.maryland.gov/forms/gedhomeschoolverification.pdf
+  format: pdf
+  citation: >-
+    Maryland Department of Labor form: Home Instruction Verification Form
+  title: Home Instruction Verification Form
+  doc_type: procedure
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  stub: true
+  stub_reason: >-
+    A blank form (the page that prints it calls it a form to complete). A blank form stays a stub (out by type); its address
+    is printed on a page this pass fetched and was not requested. Lift: the owner decides to hold blank forms.
+  tags:
+  - hse
+  - youth-16-17
+  recheck: monthly
+  why_relevant: The form that verifies a homeschooled GED test taker's home instruction.
+- id: md-form-nedp-credentialing-request
+  url: https://labor.maryland.gov/adultliteracy/nedpcredentialingrequest.pdf?=v1
+  format: pdf
+  citation: >-
+    Maryland Department of Labor form: NEDP Credentialing Request Form
+  title: NEDP Credentialing Request Form
+  doc_type: procedure
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  stub: true
+  stub_reason: >-
+    A blank form (the page that prints it calls it a form to complete). A blank form stays a stub (out by type); its address
+    is printed on a page this pass fetched and was not requested. Lift: the owner decides to hold blank forms.
+  tags:
+  - adult-diploma
+  recheck: monthly
+  why_relevant: The form that requests an NEDP transcript, replacement diploma or verification.
+- id: md-form-adult-high-school-application
+  url: https://labor.maryland.gov/adultliteracy/ahsppropapp2026.docx
+  format: docx
+  citation: >-
+    Maryland Department of Labor form: Application (Appendix A) to the Adult High School Pilot Program solicitation
+  title: Application (Appendix A) to the Adult High School Pilot Program solicitation
+  doc_type: procedure
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor (Division of Workforce Development and Adult Learning, Adult Education and Literacy Services)
+  stub: true
+  stub_reason: >-
+    A blank form (the page that prints it calls it a form to complete). A blank form stays a stub (out by type); its address
+    is printed on a page this pass fetched and was not requested. Lift: the owner decides to hold blank forms.
+  tags:
+  - adult-diploma
+  - funding
+  recheck: monthly
+  why_relevant: The application form for adult high school pilot operators.
+- id: watch-md-plan-page
+  url: https://wioaplans.dol.gov/node/451996
+  format: html
+  citation: Maryland 2024 plan page on the DOL State Plan Portal
+  title: Maryland PYs 2024-2027 Combined Plan on the DOL State Plan Portal
+  doc_type: procedure
+  jurisdiction: maryland
+  issuing_body: >-
+    Maryland Department of Labor, Division of Workforce Development and Adult Learning, Adult Education and Literacy Services
+    (the eligible agency); published on the U.S. Department of Labor WIOA State Plan Portal
+  watch_only: true
+  recheck: monthly
+  tags:
+  - governance
+  why_relevant: >-
+    An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
+    II nodes (17) held as 11 documents.
+left_out:
+- text: >-
+    Plan chosen: the newest plan the portal maps for Maryland is PYs 2024-2027, a Combined Plan (plan node 451996); the portal's
+    home page maps 2016, 2018, 2020, 2022 and 2024 for Maryland and no 2026 plan, so there is no 2026 modification to hold and
+    each document records the cycle "PYs 2024-2027". Its 17 Title II nodes (the plan page printed their addresses; none was
+    computed) are held as 11 documents: 468816, 469101, 490191, 490476, 490761, 491046, 491331, 491616, 491901 and 493326 one
+    document each, and the seven nodes of the forms (492186 certifications, 492471 assurances, 492756 authorizing representative,
+    493041, 578646, 578931 and 579216 the four Section 427 questions) merged into md-title-ii-plan-forms. The plan's answers
+    print no address of an official Maryland page (the one printed address, www2.ed.gov, is the federal application forms page).
+- text: >-
+    Refusals: none. One address answered HTTP 404 and is recorded, not worked around: https://labor.maryland.gov/adultliteracy/standards.shtml
+    (the Standards link of the Department's section menu, printed on every page of the adult education site), requested once,
+    before the restart (the fetch log of that part was lost; no request for it appears in the log kept after the restart), HTTP 404; no variant was tried. The Department's instructional standards are therefore not held; the page's
+    resources list names none.
+- text: >-
+    The brief's second starting point https://labor.maryland.gov/gedmd/ (HTTP 200) redirected to https://labor.maryland.gov/adultliteracy/,
+    the page held as md-ael-landing (requested by its other address, the one the brief gave first); it is not a separate document.
+- text: >-
+    Class (a), Title II plan items: held (11 documents from 17 nodes, forms merged); the plan page is watched.
+- text: >-
+    Class (b), statutes: held, Chapter 608, Acts of 2017 (House Bill 1381), the law that creates the Adult High School Pilot
+    Program (the Department's adult high school page prints its address). Printed as authority in COMAR and not reached: Labor
+    and Employment Article Sections 11-807 and 11-808 (the authority of COMAR 09.37.01) and 11-902(b) and 11-903 (the authority
+    of COMAR 09.37.02): the Library prints them as text without an address and no fetched page printed an address for the Annotated
+    Code's Labor and Employment Article, so none was requested; the owner may name the address. The Education Article's section
+    index https://mgaleg.maryland.gov/mgawebsite/api/Laws/GetSections?articleCode=ged&enactments=false (a corpus 1 lead, HTTP
+    200, JSON) lists 1931 section numbers with no titles, so it could not be scanned for adult education provisions; none was
+    read. Printed on the Department's pages and not requested: Maryland Code, Education Section 7-301 (https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=7-301,
+    the compulsory attendance law the underage testing page cites; K-12 law), the Maryland State Department of Education Grants
+    Program page (https://marylandpublicschools.org/about/Pages/OFPOS/GAC/GrantPrograms/index.aspx). Fetched and not held: House
+    Bill 1406 of 2016 (https://labor.maryland.gov/aehs/aehshb1406T.pdf, HTTP 200): the file prints "CHAPTER ______" blank and
+    the committee's amendments, so it is a bill file and not the enacted text; it creates a task force and standards for adult
+    high schools, and the owner decides whether a bill file belongs in the corpus.
+- text: >-
+    Class (c), rules: the whole of COMAR Title 09, Subtitle 37 was read from the Library of Maryland Regulations' subtitle page: Chapter
+    01 Alternate Ways to Earn a High School Diploma (20 regulations, .01 to .20) and Chapter 02 Correctional Institutions Mandatory
+    Educational and Workforce Skills Training Program (8 regulations, .01 to .08) are held regulation by regulation (one document each, a
+    slice of the chapter's bulk XML file). Chapters 03 (grant programs for the public
+    safety apprenticeship program and the apprenticeship pilot for formerly incarcerated individuals), 04 (tax credit for apprentices)
+    and 05 (Maryland New Start Grant Program) were judged by title and not fetched: apprenticeship and reentry grants, not adult
+    education. Printed on the Department's diploma page and not requested: COMAR 13A.03.02.09D (the State Board of Education's
+    high school certificate of program completion, https://dsd.maryland.gov/Pages/COMARSearch.aspx#k=%2203.02.09%22, a search
+    page that needs script). The rest of COMAR (Title 13A and others) was not read; the owner may name a chapter.
+- text: >-
+    Class (d), policy, manuals and other sub-statutory documents: held as 14 Department web pages and two PDFs (the assessment
+    practices manual and the diploma options brochure). Not requested: https://labor.maryland.gov/adultliteracy/programs.shtml
+    (a directory of programs), https://labor.maryland.gov/adultliteracy/aevti.shtml (Virtual Training Institute), https://labor.maryland.gov/ae/
+    (calendar), the blank forms listed as stubs, and the federal memo OCTAE 17-1 (www2.ed.gov, a federal document).
+- text: >-
+    Class (e), the Title II grant competition: held, the Department's continuation grant notice (it says the FY 27 continuation
+    application will be released in April 2027 and gives no document for FY 26), the adult high school pilot solicitation page
+    and its solicitation for proposals PDF (sixth release, 2026). The application (Appendix A) is a blank form (stub). The FY
+    26 continuation grant application itself is not on the site ("For information and documents related to the FY 26 Continuation
+    Grant, please email") and could not be listed.
+- text: >-
+    G6, prompt text pasted into the state's answers (measured by 8-word runs of the answer against the federal prompt the portal
+    prints apart from it): item b (node 490476) shares runs of 12, 11, 13, 8, 42 and 84 words with its prompt; item c (node
+    490761) one run of 49 words; item d (node 491046) one of 8 words; the indicators node 493326 one of 8 words. No other Maryland
+    node shares a run of 8 words. Every answer is mirrored whole; no removal rule was written.
+- text: >-
+    Reader defects: none met. Each held Department page was checked against its own main region word by word (two pages, gedprep
+    and gedcbteduc, print an unclosed paragraph and no closing main tag, which shifts a plain-text count of the region, but
+    their text is complete in the rendered document). The site's e-mail protection prints every e-mail address as "[email protected]";
+    the text keeps that as served.
+- text: >-
+    The portal's home page https://wioaplans.dol.gov/ (HTTP 200) was requested once, in the New York pass, and read for Maryland's
+    plan address as well (it maps 2016, 2018, 2020, 2022 and 2024 for Maryland and no 2026); it is recorded in _meta/sources/new-york.yml.
+- text: >-
+    Code of Maryland Regulations, the Library of Maryland Regulations (regs.maryland.gov): every page footer reads "Please do not scrape.
+    Instead, bulk download the CC BY-NC-SA 4.0 HTML or XML or CC0 HTML or XML" from github.com/maryland-dsd, with the licence CC BY-NC-SA 4.0.
+    The 28 regulations were first read from the site's pages on 2026-12-14 and 2026-12-15 (31 requests, counting the subtitle and chapter pages
+    read to find them; the fetch log of that part was lost, so the count is not proven), one at a time through the Fetcher. By the owner's
+    ruling of 2026-12-16 no page of the site is requested again: those pages and the texts made from them are not in this repository, and the
+    28 documents are read from the official bulk download (github.com/maryland-dsd/law-xml-codified, commit
+    24036759808448b5626880d37ff6ab49d16b06e8, published 2026-06-19, whose license.md dedicates it to the public domain under CC0 1.0 180
+    days after publication, that is from 2026-12-16). Later commits of the repository are under a licence that does not fit this corpus (CC0) and nothing is held from
+    them; the repository's other publication branches name the date of each later publication. The two chapter files held here (09/37/01 and
+    09/37/02) are byte-identical, by git blob hash, on the repository's branch publication/2026-12-10 (compared on 2026-12-16), so the text
+    held is also the current text. The three watch entries on the site (the subtitle page and the two chapter pages) are
+    gone. A new regulation or chapter is checked for by hand: a new COMAR chapter file shows in the repository's newest publication branch; no
+    page of the repository is watched, because a watch entry is an index page of the official host that the drift run fetches and hashes, and a
+    repository branch page is not an index of the regulations and changes with every publication.

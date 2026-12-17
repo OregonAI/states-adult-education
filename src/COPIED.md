@@ -2,7 +2,11 @@
 
 Copied from `OregonAI/states-career-technical-education` (corpus 1) at commit `a4bc969` (the commit current on the day of the
 copy, as `docs/spec.md` "Shared code" names it), except `html_reader.py`, refreshed at `e860b22` (corpus 1 PR #146, issue #145:
-text set directly inside a list is kept; its test and fixture came with it). Each copied file is **unchanged** from corpus 1's (owner decision D1; ruling G11). Each file's first line is a
+text set directly inside a list is kept; its test and fixture came with it). One more file was copied later: `open_law_xml.py`, the reader of the Open Law XML that Maryland's Division of State Documents and the
+Council of the District of Columbia publish as their bulk downloads, at corpus 1's commit `e71e4d0` (the last commit of corpus 1's
+branch `feat/official-bulk-copies` that changed it; the branch was not yet merged on the day of the copy, so that commit may not survive
+corpus 1's squash merge: the sha256 below is what identifies the bytes), by the owner's ruling of 2026-12-16 (`docs/spec.md`, Corpus
+rules 15). Its test and the real files the test reads came with it. Each copied file is **unchanged** from corpus 1's (owner decision D1; ruling G11). Each file's first line is a
 header naming its corpus 1 file and commit; every byte after that line is corpus 1's. The sha256 below is the hash of corpus 1's
 whole file, which is what the bytes after the header must hash to. `tests/test_copied_readers.py` checks all of them, so a
 local edit fails the gate. A defect found in one of these files is an issue on corpus 1 (and on the ticketed move into the
@@ -21,6 +25,7 @@ The tests and fixtures these files need were copied with them (`tests/test_html_
 | `perkins_pdf.py` | a4bc969 | 70ba974d059e000d50381bd0944b719d2ec83861ba1e2e0415c474918b793829 |
 | `ingest_common.py` | a4bc969 | 7e4cdc5fb71f5c7016f1dcd46ff571ffc66bce5c196354e75139d14fcf7781bc |
 | `states/__init__.py` | a4bc969 | 8280ee0aceaf08059c4d06219d519e4582daa5e1845d3a28226e8d29a5759f12 |
+| `open_law_xml.py` | e71e4d0 | 91be2e481f6865b4354c0f8857929f90155080f679a13bd2ccb6d445979aa8b7 |
 
 ## Adapted, not copied: `states/oregon.py`
 
@@ -48,6 +53,7 @@ skips by name, with a reason, the tests that need a document or state module thi
 | `tests/test_pdf_panels.py` | c1c90829235e6a2476ce64cc7601d87afe8a20ede83b9ff8cf0c785afe552cbd |
 | `tests/test_pdf_replacement_characters.py` | de63663b95a42d7d327be08693ae079449bd7b4088e4ba5f2d86c8cf15cbbc53 |
 | `tests/test_pdf_tool_output.py` | b6bec9d1237f05058102413ea2cf450468b2c8285945aa1ca9c9b26b57e75fc1 |
+| `tests/test_open_law_xml.py` | b44f42cf0e471f8358f9eddc3379f833876df574be25a0c7c5950c658d48d975 |
 | `tests/fixtures/pdf-pages/al-cos-hosp-2024-page-5.pdf` | 8bfad8dfe6bdc0ef0a7cebe09440926c00244b3eb0d60f1e67384af64f05a3a2 |
 | `tests/fixtures/pdf-pages/co-pathways-page-21.pdf` | 21faefa94436da9b74bfb07fd6119911fb4c76d0e78b1cab900f7460e1a8af1c |
 | `tests/fixtures/pdf-pages/dc-plan-page-48.pdf` | 70d88764be4084f40bd0c80cd17c79592af2701313c022931d08342c332482bc |
@@ -91,3 +97,12 @@ skips by name, with a reason, the tests that need a document or state module thi
 | `tests/fixtures/alaska/perkins-plan-pages.pdf` | 494956248ddc4a65a0280e27b1c0f6eee1f02c778edf9188876c7853dc6e3f01 |
 | `tests/fixtures/alaska/perkins-plan-page-36.xml` | 987f92583ee8f93975a332bda090c3bcbbc3d0ce4625d5c7c38f571006804b20 |
 | `tests/fixtures/new-york/plan-pages-39-52-55-56-60-67-68.xml` | 508bb316d2ffdbde9fd66353b471c02a94dbf5906d7c7e8b40a3cee8e4781763 |
+| `tests/fixtures/maryland/comar-13a-04-02.xml` | abe4de96ba21690a85ce305087499a4fdb56f9555612beece47142acff626261 |
+| `tests/fixtures/maryland/comar-13a-04-10.xml` | dce13dbddc969412db4b4fde2ecb0478af6c83b14b5abf896b2e4edd72171a17 |
+| `tests/fixtures/maryland/comar-13a-12-03.xml` | 4e43dc1a742866b6cb02c93bddbeb0739e1278716ee679823f33f6a3234e2106 |
+| `tests/fixtures/maryland/comar-eo-2023.xml` | 2df09a500b368c5b8343497f33889b88371dfe1ecf791e3838dc0b31d4356aeb |
+| `tests/fixtures/district-of-columbia/dc-code-38-1011.05.xml` | 061819d4a7f9438e23c66f4206f0590808b552efe7a23c6d54714b1c9ac937a9 |
+| `tests/fixtures/district-of-columbia/dc-code-38-2602.xml` | 727420af221c8ed851c83ce525aecd368a982d5ce0b93e62c7c48ee0e5ea16ce |
+| `tests/fixtures/district-of-columbia/dc-code-38-2612.xml` | 7af0dd9c7a2a6509b028266ec000f5304c40aa63ae4a3a0bba064d3fede4d976 |
+| `tests/fixtures/district-of-columbia/dc-code-38-2612.01.xml` | f145dcf60492778a833c0b3c5ffc39bbf5f5da3963db2b429020c2a5f943611f |
+| `tests/fixtures/district-of-columbia/dc-code-38-2612.02.xml` | 52756fb61e7b8813b79401922a8c77e319f86b756a5dbe7e328eaee2c91bdfb0 |

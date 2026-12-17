@@ -15,10 +15,13 @@ SRC = ROOT / "src"
 
 # docs/spec.md, "Shared code": the five readers, ingest_common.py (accepted ruling) and states/__init__.py.
 SPEC_FILES = {"html_reader.py", "dol_portal.py", "pdf_pages.py", "pdf_ligatures.py", "perkins_pdf.py",
-              "ingest_common.py", "states/__init__.py"}
+              "ingest_common.py", "states/__init__.py", "open_law_xml.py"}
 SPEC_COMMIT = "a4bc969"
 # One file was refreshed from corpus 1's later fix (#145, the HTML reader keeps text set directly inside a list).
 REFRESHED = {"html_reader.py": "e860b22"}
+# The reader of the Open Law XML of the official bulk downloads (Maryland's regulations, the D.C. Code) is corpus 1's file at the commit of its
+# branch feat/official-bulk-copies that last changed it (owner ruling of 2026-12-16; docs/spec.md, Corpus rules 15).
+REFRESHED["open_law_xml.py"] = "e71e4d0"
 ROW = re.compile(r"^\| `(?P<file>[\w/]+\.py)` \| (?P<commit>[0-9a-f]{7,40}) \| (?P<sha>[0-9a-f]{64}) \|$", re.M)
 HEADER = re.compile(r"^# Copied unchanged from OregonAI/states-career-technical-education src/(?P<file>[\w/]+\.py) at "
                     r"(?P<commit>[0-9a-f]{7,40}); the rest of the file is that commit's, see src/COPIED\.md$")
@@ -98,7 +101,15 @@ COPIED_TEST_FILES = {
     "tests/conftest.py", "tests/pdfsynth.py", "tests/test_html_reader.py", "tests/test_dol_portal.py",
     "tests/test_perkins_pdf.py", "tests/test_pdf_columns.py", "tests/test_pdf_columns_checks.py",
     "tests/test_pdf_doubled_layer.py", "tests/test_pdf_ligature_glyphs.py", "tests/test_pdf_panels.py",
-    "tests/test_pdf_replacement_characters.py", "tests/test_pdf_tool_output.py",
+    "tests/test_pdf_replacement_characters.py", "tests/test_pdf_tool_output.py", "tests/test_open_law_xml.py",
+}
+# Corpus 1's real bulk-download files the reader's test reads (this corpus's own fixtures of the two states sit in the same folders).
+COPIED_FIXTURE_FILES = {
+    "tests/fixtures/maryland/comar-13a-04-02.xml", "tests/fixtures/maryland/comar-13a-04-10.xml", "tests/fixtures/maryland/comar-13a-12-03.xml",
+    "tests/fixtures/maryland/comar-eo-2023.xml",
+    "tests/fixtures/district-of-columbia/dc-code-38-1011.05.xml", "tests/fixtures/district-of-columbia/dc-code-38-2602.xml",
+    "tests/fixtures/district-of-columbia/dc-code-38-2612.xml", "tests/fixtures/district-of-columbia/dc-code-38-2612.01.xml",
+    "tests/fixtures/district-of-columbia/dc-code-38-2612.02.xml",
 }
 COPIED_FIXTURE_DIRS = ("tests/fixtures/pdf-pages", "tests/fixtures/shared", "tests/fixtures/alaska", "tests/fixtures/new-york")
 
@@ -123,7 +134,7 @@ test_problems.__test__ = False       # a helper, not a test: the name only reads
 
 
 def on_disk() -> set:
-    files = set(COPIED_TEST_FILES)
+    files = set(COPIED_TEST_FILES) | COPIED_FIXTURE_FILES
     for d in COPIED_FIXTURE_DIRS:
         files |= {str(p.relative_to(ROOT)) for p in (ROOT / d).rglob("*") if p.is_file()}
     return files
