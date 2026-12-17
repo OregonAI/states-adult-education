@@ -1,6 +1,6 @@
 {
  "corpus": "states-adult-education",
- "n_nodes": 1308,
+ "n_nodes": 1368,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -69,6 +69,12 @@
    "title": "14 Del. C. chapter 24, Prison Educational Unit",
    "doc_type": "statute",
    "path": "statutes/delaware/de-code-14-ch-24.md"
+  },
+  {
+   "id": "dc-code-38-2608",
+   "title": "Supervision of adult education program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2608.md"
   },
   {
    "id": "fl-fs-1003-435",
@@ -381,6 +387,12 @@
    "title": "Maine Revised Statutes Title 20-A chapter 315, Adult Education",
    "doc_type": "statute",
    "path": "statutes/maine/me-mrs-20-a-ch315.md"
+  },
+  {
+   "id": "md-ch-608-2017-adult-high-school-pilot",
+   "title": "Adult High School Pilot Program",
+   "doc_type": "statute",
+   "path": "statutes/maryland/md-ch-608-2017-adult-high-school-pilot.md"
   },
   {
    "id": "ma-mgl-c69-s1h",
@@ -1091,6 +1103,174 @@
    "path": "rules/maine/me-doe-rule-230.md"
   },
   {
+   "id": "md-comar-09-37-01-01",
+   "title": "Alternate Ways to Earn a High School Diploma: .01 Definitions.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-01.md"
+  },
+  {
+   "id": "md-comar-09-37-01-02",
+   "title": "Alternate Ways to Earn a High School Diploma: .02 High School by Examination Program Description.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-02.md"
+  },
+  {
+   "id": "md-comar-09-37-01-03",
+   "title": "Alternate Ways to Earn a High School Diploma: .03 The High School by Examination Tests — Scope and Content.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-03.md"
+  },
+  {
+   "id": "md-comar-09-37-01-04",
+   "title": "Alternate Ways to Earn a High School Diploma: .04 Applicant Eligibility.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-04.md"
+  },
+  {
+   "id": "md-comar-09-37-01-05",
+   "title": "Alternate Ways to Earn a High School Diploma: .05 Scheduling of Testing.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-05.md"
+  },
+  {
+   "id": "md-comar-09-37-01-06",
+   "title": "Alternate Ways to Earn a High School Diploma: .06 Requirements for Applying to Take the Test.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-06.md"
+  },
+  {
+   "id": "md-comar-09-37-01-07",
+   "title": "Alternate Ways to Earn a High School Diploma: .07 Fee Schedule.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-07.md"
+  },
+  {
+   "id": "md-comar-09-37-01-08",
+   "title": "Alternate Ways to Earn a High School Diploma: .08 Admission to the Test Center.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-08.md"
+  },
+  {
+   "id": "md-comar-09-37-01-09",
+   "title": "Alternate Ways to Earn a High School Diploma: .09 Minimum Score Requirements for Award of Maryland High School Diploma.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-09.md"
+  },
+  {
+   "id": "md-comar-09-37-01-10",
+   "title": "Alternate Ways to Earn a High School Diploma: .10 Requirements for Retesting.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-10.md"
+  },
+  {
+   "id": "md-comar-09-37-01-11",
+   "title": "Alternate Ways to Earn a High School Diploma: .11 Permanent Record Changes.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-11.md"
+  },
+  {
+   "id": "md-comar-09-37-01-12",
+   "title": "Alternate Ways to Earn a High School Diploma: .12 Retention of Scores.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-12.md"
+  },
+  {
+   "id": "md-comar-09-37-01-13",
+   "title": "Alternate Ways to Earn a High School Diploma: .13 Language Options for Test.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-13.md"
+  },
+  {
+   "id": "md-comar-09-37-01-14",
+   "title": "Alternate Ways to Earn a High School Diploma: .14 Accommodations for Individuals with Disabilities.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-14.md"
+  },
+  {
+   "id": "md-comar-09-37-01-15",
+   "title": "Alternate Ways to Earn a High School Diploma: .15 Tests Taken Out of State.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-15.md"
+  },
+  {
+   "id": "md-comar-09-37-01-16",
+   "title": "Alternate Ways to Earn a High School Diploma: .16 Testing for Individuals Whose High School Records Are Unobtainable.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-16.md"
+  },
+  {
+   "id": "md-comar-09-37-01-17",
+   "title": "Alternate Ways to Earn a High School Diploma: .17 Test Security.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-17.md"
+  },
+  {
+   "id": "md-comar-09-37-01-18",
+   "title": "Alternate Ways to Earn a High School Diploma: .18 Waivers.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-18.md"
+  },
+  {
+   "id": "md-comar-09-37-01-19",
+   "title": "Alternate Ways to Earn a High School Diploma: .19 Diplomas.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-19.md"
+  },
+  {
+   "id": "md-comar-09-37-01-20",
+   "title": "Alternate Ways to Earn a High School Diploma: .20 Maryland Adult External High School Program.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-01-20.md"
+  },
+  {
+   "id": "md-comar-09-37-02-01",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .01 Definitions.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-01.md"
+  },
+  {
+   "id": "md-comar-09-37-02-02",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .02 Purpose.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-02.md"
+  },
+  {
+   "id": "md-comar-09-37-02-03",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .03 Exemption From Participation.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-03.md"
+  },
+  {
+   "id": "md-comar-09-37-02-04",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .04 Required Participation.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-04.md"
+  },
+  {
+   "id": "md-comar-09-37-02-05",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .05 Program Participation.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-05.md"
+  },
+  {
+   "id": "md-comar-09-37-02-06",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .06 Removal from the Mandatory Educational and Workforce Skills Training Program.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-06.md"
+  },
+  {
+   "id": "md-comar-09-37-02-07",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .07 Reporting Requirement.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-07.md"
+  },
+  {
+   "id": "md-comar-09-37-02-08",
+   "title": "Correctional Institutions Mandatory Educational and Workforce Skills Training Program: .08 Inmate under an IEP.",
+   "doc_type": "rule",
+   "path": "rules/maryland/md-comar-09-37-02-08.md"
+  },
+  {
    "id": "ma-603-cmr-47",
    "title": "603 CMR 47.00: Licensure of Adult Basic Education Teachers and Preparation Program Approval",
    "doc_type": "rule",
@@ -1743,6 +1923,96 @@
    "title": "MaineSTARS",
    "doc_type": "policy",
    "path": "policies/maine/me-doe-ae-stars.md"
+  },
+  {
+   "id": "md-4th-and-goal",
+   "title": "Maryland’s 4th & Goal Program - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-4th-and-goal.md"
+  },
+  {
+   "id": "md-adult-high-school-program",
+   "title": "Adult High School Program - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-adult-high-school-program.md"
+  },
+  {
+   "id": "md-ael-landing",
+   "title": "Adult Education and Literacy Services - Workforce Development & Adult Learning",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ael-landing.md"
+  },
+  {
+   "id": "md-ael-resources",
+   "title": "Maryland Adult Education Resources - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ael-resources.md"
+  },
+  {
+   "id": "md-diploma-options-brochure",
+   "title": "Maryland Adult Education High School Diploma Options",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-diploma-options-brochure.md"
+  },
+  {
+   "id": "md-diploma-options",
+   "title": "Ways Adults Can Earn a Maryland High School Diploma - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-diploma-options.md"
+  },
+  {
+   "id": "md-ged-accommodations",
+   "title": "Requesting Testing Accommodations - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-accommodations.md"
+  },
+  {
+   "id": "md-ged-how-to-take",
+   "title": "How Do I Take the GED® Test? - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-how-to-take.md"
+  },
+  {
+   "id": "md-ged-id-residency",
+   "title": "Identification And Residency Requirements Requirements for Maryland Test Takers - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-id-residency.md"
+  },
+  {
+   "id": "md-ged-on-computer",
+   "title": "GED® Testing on Computer - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-on-computer.md"
+  },
+  {
+   "id": "md-ged-prep",
+   "title": "GED® Test Preparation - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-prep.md"
+  },
+  {
+   "id": "md-ged-testing",
+   "title": "GED® Testing in Maryland - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-testing.md"
+  },
+  {
+   "id": "md-ged-transcript-diploma",
+   "title": "How do I get a copy of my transcript or diploma? - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-transcript-diploma.md"
+  },
+  {
+   "id": "md-ged-underage-homeschool",
+   "title": "Information & Forms for Underage and/or Homeschool Test Takers - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-ged-underage-homeschool.md"
+  },
+  {
+   "id": "md-nedp",
+   "title": "National External Diploma Program (NEDP®) - Adult Education and Literacy Services",
+   "doc_type": "policy",
+   "path": "policies/maryland/md-nedp.md"
   },
   {
    "id": "ma-acls-policy-memo-01-2020",
@@ -3195,6 +3465,12 @@
    "title": "Operational Procedures for High School Equivalency (HSE): Louisiana HSE Attainment Procedures",
    "doc_type": "procedure",
    "path": "procedures/louisiana/la-lctcs-policy-1-105-hse-procedures.md"
+  },
+  {
+   "id": "md-assessment-practices-manual-fy26",
+   "title": "Maryland Procedural Manual: Basic Skills and English Language Acquisition Assessment Practices",
+   "doc_type": "procedure",
+   "path": "procedures/maryland/md-assessment-practices-manual-fy26.md"
   },
   {
    "id": "ma-abe-teacher-professional-standards",
@@ -5435,6 +5711,72 @@
    "path": "title-ii-plans/maine/me-title-ii-plan-indicators.md"
   },
   {
+   "id": "md-title-ii-plan-a",
+   "title": "a. Aligning of Content Standards",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-a.md"
+  },
+  {
+   "id": "md-title-ii-plan-b",
+   "title": "b. Adult Education and Literacy Activities (Section 203 of WIOA)",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-b.md"
+  },
+  {
+   "id": "md-title-ii-plan-b5b-i",
+   "title": "III. b. 5. B. i. Describe the methods and factors the eligible agency will use to distribute title II funds.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-b5b-i.md"
+  },
+  {
+   "id": "md-title-ii-plan-b5b-ii",
+   "title": "III. b. 5. B. ii. Describe how the eligible agency will ensure direct and equitable access to all eligible providers to apply and compete for funds and how the eligible agency will ensure that it is using the same grant or contract announcement and application procedure for all eligible providers.",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-b5b-ii.md"
+  },
+  {
+   "id": "md-title-ii-plan-c",
+   "title": "c. Corrections Education and other Education of Institutionalized Individuals",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-c.md"
+  },
+  {
+   "id": "md-title-ii-plan-d",
+   "title": "d. Integrated English Literacy and Civics Education Program",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-d.md"
+  },
+  {
+   "id": "md-title-ii-plan-e1",
+   "title": "e. 1. Describe how the State will use the funds to carry out the required State Leadership activities under section 223 of WIOA",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-e1.md"
+  },
+  {
+   "id": "md-title-ii-plan-e2",
+   "title": "e. 2. Describe how the State will use the funds to carry out permissible State Leadership Activities under section 223 of WIOA, if applicable",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-e2.md"
+  },
+  {
+   "id": "md-title-ii-plan-f",
+   "title": "f. Assessing Quality",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-f.md"
+  },
+  {
+   "id": "md-title-ii-plan-forms",
+   "title": "Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative and General Education Provisions Act Section 427 questions",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-forms.md"
+  },
+  {
+   "id": "md-title-ii-plan-indicators",
+   "title": "Adult Education and Literacy Program Performance Indicators",
+   "doc_type": "title_ii_plan",
+   "path": "title-ii-plans/maryland/md-title-ii-plan-indicators.md"
+  },
+  {
    "id": "ma-title-ii-plan-a",
    "title": "a. Aligning of Content Standards",
    "doc_type": "title_ii_plan",
@@ -7497,6 +7839,24 @@
    "title": "Adult Education and Family Literacy Grants",
    "doc_type": "grant_competition",
    "path": "grant-competitions/iowa/ia-iwd-aefla-grants.md"
+  },
+  {
+   "id": "md-adult-high-school-solicitation-2026",
+   "title": "Adult High School Pilot Program Solicitation for Proposals",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/maryland/md-adult-high-school-solicitation-2026.md"
+  },
+  {
+   "id": "md-adult-high-school-solicitation-page",
+   "title": "Adult High School Program - Solicitation for Proposals - Adult Education and Literacy Services",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/maryland/md-adult-high-school-solicitation-page.md"
+  },
+  {
+   "id": "md-continuation-grant",
+   "title": "Continuation Grant for Consolidated Adult Education & Family Literacy Services - Adult Education and Literacy Services",
+   "doc_type": "grant_competition",
+   "path": "grant-competitions/maryland/md-continuation-grant.md"
   },
   {
    "id": "ma-fy27-0285-0563-corrections",
