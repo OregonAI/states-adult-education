@@ -71,10 +71,14 @@ def test_every_stub_names_what_would_lift_it_and_has_an_issuing_body_and_no_docu
             assert not list(ROOT.glob(f"*/district-of-columbia/{e['id']}.md")), e["id"]
 
 
-def test_the_councils_code_site_was_not_requested_and_its_section_is_a_stub_with_the_printed_words():
-    code = [e for e in ENTRIES if "code.dccouncil.gov" in e["url"]]
-    assert [e["id"] for e in code] == ["dc-code-38-2608"] and code[0]["stub"]
-    assert "Please do not scrape. Instead, bulk download the HTML or XML." in code[0]["stub_reason"]
+def test_the_councils_code_site_is_not_a_source_and_its_section_is_read_from_the_pinned_bulk_xml():
+    assert not [e["id"] for e in ENTRIES if "code.dccouncil.gov" in e["url"]]
+    code = [e for e in ENTRIES if e["id"] == "dc-code-38-2608"]
+    assert len(code) == 1 and not code[0].get("stub") and code[0]["format"] == "xml"
+    assert code[0]["url"] == ("https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/"
+                              "us/dc/council/code/titles/38/sections/38-2608.xml")
+    assert (ROOT / "statutes" / "district-of-columbia" / "dc-code-38-2608.md").is_file() and (SNAP / "dc-code-38-2608.xml").is_file()
+    assert not (SNAP / "dc-code-38-2608.html").exists()
 
 
 
@@ -91,7 +95,7 @@ def test_no_held_text_has_a_word_with_its_ligature_letters_dropped():
 def test_the_unified_plan_and_the_grants_page_are_watched_and_nothing_held_is_from_an_unlicensed_host():
     held = [e for e in ENTRIES if not e.get("stub") and not e.get("watch_only")]
     hosts = {e["url"].split("/")[2] for e in held}
-    assert hosts == {"wioaplans.dol.gov", "osse.dc.gov"}
+    assert hosts == {"wioaplans.dol.gov", "osse.dc.gov", "raw.githubusercontent.com"}      # the last: the Council's bulk XML of one Code section
     assert {e["id"] for e in ENTRIES if e.get("watch_only")} >= {"watch-dc-osse-afe-grant-competitions", "watch-dc-osse-afe-providers-and-partners"}
 
 

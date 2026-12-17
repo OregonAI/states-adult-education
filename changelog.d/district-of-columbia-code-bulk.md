@@ -1,0 +1,2 @@
+type: Changed
+District of Columbia: D.C. Official Code section 38-2608 (supervision of adult education) is held, read from the Council's official bulk XML (github.com/DCCouncil/law-xml-codified, one file pinned to a full commit) by the owner's ruling of 2026-12-16 that no page of code.dccouncil.gov is requested; the stub is lifted. The curator note names the repository, the commit, the site's notice and the one History annotation of the file that the shared reader cannot write.
