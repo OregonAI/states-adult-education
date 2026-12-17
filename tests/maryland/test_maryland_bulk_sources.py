@@ -1,6 +1,6 @@
 """Seam: Maryland's seed file, held documents and snapshots. By the owner's ruling of 2026-12-16 no page of regs.maryland.gov is a source or a
 watch entry: the 28 regulations are read from the Division of State Documents' bulk XML, each file pinned to the full commit whose license.md
-dedicates the content to the public domain from 2026-12-16, and no snapshot or fixture holds a page of the site."""
+promises to dedicate the content to the public domain from 2026-12-16, and no snapshot or fixture holds a page of the site."""
 import re
 from pathlib import Path
 from urllib.parse import urlsplit

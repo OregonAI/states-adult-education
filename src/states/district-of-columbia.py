@@ -22,6 +22,8 @@ LICENCE = ("The District's Terms and Conditions of Use (https://dc.gov/page/term
 
 
 # ---- the Council's bulk XML: one file per section of the Code ------------------------------------------------
+# `code_xml_to_text` and `_check_statute` below are adapted from OregonAI/states-career-technical-education `src/states/district-of-columbia.py` on branch
+# feat/official-bulk-copies at e71e4d0 (see src/COPIED.md).
 
 _SECTION_HEAD = re.compile(r"^§ (\d+)[–-](\d+(?:\.\d+)?)\.")
 _CITED_SECTION = re.compile(r"D\.C\. (?:Official )?Code § (\d+-\d+(?:\.\d+)?)")

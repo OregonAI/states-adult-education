@@ -169,3 +169,17 @@ def test_the_note_is_refused_for_a_commit_whose_licence_the_note_does_not_know()
     other = {**REG01, "url": REG01["url"].replace(COMMIT, "0" * 40)}
     with pytest.raises(ValueError, match="commit"):
         ingest.conversion_notes(other, "xml", read(REG01, CH1))
+
+
+def test_the_note_quotes_the_promise_and_does_not_say_the_text_is_already_dedicated():
+    n = note(REG01, CH1)
+    assert "will be dedicated to the public domain" in n
+    assert "is dedicated to the public domain" not in n
+    assert "2026-12-16" in n and "180 days after 2026-06-19" in n
+
+
+def test_the_byte_identical_sentence_is_only_printed_for_the_two_files_that_were_compared():
+    other = src("COMAR 09.37.03.01", "X: .01 Y.", ".01", ".02", file="09/37/03", identity_text=".01 Y.")
+    n = ingest.conversion_notes(other, "xml", read(REG01, CH1))
+    assert "byte-identical" not in n and "publication/2026-12-10" not in n
+    assert "byte-identical" in note(REG2_04, CH2)

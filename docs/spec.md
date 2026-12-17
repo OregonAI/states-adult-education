@@ -251,8 +251,8 @@ is a file in `_meta/sources/`. [R30; R31; Note 03 §4; Note 09 §2]
     Decided (owner ruling, 2026-12-16): a site that asks not to be scraped is read from the official bulk download it points to,
     and no page of the site is requested again, by a source or a watch entry. Maryland's COMAR 09.37 regulations (regs.maryland.gov
     prints a CC BY-NC-SA 4.0 licence and "Please do not scrape.") are read from the Division of State Documents' XML
-    (github.com/maryland-dsd/law-xml-codified) at the one commit whose `license.md` dedicates the content to the public domain under
-    CC0 1.0 180 days after its publication on 2026-06-19, that is from 2026-12-16; later commits are under a licence that does not fit
+    (github.com/maryland-dsd/law-xml-codified) at the one commit whose `license.md` promises (it "will be dedicated") to dedicate the content to the public domain under
+    CC0 1.0 180 days after its publication on 2026-06-19, that is from 2026-12-16 (the owner's ruling relies on that promise; the date is computed, not printed in the file); later commits are under a licence that does not fit
     this corpus and nothing is held from them. The District of Columbia's code (code.dccouncil.gov prints "in the public domain. Please do
     not scrape. Instead, bulk download the HTML or XML.") is read from the Council's XML (github.com/DCCouncil/law-xml-codified), pinned
     to a commit. Each document's `source_url` is the pinned file and its curator note names the repository, the commit, the licence

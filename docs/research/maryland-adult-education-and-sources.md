@@ -73,8 +73,8 @@ No other Maryland node shares a run of 8 words. Every answer is mirrored whole; 
 
 `regs.maryland.gov` prints "Please do not scrape. Instead, bulk download the CC BY-NC-SA 4.0 HTML or XML or CC0 HTML or XML". The owner ruled that such a site is read from the bulk
 download it points to and that no page of it is requested again. COMAR 09.37.01 (20 regulations) and 09.37.02 (8) are now the two files `us/md/exec/comar/09/37/01.xml` and `02.xml` of
-github.com/maryland-dsd/law-xml-codified at commit 24036759808448b5626880d37ff6ab49d16b06e8 (published 2026-06-19; its `license.md` dedicates the content to the public domain under CC0 1.0 180 days
-after publication, that is from 2026-12-16), each regulation a document made as a slice of its chapter file. Fetched once each through the Fetcher with the licence file (4 requests).
+github.com/maryland-dsd/law-xml-codified at commit 24036759808448b5626880d37ff6ab49d16b06e8 (published 2026-06-19; its `license.md` says the content "will be dedicated to the public domain under the CC0 1.0 license 180 days
+after publication", that is from 2026-12-16 by that promise, which the owner's ruling relies on), each regulation a document made as a slice of its chapter file. Fetched once each through the Fetcher with the licence file (4 requests).
 The two files are byte-identical (git blob hash) on the repository's branch `publication/2026-12-10`, so the text is also the current text.
 
 What changed from the earlier branch's documents: nothing in the law's words. The 28 texts were compared line by line with the earlier texts: after the three lines the page printed above

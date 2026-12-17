@@ -86,7 +86,7 @@ def test_the_regs_site_notice_and_the_owners_ruling_are_recorded_and_the_watch_e
 
 
 def test_the_forms_document_is_titled_with_the_portals_headings_not_a_placeholder():
-    forms = [e for e in seed()["sources"] if e["id"] == "md-title_ii-plan-forms".replace("_", "-")][0]
+    forms = [e for e in seed()["sources"] if e["id"] == "md-title-ii-plan-forms"][0]
     assert forms["title"].startswith("Adult Education and Family Literacy Act Program Certifications, Assurances, Authorizing or Certifying Representative")
     assert "TITLE" not in forms["title"]
 

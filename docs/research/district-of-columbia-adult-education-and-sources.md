@@ -48,7 +48,7 @@ The toolkit stamps `retrieved` with the local date of the machine (2026-12-15); 
 read no page of the host). The owner ruled that such a site is read from the bulk download it points to. The stub `dc-code-38-2608` is lifted: the section is the file
 `us/dc/council/code/titles/38/sections/38-2608.xml` of github.com/DCCouncil/law-xml-codified at commit 16f4863fb21ba899769dd630c2f2c3747a599c16 (the branch
 `publication/2026-05-23.2026-12-15`; the plain `law-xml` repository is the 2016 base text, not the code in force), one request through the Fetcher, read by `src/open_law_xml.py` (corpus 1's reader,
-unchanged). The file is identical, by git blob hash, to the branch's; the repository holds no licence file at that commit, so the note quotes the site's notice and says the repository has none.
+unchanged). `code_xml_to_text` and `_check_statute` in `src/states/district-of-columbia.py` are adapted from corpus 1's same file on branch `feat/official-bulk-copies` at `e71e4d0`. The file is identical, by git blob hash, to the branch's; the repository holds no licence file at that commit, so the note quotes the site's notice and says the repository has none.
 
 **A defect of the shared reader, found here.** The file ends its annotations with `<annotation app="2016-10-08" doc="D.C. Law 21-160" eff="2016-10-08" path="§4042" target-path="§7b" type="History"/>`:
 empty, with no `prefix` attribute. The reader (corpus 1's `_annotation`) writes an empty History annotation only when it has a `prefix`, and otherwise returns nothing, silently. So the credit line lacks this

@@ -62,6 +62,8 @@ def _check_comar(src, text, what_is):
 
 _PINNED = re.compile(r"https://raw\.githubusercontent\.com/maryland-dsd/law-xml-codified/([0-9a-f]{40})/(us/md/exec/comar/.+\.xml)")
 _PUBLISHED = {"24036759808448b5626880d37ff6ab49d16b06e8": "2026-06-19"}
+# The files whose git blob hash was compared with the same file on publication/2026-12-10 (2026-12-16) and found equal; the note says so only of these.
+_SAME_ON_NEWEST = {"us/md/exec/comar/09/37/01.xml", "us/md/exec/comar/09/37/02.xml"}
 # The words of the repository's license.md at that commit, the link markup left out (tests/fixtures/maryland/law-xml-codified-license.md).
 _LICENCE = ("The content in this commit is licensed under the CC-BY-SA 4.0 license with copyright held by the State of "
             "Maryland. The content in this commit will be dedicated to the public domain under the CC0 1.0 license 180 days "
@@ -87,13 +89,15 @@ def _xml_notes(src) -> str:
             "that belong to the whole chapter (its Authority and administrative history) are not read, and the lists of cross references "
             "that the official page prints are computed by the site and are not in the file. The title and subtitle names the official page "
             "printed above the regulation are not in the chapter file and are not read.")
-    licence = (f" The repository's license.md at that commit says: '{_LICENCE}' (its link markup left out). 180 days after {published} is "
-               f"{(datetime.date.fromisoformat(published) + datetime.timedelta(days=180)).isoformat()}, the date from which the text of "
-               "that commit is dedicated to the public domain.")
+    licence = (f" The repository's license.md at that commit says: '{_LICENCE}' (its link markup left out). That is a promise, not yet a "
+               f"dedication, on the day of publication: 180 days after {published} is "
+               f"{(datetime.date.fromisoformat(published) + datetime.timedelta(days=180)).isoformat()}, the date from which, by that promise, "
+               "the text of that commit passes to the public domain.")
     page = (f" The official page for it is {_official_address(src)} (not requested: the site asks not to be scraped and points to "
             "this bulk download; the address is given as text for a reader to open).")
     status = (" The file is byte-identical to the same file on the repository's newest publication branch, publication/2026-12-10 "
-              "(compared by the file's git blob hash on 2026-12-16), so this text is also the current text of the regulation as of that branch.")
+              "(compared by the file's git blob hash on 2026-12-16), so this text is also the current text of the regulation as of that branch."
+              if path in _SAME_ON_NEWEST else "")
     return read + licence + page + status
 
 
