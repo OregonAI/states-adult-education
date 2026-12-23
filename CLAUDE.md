@@ -58,11 +58,12 @@ would lift it, the closing note lists the stubs, and the owner closes the ticket
    is not allowed: availability was tested in `docs/research/02`, and the one fetch made before any seed list (the
    portal's home page and the four pilot plan pages, `docs/research/11`) was approved separately.
 3. **This repo holds content, not shared code.** A feature another policy domain would need belongs in
-   `OregonAI/corpus-toolkit`. One recorded exception (owner decision 1): corpus 1's readers are **copied**
-   here for the pilot, unchanged, and the move into the toolkit is ticketed. The framework files around them
+   `OregonAI/corpus-toolkit`. The PDF and HTML readers are the toolkit's (corpus-toolkit#267): nothing here
+   copies them, and a fix to how they read goes to the toolkit. One recorded exception remains (owner
+   decision 1): the corpus 1 files listed in `src/COPIED.md` are **copied** here, unchanged. The framework files around them
    (seed-list check, gate script, ingest flow) are copied and adapted to this domain, each change listed in
-   `docs/spec.md` (owner ruling 2026-12-14). A copied reader keeps its tests and a header naming the corpus 1
-   commit it came from; fixes found here go back to corpus 1 as issues.
+   `docs/spec.md` (owner ruling 2026-12-14). A copied file keeps its tests and a header naming the corpus 1
+   commit it came from; fixes to a copied file go back to corpus 1 as issues.
 4. **Gates are scripts.** `scripts/gates.sh` is the gate. Report its output as it printed, failures included.
 5. **Leave `last_verified` and `verified_by` empty.** The owner fills them at review.
 6. **Names in mirrored records are public record.** Commit them as published.
