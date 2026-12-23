@@ -44,7 +44,7 @@ def test_the_lookup_names_an_entry_and_nothing_else():
 
 
 def test_a_listed_test_is_skipped_with_its_reason_and_an_unlisted_one_still_runs():
-    node = "tests/test_pdf_panels.py::test_no_line_joins_a_program_of_one_list_with_the_other"
+    node = "tests/test_pdf_clearances.py::test_missouri_reads_a_chapter_the_record_clears"
     r = subprocess.run([sys.executable, "-m", "pytest", node, "tests/test_domain.py::test_every_tag_has_a_description",
                         "-q", "-rs", "-p", "no:cacheprovider"], cwd=ROOT, capture_output=True, text=True)
     assert "1 skipped" in r.stdout and "SKIPPED" in r.stdout and "corpus 1" in r.stdout, r.stdout[-600:]

@@ -10,11 +10,11 @@ import re
 from typing import NamedTuple
 
 from src import dol_portal
-from src import html_reader
-from src import html_reader as hr
+from corpus_toolkit import html_reader
+from corpus_toolkit import html_reader as hr
 from src import title_ii_plan as t2
-from src.ingest_common import _squash
-from src.pdf_pages import ColumnsPage, RunningFrame, read_running_columns
+from src.ingest_common import _squash, ligature_clearances
+from corpus_toolkit.pdf_pages import ColumnsPage, RunningFrame, read_running_columns
 from src.perkins_pdf import cut_lines
 from src.states import UNHANDLED
 
@@ -83,7 +83,7 @@ def _rows(raw: bytes) -> list[_Row]:
     """Every line of every page in reading order (header, left column, right column, footer); a page the columns rule refuses is
     one row of its own that says why."""
     out: list[_Row] = []
-    for page in read_running_columns(raw, FRAME):
+    for page in read_running_columns(raw, FRAME, ligature_clearances()):
         if isinstance(page, ColumnsPage):
             for seg in ("header", "left", "right", "footer"):
                 if getattr(page, seg):
@@ -304,7 +304,7 @@ def notes(src, fmt, text):
     if src["doc_type"] == "rule" and fmt == "pdf" and src.get("slice"):
         out = ("Text read from one rule of the Secretary of State's chapter PDF, which prints two columns of running text on each page. "
                "Each page is read as its running header across the page, the left column top to bottom, the right column top to "
-               "bottom, and its footer across the page (src/pdf_pages.py, the running-text columns rule: each part is "
+               "bottom, and its footer across the page (the toolkit's corpus_toolkit.pdf_pages, the running-text columns rule: each part is "
                "`pdftotext -layout` over its rectangle), and only where the order of the two columns by the word boxes equals, "
                "character for character, the order the text is stored in the file; a rule with a page that fails that is not "
                "published. Line breaks, hyphenation at the end of a line and the gaps between paragraphs are as the page prints "

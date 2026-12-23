@@ -3,8 +3,8 @@
 The memo's page sets text directly inside a list (`<ul><li>..</li><b>Note:</b> text <li>..</li></ul>`, and once a malformed
 `</b>Note:</b>`). The reader once dropped it, so the memo was a stub (about 150 words missing). With corpus 1's fix
 (`html_reader.py` at e860b22) the memo is a document again, and its `## Full text` must carry each of those passages, in the
-order the page prints them. Expected passages are literals read from the page (the fixture
-`tests/fixtures/shared/ma-acls-policy-memo-01-2020-loose-list-text.html` is a cut of it), never derived from the reader."""
+order the page prints them. Expected passages are literals read from the page (the
+toolkit's fixture `ma-acls-policy-memo-01-2020-loose-list-text.html` is a cut of it), never derived from the reader."""
 from pathlib import Path
 
 import yaml

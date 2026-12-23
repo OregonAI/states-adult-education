@@ -11,7 +11,7 @@ import re
 import urllib.parse
 
 from src import dol_portal
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src import perkins_pdf
 from src import title_ii_plan as t2
 from src.ingest_common import _MONTHS, _squash

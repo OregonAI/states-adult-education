@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src import ingest, states
 
 FIX = Path(__file__).resolve().parent.parent / "fixtures" / "connecticut"

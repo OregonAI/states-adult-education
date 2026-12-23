@@ -11,7 +11,7 @@ import re
 from src import dol_portal
 from src import open_law_xml as olx
 from src import title_ii_plan as t2
-from src.html_reader import find, parse, render
+from corpus_toolkit.html_reader import find, parse, render
 from src.states import UNHANDLED
 
 MARKER = "md-node"

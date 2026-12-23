@@ -1,0 +1,3 @@
+type: Verified
+
+The PDF and HTML format readers are the toolkit's (`corpus_toolkit.pdf_to_text`, `pdf_pages`, `pdf_ligatures`, `html_reader`; corpus-toolkit#267, released in v1.42.0). This repo's copies, their tests and their own fixtures are deleted, and the files still copied from states-career-technical-education are refreshed at its commit a693ccf. `pypdf` comes from the toolkit's `[pdf]` extra. No document's text changes: every one is re-derived from its snapshot. The conversion note of one document (`mo-5-csr-20-500-320`) names the reader `corpus_toolkit.pdf_pages` instead of `src/pdf_pages.py`.
