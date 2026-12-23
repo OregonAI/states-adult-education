@@ -8,7 +8,7 @@ import datetime
 import re
 import urllib.parse
 
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src import title_ii_plan as t2
 
 MARKER = "pa-node"

@@ -7,7 +7,7 @@ transport on a challenge), each address once. The fetch log was kept from the fi
 
 `src/states/missouri.py` is adapted from `OregonAI/states-career-technical-education` `src/states/missouri.py` at a4bc969. Taken unchanged (each hashed in
 `tests/missouri/test_missouri_adapted_file.py` against corpus 1's text): the Revisor's section-page reader (`statute_html_to_text`) and its identity check, and the
-Code of State Regulations chapter-PDF rule reader (`rule_pdf_to_text`, `_rows`, `_paragraph_end`, `_paragraphs`, `_history`, `_check_rule` and their constants, `FRAME` among them).
+Code of State Regulations chapter-PDF rule reader (`rule_pdf_to_text`, `_rows`, `_paragraph_end`, `_paragraphs`, `_history`, `_check_rule` and their constants, `FRAME` among them); `_rows` is corpus 1's at a693ccf, which passes the recorded ligature clearances to the toolkit's reader.
 Changed: the hooks now also route the portal's Title II nodes to the shared `src/title_ii_plan.py` (marker `mo-node`); `effective_date` and `source_version` return nothing for a plan item,
 a statute or a Department page; and `dese_page_to_text` is new: it reads the content region of a dese.mo.gov page (`div.region-content`: the title block and the page's own blocks), leaving out the menus, search form,
 footer, the hidden notice block and the sidebar. Corpus 1's Perkins plan and guidance readers (`_INVISIBLE_PAGES`, `_irc_note`, `_PLAN_IMAGE_PAGES`) are not carried: this corpus holds no Perkins plan.

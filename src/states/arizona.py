@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 
 from src import dol_portal
-from src import html_reader
+from corpus_toolkit import html_reader
 from src import title_ii_plan as t2
 from src.states import UNHANDLED
 

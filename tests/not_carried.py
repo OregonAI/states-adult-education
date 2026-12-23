@@ -66,24 +66,16 @@ NOT_CARRIED = {
         "reads corpus 1's Perkins plan block snapshot or seed file (_meta/snapshots/<id>.html, _meta/sources/<state>.yml), which this corpus does not hold",
     "tests/test_dol_portal.py::test_a_block_the_reader_now_reads_clean_is_a_document_and_holds_no_long_run_of_the_guides_words[pa-perkins-plan-b]":
         "reads corpus 1's Perkins plan block snapshot or seed file (_meta/snapshots/<id>.html, _meta/sources/<state>.yml), which this corpus does not hold",
-    "tests/test_pdf_columns.py::test_a_two_panel_page_is_the_panel_rules_alone":
-        "reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold",
-    "tests/test_pdf_columns_checks.py::test_missouri_refuses_a_chapter_whose_clearance_is_gone":
+    "tests/test_pdf_clearances.py::test_pdf_to_text_refuses_the_page_until_the_record_clears_it":
+        "needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold",
+    "tests/test_pdf_clearances.py::test_pdf_to_text_reads_the_page_the_record_clears":
+        "needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold",
+    "tests/test_pdf_clearances.py::test_pdf_to_text_reads_it_when_the_caller_proves_the_glyph":
+        "needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold",
+    "tests/test_pdf_clearances.py::test_missouri_reads_a_chapter_the_record_clears":
         "needs corpus 1's Missouri state module and snapshots (_meta/snapshots/mo-5-csr-20-200-160.pdf), which this corpus does not hold",
-    "tests/test_pdf_ligature_glyphs.py::test_pdf_to_text_refuses_a_pdf_with_such_a_glyph":
-        "needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold",
-    "tests/test_pdf_ligature_glyphs.py::test_pdf_to_text_reads_it_when_the_caller_proves_the_glyph":
-        "needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold",
-    "tests/test_pdf_panels.py::test_the_two_lists_are_read_one_after_the_other_each_top_to_bottom":
-        "reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold",
-    "tests/test_pdf_panels.py::test_no_line_joins_a_program_of_one_list_with_the_other":
-        "reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold",
-    "tests/test_pdf_panels.py::test_a_title_that_wraps_stays_beside_its_code_in_its_own_list":
-        "reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold",
-    "tests/test_pdf_panels.py::test_the_full_width_title_is_read_first_and_the_headers_of_both_lists_are_kept":
-        "reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold",
-    "tests/test_pdf_panels.py::test_the_page_keeps_every_letter_and_digit_that_pdftotext_prints_and_adds_none":
-        "reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold",
+    "tests/test_pdf_clearances.py::test_missouri_refuses_a_chapter_whose_clearance_is_gone":
+        "needs corpus 1's Missouri state module and snapshots (_meta/snapshots/mo-5-csr-20-200-160.pdf), which this corpus does not hold",
     "tests/test_pdf_tool_output.py::test_output_that_is_not_utf8_is_refused_and_never_replaced[wisconsin raw reader]":
         "needs corpus 1's district-of-columbia or wisconsin state module, which this corpus does not hold",
     "tests/test_pdf_tool_output.py::test_output_that_is_not_utf8_is_refused_and_never_replaced[district-of-columbia raw page]":

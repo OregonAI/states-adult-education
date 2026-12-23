@@ -5,7 +5,7 @@ Written for this corpus: corpus 1's South Dakota module reads other sources. Hoo
 from __future__ import annotations
 
 from src import dol_portal
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src import title_ii_plan as t2
 
 MARKER = "sd-node"

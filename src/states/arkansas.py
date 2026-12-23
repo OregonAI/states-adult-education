@@ -6,7 +6,7 @@ from __future__ import annotations
 
 from src import dol_portal
 from src import title_ii_plan as t2
-from src.html_reader import find, parse, render
+from corpus_toolkit.html_reader import find, parse, render
 
 MARKER = "ar-node"
 DWS = "dws.arkansas.gov"

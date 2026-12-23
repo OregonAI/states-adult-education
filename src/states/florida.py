@@ -8,9 +8,9 @@ from __future__ import annotations
 import re
 
 from src import dol_portal
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src import title_ii_plan as t2
-from src.html_reader import Node
+from corpus_toolkit.html_reader import Node
 from src.states import UNHANDLED
 
 MARKER = "fl-node"

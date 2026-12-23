@@ -419,7 +419,7 @@ literal page bytes). A copied reader's behaviour is not changed here; a defect f
 Word and Excel files are read by the toolkit (`corpus_toolkit.docx_to_text`, `xlsx_to_text`) and are not copied.
 Source: D1; Ruling G11; REPO `CLAUDE.md` Hard rule 3; REPO `src/CLAUDE.md`.
 
-**R56. Files to copy.** Corpus 1 `src/` at `a4bc969`, line counts measured on that commit. Note 09 was written at
+**R56. Files to copy.** (Since 2026-12-23 the format readers and their tests are the toolkit's, R58; `src/COPIED.md` is the current record.) Corpus 1 `src/` at `a4bc969`, line counts measured on that commit. Note 09 was written at
 `948e7eb`; the header names the commit current on the day of the copy.
 
 | File | Lines | What it is | Note |
@@ -449,7 +449,7 @@ corpus's state hooks, not an edit to a copied reader (Ruling G11). Whether `port
 snapshot before any Title II document is written.
 Source: REPO `src/CLAUDE.md`; Note 07 §4; C1 `src/states/washington.py` (read); Ruling G11.
 
-**R58. Ticket text for the later move (not filed).** Title: "Move the shared source readers into corpus-toolkit".
+**R58. Ticket text for the later move** (filed 2026-12-22 as corpus-toolkit#267, narrowed by the owner to the PDF and HTML format readers; done here 2026-12-23). Title: "Move the shared source readers into corpus-toolkit".
 
 > **What is wrong.** The readers that fetch-and-read HTML, DOL portal pages and PDFs live in
 > `OregonAI/states-career-technical-education` `src/` and, since the pilot of `OregonAI/states-adult-education`, as a

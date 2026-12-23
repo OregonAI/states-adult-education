@@ -323,7 +323,7 @@ def test_check_cli_runs_offline_and_passes_on_this_repo_whatever_it_holds():
 
 
 DECODELAND = textwrap.dedent('''
-    from src import html_reader
+    from corpus_toolkit import html_reader
 
     def to_text(raw, fmt, doc_type, slice_, host):
         return html_reader.decode(raw) if fmt == "html" else None

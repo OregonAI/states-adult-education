@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 
 from src import dol_portal
 from src import title_ii_plan as t2
-from src.html_reader import find, find_all, parse, render
+from corpus_toolkit.html_reader import find, find_all, parse, render
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 

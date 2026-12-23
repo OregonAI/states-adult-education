@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 from src import dol_portal
 from src import title_ii_plan as t2
-from src.html_reader import find, line, parse, render
+from corpus_toolkit.html_reader import find, line, parse, render
 from src.ingest_common import _squash, pdf_to_text
 from src.perkins_pdf import cut_lines
 from src.states import UNHANDLED

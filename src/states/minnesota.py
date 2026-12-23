@@ -1,7 +1,7 @@
 # Adapted from OregonAI/states-career-technical-education src/states/minnesota.py at a4bc969 (the Revisor of Statutes' page reader, the line slice and the operative-date check); what changed and why: docs/research/minnesota-adult-education-and-sources.md
 """Minnesota: sections cut from the Revisor of Statutes' page for chapter 124D, and the Title II (AEFLA) items of the state's WIOA plan
 on the DOL State Plan Portal (read by the shared `src/title_ii_plan.py`). Hooks are described in src/states/__init__.py. The Revisor's
-page is read by the shared HTML reader (`src/html_reader.py`): a tree built with the standard library's parser, then rendered one line
+page is read by the shared HTML reader (`corpus_toolkit.html_reader`): a tree built with the standard library's parser, then rendered one line
 per block (paragraph, heading, list item, table row)."""
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import re
 
 from src import dol_portal
 from src import title_ii_plan as t2
-from src.html_reader import Glue, find, parse, render
+from corpus_toolkit.html_reader import Glue, find, parse, render
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 

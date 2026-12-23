@@ -6,6 +6,11 @@ copied unchanged, and what is not carried. Spec references are to `docs/spec.md`
 change not on this list was not made. Copied readers and their tests and fixtures are in `src/COPIED.md` with the sha256 of
 corpus 1's bytes; `tests/test_copied_readers.py` fails on any difference.
 
+**Update, 2026-12-23.** The toolkit released the PDF and HTML format readers (corpus-toolkit#267, v1.42.0). `src/html_reader.py`,
+`src/pdf_pages.py`, `src/pdf_ligatures.py`, their tests and the fixtures only they used are deleted here; `dol_portal.py`, `perkins_pdf.py`,
+`ingest_common.py` and `states/__init__.py` are refreshed at corpus 1's `a693ccf` (its PR #155, the same change). `requirements.txt` is again
+identical to corpus 1's: `pypdf` comes from the toolkit's `[pdf]` extra. `src/COPIED.md` is the current list; section 1 below is the scaffold's.
+
 ## 1. Copied unchanged (not adaptations)
 
 `src/html_reader.py`, `src/dol_portal.py`, `src/pdf_pages.py`, `src/pdf_ligatures.py`, `src/perkins_pdf.py`, `src/ingest_common.py` (accepted
@@ -68,15 +73,15 @@ The copied reader tests are corpus 1's bytes (section 4). These shared tests wer
 - `_meta/eval/`, `src/eval_questions.py`, `tests/test_eval_questions.py`, `src/plan_guide_prompts.txt`, any questions file (Hard rule 10; SC).
 - The Perkins crosswalk (`_meta/perkins-crosswalk.yml`), `src/check_crosswalk.py`, `tests/test_perkins_crosswalk.py`, and the `crosswalk` gate (SC).
 - Every state module (`src/states/<state>.py`), `tests/<state>/` of corpus 1, its `tests/fixtures/<state>/` folders other than `alaska/` and `new-york/` (those two are carried and hash-checked, being read by copied tests), and `src/states/oregon.py`: the spec carries the Oregon module in at step 2 ("Oregon end to end"), not in the scaffold (SC, "State modules").
-- `_meta/ligature-clearances.yml`: its records are sha256 clearances of corpus 1's own PDFs. `pdf_ligatures.load_clearances` returns none when the file is absent; a clearance is added here only from evidence about a PDF this corpus holds.
+- `_meta/ligature-clearances.yml`: its records are sha256 clearances of corpus 1's own PDFs. The toolkit's `pdf_ligatures.load_clearances` returns none when the file is absent; a clearance is added here only from evidence about a PDF this corpus holds.
 - `_meta/tls-chain/` and `tests/test_tls_chain.py`: supplements for hosts of corpus 1's states.
-- `tests/test_restored_snapshots.py` and `tests/test_state_readers_decode_strictly.py`: both read corpus 1's restored snapshots and state modules. The reader contract the second tests (an undecodable byte is refused, never replaced) is kept by `tests/test_html_reader.py` and the throwaway-state test in `tests/test_ingest.py`.
+- `tests/test_restored_snapshots.py` and `tests/test_state_readers_decode_strictly.py`: both read corpus 1's restored snapshots and state modules. The reader contract the second tests (an undecodable byte is refused, never replaced) is kept by the toolkit's own `tests/test_html_reader.py` and the throwaway-state test in `tests/test_ingest.py`.
 - `tests/test_pdf_ligature_held_pdfs.py`: it reads every PDF held in corpus 1's `_meta/snapshots` and its District of Columbia module. Corpus 1's check that a held PDF is proven or cleared arrives with the first PDF held here.
 - `CONTRIBUTING.md`, `STATUS.md` as corpus 1 wrote them (this corpus's `STATUS.md` is generated).
 
 ### Tests of the copied files that are skipped by name
 
-The copied test files are corpus 1's bytes. 43 of their tests read a document, a seed file or a state module of corpus 1 that this corpus does not hold, so they cannot pass here. They are skipped by name, each with its reason shown by `pytest -rs`, in `tests/not_carried.py` (loaded by the repo-root `conftest.py`); `tests/test_not_carried.py` fails if an entry is not a real test, has no reason, or is missing from this list, and shows that a listed test is skipped and an unlisted one runs. None was edited or deleted. A document or state module added here later that makes one runnable lifts its entry in the same change.
+The copied test files are corpus 1's bytes. 39 of their tests read a document, a seed file or a state module of corpus 1 that this corpus does not hold, so they cannot pass here. They are skipped by name, each with its reason shown by `pytest -rs`, in `tests/not_carried.py` (loaded by the repo-root `conftest.py`); `tests/test_not_carried.py` fails if an entry is not a real test, has no reason, or is missing from this list, and shows that a listed test is skipped and an unlisted one runs. None was edited or deleted. A document or state module added here later that makes one runnable lifts its entry in the same change.
 
 **`tests/test_dol_portal.py`**: reads corpus 1's Perkins plan block snapshot or seed file (_meta/snapshots/<id>.html, _meta/sources/<state>.yml), which this corpus does not hold.
 
@@ -112,26 +117,16 @@ The copied test files are corpus 1's bytes. 43 of their tests read a document, a
 - `test_a_block_the_reader_now_reads_clean_is_a_document_and_holds_no_long_run_of_the_guides_words[oh-perkins-plan-d]`
 - `test_a_block_the_reader_now_reads_clean_is_a_document_and_holds_no_long_run_of_the_guides_words[pa-perkins-plan-b]`
 
-**`tests/test_pdf_columns.py`**: reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold.
+**`tests/test_pdf_clearances.py`**: needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold.
 
-- `test_a_two_panel_page_is_the_panel_rules_alone`
-
-**`tests/test_pdf_columns_checks.py`**: needs corpus 1's Missouri state module and snapshots (_meta/snapshots/mo-5-csr-20-200-160.pdf), which this corpus does not hold.
-
-- `test_missouri_refuses_a_chapter_whose_clearance_is_gone`
-
-**`tests/test_pdf_ligature_glyphs.py`**: needs corpus 1's district-of-columbia state module (LIGATURE_HOLES), which this corpus does not hold.
-
-- `test_pdf_to_text_refuses_a_pdf_with_such_a_glyph`
+- `test_pdf_to_text_refuses_the_page_until_the_record_clears_it`
+- `test_pdf_to_text_reads_the_page_the_record_clears`
 - `test_pdf_to_text_reads_it_when_the_caller_proves_the_glyph`
 
-**`tests/test_pdf_panels.py`**: reads corpus 1's South Carolina snapshot (_meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), which this corpus does not hold.
+And needs corpus 1's Missouri state module and snapshots (_meta/snapshots/mo-5-csr-20-200-160.pdf), which this corpus does not hold (`tests/test_recorded_clearances.py` tests the same pass here):
 
-- `test_the_two_lists_are_read_one_after_the_other_each_top_to_bottom`
-- `test_no_line_joins_a_program_of_one_list_with_the_other`
-- `test_a_title_that_wraps_stays_beside_its_code_in_its_own_list`
-- `test_the_full_width_title_is_read_first_and_the_headers_of_both_lists_are_kept`
-- `test_the_page_keeps_every_letter_and_digit_that_pdftotext_prints_and_adds_none`
+- `test_missouri_reads_a_chapter_the_record_clears`
+- `test_missouri_refuses_a_chapter_whose_clearance_is_gone`
 
 **`tests/test_pdf_tool_output.py`**: needs corpus 1's district-of-columbia or wisconsin state module, which this corpus does not hold.
 

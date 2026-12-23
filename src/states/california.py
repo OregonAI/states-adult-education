@@ -5,7 +5,7 @@ refused here, so it can never be committed as the page. The landing page itself 
 from __future__ import annotations
 
 from src import dol_portal
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src import title_ii_plan as t2
 
 MARKER = "ca-node"

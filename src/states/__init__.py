@@ -1,4 +1,4 @@
-# Copied unchanged from OregonAI/states-career-technical-education src/states/__init__.py at a4bc969; the rest of the file is that commit's, see src/COPIED.md
+# Copied unchanged from OregonAI/states-career-technical-education src/states/__init__.py at a693ccf; the rest of the file is that commit's, see src/COPIED.md
 """One module per state, found by name: adding a state adds `src/states/<state>.py` and edits nothing.
 Adapted from OregonAI/states-government-it `src/states/__init__.py` (its playbook: states-government-it#13).
 
@@ -25,10 +25,10 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
     snapshot(src, fetcher, dest, refetch) -> (bytes, fresh)
         Fetching that is not one GET of the entry's url (California's bulk download slices).
 
-A state module imports from `src.ingest_common`, the shared readers and the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state and
+A state module imports from `src.ingest_common`, the shared readers and the toolkit (`corpus_toolkit.docx_to_text` for Word, `html_reader` for HTML), never from another state and
 never from `src.ingest`. There is no OCR module yet: it is added test-first when a scanned source is
 seeded, as `src/ingest.py` says. Cleanup two states need goes into a shared module beside `src.ingest_common`
-(`src.html_reader`, `src.dol_portal`, `src.perkins_pdf`).
+(`src.dol_portal`, `src.perkins_pdf`).
 Tests for a state live in `tests/<state>/`, its fixtures in `tests/fixtures/<state>/`.
 """
 from __future__ import annotations

@@ -328,7 +328,11 @@ issue. The portal's "Narrative not saved yet." check is new code in the state ho
 `portal_blocks_to_text` reads Title II nodes (the tables in the certification and assurance nodes, the plan-modification
 label) is proven by a fixture from a real snapshot before any Title II document is written. [R55; R57]
 
-**Ticket for the later move (not filed):** `requirements.md` R58 holds its text. Its trigger is the first reader defect
+**Update, 2026-12-23:** the HTML and PDF format readers (`html_reader.py`, `pdf_pages.py`, `pdf_ligatures.py`, the PDF reading in
+`ingest_common.py`) moved into the toolkit (corpus-toolkit#267, v1.42.0) with their tests and fixtures, and are no longer copied here. What
+is still copied, and at which commit of corpus 1, is recorded in `src/COPIED.md`.
+
+**Ticket for the later move (filed 2026-12-22 as corpus-toolkit#267, narrowed by the owner to the format readers):** `requirements.md` R58 holds its text. Its trigger is the first reader defect
 fixed in either copy, a third corpus needing a reader, or the end of the pilot. [D1; R58]
 
 ## Serving
