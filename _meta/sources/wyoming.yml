@@ -396,6 +396,7 @@ sources:
   recheck: monthly
   why_relevant: The State's handbook for local adult education directors, as the Commission's page for directors links it (the files sit in the site's 2023-10 folder); its table of contents.
 - id: wy-handbook-ch01
+  sha256: "0f3932c6fccca5f53eb07279ef22f7f28b0e918e03d3e822a695f9098aee2af9"
   url: https://communitycolleges.wy.edu/sites/default/files/2023-10/Chapter-1-Introduction-To-Adult-Education-in-Wyoming.pdf
   format: pdf
   citation: Wyoming Community College Commission, Adult Education Program Administrative Handbook for Local Directors, Chapter 1
@@ -636,6 +637,7 @@ sources:
   recheck: monthly
   why_relevant: 'The State''s handbook for local adult education directors, as the Commission''s page for directors links it (the files sit in the site''s 2023-10 folder); Chapter 16: Miscellaneous.'
 - id: wy-assessment-policy-2026-27
+  sha256: "835fa2e415e5a53ee836d5f225c48d0679497d642bbd3b7cbcef66d25a95ac69"
   url: https://communitycolleges.wy.edu/sites/default/files/2026-06/assessment_policy_for_2026-27.pdf
   format: pdf
   citation: Wyoming Community College Commission, Wyoming Adult Education Assessment Policy for Program Year 2026-2027
@@ -650,6 +652,7 @@ sources:
   stub_reason: The shared PDF reader refuses the file (79 pages, about 31,700 words; the refusal reads "the PDF's text layer has a character no font maps (U+FFFD, a lost ligature)" near a "Teacher Verification? Yes No" check box in a form), so the text cannot be mirrored whole. Lift - the toolkit's PDF reader maps or drops the check-box glyph (issue text in the research note), or the Commission posts a text-clean file.
   why_relevant: The State's assessment policy for program year 2026-2027 - the approved tests, test administration, the placement and post-testing rules and the forms - the newest the Commission's Policies page lists.
 - id: wy-youth-policy
+  sha256: "05bfec11811287f108ac46a4bb26b22620bb8cf83eb1cb4681f10c6f8cc5458e"
   url: https://drive.google.com/file/d/1-WX9ywgGT8-Sn7CyNFwUyJj6Jxk_qoCB/view
   format: pdf
   citation: Wyoming Community College Commission, Youth Policy
@@ -665,6 +668,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The State's policy for 16 and 17 year old students in adult education.
 - id: wy-hse-retest-policy
+  sha256: "4b72e6be7ad3241f2974fc4793d4f43b74afc7ce825e1ca3b8039b027c731e60"
   url: https://drive.google.com/file/d/1dvRJ9BS4wrre6Kb_9Xf33JbTIx-tcw_a/view
   format: pdf
   citation: Wyoming Community College Commission, High School Equivalency Retest Policy
@@ -679,6 +683,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The State's policy on retesting for the high school equivalency.
 - id: wy-measurable-skill-gains-policy
+  sha256: "3eabbcd6314ba177728c7555217e87f58f397598542a3f887a3f7c65659e04b9"
   url: https://drive.google.com/file/d/1hr85yNwbSc5zqwOLTrirzfzgdpngQK--/view
   format: pdf
   citation: Wyoming Community College Commission, Measurable Skill Gains policy
@@ -693,6 +698,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: How the State measures measurable skill gains.
 - id: wy-outcome-measures-policy
+  sha256: "4b5caeb058e7e22c562ac7d3bb83cd108bbe4ed690b1b041b4cd398dd098adfb"
   url: https://drive.google.com/file/d/1XMcNcDpLbnO5lEkER3TMg2_jvaKs3JiB/view
   format: pdf
   citation: Wyoming Community College Commission, Outcome Measures policy
@@ -707,6 +713,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The State's policy on outcome measures.
 - id: wy-income-policies
+  sha256: "551938302ab48cade7197995c953ac6a6f9a59a21cf3818907fcf476a393a929"
   url: https://drive.google.com/file/d/1OHJ1GjclbVtVFasbDfY7GTGMgLfRnPeP/view
   format: pdf
   citation: Wyoming Community College Commission, Income Policies
@@ -721,6 +728,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The State's policies on program income.
 - id: wy-distance-learning-policy-fy2024-25
+  sha256: "dff6d14e6e368b7f5531e5e10fd0fc3767a4887fe0efeeda8e0a808c64c24dae"
   url: https://docs.google.com/document/d/16_HLjQKWAFuHy4bYg29JF6daVMKB0wVR/edit
   format: docx
   citation: Wyoming Community College Commission, Distance Learning Policy FY2024-2025
@@ -736,6 +744,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The State's distance learning policy for fiscal years 2024-2025.
 - id: wy-monitoring-protocols
+  sha256: "e6b9239a3beb20a8028ce700b1d3e688e43b8f3e624fb7a964aa5e72f1bb31ac"
   url: https://docs.google.com/document/d/1VUbE7b2PwVRElAaiUiPgDo52lPxBAl7O/edit
   format: docx
   citation: Wyoming Community College Commission, Wyoming Adult Ed. Monitoring Protocols
@@ -750,6 +759,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: How the Commission monitors adult education programs.
 - id: wy-grant-2025-application-information
+  sha256: "0ed72af32d06b3c1747b83a95a57038c146c5892552281f2abf00425e3aec1df"
   url: https://drive.google.com/file/d/1ls6LVnRUDs2DG6EdxEobyTAuAWpUvW2_/view
   format: pdf
   citation: Wyoming Community College Commission, AE and Family Literacy 2025 Grant Application and Information
@@ -765,6 +775,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The request for proposals of the 2025 Title II competition (the plan names 2025-26 as the first year of a five-year cycle).
 - id: wy-grant-2026-reapplication
+  sha256: "f811c6dc4eea36511a66a439d7cecbd8e9d6c0f6c2c697e8a84385126d474c35"
   url: https://docs.google.com/document/d/1e2YriEatvw58GckRKaVOGD8ALplfM-As/edit
   format: docx
   citation: Wyoming Community College Commission, AE Reapplication for 2026
@@ -780,6 +791,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The reapplication for the second grant year.
 - id: wy-grant-2025-questions-responses
+  sha256: "4441657567639a4368962678906c2d32cb46cf3b82f683afadd654bf9412f9f4"
   url: https://docs.google.com/spreadsheets/d/1-vK-J0AbGIU5EsoMp8vsXxQBSDPf1PgJ/edit
   format: xlsx
   citation: Wyoming Community College Commission, AE and Family Literacy 2025 Grant, Submitted Questions and Responses
@@ -795,6 +807,7 @@ sources:
   stub_reason: Not requested. The Commission's page links this file on Google's Drive viewer (a script-built page on a host that is not the State's own), so the file's text is not read by the corpus's fetcher and the host is not an official one. The address is as the Commission's page printed it, with any query string after the file id left off. Lift - the Commission posts the file on its own host, or the owner allows shared Google files.
   why_relevant: The Commission's answers to bidders' questions on the 2025 competition.
 - id: wy-grant-2025-bidders-presentation
+  sha256: "a965f4d1e8c44bb29b72c31895d5f6ba7481ce943eca76487c19ba34aeff43b9"
   url: https://docs.google.com/presentation/d/1F3bJ40yWCcwclQgvaxLdTPcwWfSv9rrj/edit
   format: pdf
   citation: Wyoming Community College Commission, AE and Family Literacy 2025 Grant, Bidders Presentation
@@ -839,6 +852,7 @@ sources:
   stub_reason: 'The Secretary of State''s Administrative Rules Search page the address leads to is a search form (the page fetched answered 200 with the form and ''Results (0) No Results Found''): the rule text is behind the form''s script. Not requested: the address belongs to the same rules system as the chapter 5 address, which was fetched and was a shell. Lift - the toolkit reads the rules system''s rule view, or the Commission posts the rule text on its own host.'
   why_relevant: The Commission's rules chapter of definitions (the search for the rule citation gave 057-1 Wyo. Code R. 1-2).
 - id: wy-statutes-title-21-landing
+  sha256: "e87e1b5f72fbbfb0ca3a53ba3673926e7b143e83be3a0a6a4a080598a2a1a452"
   url: http://legisweb.state.wy.us/LSOWEB/wyStatutes.aspx
   format: html
   citation: 'Wyoming Statutes, Title 21 (Education), community colleges: W.S. 21-18-101 and following and 21-16-1901 following'
@@ -867,6 +881,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-wy-ae-policies-page
+  sha256: "43b34df37c1c858837e2dbaf8d9a538987154b98c36d9b79057d139953251a52"
   url: https://communitycolleges.wy.edu/ae-policies
   format: html
   citation: Wyoming Community College Commission, Adult Education Policies page
@@ -880,6 +895,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: it lists every adult education policy (including the 2026-27 assessment policy and the 2026 lawful presence policy); a new or replaced policy here is a new or changed instrument.'
 - id: watch-wy-directors-page
+  sha256: "ec6497bf393f06a705e8959f781e0f515c2d7d39b1a22f8cecf9d2de4bf3333f"
   url: https://communitycolleges.wy.edu/adult-education-directors
   format: html
   citation: Wyoming Community College Commission, Directors/Instructors page
@@ -893,6 +909,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: it lists the handbook chapters, the forms and the 2025 grant documents; a new edition of a chapter here is a changed instrument.'
 - id: watch-wy-rules-statutes-page
+  sha256: "c281e269c2aea008d66d47fe617aaecc77e123549e7b40980c088e180f33762b"
   url: https://communitycolleges.wy.edu/commission-rules-statutes
   format: html
   citation: Wyoming Community College Commission, Commission Rules and Statutes page

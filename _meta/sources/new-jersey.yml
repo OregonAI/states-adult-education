@@ -392,6 +392,7 @@ sources:
   why_relevant: 'The Unit of Adult Education''s answers to common questions on the high school equivalency tests: who may test, the
     languages, retakes, the test centers and diplomas.'
 - id: nj-njsa-34-15c
+  sha256: "c982e8b28ec164cbdafefd2a42aa936c0f3ce46193753e86c5a9d587c13952c3"
   url: https://www.nj.gov/njsetc/about/documents/2.0%20NJSA%2034-15C.pdf
   format: pdf
   citation: New Jersey Statutes Annotated, Title 34, Chapter 15C (Workforce Innovation and Opportunity Act State Employment and Training
@@ -411,6 +412,7 @@ sources:
   recheck: quarterly
   why_relevant: The workforce law of the State Employment and Training Commission (the State workforce board).
 - id: nj-njdoe-test-centers-rfq-2021
+  sha256: "8f78d86590234b54f60d4bcf2078d87298361b4563c76801af8cd3774aab7e74"
   url: https://www.nj.gov/education/adulted/resources/faqs/RFQ_Test Centers 2021 fillable.pdf
   format: pdf
   citation: New Jersey Department of Education, Adult Education, Request for Qualifications for Test Centers (2021, fillable)
@@ -427,6 +429,7 @@ sources:
   recheck: quarterly
   why_relevant: The Department's request for qualifications to be a non-public test center, as a fillable form.
 - id: watch-nj-njdol-title-ii-page
+  sha256: "dbe3665a961a27b604063737f0f937f664de29c29258163ccb6549a240cf0266"
   url: https://www.nj.gov/labor/research-info/wioa/adult_ed.shtml
   format: html
   citation: 'New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, web page: Adult Education and Literacy
@@ -442,6 +445,7 @@ sources:
   why_relevant: 'The Department of Labor''s Title II page: it links the Notice of Grant Opportunity, the assessment policies, the forms
     and the provider directory; a new link is a new instrument.'
 - id: watch-nj-njdol-learner-page
+  sha256: "a6a3c8a1b2792f84a62152a0a890f7a7ea3ea0b905f64e57cf04f5eedcb4fcf6"
   url: https://www.nj.gov/labor/career-services/education-training/adult-education
   format: html
   citation: 'New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, web page: Adult Education and Literacy
@@ -456,6 +460,7 @@ sources:
   - governance
   why_relevant: The Department of Labor's page for learners; it prints only a heading and the State's menus today.
 - id: watch-nj-njdoe-adult-education
+  sha256: "326bee9bacad72119b5f3a863fe336cfe4387876ef55a6c77f98aee1e7759954"
   url: https://www.nj.gov/education/adulted
   format: html
   citation: 'New Jersey Department of Labor and Workforce Development, Office of Adult Literacy, web page: New Jersey Adult Education

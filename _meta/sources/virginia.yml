@@ -368,6 +368,7 @@ sources:
   why_relevant: 'The plan page: lists the plan''s Title II nodes (17) held as 11 documents.'
   watch_only: true
 - id: watch-va-code-title22-1-chapter13
+  sha256: "85a549024922c8a6ea69387a571a0f863d2eab60f8cc3ce62dd1070f8a840594"
   url: https://law.lis.virginia.gov/vacode/title22.1/chapter13/
   format: html
   citation: Code of Virginia, Title 22.1, Chapter 13 Programs, Courses of Instruction and Textbooks (index)
@@ -382,6 +383,7 @@ sources:
   why_relevant: 'The chapter''s section list: article 3, Adult Education (22.1-223 to 22.1-226), is held section by section.'
   watch_only: true
 - id: watch-va-code-title22-1-chapter14
+  sha256: "5fbbc289ab65d032164643fe9c52ed421e49c9d20212258b67da1c5a7d90c4e0"
   url: https://law.lis.virginia.gov/vacode/title22.1/chapter14/
   format: html
   citation: Code of Virginia, Title 22.1, Chapter 14 Pupils (index)
@@ -396,6 +398,7 @@ sources:
   why_relevant: 'The chapter''s section list: 22.1-254.2 (high school equivalency testing) is held.'
   watch_only: true
 - id: watch-va-admincode-8vac20-30
+  sha256: "7810c90f683a58ba198ed01971a6e62f5940339b8ad1afbe89088cf7678a3b0b"
   url: https://law.lis.virginia.gov/admincode/title8/agency20/chapter30/
   format: html
   citation: Virginia Administrative Code, 8VAC20-30 Regulations Governing Adult High School Programs (index)

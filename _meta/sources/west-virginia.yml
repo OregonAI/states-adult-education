@@ -220,6 +220,7 @@ sources:
     "Adult basic education" as adult basic skills education leading to a high school equivalency diploma under the jurisdiction of the state Board
     of Education; the section is held whole because it is one section of the code site and the other subsections define the article's other terms.
 - id: wv-ae-ged-exam
+  sha256: "7c81cab1d1711a4369c59f3d18bf9eb6065794658d6daaf7ddea3bef877fd32f"
   url: https://wvde.us/academics/adult-education/adult-education-student-information/ged-exam
   format: html
   citation: 'West Virginia Department of Education, Adult Education: Earn Your GED (web page)'
@@ -240,6 +241,7 @@ sources:
   why_relevant: 'The Department''s page on the GED exam, linked from its Student Information page as ''Earn Your GED®: Learn more about the GED®
     exam.'' Stubbed under the notices rule.'
 - id: wv-ae-hse-diploma
+  sha256: "ee6d18a52d03880f6b07d17c0e3ed22d83ede912983cbeb0b4ece703626dfc0c"
   url: https://wvde.us/academics/adult-education/adult-education-student-information/west-virginia-high-school-equivalency-diploma
   format: html
   citation: 'West Virginia Department of Education, Adult Education: West Virginia High School Equivalency Diploma (web page)'
@@ -261,6 +263,7 @@ sources:
   why_relevant: The Department's page on the West Virginia high school equivalency diploma, linked from its Student Information page. Stubbed
     under the notices rule.
 - id: wv-ae-hse-diploma-copy
+  sha256: "842509a9332ce3f4395e3fab2faf91372c95f54e847debfd6c7241d1dcdb83f3"
   url: https://wvde.us/academics/adult-education/request-high-school-equivalency-diploma-copy
   format: html
   citation: 'West Virginia Department of Education, Adult Education: Request a High School Equivalency Diploma Copy (web page)'
@@ -281,6 +284,7 @@ sources:
   why_relevant: The Department's page that tells how to order a high school equivalency diploma or transcript (linked from its Adult Education
     page as 'Download instructions for how to order your HSE diploma or transcript from DiplomaSender.com'). Stubbed under the notices rule.
 - id: wv-ae-performance-measures-py25
+  sha256: "350381f156f64f0b9e171e0d4a2a224cb9446177eab70daa3723234cf5c90898"
   url: https://wvde.us/media/1604/wv-measures-py-25pdf
   format: pdf
   citation: 'West Virginia Department of Education, Adult Education: WV Expected Performance Measures (PY 2025)'

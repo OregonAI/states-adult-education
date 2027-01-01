@@ -396,6 +396,7 @@ sources:
   recheck: monthly
   why_relevant: How a person who earned the credential after 2014 orders a duplicate transcript or diploma.
 - id: sd-sdcl-13-27-1-4
+  sha256: "75c5b56e59108750dbfdd8c0388fabceb05a38d295d2660b54c173cf57f16b68"
   url: https://sdlegislature.gov/Statutes/13-27-1.4
   format: html
   citation: South Dakota Codified Laws 13-27-1.4
@@ -411,6 +412,7 @@ sources:
   stub_reason: The page the Legislature's site serves at this address is a script shell (the title reads Loading and the body holds only a script that fetches the section after the page loads); the corpus's fetcher reads no script output. The section text is on the Legislature's print form (an address under /api/Statutes/ printed by an official page), and no page read here printed that address for this section. Lift - an official page prints the section's print-form address, or the toolkit reads the site's script-built page.
   why_relevant: The conditions under which a student at least 16 years old may take the GED test as part of a school-sponsored program; cited by the Department of Education's GED page.
 - id: sd-sdcl-13-27-3
+  sha256: "75c5b56e59108750dbfdd8c0388fabceb05a38d295d2660b54c173cf57f16b68"
   url: https://sdlegislature.gov/Statutes/13-27-3
   format: html
   citation: South Dakota Codified Laws 13-27-3
@@ -439,6 +441,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-sd-wioa-page
+  sha256: "7826644e073dd1fe39971f62117fe520a6c49186d4172af32276bd79a8591cca"
   url: https://dlr.sd.gov/workforce_services/wioa/default.aspx
   format: html
   citation: South Dakota Department of Labor and Regulation, WIOA page
@@ -452,6 +455,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: it lists the state plans and the Title II annual narratives; a new narrative or plan here is a new instrument.'
 - id: watch-sd-subrecipients-page
+  sha256: "e5e746e0ca885c6e089a42c2c5c9d85f23116bb855f59aa3d7e378147dcb4507"
   url: https://dlr.sd.gov/workforce_services/wioa/subrecipients.aspx
   format: html
   citation: South Dakota Department of Labor and Regulation, DLR Subrecipients page
@@ -465,6 +469,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: it lists the 2026 Title II RFP documents; a new competition document here is a new instrument.'
 - id: watch-sd-wioa-manual-page
+  sha256: "ef8a7ab912c848acfe17e8014b60fd003ef73515cef378eb2dc01c7f8a711751"
   url: https://dlr.sd.gov/workforce_services/wioa/manual.aspx
   format: html
   citation: South Dakota Department of Labor and Regulation, WIOA Manual page

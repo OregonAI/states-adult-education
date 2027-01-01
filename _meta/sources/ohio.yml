@@ -1074,6 +1074,7 @@ sources:
   recheck: quarterly
   why_relevant: The state's recap of the webinar on applying to provide the Adult Workforce Diploma Program.
 - id: oh-aspire-grant-qa
+  sha256: "4eefc09be4c41abffd5c6d57060823ce8dc0da28974a62c8daa7af87bb2716bf"
   url: https://highered.ohio.gov/static/aspire/Competitive+Grant/Final+Aspire+Competitve+Grant+QA+3-5-24.pdf
   format: pdf
   citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
@@ -1092,6 +1093,7 @@ sources:
     the reader refuses it rather than guess the letters; lifted by a PDF whose text layer maps the ligatures, or a reader that
     restores them with proof.
 - id: oh-aspire-student-registration-form
+  sha256: "7b1ef3171a17e05a02d0f5ce6bfc30b77cee36db23415752fbb711722f2ba51c"
   url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Student_Registration_Form-1.docx.aspx?lang=en-US
   format: docx
   citation: Ohio Department of Education and Workforce, Student Registration Form
@@ -1106,6 +1108,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type (docs/spec.md, Scope); lifted only if the owner decides to hold blank forms.'
 - id: oh-aspire-student-progress-form
+  sha256: "1bece5f51dede58f81f9ef406be5dd16eb3fb2063999f9793b05673d78925b31"
   url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Student_Progress_Form.docx.aspx?lang=en-US
   format: docx
   citation: Ohio Department of Education and Workforce, Student Progress Form
@@ -1119,6 +1122,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
 - id: oh-aspire-student-exit-form
+  sha256: "d62cefcb6a758551a445d3a28e26c9adc181841996a7b55abc360ab806785482"
   url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Student_Exit_Form.docx.aspx?lang=en-US
   format: docx
   citation: Ohio Department of Education and Workforce, Student Exit Form
@@ -1132,6 +1136,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
 - id: oh-aspire-early-progress-test-form
+  sha256: "b18ce0f30d01fbebf7b8852fe1aaf29257f9c49fe1bfbd6cfd2914544f350ab2"
   url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Early-Progress-Test-Exception-Form.pdf.aspx?lang=en-US
   format: pdf
   citation: Ohio Department of Education and Workforce, Early Progress Test Form
@@ -1145,6 +1150,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
 - id: oh-aspire-personal-confidentiality-statement-form
+  sha256: "1f4758aa75306572e7a556bd5ab4003d970e37524292ab5293eeecd6059a0d59"
   url: https://dam.assets.ohio.gov/raw/upload/v1710854237/highered.ohio.gov/aspire/required-documents/PCS_form.docx
   format: docx
   citation: Ohio Department of Higher Education (Aspire, until 1 July 2026; the program then moved to the Ohio Department of Education
@@ -1160,6 +1166,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type; lifted only if the owner decides to hold blank forms.'
 - id: oh-aspire-picp-template
+  sha256: "de9fcfb5c40582f38f332836629579834241a07202dec36b77c1799544aed649"
   url: https://education.ohio.gov/getattachment/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources/Program-Improvement-Consultation-Plan.docx.aspx?lang=en-US
   format: docx
   citation: Ohio Department of Education and Workforce, Program Improvement Consultation Plan Template
@@ -1173,6 +1180,7 @@ sources:
   stub: true
   stub_reason: 'Blank template: out by type; lifted only if the owner decides to hold blank forms.'
 - id: oh-hse-consent-forms-page
+  sha256: "c2ca532c8f6380ffd7192d97ae19db05bb9e2b99e8be05e383bfa8af9c5f7602"
   url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/HSE/GED-Consent-Form
   format: html
   citation: Ohio Department of Education and Workforce, Forms (HSE consent and withdrawal forms)
@@ -1201,6 +1209,7 @@ sources:
   why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
   watch_only: true
 - id: watch-oh-ode-aspire
+  sha256: "b9eb376390682ac29b97a3f9db9846cccae9d1d23bd480cebe8c04b87ed19c88"
   url: https://education.ohio.gov/getdoc/b171d0e4-5094-46e6-924e-d2e89df5279e/Aspire.aspx
   format: html
   citation: Ohio's Aspire Program (index)
@@ -1214,6 +1223,7 @@ sources:
   why_relevant: Aspire's home page on the Department's site, linking its student, administrator, funding and accountability pages.
   watch_only: true
 - id: watch-oh-ode-aspire-administrators
+  sha256: "0671251626eeb6215a3e057cf19b1e12c2d298e784165cf507d3c9b3fadb22cd"
   url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information
   format: html
   citation: Aspire Administrator Information (index)
@@ -1228,6 +1238,7 @@ sources:
     network, WIOA resources.'
   watch_only: true
 - id: watch-oh-ode-aspire-guidance
+  sha256: "e3d2e9bcec07630d32a420892780f76639236b4a71798b66e8ba0a182c139889"
   url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Guidance-and-Resources
   format: html
   citation: Aspire Forms and References (index)
@@ -1241,6 +1252,7 @@ sources:
   why_relevant: The index of Aspire policies, guidance, forms and tools; each row is reconciled in left_out.
   watch_only: true
 - id: watch-oh-ode-aspire-accountability
+  sha256: "4874d966bdffea67429559ecd1ff3cb0d1b5a60f9e5ac4a7584a88016852ed69"
   url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/Accountability
   format: html
   citation: Accountability, Advocacy, and Best Practices (index)
@@ -1254,6 +1266,7 @@ sources:
   why_relevant: The index of Aspire accountability documents.
   watch_only: true
 - id: watch-oh-ode-aspire-wioa-resources
+  sha256: "7dfea8a78790e8a2a119306772914260626dbfbe7ff3fb6dc6f3e4cf97226d11"
   url: https://education.ohio.gov/Topics/Testing/Ohio-Options-for-Adult-Diploma/Aspire/Aspire-Administrator-Information/WIOA-Resources
   format: html
   citation: WIOA Resources (index)
@@ -1267,6 +1280,7 @@ sources:
   why_relevant: The index of WIOA and federal resources the Aspire program points to.
   watch_only: true
 - id: watch-oh-oac-3301-41
+  sha256: "ce46094e1b1e706e0532dc8acfbe46d01fcc67ce59bdf017576f926c456b3235"
   url: https://codes.ohio.gov/ohio-administrative-code/chapter-3301-41
   format: html
   citation: Chapter 3301-41 Certificate of High School Equivalence (index)

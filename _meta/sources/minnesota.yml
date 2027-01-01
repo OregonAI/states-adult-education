@@ -401,6 +401,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
     plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-mn-rules-chapter-3500
+  sha256: "9a5e51f9df72e588cb725a344eba89d278b8ac271540cf48509e06646c9758ab"
   url: https://www.revisor.mn.gov/rules/3500/
   format: html
   citation: Minnesota Rules chapter 3500, Public School Requirements (table of parts)
@@ -416,6 +417,7 @@ sources:
     except three (inclusive educational program, experimental and flexible school year programs, definitions for pupil fees), none
     about adult education or equivalency (the starting address, part 3500.3100, is repealed).'
 - id: watch-mn-rules-education-department
+  sha256: "527633da0cc48f0ac8079f849b636deb91440e5ed4e0c09d0eebce5781feb683"
   url: https://www.revisor.mn.gov/rules/agency/129
   format: html
   citation: Minnesota Rules, chapters of the Department of Education (Revisor's agency list)

@@ -396,6 +396,7 @@ sources:
     The performance fund that pays institutions for each GATE student who earns a standard diploma or a high school equivalency
     diploma.
 - id: fl-fac-6a-6-014
+  sha256: "bb9a904bf2c0f6ad4d0c7ec655172744f5bbd17b6ff2fbda9c617e5ee0a4b55f"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31132361&file=6A-6.014.doc
   format: doc
   citation: Rule 6A-6.014, Florida Administrative Code (effective 8/5/2026)
@@ -417,6 +418,7 @@ sources:
   why_relevant: >-
     Adult general education program requirements: the State Board of Education rule for the program that s. 1004.93 creates.
 - id: fl-fac-6a-6-020
+  sha256: "44788dddece3669728a27ea1a651ca8a6422140e6ad17893310c7df23e0c8cd7"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=12483820&file=6A-6.020.doc
   format: doc
   citation: Rule 6A-6.020, Florida Administrative Code (effective 1/23/2013)
@@ -436,6 +438,7 @@ sources:
   recheck: monthly
   why_relevant: High school credits and diplomas for adults.
 - id: fl-fac-6a-6-0200
+  sha256: "dfabc8f7e1ac90d81b118ed85efe2a7b0e91020855704ceffb3791601f612e7b"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30611277&file=6A-6.0200.doc
   format: doc
   citation: Rule 6A-6.0200, Florida Administrative Code (effective 3/26/2026)
@@ -456,6 +459,7 @@ sources:
   recheck: monthly
   why_relevant: The rule for the GATE Program that s. 1004.933 creates.
 - id: fl-fac-6a-6-0201
+  sha256: "2e5f60bd4d540d12a305fe54f19608985189fd75a5714f4ad0905df596ac7b3a"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28859554&file=6A-6.0201.doc
   format: doc
   citation: Rule 6A-6.0201, Florida Administrative Code (effective 10/29/2024)
@@ -479,6 +483,7 @@ sources:
     The high school equivalency diploma rule: the high school equivalency diploma rule adopted under s. 1003.435 (the rule's
     detail page names s. 1003.435 as the law implemented and lists the underage testing form).
 - id: fl-fac-6a-6-0202
+  sha256: "1aa68f8639075ae4a679cb76fdfc3a70f1291367e8488f0105377d204230f7ee"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=13841529&file=6A-6.0202.doc
   format: doc
   citation: Rule 6A-6.0202, Florida Administrative Code (effective 12/3/2013)
@@ -498,6 +503,7 @@ sources:
   recheck: monthly
   why_relevant: Diplomas awarded to honorably discharged veterans (an adult diploma rule).
 - id: fl-fac-6a-6-0203
+  sha256: "dc7f8977e7bb35fd72a358a0a7739a99a85a3a4abdd815c1f02cc8f2a6e1c564"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28859651&file=6A-6.0203.doc
   format: doc
   citation: Rule 6A-6.0203, Florida Administrative Code (effective 10/29/2024)
@@ -519,6 +525,7 @@ sources:
   recheck: monthly
   why_relevant: Diplomas awarded to eligible adults who were confined to two state schools (an adult diploma rule).
 - id: fl-fac-6a-6-0571
+  sha256: "cee84e66cc5012c108148bd9365213d3a34c4d3b89a363ba73183e09ec682e17"
   url: https://flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954269&file=6A-6.0571.doc
   format: doc
   citation: Rule 6A-6.0571, Florida Administrative Code (effective 6/17/2026)
@@ -540,6 +547,7 @@ sources:
     The rule that adopts the adult general education standards and benchmarks (shared with career and technical education, corpus
     1).
 - id: fl-form-fged-01
+  sha256: "150dee2b5bd4dc2dd05f73682cdd4c480dd82db8a915b0ec07c0fbe915f87ab2"
   url: https://flrules.org/gateway/reference.asp?No=Ref-17062
   format: html
   citation: Form FGED-01, Florida GED Testing Program Underage Testing Form (incorporated by Rule 6A-6.0201)
@@ -574,6 +582,7 @@ sources:
     An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
     II nodes (15) held as 11 documents.
 - id: watch-fl-fs-title-xlviii
+  sha256: "63149b8223fd8a207779abee51201d3eb2260fe31d3878ddeac280917f106f2e"
   url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Index&Title_Request=XLVIII
   format: html
   citation: Florida Statutes Title XLVIII (Early Learning-20 Education Code)
@@ -588,6 +597,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fs-1004-part-iv
+  sha256: "0abf650d4b55417e21a7bbfeff5f45dbee7fa9fff01edede15d689a7d86fe420"
   url: >-
     https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1004/1004PARTIVContentsIndex.html
   format: html
@@ -604,6 +614,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fs-1003-part-iv
+  sha256: "e05f0c71782db6ec621d5ec0a25e184930a895c44a81b670b17df4acc8bb1e42"
   url: >-
     https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1003/1003PARTIVContentsIndex.html
   format: html
@@ -620,6 +631,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fs-1011-part-iii
+  sha256: "a4e1552b1f45c441e16ebf182eb4cd3e318ee79dc4a0ebd005f3dc4b54a9c3ab"
   url: >-
     https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1011/1011PARTIIIContentsIndex.html
   format: html
@@ -636,6 +648,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fs-1009-part-ii
+  sha256: "9e86044cf28d71b130d334935d260cfe6b8a5892f4d75ad420b5ba41a5b6e43e"
   url: >-
     https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=1000-1099/1009/1009PARTIIContentsIndex.html
   format: html
@@ -652,6 +665,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fs-944-index
+  sha256: "f04bb678cdabc951dbe9350d9111f149a7c8ab69812544b55e205ad0bf93f2d4"
   url: >-
     https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0944/0944ContentsIndex.html&StatuteYear=2026&Title=%2D%3E2026%2D%3EChapter%20944
   format: html
@@ -668,6 +682,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fac-6a-6
+  sha256: "f28c39dbdd92b6cc8e5388e88a482e4c60a4b09abea60a83cdbec39fd2eda24d"
   url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6
   format: html
   citation: Florida Administrative Code chapter 6A-6
@@ -683,6 +698,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-fl-fac-6a-division
+  sha256: "9e9482d3cd88f3aa45e32a9bb2b793f1023849064c4fb2f17aaa148e2c6b3e54"
   url: https://www.flrules.org/gateway/organization.asp?divid=195
   format: html
   citation: Florida Administrative Code Division 6A (State Board of Education)

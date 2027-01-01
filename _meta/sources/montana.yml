@@ -491,6 +491,7 @@ sources:
   stub_reason: The address the OPI page prints for the rule answered HTTP 200 with 894 bytes, a page titled "Montana SOS" that holds no rule text (a script shell). Lift - the Secretary of State prints a text or PDF address for the rule, or the owner supplies one. The rule text the OPI handbook prints inside itself (ARM 10.66.111 to 10.66.114) is held in mt-opi-hse-handbook-2026-27.
   why_relevant: The administrative rules on HSE candidate qualifications, the 17 and 18 year old exceptions, the age waiver and testing requirements.
 - id: mt-opi-hiset-vs-options
+  sha256: "3967a81f03a36119ef81eea3272ca260891f885be8d53f9aa48f19331ee9c21d"
   url: https://opifiles.mt.gov/Portals/182/Page%20Files/Career%20&%20Technical%20Education/Docs/HiSET%20and%20GED/HiSET%20vs%20HiSET%20Options.pdf
   format: pdf
   citation: Montana Office of Public Instruction, HiSET Exam vs. HiSET Options
@@ -519,6 +520,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (17) held as 11 documents.'
 - id: watch-mt-mca-20-7-7
+  sha256: "f38caacbcf4ab7918763bcebd78e8cf3587f1796c674908f07ee8e438857f1f0"
   url: https://archive.legmt.gov/bills/MCA/title_0200/chapter_0070/part_0070/sections_index.html
   format: html
   citation: Montana Code Annotated, Title 20, chapter 7, part 7 (Adult Education), table of contents

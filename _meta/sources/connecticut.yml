@@ -870,6 +870,7 @@ sources:
   why_relevant: The manual for cooperating eligible entities, the organizations that provide adult education under a district's
     grant.
 - id: ct-csde-policy-forum-2019-09
+  sha256: "a48b1753e07ead345ea509c4e290aff3b7b18c9070845efcd0ffbb0c5a431c37"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2019-20/september2019policyforumpdf-final.pdf?rev=c1098f549a224a758f8191598225a919&hash=97A459EF1C2413853FBDCD3C76C4ADC3
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, September 20, 2019
@@ -886,6 +887,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 32 and 34); the shared reader refuses it rather than leave
     the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2020-01
+  sha256: "8f34710f28e9fced440fbc42a928490b99c64c4f995e13870c0dde8db78b12ec"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2019-20/january_2020_policyforum-final.pdf?rev=fbf2837916a84b389289b785f7f79ad5&hash=4C9D1D3FC76D0745E055A31E7FC99B4B
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, January 6, 2020
@@ -902,6 +904,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 37); the shared reader refuses it rather than leave the pages
     out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2020-06
+  sha256: "a82ba81da2460bb1017ac72987cec9f62df604fa521747149f797bb48e3bb9cc"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2019-20/june-2020_policyforum.pdf?rev=e85691ff06c249f188f5577e2e6452a6&hash=DA3537919B7FC57DEFF19DC0173E81EE
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, June 12, 2020
@@ -918,6 +921,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 28 and 31); the shared reader refuses it rather than leave
     the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2018-09
+  sha256: "006a6bbc83248825c7ea3a1288effe6f2ef4719ee9ee81b26293c1f9b4a7fef0"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2018-19/september_2018_policyforum-final.pdf?rev=e841c36d9ae6448d84d14dc5e04ca583&hash=0423EC6FF2C8D2EFAE3B737DB4B330E9
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, September 21, 2018
@@ -934,6 +938,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 15 and 16); the shared reader refuses it rather than leave
     the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2019-01
+  sha256: "ac4e8f4e5feda72e65c49edc37de4da22cedc4067d11d27d44638fc48561ad94"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2018-19/january_2019_policyforum-final.pdf?rev=a7baac56f2014a7aa6b969b305293d03&hash=A44883F8810810E430E69E5F4063AD6B
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, January 11, 2019
@@ -950,6 +955,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 22); the shared reader refuses it rather than leave the pages
     out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2019-06
+  sha256: "956634f3e8ab4ebb308f3bb37e980ca608e2c5f67291ada7bc7a5091354ae1a3"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2018-19/final_june_2019_policyforum.pdf?rev=86e56ef239324c3fa185630b0b649a2b&hash=F32A4ACD9B4D27516601F3531E333081
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, June 7, 2019
@@ -966,6 +972,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 26, 31, 32 and 33); the shared reader refuses it rather than
     leave the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2017-09
+  sha256: "b75b130c32ed8bab126146e6fba38aa78449efdff548661c21a3c1975a9c3b90"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2017-18/september_2017_policyforum-final.pdf?rev=546da4d858774f50bbf1d310adec94c5&hash=70F905DC49E177DAF844DB24D470E87A
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, September 22, 2017
@@ -982,6 +989,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 11 and 12); the shared reader refuses it rather than leave
     the pages out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-policy-forum-2018-01
+  sha256: "6651716932807b6ea09017568389fffdaa2d015a80a704b3be70606f4640fab2"
   url: https://portal.ct.gov/-/media/sde/adult-ed/statewide-policy-forums/2017-18/january_2018_policyforum-final.pdf?rev=aee91600dcc942d5b0a3ab9087ca9f67&hash=F17E33AE5CA334DB5CD8D727605C169E
   format: pdf
   citation: Connecticut State Department of Education, Adult Education Policy Forum, January 12, 2018
@@ -998,6 +1006,7 @@ sources:
   stub_reason: 'The PDF has pages with no text layer (a scan: pages 17); the shared reader refuses it rather than leave the pages
     out; lifted by OCR the owner approves, or a text copy from the Department.'
 - id: ct-csde-statutory-attestation-form
+  sha256: "b5dae6eaf74079f346a3e57cfe934b867caa9c0787103f22a573d347ce4e1442"
   url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/statutory-attestation-form.docx
   format: docx
   citation: Connecticut State Department of Education, Adult Education Statutory Attestation
@@ -1012,6 +1021,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
 - id: ct-csde-pqcr-checklist
+  sha256: "07dbeb26ca7874d766580702ba56e637936e326bbcc9fc9ecc7c1f235b14ab9b"
   url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/adult_education_pqcr_checklist.docx
   format: docx
   citation: Connecticut State Department of Education, PQCR Checklist
@@ -1026,6 +1036,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
 - id: ct-csde-pqcr-teacher-certification-form
+  sha256: "2d43ab9c6b2db6927a27f82185f801e1529d80dab7c94f774401841e768941a7"
   url: https://portal.ct.gov/-/media/sde/adult-ed/policies-and-procedures/pqcr-documents/pqcr-teacher-certification-form.xlsx
   format: xlsx
   citation: Connecticut State Department of Education, PQCR Teacher Certification Form
@@ -1041,6 +1052,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
 - id: ct-csde-ged-transcript-request-form
+  sha256: "22fd0efea17d4057d96a7ae6f46549e9acb689852ee2d3c261d41a87aaed6e39"
   url: https://portal.ct.gov/-/media/sde/adult-ed/ged/gedtranscriptrequest.pdf
   format: pdf
   citation: Connecticut State Department of Education, GED Transcript Request Form
@@ -1055,6 +1067,7 @@ sources:
   stub: true
   stub_reason: 'Blank form: out by type (docs/spec.md, Scope); not fetched; lifted only if the owner decides to hold blank forms.'
 - id: ct-cgs-10-5
+  sha256: "ad6780c3e1169516ec2376ef34342e32eedd0c896522bb6cffb1beddbdf0b159"
   url: https://www.cga.ct.gov/current/pub/chap_163.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-5
@@ -1074,6 +1087,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-67
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-67
@@ -1090,6 +1104,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-69
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-69
@@ -1107,6 +1122,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-70
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-70
@@ -1123,6 +1139,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-71
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-71
@@ -1140,6 +1157,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-71a
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-71a
@@ -1158,6 +1176,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-73a
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-73a
@@ -1176,6 +1195,7 @@ sources:
     no reviewed chain supplement for www.cga.ct.gov (docs/research/connecticut-adult-education-and-sources.md); lifted by a reviewed
     chain supplement at _meta/tls-chain/www.cga.ct.gov.pem (ADR-0012), then a new pass.
 - id: ct-cgs-10-73b
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
   format: html
   citation: Conn. Gen. Stat. Sec. 10-73b
@@ -1206,6 +1226,7 @@ sources:
   why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
   watch_only: true
 - id: watch-ct-csde-adult-education
+  sha256: "0af21ddc72ea0c73c4e831a59830a74dc383045a8a8d59864c1b4b270ff3db91"
   url: https://portal.ct.gov/sde/services/adult-education
   format: html
   citation: Connecticut State Department of Education, Adult Education (index)
@@ -1219,6 +1240,7 @@ sources:
   why_relevant: 'The Department''s adult education page: its seven topic pages and the filtered topic list.'
   watch_only: true
 - id: watch-ct-csde-operational-memos
+  sha256: "ab36798b6ad890c4d7fdbd44a80f0fe9e01fd494c08970e161b3c8cd7bec0ae2"
   url: https://portal.ct.gov/sde/adult-ed/policies-and-procedures/adult-education-operational-memos
   format: html
   citation: Adult Education Operational Memos (index)
@@ -1232,6 +1254,7 @@ sources:
   why_relevant: 'The list of operational memos by year: 17 held (2015-16 to 2020-21).'
   watch_only: true
 - id: watch-ct-csde-policy-forums
+  sha256: "bbb29e69dcb87a46686fad653ee1f8ece53227ef41b4355add3f91150089f836"
   url: https://portal.ct.gov/sde/adult-ed/policies-and-procedures/adult-education-state-policy-forums
   format: html
   citation: Adult Education State Policy Forums (index)
@@ -1245,6 +1268,7 @@ sources:
   why_relevant: 'The list of statewide policy forum documents by year: 1 held, 8 stubs (scans).'
   watch_only: true
 - id: watch-ct-csde-program-profiles
+  sha256: "5eeb522e8f4bd0b59e6f9d546fe55a35049602bf5b4e813ff4ba3cedb0de5d46"
   url: https://portal.ct.gov/sde/adult-ed/program-profiles-2024-25
   format: html
   citation: Program Profiles 2024-25 (index)

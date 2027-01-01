@@ -188,6 +188,7 @@ sources:
   recheck: quarterly
   why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. Alaska's is a Combined State Plan.
 - id: ak-aae-home
+  sha256: "de71c46a2171673c445a5706be9eed7b6888bf0dd97e5e986c6b6d05e6233bab"
   url: https://jobs.alaska.gov/aae/
   format: html
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education (home page)'
@@ -210,6 +211,7 @@ sources:
   recheck: quarterly
   why_relevant: 'The program''s landing page: the regional, IELCE and correctional facility programs and links to student, teacher and grant pages.'
 - id: ak-aae-ged
+  sha256: "bb29ed09a6830686b039875535113389fdcca90a8f295e7cdc41d57b067d52e1"
   url: https://jobs.alaska.gov/aae/ged.htm
   format: html
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: General Education Development (GED) Testing'
@@ -231,6 +233,7 @@ sources:
   recheck: quarterly
   why_relevant: The program's high school equivalency (GED) testing page, printed on the landing page.
 - id: ak-aae-ged-transcript-request
+  sha256: "859512f28519c0bd2498d4ea8b27a2fe6c962ec0860a4dd869208e802214cf9d"
   url: https://jobs.alaska.gov/aae/GED_transcript_request.html
   format: html
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: High School Equivalency Diploma and Transcript Request'
@@ -252,6 +255,7 @@ sources:
   recheck: quarterly
   why_relevant: How a graduate requests a high school equivalency diploma or transcript, printed on the landing page.
 - id: ak-aae-teacher-resources
+  sha256: "8616ed330bd14a998a5e4361bfd9dafe069aaf187b55abdfc2413f986a95c5ae"
   url: https://jobs.alaska.gov/aae/teacher_resources.htm
   format: html
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Teacher Resources'
@@ -274,6 +278,7 @@ sources:
   recheck: quarterly
   why_relevant: The program's page of teacher resources, printed on the landing page.
 - id: ak-aae-grant-resources
+  sha256: "a548e9313d9283610687ec6ba3686fa78900ca0bfb98e13879dcdf12008c8da4"
   url: https://jobs.alaska.gov/aae/grant_resources.htm
   format: html
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Grant Resources'
@@ -318,6 +323,7 @@ sources:
   recheck: quarterly
   why_relevant: The program's professional development page, which the starting list says holds the assessment guidelines.
 - id: ak-aae-policies
+  sha256: "d9e68c7dc6a44950b383ff0cfe12f7b8ddf4f8526768b89f5d018b1305e1c21f"
   url: https://www.jobs.alaska.gov/aae/documents/AK_Adult_Ed_Policies.pdf
   format: pdf
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education Policies'
@@ -364,6 +370,7 @@ sources:
   recheck: quarterly
   why_relevant: The program's intake policies (an address of the starting list; no fetched page printed it).
 - id: ak-aae-approved-distance-curriculum
+  sha256: "d135920c4f6a7dd033daddb6ca62d33e5b1b2561247db1a1df4da3895029c316"
   url: https://www.jobs.alaska.gov/aae/documents/Approved_Distance_Education_Curriculum.pdf
   format: pdf
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Approved Distance Education Curriculum'
@@ -386,6 +393,7 @@ sources:
   recheck: quarterly
   why_relevant: The list of distance education curricula the program approves (an address of the starting list; no fetched page printed it).
 - id: ak-aae-distance-learning-contract
+  sha256: "edf98ea712571867c905401bac316cac84caa1ce10a0a95e51373f54b148782a"
   url: https://www.jobs.alaska.gov/aae/documents/Distance_Learning_Student_Contract.pdf
   format: pdf
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Distance Learning Student Contract'
@@ -408,6 +416,7 @@ sources:
   why_relevant: The contract a distance learning student signs (an address of the starting list; no fetched page printed it). It is also a blank
     form, out by type.
 - id: ak-aae-content-standards
+  sha256: "f087943e69ae16fe049c0f16d75f5230c4e9172ad899c2d689c7f03bec7c83cf"
   url: https://jobs.alaska.gov/aae/documents/AlaskaAdultEdContentStds-508.pdf
   format: pdf
   citation: 'Alaska Department of Labor and Workforce Development, Alaska Adult Education: Alaska Adult Education Content Standards'

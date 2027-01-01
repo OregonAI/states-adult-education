@@ -371,6 +371,7 @@ sources:
   why_relevant: The Board's policy on the colleges' delivery of programs and services to residents of correctional facilities (adopted
     December 10, 2003), listed under Academic on its Policies page.
 - id: watch-la-lctcs-policies
+  sha256: "f86a43e3be66da7db19f314d31635b9c25b547787bbcdb5d825edc8f29086858"
   url: https://www.lctcs.edu/policies
   format: html
   citation: Louisiana Community and Technical College System, Policies page

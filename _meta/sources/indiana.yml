@@ -690,6 +690,7 @@ sources:
     The request for application of DWD's Adult Education 2024 Grant Competition for IELCE (issued January 19, 2024, as the
     Grants & Forms page lists it).
 - id: in-dwd-policy-2014-04
+  sha256: "6f5cef741637d7ae36a0754a6e094797b479d6f743db020714e0a7fe7db03de7"
   url: https://www.in.gov/dA/5c4d15fb10/2014-04-P_Adult_Edu_Monitoring_Improvement.pdf?language_id=1
   format: pdf
   citation: DWD Policy 2014-04
@@ -708,6 +709,7 @@ sources:
     The numbered policy on monitoring and improvement of adult education programs, linked from the program policy page. Kept
     as a stub so the corpus lists it.
 - id: in-ae-quick-start-to-weis
+  sha256: "c8ede15713c14b8fc1251ab2e2258e4c93b85725e6d082344e369bb7277b7112"
   url: https://www.in.gov/dA/062f12655d/Quick_Start_to_WEIs.pdf?language_id=1
   format: pdf
   citation: DWD, Quick Start Guide to Workforce Education Initiatives
@@ -742,6 +744,7 @@ sources:
   - governance
   why_relevant: A link on the program policy page whose target does not exist. Kept as a stub so the corpus lists it.
 - id: in-iac-511-11
+  sha256: "f91bd4e755d1cdd991a3c6c49cafcb41ce95c73c936848728f71d2abb611c17b"
   url: https://iar.iga.in.gov/code/2026/511/11
   format: html
   citation: 511 IAC 11 (Indiana Administrative Code; article named in the research notes, not read)
@@ -764,6 +767,7 @@ sources:
     The one address the research notes name for Indiana's administrative rules on adult education. Kept as a stub so the corpus
     lists it.
 - id: in-py25-abe-continuation-application
+  sha256: "7a3572d4810b8fcba3c8ba4822df5de8cc7fc5458a0a0e4ed440ac111979bdbe"
   url: https://www.in.gov/dA/a8b98f84d0/PROVIDER-NAME_IN-Grant-Cont-App-PY25_ABE.docx?language_id=1
   format: docx
   citation: DWD, Adult Education 2025 Grant Continuation Application, ABE (blank application)
@@ -781,6 +785,7 @@ sources:
   - providers
   why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
 - id: in-py25-idoc-continuation-application
+  sha256: "dee629ba7406a416d6955b4d04bff00d8b6ff89cfc2b4003a8d18f64f5f14ff8"
   url: https://www.in.gov/dA/5e053b3e02/IDOC-IN-Grant-Cont.-App-PY25.docx?language_id=1
   format: docx
   citation: DWD, Adult Education 2025 Grant Continuation Application, IDOC (blank application)
@@ -798,6 +803,7 @@ sources:
   - providers
   why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
 - id: in-py25-ielce-continuation-application
+  sha256: "681ebc8b93283852c615b70a215690e71303ab0a00c89b2f9026eb96a60dc4b0"
   url: https://www.in.gov/dA/dc91a5ac74/PROVIDER-NAME_IN-Grant-Cont-App-PY25_IELCE.docx?language_id=1
   format: docx
   citation: DWD, Adult Education 2025 Grant Continuation Application, IELCE (blank application)
@@ -832,6 +838,7 @@ sources:
     An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
     II nodes (15) held as 11 documents.
 - id: watch-in-adult-ed
+  sha256: "4fe8bb28827dd4dbee1588f4edcefd4bf7ecd7ef8bd3d62c0376c369d2d4e675"
   url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed
   format: html
   citation: Indiana Adult Education (DWD)
@@ -845,6 +852,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-in-amplifyae
+  sha256: "8c25a7434e40a9e3f9f018e9bd95e960688e5935f893f1667212d376ecaa4277"
   url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae
   format: html
   citation: Amplify Adult Education (AE)
@@ -858,6 +866,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-in-ae-program-management
+  sha256: "fa3c5009a9271d4d3fd11b37dd72ddcfeed7e64d8abfe47782b963c254fe5301"
   url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/program-management
   format: html
   citation: Program Management (Amplify AE)
@@ -871,6 +880,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-in-ae-policy-and-guidance
+  sha256: "4113b2b25a85004c9bb8a47521f0ea480aa3e25a9a169249bb45e35a2444805c"
   url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/program-policy-and-guidance/
   format: html
   citation: Program Policy and Guidance (Amplify AE)
@@ -884,6 +894,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-in-ae-grants-and-forms
+  sha256: "4cc8bbf912c6c1ea0fe0cd7bc607aa845010146f00c5129490ca38a27095e864"
   url: https://www.in.gov/dwd/career-training-adult-ed/adult-ed/amplifyae/grants-and-forms
   format: html
   citation: Grants & Forms (Amplify AE)
@@ -897,6 +908,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-in-dwd-active-policies
+  sha256: "6006560d53a1c4aa54b5c29fe04b81b370c5a45195171375f8a0d93b6f637aef"
   url: https://www.in.gov/dwd/compliance-policy/policy/active
   format: html
   citation: DWD Active Policies
@@ -910,6 +922,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-in-dwd-rules-laws
+  sha256: "65bdb4c93e5ecc67ab6b46185866b9623935807de82d87d47d77be78c979bd16"
   url: https://www.in.gov/dwd/about-dwd/rules-laws
   format: html
   citation: DWD Rules and Laws

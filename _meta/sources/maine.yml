@@ -270,6 +270,7 @@ sources:
   why_relevant: The rule that sets general adult education program requirements, including the requirements and waivers for students under age
     17 who have withdrawn from school.
 - id: me-doe-rule-222
+  sha256: "2e7bab3d20066922460f166e6b2cfd4790a6f7f529e94f6c293919f8a6d8fd04"
   url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c222.doc
   format: doc
   citation: 05-071 C.M.R. ch. 222
@@ -397,6 +398,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
     nodes (17) held as 11 documents.'
 - id: watch-me-ae-landing
+  sha256: "f0991bd6294e29120df789422e6128b962e424c5c58019ef89d73c4afc6eb861"
   url: https://www.maine.gov/doe/learning/adulted
   format: html
   citation: 'Maine Department of Education, web page: Adult Education'
@@ -411,6 +413,7 @@ sources:
   why_relevant: The index of the Department's adult education section (its menu lists the section's pages). A new or changed link here is a new
     or changed instrument.
 - id: watch-me-doe-rules-index
+  sha256: "6b9a49d7a16ef41e1202612abcad91e9c15941f0664748114584d5b79e54c259"
   url: https://www.maine.gov/sos/rulemaking/agency-rules/department-education-and-state-board-education-rules
   format: html
   citation: Maine Secretary of State, Department of Education and State Board of Education rules
@@ -440,6 +443,7 @@ sources:
   why_relevant: 'The Legislature''s section list of the adult education chapter (with its PDF and Word links): a new or repealed section shows
     here.'
 - id: watch-me-title-20a-contents
+  sha256: "9c9d66829b69ff12c27423de7064a0000328ec7e5c20ae0cdb2f42cd49ba0614"
   url: http://www.mainelegislature.org/legis/statutes/20-A/title20-Ach0sec0.html
   format: html
   citation: Title 20-A, Education, contents

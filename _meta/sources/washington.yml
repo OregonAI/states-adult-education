@@ -765,6 +765,7 @@ sources:
     names as shaping Washington's adult basic education. It is a separate file from the plan nodes on the DOL portal and covers
     the same Title II ground.
 - id: wa-ccr-standards-adult-education
+  sha256: "0a8332c0773e0d6062168cdd3876ade70eeeae6b599d3e1515ae0c02fdf50db0"
   url: >-
     https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/ccr-standards-adult-ed.pdf
   format: pdf
@@ -787,6 +788,7 @@ sources:
     The standards the state adopted in 2014 for adult basic education; linked from the handbook as a program requirement.
     Kept as a stub so the corpus lists it.
 - id: wa-elp-standards-adult-education
+  sha256: "91da48af091ee9aec35f8caca2b3f2847a98f33149101c06da2675723975b1a7"
   url: >-
     https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/elp-standards-adult-ed.pdf
   format: pdf
@@ -809,6 +811,7 @@ sources:
     The English language proficiency standards the handbook lists as a program requirement. Kept as a stub so the corpus lists
     it.
 - id: wa-minimum-components
+  sha256: "5942a4cabd40ff9128ec1c4c72d3c00ac33ca821fd0b94bf8b5d2659ab747fa5"
   url: >-
     https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/master_wa_state_minimum_components.pdf
   format: pdf
@@ -830,6 +833,7 @@ sources:
     The minimum components of adult basic education services that the handbook lists as a program requirement. Kept as a stub
     so the corpus lists it.
 - id: wa-form-approval-to-test
+  sha256: "a23cf5072f4ea38e7fb07c05312bc027ac1f6c32b076877a83a1594e769d5f52"
   url: >-
     https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/ged-form-approval-to-test.pdf
   format: pdf
@@ -849,6 +853,7 @@ sources:
   - learner-eligibility
   why_relevant: Linked from an official page and in scope by subject, kept as a stub so the corpus lists it.
 - id: wa-form-notarized-statement-home-school
+  sha256: "a76c7db2e1792681bd42c21ecdd26293f07d437faca4af845d6b7a57330735f3"
   url: >-
     https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/basic-education-for-adults/ged-form-notarized-statement-for-home-schoolers.pdf
   format: pdf
@@ -884,6 +889,7 @@ sources:
     An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
     II nodes (15) held as 11 documents.
 - id: watch-wa-sbctc-beda
+  sha256: "21668ecf933acc6ff561978216f0539598185c55741dd4625a264f8672b83e46"
   url: https://www.sbctc.edu/colleges-staff/programs-services/basic-education-for-adults/default.aspx
   format: html
   citation: SBCTC Basic Education for Adults page
@@ -896,6 +902,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-sbctc-policy-manual
+  sha256: "cb3d7479ac7e321f9b167206926bf467ec710fb809eddaed429eb7169d716644"
   url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/default.aspx
   format: html
   citation: SBCTC Policy Manual table of contents
@@ -908,6 +915,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-rcw-title-28a
+  sha256: "134ed223b03abb25bab84c9a77df3642c0c08c985099d4dcc1b6bfd3edf6c52b"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28A
   format: html
   citation: RCW Title 28A
@@ -920,6 +928,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-rcw-title-28b
+  sha256: "b7f00f230dad3ab564a7e18432749cfcd8b0d2a45599aebc11f361a69e9ee4e5"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28B
   format: html
   citation: RCW Title 28B
@@ -932,6 +941,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-rcw-title-28c
+  sha256: "e342040cebcc764df966d907a7135afaae7d850a58ead8f152b416612d40fe9d"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28C
   format: html
   citation: RCW Title 28C
@@ -944,6 +954,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-rcw-title-72
+  sha256: "adc8ee287ff13dcd8a91206e04e805457cd614a7b5b032279c14aaf8f78b029f"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=72
   format: html
   citation: RCW Title 72
@@ -956,6 +967,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-wac-title-131
+  sha256: "a920018512ef21d2123b56dddf12643bc2bd83b0b246736dc20bce90d96e8f16"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=131
   format: html
   citation: WAC Title 131
@@ -969,6 +981,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-wac-title-180
+  sha256: "26e3ca4bc622234ffca7923f69d9770f8dcdaf76c6efb710460c79d5ab7b5445"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=180
   format: html
   citation: WAC Title 180
@@ -981,6 +994,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-wac-title-392
+  sha256: "28a8b37bec143ba01b02e9ef0309eff20a6a2fa32981890f42499c8df2460722"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=392
   format: html
   citation: WAC Title 392
@@ -993,6 +1007,7 @@ sources:
   tags: *id001
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-wa-wac-title-137
+  sha256: "bdb8f95f2bad85190222e0d9bcfe8966c3e3a1ac162bea3567cbf1f1ba997cb7"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=137
   format: html
   citation: WAC Title 137

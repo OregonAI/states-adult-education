@@ -757,6 +757,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-adult-basic-skills
+  sha256: "07933a85f451067533157e16c7ad4d5cd91e242d2a6e5df3e44f644755fd5218"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/adult-basic-skills.aspx
   format: html
   citation: HECC, Adult Basic Skills page
@@ -771,6 +772,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-abs-resources
+  sha256: "af2b729d8b78b3bf05306282130f1d32eb42be19f561ab52cb751ba70756effe"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/abs-resources.aspx
   format: html
   citation: HECC, ABS Resources page
@@ -785,6 +787,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-hs-equivalency
+  sha256: "d9411b30f3aa4719f0ef8a12af69eb53f9c09943e68dcf5160f681ce67606f6d"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/hs-equivalency.aspx
   format: html
   citation: HECC, Oregon High School Equivalency page
@@ -799,6 +802,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-ahsd-resources
+  sha256: "1ff9453760b1df6a38f17fdebe743b32586cdd0671889c400ee5fc4cfe9ea891"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/ahsd-resources.aspx
   format: html
   citation: HECC, AHSD Resources page
@@ -813,6 +817,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-ged-option-program
+  sha256: "171d9b153930b69811b7b8c9a38a11b930441b3a09a0adf50d4a7cc7df944d91"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Pages/GED-option-program.aspx
   format: html
   citation: HECC, GED Option Program page
@@ -827,6 +832,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-abs-professional-development
+  sha256: "35f5d367cc379e43607303b71c07050ff4bc2a7206112991da54d6ec0e8438f7"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/abs-professional-development.aspx
   format: html
   citation: HECC, ABS Professional Development page
@@ -841,6 +847,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-grants-contracts
+  sha256: "bf5647f4dd77eab45004394790d44bd0b300253c22716708e56dc7b418f59712"
   url: https://www.oregon.gov/highered/about/pages/grants-contracts.aspx
   format: html
   citation: HECC, Grant and Contract Opportunities page
@@ -855,6 +862,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-hecc-rules-statutes
+  sha256: "e474782c58c0350dada570e003dae72c8a10aaa548bf53c690d46783577cadb4"
   url: https://www.oregon.gov/highered/about/Pages/rules-statutes.aspx
   format: html
   citation: HECC, Rules and Statutes page
@@ -869,6 +877,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-ode-ged
+  sha256: "e7b6f45f6c9f7528b321ca48dfb3278d783202e40d65640196af97e1d8e487b9"
   url: https://www.oregon.gov/ode/learning-options/GED/Pages/default.aspx
   format: html
   citation: ODE, Oregon General Equivalency Diploma (GED) page
@@ -883,6 +892,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-ode-ged-statutes-rules
+  sha256: "3548915eb30aea77604ac5007eac063809041c9588d11acf741eb8344d51081f"
   url: https://www.oregon.gov/ode/learning-options/GED/Pages/Relevant-Statutes-and-Rules.aspx
   format: html
   citation: ODE, GED Relevant Statutes and Rules page
@@ -897,6 +907,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: watch-or-oard-589-div-7
+  sha256: "32358219d765117a5791035662e10b22c68c32c94718b05ea0eabbd7ce926243"
   url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2686
   format: html
   citation: OAR chapter 589, division 7 listing
@@ -911,6 +922,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It is not
     a document.'
 - id: or-nrs-federal-reporting-tables-2026-05
+  sha256: "fd49d72489d3386fea9a6aa899787c0e351361ddb4aaed5a72ecc91141f0afa1"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/adult-basic-skills/NRS-Federal-Reporting-Tables-May-2026-508.pdf
   format: pdf
   citation: NRS Federal Reporting Tables, May 2026 (repost)
@@ -929,6 +941,7 @@ sources:
     no state text; federal text belongs to federal-reference. Lift: the owner decides to hold reposted federal tables, or
     the state posts a filled state table.'
 - id: or-abs-pd-handbook
+  sha256: "79e6b93acee5901afdcfdfe71ec2c27c7fa3d9b6bc8211d616b7e5395664dec3"
   url: https://docs.google.com/document/d/16pl1QwwPb-lN3gvIbvpiXh38cY83sYMECR88I6-oYWI/edit?usp=sharing
   format: html
   citation: Oregon ABS Professional Development Handbook
@@ -945,6 +958,7 @@ sources:
     fetcher is not pointed at it. Lift: HECC posts the handbook as a file on oregon.gov, or the owner approves the Google
     Docs host for this source.'
 - id: or-rfa-26-011-attachment-a
+  sha256: "2ed41abee46cd05def0620f8d67274cb643a5c982bed33c4f4aa1e449fb20d0e"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/26-011%20ATTACHMENT%20A%20WIOA%20II%20ABS%202027-2032%20Comprehensive%20Application.docx
   format: docx
   citation: RFA 26-011, Attachment A, application form
@@ -961,6 +975,7 @@ sources:
   stub_reason: 'Named on the page as a blank application form the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
     Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-011-attachment-e
+  sha256: "e3b01ccc2222be12f4062e45f2a7425e2fd3635c99963f65c52abd990daad1e6"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/26-011%20ATTACHMENT%20E%20WIOA%20II%20ABS%202027-2032%20Comprehensive%20Uniform%20Grant%20Budget%20Template.xlsx
   format: xlsx
   citation: RFA 26-011, Attachment E, uniform grant budget template
@@ -977,6 +992,7 @@ sources:
   stub_reason: 'Named on the page as a blank budget template the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
     Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-011-attachment-f
+  sha256: "167282d21be8e5379e012ca9b907e239f60dc8b86f1613f907e7e55cdc3eaf11"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-011-RFA%20WIOA%20ABS%20Comprehensive/ATTACHMENT%20F%20Application%20Certification%20Sheet.pdf
   format: pdf
   citation: RFA 26-011, Attachment F, application certification sheet
@@ -993,6 +1009,7 @@ sources:
   stub_reason: 'Named on the page as a blank certification sheet the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents
     (G8). Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-094-attachment-a
+  sha256: "9ee930e6d9756433436328f7c4ac014801a34331ad4b95c2ba9d1407356d0c45"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/26-094%20ATTACHMENT%20A%20WIOA%20II%20ABS%202027-2032%20Corrections%20Application.docx
   format: docx
   citation: RFA 26-094, Attachment A, application form
@@ -1010,6 +1027,7 @@ sources:
   stub_reason: 'Named on the page as a blank application form the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
     Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-094-attachment-e
+  sha256: "7afe5b19b2ba6704ac7014020dd11803c198c73361743d52044bc29618aea54c"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/26-094%20ATTACHMENT%20E%20WIOA%20II%20ABS%202027-2032%20Corrections%20Uniform%20Grant%20Budget%20Template.xlsx
   format: xlsx
   citation: RFA 26-094, Attachment E, uniform grant budget template
@@ -1027,6 +1045,7 @@ sources:
   stub_reason: 'Named on the page as a blank budget template the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
     Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-094-attachment-f
+  sha256: "167282d21be8e5379e012ca9b907e239f60dc8b86f1613f907e7e55cdc3eaf11"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-094-RFA%20WIOA%20Title%20II%20Corrections/ATTACHMENT%20F%20Application%20Certification%20Sheet.pdf
   format: pdf
   citation: RFA 26-094, Attachment F, application certification sheet
@@ -1044,6 +1063,7 @@ sources:
   stub_reason: 'Named on the page as a blank certification sheet the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents
     (G8). Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-095-attachment-a
+  sha256: "d1b1554c2f0d8f77a94b6046ef43c76dffc0590a095a809177bd75c49e420d35"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/26-095%20ATTACHMENT%20A%20WIOA%20II%20ABS%202027-2032%20IELCE%20Application.docx
   format: docx
   citation: RFA 26-095, Attachment A, application form
@@ -1061,6 +1081,7 @@ sources:
   stub_reason: 'Named on the page as a blank application form the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
     Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-095-attachment-e
+  sha256: "da0d23e7689fea2464314ca8969abb010309578ce93c94e1819527292690b320"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/26-095%20ATTACHMENT%20E%20WIOA%20II%20ABS%202027-2032%20IELCE%20Uniform%20Grant%20Budget%20Template.xlsx
   format: xlsx
   citation: RFA 26-095, Attachment E, uniform grant budget template
@@ -1078,6 +1099,7 @@ sources:
   stub_reason: 'Named on the page as a blank budget template the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents (G8).
     Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-rfa-26-095-attachment-f
+  sha256: "167282d21be8e5379e012ca9b907e239f60dc8b86f1613f907e7e55cdc3eaf11"
   url: https://www.oregon.gov/highered/about/Documents/Grants-contracts/RFA/26-095-RFA%20WIOA%20Title%20II%20IECLE/ATTACHMENT%20F%20Application%20Certification%20Sheet.pdf
   format: pdf
   citation: RFA 26-095, Attachment F, application certification sheet
@@ -1095,6 +1117,7 @@ sources:
   stub_reason: 'Named on the page as a blank certification sheet the applicant fills in (the file was not fetched); the spec holds no blank forms or templates as documents
     (G8). Lift: the owner decides to hold blank forms, or the state posts a form with its own instructions.'
 - id: or-ode-ged-option-application
+  sha256: "2aaac01596810f850d81f69a760a4af0e1f6e36181a70d142d5193931f30c6e0"
   url: https://www.oregon.gov/ode/learning-options/GED/Documents/GED%20Option%20Program%20Application%202024.docx
   format: docx
   citation: ODE, GED Option Program Application
@@ -1111,6 +1134,7 @@ sources:
   stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
     the owner decides to hold blank forms.'
 - id: or-ode-ged-request-additional-site
+  sha256: "b2a0b4614297a09e42dace529a9a47e274e1269fcd47672b5fcaaef4977f57d9"
   url: https://www.oregon.gov/ode/learning-options/GED/Documents/Request%20for%20Additional%20GED%20Option%20site.docx
   format: docx
   citation: ODE, Request for Additional GED Program Site
@@ -1127,6 +1151,7 @@ sources:
   stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
     the owner decides to hold blank forms.'
 - id: or-ode-ged-site-closure-notification
+  sha256: "3a1f93e72ff957584fb1a2da22bfe5988ae5eb89433d1625ed050af403a5ebe5"
   url: https://www.oregon.gov/ode/learning-options/GED/Documents/Notification%20of%20GED%20Option%20Site%20Closure.docx
   format: docx
   citation: ODE, Notification of Site Closure
@@ -1143,6 +1168,7 @@ sources:
   stub_reason: 'Named on the Department of Education''s GED pages as a blank form (the file was not fetched); the spec holds no blank forms as documents. Lift:
     the owner decides to hold blank forms.'
 - id: or-ode-ged-parent-permission-form
+  sha256: "0f04166359ff33c829a06a64e9f6e0945f4e4ec432f145bbd37ac3d9da66f6ff"
   url: https://www.oregon.gov/ode/learning-options/GED/Documents/Parent%20or%20Guardian%20Consent%20Form%20for%20underage%20GED%20tester_fillable.pdf
   format: pdf
   citation: ODE, Parent/Guardian Permission Form

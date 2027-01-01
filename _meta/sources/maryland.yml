@@ -1234,6 +1234,7 @@ sources:
     The law that establishes the Adult High School Pilot Program under the State Department of Education and the Department
     of Labor.
 - id: md-form-ged-school-withdrawal
+  sha256: "d6064931758a9e0631fe3db01102443d95faa440fdb05b839d996f96ecb7612c"
   url: https://labor.maryland.gov/forms/gedschoolwithdrawal.pdf
   format: pdf
   citation: >-
@@ -1253,6 +1254,7 @@ sources:
   recheck: monthly
   why_relevant: The form a school official completes to show a GED test taker under 18 has withdrawn.
 - id: md-form-home-instruction-verification
+  sha256: "005d42ffe3f54dc6587016e3d0b3774e182aa672d93551b399a8b8d1f4d9c19c"
   url: https://labor.maryland.gov/forms/gedhomeschoolverification.pdf
   format: pdf
   citation: >-
@@ -1272,6 +1274,7 @@ sources:
   recheck: monthly
   why_relevant: The form that verifies a homeschooled GED test taker's home instruction.
 - id: md-form-nedp-credentialing-request
+  sha256: "7bf96cd84a747170d85288ff283c3bea275ee0b9ee42f82c77804575fc383627"
   url: https://labor.maryland.gov/adultliteracy/nedpcredentialingrequest.pdf?=v1
   format: pdf
   citation: >-
@@ -1290,6 +1293,7 @@ sources:
   recheck: monthly
   why_relevant: The form that requests an NEDP transcript, replacement diploma or verification.
 - id: md-form-adult-high-school-application
+  sha256: "8c16b9227bee61727e9043bb7031ac1f790cd396f1d13a8588bfccfab5d48420"
   url: https://labor.maryland.gov/adultliteracy/ahsppropapp2026.docx
   format: docx
   citation: >-

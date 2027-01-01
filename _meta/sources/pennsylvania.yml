@@ -940,6 +940,7 @@ sources:
     the diploma and when persons 16 to 18 may take the GED tests. Held under the owner''s ruling of 2026-12-15: the site''s reproduction
     notice is printed in the document''s curator notes.'
 - id: watch-pa-adult-education-index
+  sha256: "ece01e31e58cf7aa213a3ff798d963273481191058563db512126af4716300c1"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education
   format: html
   citation: Pennsylvania Department of Education, Adult Basic and Family Literacy Education page (index)
@@ -954,6 +955,7 @@ sources:
   why_relevant: 'The Division''s landing page: it links the administrative documents, advisor assignments, grants, National Reporting
     System, programs and services and regulations pages.'
 - id: watch-pa-administrative-documents
+  sha256: "b936db0092b939a6f611bdaeafafefc40281241b936e349f0b2bd1844a14be4d"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/administrative-documents
   format: html
   citation: Pennsylvania Department of Education, Administrative Documents page (index)
@@ -968,6 +970,7 @@ sources:
   why_relevant: The Division's library of guidelines, the policy manual sections, monitoring tools and performance data; a new or changed
     link is a new or changed instrument.
 - id: watch-pa-grants
+  sha256: "6c2a29214ac7b35a552ea005fc17a70cb856af4c04db42d7432b3a081c4e0533"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/adult-basic-and-family-literacy-education/grants
   format: html
   citation: Pennsylvania Department of Education, Grants page (index)

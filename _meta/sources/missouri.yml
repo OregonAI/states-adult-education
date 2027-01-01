@@ -303,6 +303,7 @@ sources:
     The rule that incorporates the state plan for adult education and sets the program's objectives, eligible providers and
     who is served.
 - id: mo-5-csr-20-200-310
+  sha256: "bfaec642fb84a81a8a240bec10492bdf998171de14d5d0453f562b07bfe3237b"
   url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
   format: pdf
   citation: 5 CSR 20-200.310
@@ -424,6 +425,7 @@ sources:
   recheck: monthly
   why_relevant: The Department's statement of the content standards adult education programs use.
 - id: mo-dese-ael-policy-procedure-guide
+  sha256: "4baf3f4b4533aeb862d53f1d6152d4868be955abf97c90563362d82f084ee1fd"
   url: >-
     https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/OCCR_FY27DESE_AEL_PolicyProcedureGuide_AccUpdate.pdf
   format: pdf
@@ -449,6 +451,7 @@ sources:
     The Department's policy and procedure guide for local adult education programs (its monitoring guidance begins on page 172,
     as the monitoring page says).
 - id: mo-dese-ael-grant-allocations-fy27
+  sha256: "e844433c4bf3179f4cac10a4b1ac2fab43da9e58132489628c815acd754b36b6"
   url: >-
     https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/OCCR_FY27AELGrantAllocationsListing%28before%20carryover%29_AOD.pdf
   format: pdf
@@ -472,6 +475,7 @@ sources:
   why_relevant: >-
     The adult education grant amounts by local program (the result of the competitive grant process, not the competition's announcement).
 - id: mo-form-hse-age-waiver
+  sha256: "d44200099d0a3da629db8ea6783719144b6cb0379713c39b32dfb22bed99a841"
   url: https://dese.mo.gov/media/pdf/hse-age-waiver-application
   format: pdf
   citation: Missouri HSE Test Age Waiver Application
@@ -507,6 +511,7 @@ sources:
     An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
     II nodes (15) held as 11 documents.
 - id: watch-mo-dese-ael-directors
+  sha256: "5f7532726b10760faddbc263f9e01d35e67ca563a90a7bc47aef78560d5b9823"
   url: https://dese.mo.gov/college-career-readiness/adult-education-literacy/directors
   format: html
   citation: >-
@@ -523,6 +528,7 @@ sources:
     The Department's list of policy and guidance documents, new-director materials and forms for adult education directors:
     a new link here is a new policy document.
 - id: watch-mo-dese-admin-rules
+  sha256: "0ea20968f4a873bd7adb5e93d22513f52d41db05383a015ad4a83b6a8a6b24ee"
   url: https://dese.mo.gov/governmental-affairs/dese-administrative-rules
   format: html
   citation: >-
@@ -538,6 +544,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-mo-csr-title-5
+  sha256: "588f46a17db0962ecc0557b36b83ab6bcc35fe3c82482c7d33f752459d32de26"
   url: https://www.sos.mo.gov/adrules/csr/current/5csr/5csr
   format: html
   citation: Code of State Regulations, Title 5
@@ -553,6 +560,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-mo-rsmo-chapter-161
+  sha256: "48b8d60a9770b6107f09b945e031d0f52c8d3ab770cef00752d087910f79fac7"
   url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=161
   format: html
   citation: Revised Statutes of Missouri chapter 161
@@ -568,6 +576,7 @@ sources:
   why_relevant: >-
     An index page the drift run watches: a new or changed link here is a new or changed instrument.
 - id: watch-mo-rsmo-chapter-167
+  sha256: "f3cb9c8823e870f3971e4e01ca5b3fb2b4d05fa353d8cf23fb449fd4e92956b8"
   url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=167
   format: html
   citation: Revised Statutes of Missouri chapter 167

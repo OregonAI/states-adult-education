@@ -190,6 +190,7 @@ sources:
   recheck: quarterly
   why_relevant: The state's Title II performance indicator levels, as the portal's table prints them. California's is a Unified State Plan.
 - id: ca-cde-adult-education
+  sha256: "8b656957024d33609f705dc297488a25456d18673a6bb0c43109d3b743a46f70"
   url: https://www.cde.ca.gov/Sp/ae/
   format: html
   citation: 'California Department of Education, web page: Adult Education'
@@ -231,6 +232,7 @@ sources:
     to a committee agenda item (its header reads "sscr-cctd-mar26itemXX Attachment 1"). The portal's own copy of the plan is the 2024-2027 plan
     held as the eleven Title II items; this file is newer than the portal's plan and is held beside it, as published.
 - id: ca-cde-ae-state-funding
+  sha256: "3c222ea4ee35a0556eea34c4bdb83c125b45534f2a0a8b64ad9f08d92eb3a747"
   url: https://www.cde.ca.gov/sp/ae/sf/
   format: html
   citation: California Department of Education, State Funding
@@ -251,6 +253,7 @@ sources:
   recheck: quarterly
   why_relevant: The Department's page on state funding for adult education (the California Adult Education Program).
 - id: ca-cde-ae-program-overview
+  sha256: "7ceff2b3b48ffbdb01c2ba2897ef703d9d0115ac063aa597b496941805f12eda"
   url: https://www.cde.ca.gov/sp/ae/po/
   format: html
   citation: California Department of Education, Program Overview
@@ -271,6 +274,7 @@ sources:
   recheck: quarterly
   why_relevant: A description of adult education in California.
 - id: ca-cde-ae-federal-grants
+  sha256: "e7f8b19803b42de583ce94ca4975b045e36267731e48df48a4b9df7b1818b656"
   url: https://www.cde.ca.gov/sp/ae/fg/
   format: html
   citation: California Department of Education, Federal Grants Administration
@@ -292,6 +296,7 @@ sources:
   recheck: quarterly
   why_relevant: Information for Title II grantees (sections 225, 231 and 243); the parent of the program and accountability pages for each year.
 - id: ca-cde-ae-governance-accountability
+  sha256: "78bb5d95876174e8b5f1e6f8cc3b9c2109b729b8533b4995d1831c19ea506446"
   url: https://www.cde.ca.gov/sp/ae/ga/
   format: html
   citation: California Department of Education, Governance & Accountability
@@ -313,6 +318,7 @@ sources:
   recheck: quarterly
   why_relevant: Information and resources to help providers meet federal and state law.
 - id: ca-cde-ae-instructional-support
+  sha256: "2b9a40b979348d2460bc0861a7abcc6be1d095d93c15201334c5c8280944f044"
   url: https://www.cde.ca.gov/sp/ae/st/
   format: html
   citation: California Department of Education, Instructional Support
@@ -333,6 +339,7 @@ sources:
   recheck: quarterly
   why_relevant: Instructional support the Department offers providers.
 - id: ca-cde-ae-resources
+  sha256: "2bbb719ceaf0d1a1dd5563f512ce0834fc9e38555de0448268b77ad34aabcc7d"
   url: https://www.cde.ca.gov/sp/ae/ir/
   format: html
   citation: California Department of Education, Resources
@@ -353,6 +360,7 @@ sources:
   recheck: quarterly
   why_relevant: Reports, news bulletins and resources for program development.
 - id: ca-cde-ae-wioa-2026-program-info
+  sha256: "87dbc395bc7abba4d1e11c954e7cb1d5b62825d4cef4af15744dc78625829f75"
   url: https://www.cde.ca.gov/sp/ae/fg/wioa26boyinfo.asp
   format: html
   citation: California Department of Education, WIOA Title II program and accountability information, 2026
@@ -369,6 +377,7 @@ sources:
   recheck: quarterly
   why_relevant: The Department's 2026 page for Title II grantees on program and accountability requirements (a lead of the starting list).
 - id: ca-cde-ae-wioa-2027-31-info
+  sha256: "31d11f22a5a690b3d241bd2cc434bb9ea7ed67bcf7bfef19e8268ed8fc1d8781"
   url: https://www.cde.ca.gov/sp/ae/fg/wioa27.asp
   format: html
   citation: California Department of Education, WIOA Title II 2027-31 program and funding information
@@ -385,6 +394,7 @@ sources:
   recheck: quarterly
   why_relevant: The Department's page on the 2027-31 Title II program and funding (a lead of the starting list).
 - id: ca-cde-rfa-wioa-2027-31
+  sha256: "bf96ecc1fbb760a6352097269e545ad1dcd0ba0e2ef00f617d68977a2160fc0c"
   url: https://www.cde.ca.gov/fg/fo/r8/wioa27rfa.asp
   format: html
   citation: California Department of Education, WIOA Title II 2027-31 request for applications (page)
@@ -401,6 +411,7 @@ sources:
   recheck: quarterly
   why_relevant: The page of the 2027-31 Title II competition (a lead of the starting list).
 - id: ca-cde-rfa-wioa-2027-31-doc
+  sha256: "cde3f700de23103419ced01a8cf22c7fe7b6bddd92060b234da194b22c904411"
   url: https://www.cde.ca.gov/fg/fo/r8/documents/wioa27rfa.docx
   format: html
   citation: California Department of Education, WIOA Title II 2027-31 request for applications (Word file)
@@ -417,6 +428,7 @@ sources:
   recheck: quarterly
   why_relevant: The 2027-31 request for applications as a Word file (a lead of the starting list).
 - id: ca-cde-rfa-wioa-2027-31-faq
+  sha256: "442d9da77b1a07c98ce5241ff61a2461493879012e42fe87719ca680742c8d32"
   url: https://www.cde.ca.gov/fg/fo/r8/documents/wioa27rfafaq.docx
   format: html
   citation: California Department of Education, WIOA Title II 2027-31 request for applications, frequently asked questions (September 2026)
@@ -433,6 +445,7 @@ sources:
   recheck: quarterly
   why_relevant: The applicants' FAQ of the 2027-31 competition (a lead of the starting list).
 - id: ca-cde-rfa-wioa-2027-31-errata
+  sha256: "f7dfee427ee55890e078a084aa866087d4378b22ba5f16462c5b793712fe36c8"
   url: https://www.cde.ca.gov/fg/fo/r8/wioa27rfaerr.asp
   format: html
   citation: California Department of Education, WIOA Title II 2027-31 request for applications, errata
@@ -448,6 +461,7 @@ sources:
   recheck: quarterly
   why_relevant: The errata page of the 2027-31 competition (a lead of the starting list).
 - id: ca-cde-funding-profile-wioa-title-ii
+  sha256: "7698097b40376da7ff36f0bc4cc299f776cedbbe866bd6259b39011174c75d5d"
   url: https://www.cde.ca.gov/fg/fo/profile.asp?id=5438
   format: html
   citation: California Department of Education, Workforce Innovation and Opportunity Act (WIOA), Title II (funding profile)
