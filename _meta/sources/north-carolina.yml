@@ -363,6 +363,7 @@ sources:
   why_relevant: 'The System Office''s guide to how it monitors federal programs, including Title II: the process, module structure,
     documentation to submit and the interview questions that may be used.'
 - id: nc-iet-playbook-2026
+  sha256: "eaf8b8754a756da4832c074a82547fac161c74a3ef5e40d226c23d4b42bef5d9"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/10/IET_Playbook_2026.pdf
   format: pdf
   citation: North Carolina Community College System (System Office), Integrated Education and Training (IET) Playbook 2026
@@ -381,6 +382,7 @@ sources:
   recheck: quarterly
   why_relevant: The System Office's playbook for Integrated Education and Training programs under Title II.
 - id: nc-page-title-ii
+  sha256: "39f2335a8b906c4e8f42642e0a75e1235704c57e14040975ef15886754efe568"
   url: https://www.nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii/
   format: html
   citation: 'North Carolina Community College System (System Office), web page: Title II'
@@ -401,6 +403,7 @@ sources:
   why_relevant: 'The System Office''s WIOA Title II page: the program''s connection to WIOA, state leadership funds, the NCWorks Commission,
     and the 2025-2029 providers and instructional program areas.'
 - id: nc-page-providers-hub
+  sha256: "d1b8e5fbe6deeee6fd56d7e7cc8d8f1ddefa1bcd50b4ace5ca24c09c2f85f818"
   url: https://www.nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii-providershub
   format: html
   citation: 'North Carolina Community College System (System Office), web page: Title II Providers'' Hub'
@@ -421,6 +424,7 @@ sources:
   why_relevant: The hub page that lists the guides, grant management resources (budget documents, compliance, infrastructure funding
     agreements, requests for reimbursement) and instructional program resources providers use; the guides it links are held.
 - id: nc-page-adult-secondary-education
+  sha256: "1e4d145db1b54daa3d4ba4b73649a7e01dc36d9de8e312f43e3c128e929944cd"
   url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/finishing-hs
   format: html
   citation: 'North Carolina Community College System (System Office), web page: Adult Secondary Education'
@@ -441,6 +445,7 @@ sources:
   why_relevant: The page on the Adult High School program and the High School Equivalency program, including that students 16-17 must
     request drop-release paperwork to test.
 - id: nc-page-performance-accountability
+  sha256: "243994c7f78d75c448fc96e1e8ae493f40149c91f963234a30bcf53707363f68"
   url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii-performance
   format: html
   citation: 'North Carolina Community College System (System Office), web page: Title II Performance and Accountability'
@@ -460,6 +465,7 @@ sources:
   recheck: quarterly
   why_relevant: The page on performance data, assessment and measurable skill gains, including the state's post-testing goal.
 - id: nc-page-professional-development
+  sha256: "f25b8e06757ecc9592bd23e8380d8d56619af5e9324ddc041700b10ec72d12b3"
   url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/titleii-pd
   format: html
   citation: 'North Carolina Community College System (System Office), web page: Title II Professional Development'
@@ -479,6 +485,7 @@ sources:
   recheck: quarterly
   why_relevant: The page on professional development for Title II staff.
 - id: nc-page-federal-programs-monitoring
+  sha256: "51de53b2a64f68a7a659162c0521e90b7c00110047f9a3d8f95d334dd85de5e4"
   url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/federal-programs-monitoring
   format: html
   citation: 'North Carolina Community College System (System Office), web page: Federal Programs Monitoring'

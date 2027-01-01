@@ -264,6 +264,7 @@ sources:
     programs and the granting of credit). It is one regulation cut from the Legislature''s 174-page chapter file. Held under the owner''s
     ruling of 2026-12-15: the Legislative Services Agency''s disclaimer sentence is printed in the document''s curator notes.'
 - id: sc-oae-guidelines-regulations
+  sha256: "e1c30ef1de9eae2cd6bdbaa695e3e59bbb3618f91cf46e1f5218ff50cbbdfdb3"
   url: https://adulted.ed.sc.gov/about/guidelines-and-regulations
   format: html
   citation: 'South Carolina Department of Education, Adult Education: Guidelines and Regulations (web page)'
@@ -289,6 +290,7 @@ sources:
     requirements), program administration, compliance monitoring and the annual Adult Education Assessment Policy submitted to the federal
     Office of Career, Technical, and Adult Education. Stubbed under the notices rule.
 - id: sc-oae-hsd-approval
+  sha256: "d3de63a76e21e026e23cfdf9a74fa967c40841773d55e9c96aa67f6f4cbf575d"
   url: https://adulted.ed.sc.gov/homepage-parts/dashboard/high-school-diploma-hsd/
   format: html
   citation: 'South Carolina Department of Education, Adult Education: High School Diploma (HSD), SCDE Approval (web page)'
@@ -312,6 +314,7 @@ sources:
   why_relevant: The Office's page on the Department's written approval of an adult education high school diploma program (State Board
     Regulation 43-259 II(C)), the course content and the approval of Carnegie unit courses. Stubbed under the notices rule.
 - id: sc-oae-ged-page
+  sha256: "bc54e8d3928c01c5ba11115d238fdab14a47e3ef51bae89815931482bd199bba"
   url: https://adulted.ed.sc.gov/homepage-parts/dashboard/ged
   format: html
   citation: 'South Carolina Department of Education, Adult Education: GED (web page)'
@@ -333,6 +336,7 @@ sources:
   why_relevant: 'The Office''s page on the high school equivalency diploma: the Department endorses only the GED assessment. Stubbed
     under the notices rule.'
 - id: sc-aefla-rfp-2025-30
+  sha256: "0e6c819523de6262cb54b5ae66fc54c849a0539e455bbfe5d06369334080ee09"
   url: https://ed.sc.gov/finance/grants/scde-grant-opportunities/corrections-education-program-subgrant/corrections-education-program-subgrant-folder/2025-30-aefla-rfpdocx/
   format: docx
   citation: South Carolina Department of Education, 2025-30 AEFLA Request for Proposals (Title II subgrant competition)

@@ -259,6 +259,7 @@ sources:
     and authority, definitions, program design, eligibility and reporting. Listed under Guidelines and Manuals on the Program Memoranda
     page.'
 - id: al-accs-ae-nrs-data-quality-checklist
+  sha256: "2730d1c6b4199c229e0ba0c7daab10fb01dcab97c40fd7a9bb923d8ba9764cf2"
   url: https://www.accs.edu/wp-content/uploads/2026/11/20261119-NRSLocalProgramDataQualityChecklist.pdf
   format: pdf
   citation: Alabama Community College System, Adult Education Division, NRS Data Quality Checklist
@@ -276,6 +277,7 @@ sources:
   recheck: quarterly
   why_relevant: 'A list of what a local program checks about its own data: stubbed as a self-assessment form (G3).'
 - id: al-accs-ae-tip-testing-request-form
+  sha256: "df3b4bb3448558e75c7b37085c961a7aa28fe723a4f250730892ba5350859d17"
   url: https://www.accs.edu/wp-content/uploads/2026/11/20261104-TIPTestingRequestForm-Updated10-15-26.pdf
   format: pdf
   citation: Alabama Community College System, Adult Education Division, TIP Testing Request Form (updated 10-15-26)
@@ -512,6 +514,7 @@ sources:
   why_relevant: Program Memorandum 26-14 of the Adult Education Division, one of the memoranda the Division publishes as official statewide
     policy for the administration and operation of adult education. Sets the designation and funding of local IET Career Plus coordinators.
 - id: al-accs-ae-memo-26-1
+  sha256: "9ef702ec209be763280e03b711debe1600b9597a08564a5cc135349bcb50ddd5"
   url: https://www.accs.edu/wp-content/uploads/2026/08/20260813-ProgramMemo26-1.pdf
   format: pdf
   citation: Alabama Community College System, Adult Education Division, Program Memorandum 26-1
@@ -585,6 +588,7 @@ sources:
     cost limits, program personnel and the program''s requirements. In force until the grant period ends (spec, G8). The address is
     the Division''s own file, given as a lead (the page the file names, accs.edu/ae-rfp, answers 404).'
 - id: watch-al-ae-home
+  sha256: "7846ab5fd3ddba4f54fb373575978a140a78739863b540527b3b73f5af8e695b"
   url: https://www.accs.edu/adult-education/
   format: html
   citation: Alabama Community College System, Adult Education page
@@ -599,6 +603,7 @@ sources:
   why_relevant: 'The Division''s page on accs.edu: quick links to the program memoranda, the GED and High School Diploma Option pages
     and the provider list. Watched for new pages.'
 - id: watch-al-ae-memoranda
+  sha256: "dfb1805148a4fca13dd7e2eefe18d3408a29f04c69f2b69e13fbb3ba6cc09047"
   url: https://www.accs.edu/adult-education/adult-education-program-memoranda/
   format: html
   citation: Alabama Community College System, Adult Education Program Memoranda

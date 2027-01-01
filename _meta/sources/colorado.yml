@@ -218,6 +218,7 @@ sources:
     educational functioning levels, instructional hours, testing procedures and data entry. The address the Department''s page printed
     for it serves the Word file itself.'
 - id: co-ccr-301-2
+  sha256: "23b3612ed590125420225a0b025a69ec53b6857be0336783c5529fa8321b1c1c"
   url: https://coloradosos.gov/CCR/DisplayRule.do?action=ruleinfo&ruleId=2024&deptID=4&agencyID=109&deptName=Department of Education&agencyName=Colorado
     State Board of Education&seriesNum=1 CCR 301-2
   format: pdf
@@ -239,6 +240,7 @@ sources:
   recheck: quarterly
   why_relevant: The State Board's rules for the high school equivalency examination program.
 - id: co-ccr-301-98
+  sha256: "3960e32d54dddf905b0043f28c5b1a316c5c18524b41d624bc3835d43e5008c6"
   url: https://coloradosos.gov/CCR/DisplayRule.do?action=ruleinfo&ruleId=3215&deptID=4&agencyID=109&deptName=Department of Education&agencyName=Colorado
     State Board of Education&seriesNum=1 CCR 301-98
   format: pdf

@@ -378,6 +378,7 @@ sources:
   why_relevant: The Department's grants to any entity offering a high school equivalency program and the High School Equivalency Grant
     Fund that pays them.
 - id: ne-nde-duplicate-diploma-request-form
+  sha256: "27d2b8a5568060abf20995063aa108d0e75c83b72c6ae178f19a4aff7d96e37d"
   url: https://www.education.ne.gov/wp-content/uploads/2026/04/Duplicate-Diploma-Request-Form.pdf
   format: pdf
   citation: Nebraska Department of Education, Adult Education and GED, Duplicate Diploma Request Form
@@ -393,6 +394,7 @@ sources:
   recheck: quarterly
   why_relevant: The blank form a person fills in to ask for a duplicate of a Nebraska high school equivalency diploma.
 - id: ne-nde-transcript-request-form
+  sha256: "95d0ad603a06c66afecc18be8d035b0612bea9958bd83a10bb71eb1988a59776"
   url: https://www.education.ne.gov/wp-content/uploads/2026/04/Transcripts-Request-Form-New.pdf
   format: pdf
   citation: Nebraska Department of Education, Adult Education and GED, Nebraska GED Transcript Request Form
@@ -408,6 +410,7 @@ sources:
   recheck: quarterly
   why_relevant: The blank form a person fills in to ask for a Nebraska GED transcript.
 - id: watch-ne-aded-landing
+  sha256: "b051efcf59dcc492835ddd8183bd299d6498a78f142db9aa7a892dcb7612e463"
   url: https://www.education.ne.gov/ADED/
   format: html
   citation: Nebraska Department of Education, Adult Education and GED, home page (index)
@@ -422,6 +425,7 @@ sources:
   why_relevant: 'The program''s home page: its menu links the general information, grant resources, class sites, GED and career pathways
     pages; a new or changed link is a new or changed instrument.'
 - id: watch-ne-aded-grant-resources
+  sha256: "e91c1da27c0be6b96a1962c9c32ad5fc93692e2f5a5a5e6b7d7e79897f55cd5e"
   url: https://www.education.ne.gov/aded/grant-resources/
   format: html
   citation: 'Nebraska Department of Education, Adult Education and GED, web page: Grant Resources (index)'
@@ -436,6 +440,7 @@ sources:
   why_relevant: 'The page where the Department posts its Title II grant competition: it now says only that it is not accepting applications
     for grant funding, and links a copy of the WIOA law. A posted request for applications will appear here.'
 - id: watch-ne-aded-career-pathways
+  sha256: "e46d2bd4d54cef7513e07d3bdf769c3c08e29198859d374c13b75c01c3602c06"
   url: https://www.education.ne.gov/aded/career-pathways-instructional-material/
   format: html
   citation: 'Nebraska Department of Education, Adult Education and GED, web page: Career Pathways Instructional Material (index)'
@@ -449,6 +454,7 @@ sources:
   - iet-career-pathways
   why_relevant: A placeholder page that prints only "TBD" under its heading; material for career pathways instruction will appear here.
 - id: watch-ne-statutes-chapter-79
+  sha256: "83911c31ba67a4a2fd49933332c63211e74713290ebdcdadc027ce5ecae5eeec"
   url: https://www.nebraskalegislature.gov/laws/browse-chapters.php?chapter=79
   format: html
   citation: Nebraska Legislature (Nebraska Revised Statutes), Chapter 79 index (index)

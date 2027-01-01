@@ -599,6 +599,7 @@ sources:
   recheck: quarterly
   why_relevant: How a person obtains official GED records (transcript and diploma) for the Kansas State High School Diploma.
 - id: ks-pathway-to-career-requirements-checklist
+  sha256: "c8cf344b6121678fca612a51170c5d4491605c72d1fe39ca5293f552e79083d5"
   url: https://kansasregents.gov/resources/PDF/Students/GED/KS_Pathway_to_Career_Checklist.docx
   format: docx
   citation: Kansas Board of Regents, Kansas Pathway to Career Requirements
@@ -615,6 +616,7 @@ sources:
     by type (docs/spec.md, document types). Lift: the owner rules that blank forms are held.'
   why_relevant: 'The checklist the pathway page links under ''High school equivalency credential requirements'': a fill-in form.'
 - id: ks-ao-k-pathways-and-credentials-list
+  sha256: "0f6897712c7ba048d1500a1e092ed3ba8f29091828735502cff1551328f75a1d"
   url: https://kansasregents.gov/resources/AO-K_pathways_2-11-2026.xls
   format: xlsx
   citation: Kansas Board of Regents, AO-K Pathways and Credentials List (February 11, 2026)
@@ -647,6 +649,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
     plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-ks-kbor-adult-education
+  sha256: "f57ca53a50f494588af4e25fae6899bfb7a20d756d5db65e7b8219f5257f319e"
   url: https://kansasregents.gov/workforce_development/adult-education
   format: html
   citation: Adult Education (Kansas Board of Regents)
@@ -660,6 +663,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ks-kbor-adult-education-resources
+  sha256: "10d70b631a8373f6008190971cd9d246f6b483fe1c5910dbd9d3ddfccfedd5b5"
   url: https://kansasregents.gov/workforce_development/adult-education/adult-education-resources
   format: html
   citation: Adult Education Resources (Kansas Board of Regents)
@@ -674,6 +678,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
     Policy Manual, the Assessment Policy, the AO-K Handbook and the practitioner roles.'
 - id: watch-ks-kbor-workforce-development
+  sha256: "cfb64fc0ac83fcb8dba47dade0273a540aa11b92fc515f73c085e18f103e0401"
   url: https://kansasregents.gov/workforce_development
   format: html
   citation: Workforce Development (Kansas Board of Regents)
@@ -687,6 +692,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ks-kbor-rules-regulations
+  sha256: "240253311cbf99cb0ba24a97b728dba3e0bd085465e47853d7a551dc5ebab65a"
   url: https://kansasregents.gov/about/rules-regulations
   format: html
   citation: Rules & Regulations (Kansas Board of Regents)
@@ -700,6 +706,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ks-kbor-policy-manual
+  sha256: "f1aed5f2d44f90afe0f4b40b8e651e30a839c41b765ba15040603871a9af3ea6"
   url: https://kansasregents.gov/about/policies-by-laws-missions/board_policy_manual_2
   format: html
   citation: Board Policy Manual (Kansas Board of Regents)
@@ -714,6 +721,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. The manual (a
     PDF) was read and prints no adult education policy (left_out).'
 - id: watch-ks-revisor-ksa-ch72
+  sha256: "9fbbdab437de6135ed75e53c2c8afccb269c13bbf7f5295f96b1e6cd129af13f"
   url: https://www.ksrevisor.gov/statutes/ksa_ch72.html
   format: html
   citation: 'K.S.A. Chapter 72: Schools'
@@ -727,6 +735,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ks-revisor-ksa-ch74
+  sha256: "ba7461b1262fe19b5adf05746cfc5103f55dcb879f1f80647230d94643e671c6"
   url: https://www.ksrevisor.gov/statutes/ksa_ch74.html
   format: html
   citation: 'K.S.A. Chapter 74: State Boards, Commissions and Authorities'

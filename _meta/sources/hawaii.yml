@@ -349,6 +349,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
     nodes (15) held as 11 documents.'
 - id: watch-hi-boe-admin-rules
+  sha256: "735ccb320b98ad3aa41f26a6b7dfa4ec6a1bd135807b3dc365cda957d3678c59"
   url: https://boe.hawaii.gov/administrative-rules/
   format: html
   citation: Hawaii State Board of Education, Administrative Rules page

@@ -335,6 +335,7 @@ sources:
   recheck: quarterly
   why_relevant: The Department's procurement for statewide adult education professional development, instructor certification support and technical assistance (proposals due May 8, 2026; fiscal years 2027 to 2030). A procurement contract, not a grant; held as the competition for the Title II state leadership work it describes.
 - id: nm-hed-iet-application-fy26
+  sha256: "5bcb736f6fa1ecbc1d001742739c739d656b9c68272d574477e27905c72a9341"
   url: https://hed.nm.gov/uploads/documents/FY26_IET_Application.pdf
   format: pdf
   citation: New Mexico Higher Education Department, Adult Education Division, FY26 IET Application
@@ -349,6 +350,7 @@ sources:
   stub_reason: 'Blank form (not fetched; its address is printed on the Division page that links it): out by type (docs/spec.md, document types; blank forms and templates). Lift: the owner rules that blank forms are held.'
   why_relevant: The form a provider submits to the Division for an integrated education and training program (linked from the Workforce Preparation & Career Pathways page).
 - id: nm-hed-underage-permission-form
+  sha256: "5676d4740c74870843602604df219922275b42fbc8913ac3c7dd97a9cd592946"
   url: https://hed.nm.gov/uploads/documents/Underage_Permission_Fillable_Form_10_27_25_update.pdf
   format: pdf
   citation: New Mexico Higher Education Department, Adult Education Division, Underage Permission Form
@@ -364,6 +366,7 @@ sources:
   stub_reason: 'Blank form (not fetched; its address is printed on the Division page that links it): out by type (docs/spec.md, document types; blank forms and templates). Lift: the owner rules that blank forms are held.'
   why_relevant: The form a parent or legal guardian completes for a 16 or 17 year old to test for a high school equivalency credential (linked from the HSE page).
 - id: nm-hed-underage-permission-form-es
+  sha256: "c87835cb2f99916c486ecee476080b3e47ca73ee7aea812343ae50485044a028"
   url: https://hed.nm.gov/uploads/documents/Underage_Permission_Fillable_Form_%28Spanish%29_10_27_25_update_2.pdf
   format: pdf
   citation: New Mexico Higher Education Department, Adult Education Division, Formulario de Permiso de Menores
@@ -379,6 +382,7 @@ sources:
   stub_reason: 'Blank form (not fetched; its address is printed on the Division page that links it): out by type (docs/spec.md, document types; blank forms and templates). Lift: the owner rules that blank forms are held.'
   why_relevant: The Spanish version of the Underage Permission Form (linked from the HSE page).
 - id: nm-hed-budget-approval-form-fy27
+  sha256: "61eace36667b6df27c650e446b8f6a977a679a857590a0b1462294d968e19c89"
   url: https://hed.nm.gov/uploads/documents/FY27_Budget_Approval.pdf
   format: pdf
   citation: New Mexico Higher Education Department, Adult Education Division, FY27 Budget Approval form
@@ -393,6 +397,7 @@ sources:
   stub_reason: 'Blank form (not fetched; its address is printed on the Division page that links it): out by type (docs/spec.md, document types; blank forms and templates). Lift: the owner rules that blank forms are held.'
   why_relevant: The budget approval form the Santa Fe County adult literacy competition page links.
 - id: nm-hed-budget-approval-form-fy26
+  sha256: "45c01dbf57a4da76005cae88b73aeebe5e37ce207cda5c6c70bc24f67c294e7d"
   url: https://hed.nm.gov/uploads/documents/FY26_Budget_Approval_Form.pdf
   format: pdf
   citation: New Mexico Higher Education Department, Adult Education Division, FY26 Budget Approval Form
@@ -421,6 +426,7 @@ sources:
   stub_reason: 'The State Records Center site answered the one request with HTTP 403 (Fetcher refusal, 2026-12-15); the part was not read, so its title and scope are the starting address''s label, not the page''s. Lift: the State Records Center allows an identified client, or the owner supplies the part another way.'
   why_relevant: A New Mexico administrative rule on high school equivalency, named as such by the address the wave was given; its issuer (the Public Education Department or the Higher Education Department) is not shown by any page fetched.
 - id: watch-nm-ae-division
+  sha256: "e9107b472dfc1dac75e02edfcaf58dca47eead346694d6fae7b877f1d24a43b3"
   url: https://hed.nm.gov/resources-for-schools/adulteducation
   format: html
   citation: New Mexico Higher Education Department, Adult Education Division home page
@@ -434,6 +440,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: the Division''s page of its six sections (HSE, ESL, adult and family literacy, workforce preparation and career pathways, the information clearinghouse, funding opportunities). The address answered with a redirect to https://hed.nm.gov/students-parents/adult_education.'
 - id: watch-nm-ae-funding-opportunities
+  sha256: "423c6bd1fe65a423494c44480f625e8d592e9269ebbd5fe8861f91398225420f"
   url: https://hed.nm.gov/students-parents/adult_education/funding-opportunities-and-past-competitions
   format: html
   citation: New Mexico Higher Education Department, Adult Education Division, Funding Opportunities and Past Competitions

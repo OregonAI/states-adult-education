@@ -226,6 +226,7 @@ sources:
     Education and Training throughout the state): scope of services, required information, administrative information and contract terms. The
     contract term is July 1, 2026 to June 30, 2030 (four years), so it governs the current grant period (spec G8).'
 - id: de-doe-rfp-doe26008-abe-app-a
+  sha256: "3c2965c12961683c73515648447c4c8fff18654c87b4cad6e77bbb72630e901c"
   url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_AppA.pdf
   format: pdf
   citation: Delaware Department of Education, DOE26008-ABE Appendix A, Adult Basic Education Subgrant Form
@@ -241,6 +242,7 @@ sources:
     type); its address is the lead''s and it was not requested. Lift: none needed (out by type); the owner may rule it in.'
   why_relevant: Appendix A of the request for proposals DOE26008-ABE, the adult basic education subgrant form.
 - id: de-doe-rfp-doe26008-abe-app-b
+  sha256: "1b974876854c7b14864c157384c398730f3e0d03781a641cfd4432bd1875fc7b"
   url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_AppB.pdf
   format: pdf
   citation: Delaware Department of Education, DOE26008-ABE Appendix B, Integrated English Literacy and Civics Education Subgrant Form
@@ -256,6 +258,7 @@ sources:
     type); its address is the lead''s and it was not requested. Lift: none needed (out by type); the owner may rule it in.'
   why_relevant: Appendix B of the request for proposals DOE26008-ABE, the integrated english literacy and civics education subgrant form.
 - id: de-doe-rfp-doe26008-abe-app-c
+  sha256: "1d8f0ff26bfcc2431602fff40293451be8c787818e8c331ea6276f297ea7d07d"
   url: https://bidcondocs.delaware.gov/DOE/DOE26008-ABE_AppC.pdf
   format: pdf
   citation: Delaware Department of Education, DOE26008-ABE Appendix C, Adult Basic Education in a Correctional Setting Subgrant Form
@@ -324,6 +327,7 @@ sources:
     an automated reader to reach its pages, or the owner rules that the host may be fetched another way.'
   why_relevant: The Department's page on the education of adults in custody (in scope by ruling G2; title as the search lead gave it).
 - id: de-doe-rule-915
+  sha256: "05da596552de095faf0fccb45e17df14bae993e935e4c115431023265a637efc"
   url: https://archive.regulations.delaware.gov/AdminCode/title14/900/915.shtml
   format: html
   citation: 14 DE Admin. Code 915
@@ -355,6 +359,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
     nodes (15) held as 11 documents.'
 - id: watch-de-code-title-14
+  sha256: "901aca778df4371409668764724f47e346b5b7764b58d02522ec135218987be8"
   url: https://delcode.delaware.gov/title14/index.html
   format: html
   citation: Delaware Code Online, Title 14 (Education), chapter list

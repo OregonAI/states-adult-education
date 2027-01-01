@@ -1031,6 +1031,7 @@ sources:
     An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan's Title
     II nodes (17) held as 11 documents; a modification would appear here.
 - id: watch-ma-acls
+  sha256: "6141bc9379988a9f3e9bad8b4eade0c2b0d9779185b3d4cffb2506d2997e31ee"
   url: https://www.doe.mass.edu/acls/
   format: html
   citation: Adult and Community Learning Services (ACLS)
@@ -1044,6 +1045,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-acls-policies
+  sha256: "7a56b5b3dd86245e2a1f052df1663e47f4154f72fed2898d1ce3a608db809479"
   url: https://www.doe.mass.edu/acls/abeprogram/default.html
   format: html
   citation: Adult Education Policies
@@ -1057,6 +1059,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-acls-policy-memos
+  sha256: "dec9ee60a14b65f72b487bcf697f02ff62733a6d4a3c22d8a9e63354897f9a75"
   url: https://www.doe.mass.edu/acls/abeprogram/policy-memos.html
   format: html
   citation: Policy Memos
@@ -1070,6 +1073,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-acls-assessment
+  sha256: "2a1359af9a54a67bb232668536082f460949383f9b785af43af8ea6253be525d"
   url: https://www.doe.mass.edu/acls/assessment/default.html
   format: html
   citation: ACLS Assessment
@@ -1083,6 +1087,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-acls-funding
+  sha256: "39db68c2354cb5a55526580a058b4442284e6a2bf21b24c58b94eb736abb226b"
   url: https://www.doe.mass.edu/acls/rfp/ae-rfp.aspx
   format: html
   citation: ACLS Current Funding Opportunities
@@ -1096,6 +1101,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-acls-educator-effectiveness
+  sha256: "38bb1d9a1a4b61e17ad7f3c93a992680b0284b0aaf9e96d96b1feba21547cfd2"
   url: https://www.doe.mass.edu/acls/edueffectiveness/default.html
   format: html
   citation: ACLS Educator Effectiveness
@@ -1109,6 +1115,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-dese-state-regulations
+  sha256: "d6087ea3042c7532ef2aa1c14d23f770f6b93c3425635bf1d3fa831f6c6563c2"
   url: https://www.doe.mass.edu/lawsregs/stateregs.html
   format: html
   citation: DESE State Regulations (the list of 603 CMR)
@@ -1122,6 +1129,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-dese-state-laws
+  sha256: "3f1936bcbdc0cf3ac35f4023f21189da6f3d63ae53a9a4bea8011d19802af05f"
   url: https://www.doe.mass.edu/lawsregs/statelaws.html
   format: html
   citation: DESE State Laws (the list of General Laws)
@@ -1135,6 +1143,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-ma-hse-home
+  sha256: "2fe07b34722103b4b03262b84993ea3279cbfbcd412b9f68e5512636308d3d35"
   url: https://www.doe.mass.edu/hse/
   format: html
   citation: High School Equivalency (HSE) Testing Program (index page and side navigation)

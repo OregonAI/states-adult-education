@@ -456,6 +456,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
     plan''s Title II nodes (17) held as 11 documents.'
 - id: watch-il-iccb-adult-education
+  sha256: "1013e14bc16e3f7ac7da5bd9934c894ff6afd41a7464d167e5af8d39b571543f"
   url: https://www.iccb.org/divisions/adult-education-literacy-workforce-education/
   format: html
   citation: Adult Education and Literacy (Illinois Community College Board)
@@ -470,6 +471,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
     provider manual, the forms, the competitions'' pages and the high school equivalency pages.'
 - id: watch-il-iccb-grants
+  sha256: "41b8704666177e148d10712e82cc7c3bf4e55d4e7f194033d79bb1f103559a7c"
   url: https://www.iccb.org/grants/
   format: html
   citation: Grants (Illinois Community College Board)
@@ -484,6 +486,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. The page prints
     no adult education link.'
 - id: watch-il-pdn-content-standards
+  sha256: "7a81670d63d3482bb9d53175b5e01f1f90d7dce73a4ae116f20fea8d14dbcb01"
   url: https://excellenceinadulted.org/resources/content-standards
   format: html
   citation: Content Standards (Illinois Adult Education Professional Development Network)

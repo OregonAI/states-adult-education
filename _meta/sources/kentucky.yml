@@ -594,6 +594,7 @@ sources:
   why_relevant: 'The plan page: lists the plan''s Title II nodes (15) held as 11 documents.'
   watch_only: true
 - id: watch-ky-krs-151b
+  sha256: "26b13d239b9d3cff05b76ee64db809c875894851c114ecc0d058cf6d99162ee8"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37740
   format: html
   citation: Legislative Research Commission, KRS Chapter 151B Workforce Education (index)
@@ -609,6 +610,7 @@ sources:
     151B.010 to 151B.097 are renumbered to chapter 156 (career and technical education, corpus 1).'
   watch_only: true
 - id: watch-ky-kar-13-3
+  sha256: "c7970beb9e130d2840549a6a377a348e036879f8bd73828d03d962479a435ad1"
   url: https://apps.legislature.ky.gov/law/kar/titles/013/003
   format: html
   citation: Legislative Research Commission, Title 013 Chapter 003 Adult Education and Literacy (index)
@@ -622,6 +624,7 @@ sources:
   why_relevant: 'The chapter''s list of regulations (13 KAR 3:010 to 3:060, six, all marked Current): all six are held; a new regulation would appear here.'
   watch_only: true
 - id: watch-ky-kar-785
+  sha256: "b51712d2f24f9cb3329ff5819691fc83b9c002265f36b04a8b91cac172698b6d"
   url: https://apps.legislature.ky.gov/law/kar/titles/785
   format: html
   citation: Legislative Research Commission, Title 785 Department for Adult Education and Literacy (index)

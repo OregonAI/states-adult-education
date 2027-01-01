@@ -284,6 +284,7 @@ sources:
   why_relevant: The Division's policy on follow-up surveys of participants for employment and earnings outcomes the Department
     of Labor data match cannot supply, for FY 2026-2027.
 - id: id-iet-planning-and-registration-tool
+  sha256: "b86724c6a8ed6930fa81c2941f03e7708c5adbfa62426a3b16ed5a980846dc64"
   url: https://cte.idaho.gov/wp-content/uploads/2026/07/IET-Planning-and-Registration-Tool.docx
   format: docx
   citation: Idaho Division of Career Technical Education, Idaho Integrated Education and Training (IET) Planning Tool and Registration
@@ -314,6 +315,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the
     plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-id-cte-adult-education
+  sha256: "4b539ccfbf7c9e4f23488a9f7ad7073d390cebc1bba55cb60cb9a292833c9d4f"
   url: https://cte.idaho.gov/programs/adult-education/
   format: html
   citation: Adult Education (Idaho Division of Career Technical Education)
@@ -327,6 +329,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-id-cte-adult-education-manage
+  sha256: "122d865112acfb90db5e24e505faad8b79d9951638874f452b2150769c32cff2"
   url: https://cte.idaho.gov/programs/adult-education/manage/
   format: html
   citation: Manage an Adult Education Program (Idaho Division of Career Technical Education)
@@ -341,6 +344,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It links the
     Division''s policy and guidance, the IET planning tool and the grant application.'
 - id: watch-id-code-title-33
+  sha256: "887c5d8118a7bacfb7f9ec468f2750a056ac6629159de63d1ed79d08edf6f069"
   url: https://legislature.idaho.gov/statutesrules/idstat/Title33/
   format: html
   citation: Idaho Code Title 33 (Education)
@@ -354,6 +358,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-id-code-title-33-chapter-22
+  sha256: "d7340f8dbb53721d642373df841884d14d6f2db6baf884c1fb945bb048df9d7d"
   url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/
   format: html
   citation: 'Idaho Code Title 33, Chapter 22 (Vocational Education: Federal Aid), section list'
@@ -367,6 +372,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument.'
 - id: watch-id-adminrules-current
+  sha256: "a6a18b1e1bbae524fdc02926b457650438441be961df25419c3e65142971f30e"
   url: https://adminrules.idaho.gov/current-rules/
   format: html
   citation: Current Idaho Administrative Rules (Idaho Division of Financial Management)

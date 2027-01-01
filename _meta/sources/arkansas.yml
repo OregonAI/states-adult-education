@@ -579,6 +579,7 @@ sources:
   why_relevant: The request for proposal for the Title II competitive projects (sections 231, 225 and 243) for July 1, 2024 to June
     30, 2028, posted under Public Review Documents on the Office's web site. In force until the grant period ends (spec, G8).
 - id: ar-oae-early-post-test-waiver-2025-26
+  sha256: "7a757c3635639f8b6897fd730944647ea80804f69b3e49e7e0b911b93ba20e75"
   url: https://dws.arkansas.gov/wp-content/uploads/2025-2026-Early-Post-Test-Waiver.xlsx
   format: xlsx
   citation: Arkansas Office of Adult Education, 2025-2026 Early Post-Test Waiver
@@ -595,6 +596,7 @@ sources:
   recheck: quarterly
   why_relevant: The form a program completes to waive early post-testing, as the Policies page lists it.
 - id: watch-ar-ae-home
+  sha256: "c4c362dbe67c6672b6a00c0a0bc374ab27d495ef078d34bfa1426bfcf5a34404"
   url: https://dws.arkansas.gov/adult-education/
   format: html
   citation: Arkansas Division of Workforce Services, Adult Education page
@@ -609,6 +611,7 @@ sources:
   why_relevant: 'The Office''s page on dws.arkansas.gov: enrolment, the GED, the programs and the information pages. Watched for new
     pages.'
 - id: watch-ar-ae-policies
+  sha256: "b8bd2b85f232a5fe12da4636c6797be6183363acf302b2bcf864795d12d158a6"
   url: https://dws.arkansas.gov/adult-education/policies/
   format: html
   citation: Arkansas Division of Workforce Services, Adult Education Policies page
@@ -623,6 +626,7 @@ sources:
   - accountability
   why_relevant: 'The index of the Office''s policies (six rows on 2026-12-16: each held, stubbed or listed in left_out).'
 - id: watch-ar-ae-information-forms
+  sha256: "9dafe7af67d18ef5fed247534875a3a05019816da866e1dd7cdd327b9a3df52b"
   url: https://dws.arkansas.gov/adult-education/information-forms/
   format: html
   citation: Arkansas Division of Workforce Services, Adult Education Information/Forms page
@@ -638,6 +642,7 @@ sources:
   - accountability
   why_relevant: 'The index of the Office''s forms, instructions and data documents (50 rows on 2026-12-16: five held, the rest in left_out).'
 - id: watch-ar-ae-educational-standards
+  sha256: "957d70a329b30cbd74fed9f9abf38ed21a8a6ff13055a92e94c3a8ac0e75485d"
   url: https://dws.arkansas.gov/adult-education/educational-standards/
   format: html
   citation: Arkansas Division of Workforce Services, Adult Education Educational Standards page
@@ -651,6 +656,7 @@ sources:
   - standards-instruction
   why_relevant: 'The index of the Office''s standards (17 rows on 2026-12-16: nine held, eight in left_out).'
 - id: watch-ar-ae-public-review-documents
+  sha256: "f0913c7b58b45379a61102800f39686339fd52953f46fbe34afc1428bf9620e2"
   url: https://dws.arkansas.gov/adult-education/public-review-documents/
   format: html
   citation: Arkansas Division of Workforce Services, Adult Education Public Review Documents page

@@ -482,6 +482,7 @@ sources:
   recheck: monthly
   why_relevant: How applicants complete the 2026 demonstrated effectiveness application and how it is scored (the rubrics).
 - id: ut-code-53e-10-part2
+  sha256: "73f88842f26cc38f13dcac4ecde98aa4096b7bcf212d2c928df66403fe1687bd"
   url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-P2.html?v=C53E-10-P2_2018012420180124
   format: html
   citation: Utah Code Title 53E, Chapter 10, Part 2, Adult Education
@@ -497,6 +498,7 @@ sources:
   stub_reason: 'The Legislature''s terms of use no longer block this entry (owner ruling of 2026-12-15: statutes and rules are held although the official site prints a reuse notice, and the notice is printed on the document). The script shell blocks it: the entry''s address, as the Board''s rule page printed it, answered HTTP 200 on 2026-12-16 (one request, through the Fetcher) with a page that holds no code text, and the page prints no address that serves the text: its script names the Part''s version file by file name only, and the corpus fetches no composed address, so nothing is held. The terms (the Legislature''s Terms of Use page, https://le.utah.gov/documents/disclaimer.htm, as this seed file records them) say: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." Lift: an address printed on a page of le.utah.gov that serves the text of this instrument, or the owner''s ruling that the address of the Part''s version file, built from the file name the page''s script prints (the route corpus 1 takes for Utah Code), may be requested.'
   why_relevant: Part 2 of the Utah Code's chapter on adult education (the Board's general control and supervision, the adult education program), the part the rule names. The address returns a script shell with no code text.
 - id: ut-code-53e-10-202
+  sha256: "73f88842f26cc38f13dcac4ecde98aa4096b7bcf212d2c928df66403fe1687bd"
   url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S202.html?v=C53E-10-S202_2019051420190514
   format: html
   citation: Utah Code 53E-10-202
@@ -512,6 +514,7 @@ sources:
   stub_reason: 'The Legislature''s terms of use no longer block this entry (owner ruling of 2026-12-15: statutes and rules are held although the official site prints a reuse notice, and the notice is printed on the document). The script shell blocks it: the entry''s address, as the Board''s rule page printed it, answered HTTP 200 on 2026-12-16 (one request, through the Fetcher) with a page that holds no code text, and the page prints no address that serves the text: its script names the section''s version file by file name only, and the corpus fetches no composed address, so nothing is held. The terms (the Legislature''s Terms of Use page, https://le.utah.gov/documents/disclaimer.htm, as this seed file records them) say: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." Lift: an address printed on a page of le.utah.gov that serves the text of this instrument, or the owner''s ruling that the address of the section''s version file, built from the file name the page''s script prints (the route corpus 1 takes for Utah Code), may be requested.'
   why_relevant: The section the rule R277-733 cites for the Board's control and supervision over adult education.
 - id: ut-code-53e-10-205
+  sha256: "73f88842f26cc38f13dcac4ecde98aa4096b7bcf212d2c928df66403fe1687bd"
   url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S205.html?v=C53E-10-S205_2019051420190514
   format: html
   citation: Utah Code 53E-10-205
@@ -527,6 +530,7 @@ sources:
   stub_reason: 'The Legislature''s terms of use no longer block this entry (owner ruling of 2026-12-15: statutes and rules are held although the official site prints a reuse notice, and the notice is printed on the document). The script shell blocks it: the entry''s address, as the Board''s rule page printed it, answered HTTP 200 on 2026-12-16 (one request, through the Fetcher) with a page that holds no code text, and the page prints no address that serves the text: its script names the section''s version file by file name only, and the corpus fetches no composed address, so nothing is held. The terms (the Legislature''s Terms of Use page, https://le.utah.gov/documents/disclaimer.htm, as this seed file records them) say: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." Lift: an address printed on a page of le.utah.gov that serves the text of this instrument, or the owner''s ruling that the address of the section''s version file, built from the file name the page''s script prints (the route corpus 1 takes for Utah Code), may be requested.'
   why_relevant: A section of the adult education part of Title 53E that the rule R277-733 page prints.
 - id: ut-code-53f-2-401
+  sha256: "e3e823e331c4113b093368e99a71345961c32876293a17c7086ccf752539e698"
   url: https://le.utah.gov/xcode/Title53F/Chapter2/53F-2-S401.html?v=C53F-2-S401_2019051420190514
   format: html
   citation: Utah Code 53F-2-401
@@ -542,6 +546,7 @@ sources:
   stub_reason: 'The Legislature''s terms of use no longer block this entry (owner ruling of 2026-12-15: statutes and rules are held although the official site prints a reuse notice, and the notice is printed on the document). The script shell blocks it: the entry''s address, as the Board''s rule page printed it, answered HTTP 200 on 2026-12-16 (one request, through the Fetcher) with a page that holds no code text, and the page prints no address that serves the text: its script names the section''s version file by file name only, and the corpus fetches no composed address, so nothing is held. The terms (the Legislature''s Terms of Use page, https://le.utah.gov/documents/disclaimer.htm, as this seed file records them) say: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source." Lift: an address printed on a page of le.utah.gov that serves the text of this instrument, or the owner''s ruling that the address of the section''s version file, built from the file name the page''s script prints (the route corpus 1 takes for Utah Code), may be requested.'
   why_relevant: The section the rule R277-733 cites for the Board's responsibility to provide education to persons in the custody of the Department of Corrections.
 - id: ut-rfp-notice-2026
+  sha256: "2a9932a290e70b8e9d55f898da5bd43d4c8d85fd46d0be5b134b5abad93a09d7"
   url: https://schools.utah.gov/adulteducation/_adult_education_/aeflawiowacompetitionpage/Notice.pdf
   format: pdf
   citation: Utah State Board of Education, Notice of Request for Proposals, Adult Education and Family Literacy Act (2026)
@@ -570,6 +575,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-ut-directors-page
+  sha256: "e33453d215bf90454e885002f568f20ab723fab59d22c490f27f48ba39a1bdb2"
   url: https://schools.utah.gov/adulteducation/directors_coordinators.php
   format: html
   citation: Utah State Board of Education, Directors and Coordinators page
@@ -583,6 +589,7 @@ sources:
   watch_only: true
   why_relevant: 'An index page the drift run watches: it links the Policies and Procedures Guide, its recent changes, the allowable expenditures guide and the program forms; a new version here is a changed instrument.'
 - id: watch-ut-educator-resources-page
+  sha256: "aeb751a65a6dd3b68a624efd66a20c1cb421c5468d6c57fc3e02337275bc5253"
   url: https://schools.utah.gov/adulteducation/educatorresources.php
   format: html
   citation: Utah State Board of Education, Educator Resources page

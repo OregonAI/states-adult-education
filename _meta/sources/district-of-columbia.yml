@@ -205,6 +205,7 @@ sources:
   why_relevant: The plan's page on the U.S. Department of Labor WIOA State Plan Portal; it lists every item of the plan. Watched for a newer plan
     or modification.
 - id: watch-dc-osse-afe-providers-and-partners
+  sha256: "2c2ad018469155cd2006d0f1f0052bdc66c72632bfa259e40bbdf97d16079621"
   url: https://osse.dc.gov/page/adult-education-providers-and-partners
   format: html
   citation: DC Office of the State Superintendent of Education, Adult Education Providers and Partners (web page)
@@ -220,6 +221,7 @@ sources:
   why_relevant: The unit's index of its policies and procedures, guidance letters, assessment resources, standards and grants. Watched for a new
     edition of any of them.
 - id: watch-dc-osse-afe-grant-competitions
+  sha256: "c6413cde2f10d2ba39f39669be7572ad78ff014c10af3a4d3a26fa1228457f10"
   url: https://osse.dc.gov/node/388
   format: html
   citation: DC Office of the State Superintendent of Education, Adult Education and Family Literacy Act (AEFLA) Grant Competitions, Matching Funds,
@@ -497,6 +499,7 @@ sources:
   why_relevant: The District's statute giving OSSE the supervision of adult education, which the Office's pages cite for its grant authority.
     Read from the Council's bulk XML; the file's one History annotation that the shared reader cannot write is named in the curator note.
 - id: dc-osse-afe-assessment-policy-v6
+  sha256: "3b3b0de072bf4b2b698a05783282b3d1f391157cbe1e78950a01b777b6459edf"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/OSSE%20AFE%20DC%20Assessment%20Policy%20for%20WIOA%20Providers%20%26%20Core%20Partners%206.0.pdf
   format: pdf
   citation: 'DC OSSE, Adult and Family Education: DC Assessment Policy for WIOA Providers and Core Partners v. 6.0 (effective July 1, 2025)'
@@ -517,6 +520,7 @@ sources:
     of the letters it tests). A document from it would hold words the policy does not print. Lift: a fix in corpus 1''s reader (issue text in
     the build report), then a re-ingest.'
 - id: dc-osse-ogl-afe-1-2025
+  sha256: "9f94e5684238d0f28a7bfe075b2d0b99b8441829d3c0ae069869dbecfb41014b"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/OGL-AFE%201-2025_Revised_Northstar%20Digital%20Literacy%20Assessment%20Implementation%20v.%202.0%20_Final_9.2.25%20%281%29.pdf
   format: pdf
   citation: 'DC OSSE, Guidance Letter OGL-AFE 1-2025: Northstar Digital Literacy Assessment Implementation, v. 2.0 (Sept. 2, 2025)'
@@ -536,6 +540,7 @@ sources:
     80 places): a ligature glyph with no mapped letters, which the ligature check of the copied reader does not catch. Lift: a fix in corpus 1''s
     reader (issue text in the build report), then a re-ingest.'
 - id: dc-osse-afe-distance-education-policy
+  sha256: "d213ec4a2716b80483a33ddd49c83a1c89e00699bb602e094d5c46e028d7c644"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/_DC%20Distance%20Education%20Policy%20for%20WIOA%20Title%20II%20Providers%20and%20Partners%20-%20August%202019%20%28v.%201.1%29.pdf
   format: pdf
   citation: 'DC OSSE, Adult and Family Education: DC Distance Education Policy for WIOA Title II Providers and Partners (Aug. 2019, v. 1.1)'
@@ -554,6 +559,7 @@ sources:
     whose second letter the text would lack". Lift: a clearance of those glyphs by corpus 1 (its ligature clearances file, which this corpus does
     not carry) or a fix in the reader, then a re-ingest.'
 - id: dc-osse-afe-fy26-application-form
+  sha256: "cbe5c90cb98471f1545e75b040ad7852fab6a84a6790b9c33479c8125865da02"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/3.%20FY26%20OSSE%20AFE%20Consolid.%20Comp%20Grant%20-%20SECTION%20X.%20BLANK%20PAPER-BASED%20APPLICATION.3.31.25.docx
   format: docx
   citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Consolidated Competitive Grant, Section X, Blank Paper-Based Application'
@@ -570,6 +576,7 @@ sources:
   stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
     not requested. Lift: none.'
 - id: dc-osse-afe-fy26-evidence-tables
+  sha256: "dc57ddd0c45c555ce94bbd361fd89b3e3c538f2b7b87f1682be8fbc519147c89"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/2.%20FY26%20OSSE%20AFE%20Consolid.%20Comp%20Grant%20-%20SECTION%20VI.%20EVIDENCE%20OF%20DEM%20EFFECTIVENESS%20TABLES.docx
   format: docx
   citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Consolidated Competitive Grant, Section VI, Evidence of Demonstrated Effectiveness
@@ -587,6 +594,7 @@ sources:
   stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
     not requested. Lift: none.'
 - id: dc-osse-afe-fy26-budget-workbook
+  sha256: "98f0328ef83d8674729670b4d9939c698744166e1ffb3e29e640ab0fc613ea8e"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/4.%20REVISED_FY26%20OSSE%20AFE%20Grant%20Budget%20%26%20Finance%20Tracker%20Workbook%20%24510K_Rev%20Match%20Tab%2015A.5.14.25.xlsx
   format: xlsx
   citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Grant Budget & Finance Tracker Workbook (revised May 14, 2025)'
@@ -603,6 +611,7 @@ sources:
   stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
     not requested. Lift: none.'
 - id: dc-osse-afe-fy26-key-personnel-workbook
+  sha256: "6e2f474053e5f99e242509665f4aed261e6ad88ba974b7972b55b41c0dbba113"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/5.%20FY26%20OSSE%20AFE%20Key%20Personnel%20Workbook.xlsx
   format: xlsx
   citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Key Personnel Workbook'
@@ -619,6 +628,7 @@ sources:
   stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
     not requested. Lift: none.'
 - id: dc-osse-afe-fy26-program-offerings-workbook
+  sha256: "32d547e1e7eac4999813cb8c9a85c8d48d1aef27af368b316ac6e692e8f67ad2"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/6.%20FY26%20OSSE%20AFE%20Schedule%20of%20Program%20Offerings%20Workbook.xlsx
   format: xlsx
   citation: 'DC OSSE, Adult and Family Education: FY26 OSSE AFE Schedule of Program Offerings Workbook'
@@ -635,6 +645,7 @@ sources:
   stub_reason: 'A blank form or template: blank forms are stubs (spec, Scope). The address is the one the grant competition page prints; it was
     not requested. Lift: none.'
 - id: dc-osse-afe-learning-needs-screening-tool
+  sha256: "dbda96216fc55adfada6a0fdcdeadd1856d5a47c8f38c4a367029fef99a29646"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/Learning%20Needs%20Screening%20Tool.pdf
   format: pdf
   citation: 'DC OSSE, Adult and Family Education: Learning Needs Screening Tool'
@@ -651,6 +662,7 @@ sources:
   stub_reason: 'A blank form or template: the tool is filled in for each learner (spec, Scope). The address is the one the providers'' page prints;
     it was not requested. Lift: none.'
 - id: dc-osse-afe-ell-learning-questionnaire
+  sha256: "66026ac050acd455e8f80d077c8db9a99bcc43c56ab8c70677902428729f8a81"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/Student%20Learning%20Information%20Questionnaire%20for%20ELL.pdf
   format: pdf
   citation: 'DC OSSE, Adult and Family Education: Student Learning Information Questionnaire for English Language Learners'
@@ -667,6 +679,7 @@ sources:
   stub_reason: 'A blank form or template: the questionnaire is filled in for each learner (spec, Scope). The address is the one the providers''
     page prints; it was not requested. Lift: none.'
 - id: dc-osse-ged-letter-of-endorsement
+  sha256: "a99a12f7ebff75a019ba0addda17d0e3ab9709027a6f695072cc678f2fe89436"
   url: https://osse.dc.gov/node/1165231
   format: html
   citation: 'DC OSSE, GED Program Office: Sample Template for Letter of Endorsement'

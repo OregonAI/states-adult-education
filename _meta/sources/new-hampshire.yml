@@ -400,6 +400,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
     nodes (15) held as 11 documents.'
 - id: watch-nh-rsa-chapter-186
+  sha256: "76d6e93c0f9774050d21789b5fd6d0bc1f6823d5fa02d0f6185aba43ca85b38c"
   url: https://www.gc.nh.gov/rsa/html/NHTOC/NHTOC-XV-186.htm
   format: html
   citation: New Hampshire Statutes, Title XV chapter 186 table of contents
@@ -414,6 +415,7 @@ sources:
   why_relevant: 'The General Court''s list of the sections of RSA chapter 186, which holds the adult education sections 186:61 and 186:62: a new
     or repealed section shows here.'
 - id: watch-nh-rsa-title-xv
+  sha256: "210091debc52bc28113746e6d3869db5dcb6604802c64ba52cee9037a15a319e"
   url: https://www.gc.nh.gov/rsa/html/NHTOC/NHTOC-XV.htm
   format: html
   citation: New Hampshire Statutes, Title XV (Education) table of contents

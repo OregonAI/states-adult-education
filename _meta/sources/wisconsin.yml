@@ -480,6 +480,7 @@ sources:
   why_relevant: The chapter on the minimum requirements for the technical colleges' instructors, which applies to instructors teaching
     courses that apply to a degree or adult basic education (TCS 3.01 (2)).
 - id: wi-wtcs-nrs-assessment-transition
+  sha256: "df1504bf15aee27d28ab0f7ba0df1fe6498d78e8b97c373c188665f8526420b9"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/11/NRS-Assessment-Transition-10.01-2.pdf
   format: pdf
   citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, NRS Assessment Transition
@@ -497,6 +498,7 @@ sources:
   why_relevant: The WTCS note on the transition between National Reporting System assessments, linked from the Adult Education and English
     Language Learning page.
 - id: wi-wtcs-iet-planning-tool
+  sha256: "9eea5ec459d5ce376ea1223abee8d2305c2b184a8841566eb1dc14f2ffab62b9"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/WTCS-IET-Planning-Tool_Accessible.pdf
   format: pdf
   citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin Integrated Education
@@ -514,6 +516,7 @@ sources:
   recheck: quarterly
   why_relevant: The tool a provider fills in for WTCS review and approval of an integrated education and training program.
 - id: wi-wtcs-iet-self-assessment-tool
+  sha256: "b22c88a463d425b1c263ebcbe2f278f49a72fa754400ea3a6219551b7b9c6d46"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/Wisconsin-IET-Self-Assessment-Tool_Accessible_draft.pdf
   format: pdf
   citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, Wisconsin IET Self-Assessment
@@ -531,6 +534,7 @@ sources:
   recheck: quarterly
   why_relevant: The tool a provider fills in to assess an integrated education and training program.
 - id: wi-wtcs-sslo-rubric
+  sha256: "5255e4b8be868d38e0a59f33873eb4a1366626b6419692d861feebf663b63627"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/12/SSLOs-Rubric-06.01.2026_Accessible.pdf
   format: pdf
   citation: Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, SSLO Rubric
@@ -562,6 +566,7 @@ sources:
   recheck: quarterly
   why_relevant: The data reporting manual for all clients of the technical colleges, which defines the fields the AEFLA reporting uses.
 - id: watch-wi-aefla-page
+  sha256: "cf6b9b95a927e3a61f80b1d80f47824d8f530afb7f92d38497b3f9613f258144"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/
   format: html
   citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA grants
@@ -577,6 +582,7 @@ sources:
   why_relevant: The WTCS page for the Title II grant, which links the documents, guidelines, contacts and performance accountability
     pages.
 - id: watch-wi-aefla-documents
+  sha256: "adcf8434491cc954faa55a266307530d57b9ed39991a619f745e06aa6ee25152"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/aefla-documents/
   format: html
   citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA Documents
@@ -591,6 +597,7 @@ sources:
   - governance
   why_relevant: The index of the AEFLA forms, funding charts, assessment policy and IET tools; a new row is a new instrument.
 - id: watch-wi-aefla-grant-guidelines
+  sha256: "1d400859ff76a45e02aceef5ee58e0a3fa2ba7718d501f152fdc302b0faa256a"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/grant-guidelines/
   format: html
   citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA Grant
@@ -606,6 +613,7 @@ sources:
   why_relevant: The page that links the grant guidelines and the continuation application guide; a new competition's guidelines will
     appear here.
 - id: watch-wi-aefla-performance-accountability
+  sha256: "3db3548a51bd9693474c2806be2b5c36d355b4c0c7ef3906b1c8e502dcb45598"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/adult-education-and-family-literacy-act-aefla/wisconsin-aefla-performance-accountability/
   format: html
   citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: AEFLA Performance
@@ -620,6 +628,7 @@ sources:
   - governance
   why_relevant: The index of the monitoring, reporting, program review and IET documents.
 - id: watch-wi-ae-ell-hub
+  sha256: "c5d814796564003baa69dfe8dda23eae1bbad60b88aedc3b2ee457c2cbc35c4d"
   url: https://mywtcs.wtcsystem.edu/educational-services/adult-education-english-language-learning/
   format: html
   citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: Adult Education
@@ -635,6 +644,7 @@ sources:
   why_relevant: 'The WTCS hub page for adult education: it links the assessment transition notes, the provider directory and the archived
     guides.'
 - id: watch-wi-client-reporting-manuals
+  sha256: "694fa136c975602322aa8c79f75b376efd4808ad5396a0d59dff31b623f024f1"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/data-reporting-manuals/client-reporting-system/
   format: html
   citation: 'Wisconsin Technical College System (WTCS) Office, Adult Education and English Language Learning, web page: Client Reporting

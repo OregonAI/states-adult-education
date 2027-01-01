@@ -240,6 +240,7 @@ sources:
   stub_reason: 'Not requested. The Department''s website, www.nd.gov/dpi, prints this notice on its "Copyright - Website Use and Disclaimer" page (https://www.nd.gov/dpi/copyright-website-use-and-disclaimer, linked as "Copyright" in the footer of every page): "All web pages and other files on the North Dakota Department of Public Instruction (NDDPI) website are copyrighted by NDDPI. The material is for the noncommercial use of the education communities and general public. The fair use guidelines of the U.S. copyright statutes apply to all material on the NDDPI website." Under the corpus''s notices rule nothing from that host is held. The address is a lead from a web search, not printed by a page this build read. Lift - the owner rules that the notice does not bar a public mirror, or the Department gives permission.'
   why_relevant: The Department's adult education manual (the search result is titled "Adult Ed - Road to Success (6-Jan-2025)"); its policies for local programs would be a procedure.
 - id: nd-dpi-ged-testing-page
+  sha256: "ae7871842a88de1b6b694bac539ba68f94095d5cab8353e856d6e1846d4e3522"
   url: https://www.nd.gov/dpi/education-programs/adult-education-ged/ged-testing
   format: html
   citation: 'North Dakota Department of Public Instruction, web page: GED testing'
@@ -268,6 +269,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II nodes (15) held as 11 documents.'
 - id: watch-nd-century-code
+  sha256: "3f45e1ed9e56bbde9eda823a7676dc14f31b6be3416f80cfcc4fed29b98ac852"
   url: https://ndlegis.gov/general-information/north-dakota-century-code/index.html
   format: html
   citation: North Dakota Century Code, table of contents
@@ -281,6 +283,7 @@ sources:
   - governance
   why_relevant: 'An index page the drift run watches (about 9.5 MB): a new, renamed or repealed chapter here is a changed instrument. It prints chapter 15.1-26 (Adult Education) and the repealed chapter 15-46.'
 - id: watch-nd-admin-code
+  sha256: "fe8e1335ae424675d120be855529b812a4d62b1db25699f4bb612e3eb60396bb"
   url: https://ndlegis.gov/agency-rules/north-dakota-administrative-code/index.html
   format: html
   citation: North Dakota Administrative Code, table of contents

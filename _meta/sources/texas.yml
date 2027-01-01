@@ -560,6 +560,7 @@ sources:
   why_relevant: 'How a testing center is authorized to give the high school equivalency tests: the State Board of Education''s authority,
     the rule on official testing centers and the application.'
 - id: tx-tac-19-89-41
+  sha256: "4e111a60312f5699dfe78c828c942ec4e6e6174525225d3cb139508475329fe5"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=154044&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.41
@@ -579,6 +580,7 @@ sources:
   why_relevant: Section 89.41 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (policy),
     which the agency's page lists as the program's authorization.
 - id: tx-tac-19-89-42
+  sha256: "6b21880be1213d969cf3e094b6f20087821a4bc91873c491649f86a13e899194"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=181539&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.42
@@ -598,6 +600,7 @@ sources:
   why_relevant: Section 89.42 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (official
     testing centers), which the agency's page lists as the program's authorization.
 - id: tx-tac-19-89-43
+  sha256: "a4e724212d2365407dd79e8a48c0e2e09e7f9c7b14e363c6105d22b2646fccd5"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=179331&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.43
@@ -618,6 +621,7 @@ sources:
   why_relevant: Section 89.43 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (eligibility
     for a texas certificate of high school equivalency), which the agency's page lists as the program's authorization.
 - id: tx-tac-19-89-44
+  sha256: "e00655be57eb4caeecc06d6863b10e25bba3c4de1a096632e3636c47dfbcde35"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=154047&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.44
@@ -637,6 +641,7 @@ sources:
   why_relevant: Section 89.44 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (identification),
     which the agency's page lists as the program's authorization.
 - id: tx-tac-19-89-45
+  sha256: "f55f2004e62a695d2a6fd40283ced10a906bdf874bbc3fcfd6453ed2e658ade6"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=168307&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.45
@@ -656,6 +661,7 @@ sources:
   why_relevant: Section 89.45 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (retesting),
     which the agency's page lists as the program's authorization.
 - id: tx-tac-19-89-46
+  sha256: "3e2d49d3dedd789ca9ddeab24dd5990f7f5ceed4dffd12d7c06b0da48d7bd4c7"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=179332&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.46
@@ -675,6 +681,7 @@ sources:
   why_relevant: Section 89.46 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (accommodations),
     which the agency's page lists as the program's authorization.
 - id: tx-tac-19-89-47
+  sha256: "a5f812bc6c3baedee4d408dce723a25bb346b8d98259de46147163d568a40ae8"
   url: https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=179329&queryAsDate=02%2F18%2F2025&interface=VIEW_TAC_SUMMARY&$locale=en_US
   format: html
   citation: Texas Administrative Code, Title 19, Part 2, Chapter 89, Subchapter C, section 89.47
@@ -694,6 +701,7 @@ sources:
   why_relevant: Section 89.47 of the State Board of Education's rules on the Texas Certificate of High School Equivalency (issuance
     of the certificate), which the agency's page lists as the program's authorization.
 - id: tx-ed-7-111
+  sha256: "dda82cf8ec332b58704300a64a10ae941c23fda19827e40985bded6f703245c7"
   url: https://www.statutes.legis.state.tx.us/Docs/ED/htm/ED.7.htm
   format: html
   citation: Texas Education Code, section 7.111, High School Equivalency Examinations
@@ -712,6 +720,7 @@ sources:
   why_relevant: The statute that authorizes the high school equivalency examinations and says who may take them, which the Texas Education
     Agency's pages cite as the program's authority.
 - id: tx-ed-48-302
+  sha256: "dda82cf8ec332b58704300a64a10ae941c23fda19827e40985bded6f703245c7"
   url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm
   format: html
   citation: Texas Education Code, section 48.302, Subsidy for High School Equivalency Examination for Certain Individuals
@@ -766,6 +775,7 @@ sources:
   recheck: quarterly
   why_relevant: The blank enrollment intake form for the Commission's data system, whose instructions are held.
 - id: tx-tea-form-high-school-non-enrollment
+  sha256: "05df585efcc2a9f42de4cf8a0a09a2a5398db64b26dfddea8691a66d59531fac"
   url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/highschoolwithdrawalformhd2-0.pdf
   format: pdf
   citation: Texas Education Agency, High School Non-Enrollment Form
@@ -782,6 +792,7 @@ sources:
   recheck: quarterly
   why_relevant: The blank form that verifies a 16 or 17 year old has withdrawn from school before testing.
 - id: tx-tea-form-mckinney-17-year-old
+  sha256: "31a320fb8e6aed87e2c1dfdbbee5e65a063110aca7a7b161968f47e9da94c79a"
   url: https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/17yearoldmckinneyhomelessassistanceacthd-0.pdf
   format: pdf
   citation: Texas Education Agency, 17-Year-Old Test-Taker Eligibility based on the McKinney Homeless Assistance Act
@@ -798,6 +809,7 @@ sources:
   recheck: quarterly
   why_relevant: The blank form for an eligible homeless 17 year old to test.
 - id: tx-tea-form-parent-consent-17-year-old
+  sha256: "0b6992b6a8e76f3669fd8eb5c4282518ca7b8b53055a62f0baaacf373624b2d1"
   url: https://tea.sharefile.com/d-s377841bd9b2d4c309b1a31f1f7a5331d
   format: pdf
   citation: Texas Education Agency, Parent or Guardian Consent of 17-Year-Old Test-Taker
@@ -870,6 +882,7 @@ sources:
   why_relevant: The Commission's list of the Labor Code chapters it administers, with its own PDF of each; chapters 315 and 317 are
     held from it.
 - id: watch-tx-tea-hse
+  sha256: "ce249a4465124880a02d978058ba09886af61ae454ea7b27dc4dc0210851a585"
   url: https://tea.texas.gov/student-assessment/certificate-of-high-school-equivalency
   format: html
   citation: Texas Education Agency, Texas Certificate of High School Equivalency / GED page (index)

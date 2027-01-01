@@ -568,6 +568,7 @@ sources:
   why_relevant: The Department's rules for adult education and family literacy, cut from the PDF of the whole of Title 780 (the 2026 edition,
     effective July 11, 2026).
 - id: ok-aefl-youth-dual-enrollment
+  sha256: "f713cac8bcf2720f54cac06bdfa770b20c175e45d33ec0f733fb75ea00b81abe"
   url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/teacher-resources/abe-wioa-youth-dual-enrollment-process.pdf
   format: pdf
   citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: ABE/WIOA Youth Dual Enrollment
@@ -586,6 +587,7 @@ sources:
   why_relevant: The process by which a youth is enrolled in adult basic education and WIOA youth services at once (the page links it from the
     teacher resources).
 - id: ok-aefl-rfp-application-2026-30
+  sha256: "4152e7cc7a4b75b9b13df86a56618662d6beaff8e400672fd53ca995dafe645d"
   url: https://oklahoma.gov/content/dam/ok/en/careertech/educators/adult-education-and-family-literacy/grant-competitions/aefl-rfp-application.docx
   format: docx
   citation: 'Oklahoma Department of Career and Technology Education, Adult Education and Family Literacy Division: Adult Education & Family Literacy

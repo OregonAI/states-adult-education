@@ -490,6 +490,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
     nodes (17) held as 11 documents.'
 - id: watch-ri-gl-16-63-index
+  sha256: "9179f6aa19e1b3a834b4cb74609e17cebdf0da56a1e67b47bf272928fd83bba6"
   url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-63/INDEX.htm
   format: html
   citation: Rhode Island General Laws, Title 16 chapter 63 (Adult Education), index of sections

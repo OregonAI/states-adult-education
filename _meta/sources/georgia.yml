@@ -589,6 +589,7 @@ sources:
   why_relevant: The enrollment procedures for an underage youth (16 or 17, withdrawn from school) in a state-approved adult education
     program (ruling G1).
 - id: ga-oae-policy-procedure-manual-with-appendices
+  sha256: "d06d9626f3cde1cc851c36fe24288f8b235ff1fdc0cdd688ac9ddbb51e863eaa"
   url: https://www.tcsg.edu/wp-content/uploads/2026/07/FY27_Policy_Procedure_Manual_With_Attachments.pdf
   format: pdf
   citation: Technical College System of Georgia, Office of Adult Education, Policy and Procedure Manual (with appendices), FY27
@@ -608,6 +609,7 @@ sources:
   why_relevant: The same manual with its appendices (attachments such as the IET approval request form and federal award requirements)
     appended; the manual without appendices is held.
 - id: ga-oae-underage-youth-application
+  sha256: "ef942885b389b66ffe9868007b70776a9ed68b16b2aba9370f7e38bbdd345e97"
   url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Youth_Application_07.01.26.docx
   format: docx
   citation: Technical College System of Georgia, Office of Adult Education, Underage Youth Application (07.01.26)
@@ -624,6 +626,7 @@ sources:
   recheck: quarterly
   why_relevant: The application form for an underage youth to enrol; blank form.
 - id: ga-oae-underage-home-school-affidavit
+  sha256: "f5dd4c02bdd6d4e13669f84836c1f10697785cc0e3df7bde23ffd912813c09c4"
   url: https://www.tcsg.edu/wp-content/uploads/2026/08/Underage_Enrollment_Affidavit_for_Home_School_Students_07.01.26.docx
   format: docx
   citation: Technical College System of Georgia, Office of Adult Education, Underage Enrollment Affidavit for Home School Students (07.01.26)
@@ -639,6 +642,7 @@ sources:
   recheck: quarterly
   why_relevant: The affidavit a home school student's parent signs for underage enrolment; blank form.
 - id: ga-oae-underage-testing-approval-log
+  sha256: "d86c7e6a58be8bed0366257824826283fbe572b088d1cae103b65a164849b4cc"
   url: https://www.tcsg.edu/wp-content/uploads/2026/08/Request_for_Underage_Youth_Testing_Approval_Log_07.01.26.docx
   format: docx
   citation: Technical College System of Georgia, Office of Adult Education, Request for Underage Youth Testing Approval Log (07.01.26)
@@ -655,6 +659,7 @@ sources:
   recheck: quarterly
   why_relevant: The log a program completes to request approval for an underage youth to test; blank form.
 - id: ga-oae-student-registration-form
+  sha256: "f4121eb7998e03120bc2bb75a1e15b155f73214c264ba4e77d77523950361352"
   url: https://www.tcsg.edu/wp-content/uploads/2023/06/Student-Registration-Form-06.09.2023.docx
   format: docx
   citation: Technical College System of Georgia, Office of Adult Education, Student Registration Form (06.09.2023)
@@ -670,6 +675,7 @@ sources:
   recheck: quarterly
   why_relevant: The student registration form programs use at intake; blank form.
 - id: ga-oae-iet-approval-request-form
+  sha256: "441449dc9b98fe12ca0542811d0772416728092efc1425704a7c01f9aab139ff"
   url: https://www.tcsg.edu/wp-content/uploads/2025/04/Integrated_Education_and_Training_IET_Approval_Request_Form.pdf
   format: pdf
   citation: Technical College System of Georgia, Office of Adult Education, Integrated Education and Training (IET) Procedures and Approval
@@ -686,6 +692,7 @@ sources:
   recheck: quarterly
   why_relevant: The form a provider completes to request approval of an IET program; blank form.
 - id: watch-ga-tcsg-adult-education
+  sha256: "a4e35344c50fa84245097ad21f0ecdab04abc74403cf08e343e09e55a814855e"
   url: https://www.tcsg.edu/adult-education/
   format: html
   citation: Technical College System of Georgia, Office of Adult Education home page
@@ -700,6 +707,7 @@ sources:
   why_relevant: 'The Office''s home page: the index of its pages for students, test-takers and local providers. A new or changed link
     here is a new or changed instrument.'
 - id: watch-ga-tcsg-intake-assessment
+  sha256: "4ec36b1f5961f07191270caf026cad427fede09290971f8437faf23c6bed2545"
   url: https://www.tcsg.edu/adult-education/intake-and-assessment/
   format: html
   citation: Technical College System of Georgia, Office of Adult Education, Intake and Assessment page
@@ -715,6 +723,7 @@ sources:
   why_relevant: The page that links the current assessment manual (held), the registration forms (stubs) and the underage youth documents
     (held or stubbed).
 - id: watch-ga-tcsg-program-management
+  sha256: "3cf54dbcf57829170d91810e70ee3bd6e4179f7ce30f8dc9a5788bfd52b21f16"
   url: https://www.tcsg.edu/adult-ed-new/program-management/
   format: html
   citation: Technical College System of Georgia, Office of Adult Education, Program Management page
@@ -730,6 +739,7 @@ sources:
   why_relevant: The page that links the Office's policy and procedure manual, budget and time-and-effort procedures, guidance letters,
     memoranda and monitoring guide.
 - id: watch-ga-tcsg-data-management
+  sha256: "e06166f119fda414e2bcd2656ec62209c4e6279d5c6926ec8637d518eb6d08a0"
   url: https://www.tcsg.edu/adult-ed-new/data-management/
   format: html
   citation: Technical College System of Georgia, Office of Adult Education, Data Management and Research page
@@ -743,6 +753,7 @@ sources:
   - accountability
   why_relevant: The page that links the GALIS reports guide (held) and the data entry forms (stubs, left out).
 - id: watch-ga-tcsg-instructional-support
+  sha256: "0dffc819a6ab1400ea73f8a57c942c5aabe37672297675c05f84b5d157fec3f4"
   url: https://www.tcsg.edu/adult-ed-new/instructional-support/
   format: html
   citation: Technical College System of Georgia, Office of Adult Education, Instructional Support page

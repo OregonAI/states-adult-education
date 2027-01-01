@@ -246,6 +246,7 @@ sources:
   why_relevant: 'The Agency''s guidelines on counting distance education proxy hours for adult education and literacy providers (the lead names
     it FY24, so it may be an old edition: held only if the Agency''s page links it as current).'
 - id: vt-aoe-assessment-blueprint-comparison-guide
+  sha256: "8fbc8d75ed69055d5f4c19a56cd33344b54b8cf7ced110a27f1666cea9d3680a"
   url: https://education.vermont.gov/sites/aoe/files/documents/edu-ael-assessment-blueprint-comparison-guide.pdf
   format: pdf
   citation: Vermont Agency of Education, AEL Assessment Blueprint Comparison Guide
@@ -277,6 +278,7 @@ sources:
   why_relevant: 'An index page the drift run watches: a new or changed link here is a new or changed instrument. It lists the plan''s Title II
     nodes (15) held as 11 documents.'
 - id: watch-vt-vsa-chapter-23
+  sha256: "60d4f48b219ef5540bbccdbd6d76f729a4e647207f260da209eab01d101696a9"
   url: https://legislature.vermont.gov/statutes/chapter/16/023
   format: html
   citation: The Vermont Statutes Online, Title 16 chapter 23 (Courses of Study), section list
@@ -291,6 +293,7 @@ sources:
   why_relevant: 'The Legislature''s list of the sections of Title 16 chapter 23, which holds the adult education section 945: a new, amended or
     repealed section shows here.'
 - id: watch-vt-vsa-title-16
+  sha256: "7457861c682df1b081bc8bbe0099e34cfa33b86499a2a641d34d783c41468fd4"
   url: https://legislature.vermont.gov/statutes/title/16
   format: html
   citation: The Vermont Statutes Online, Title 16 (Education), chapter list
